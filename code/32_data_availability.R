@@ -186,6 +186,8 @@ dep <- bind_rows(
         "historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx"),
   serie("Departamental", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2023, "Edad y sexo",
         "data_inter/deaths_munic_age_1979-2023.rds (dx_v)", parcial = 1979),
+  serie("Departamental", "Homicidios y violencia", "Víctimas de homicidio del conflicto, CEV-JEP-HRDAG (verdata)",
+        1985:2018, "Edad y sexo", "Drive: colombia_bereavement_pdr/data_input/verdata (10 réplicas, municipio del hecho)"),
   serie("Departamental", "Tablas de vida", "DANE abreviadas por quinquenio", 1985:2020, "Edad y sexo",
         "lifetables/tablas_utf8.txt; reference/dane_lifetables_nmx_1985_2020.csv")
 )
@@ -205,6 +207,8 @@ mun <- bind_rows(
         "micro/Defun*.txt, nofetal*.csv", parcial = 1979),
   serie("Municipal", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2023, "Edad y sexo",
         "data_inter/deaths_munic_age_1979-2023.rds (dx_v)", parcial = 1979),
+  serie("Municipal", "Homicidios y violencia", "Víctimas de homicidio del conflicto, CEV-JEP-HRDAG (verdata)",
+        1985:2018, "Edad y sexo", "Drive: colombia_bereavement_pdr/data_input/verdata (10 réplicas, municipio del hecho)"),
   serie("Municipal", "Homicidios y violencia", "UCDP GED, eventos georreferenciados", 1989:2024, "Solo total",
         "ucdp/GEDEvent_v25_1.csv")
 )
@@ -329,7 +333,7 @@ lab_parcial <- "Punto: cobertura parcial del año (menos del 80 % de las unidade
 dot_parcial <- \(d) geom_point(data = filter(d, parcial), aes(shape = lab_parcial), fill = "white", colour = "black",
                                size = 0.9, stroke = 0.3)
 info_p <- info |> mutate(destino = factor(destino, niveles), dominio_f = factor(dominio, rev(dominios)))
-fig_info <- function(d, title) {
+fig_info <- function(d, title, eje = x_axis) {
   # sources still being extracted from their PDF (label contains "en extracción") are drawn as an outline;
   # the layer exists only while there are any
   has_ext <- any(d$extraccion)
@@ -352,7 +356,7 @@ fig_info <- function(d, title) {
            colour = guide_legend(order = 2, override.aes = list(fill = c("black", if (has_ext) NA),
                                                                 linewidth = c(0, if (has_ext) 0.5))),
            shape = guide_legend(order = 3)) +
-    x_axis +
+    eje +
     labs(x = NULL, y = NULL,
          title = title,
          subtitle = "El color marca la mayor desagregación que existe ese año (total, por sexo, o por edad y sexo), sea cual sea la fuente",
@@ -365,7 +369,8 @@ ggsave("figures/inventory/data_availability_information.png", p1, width = 14, he
 # the same figure without the population rows
 info_mort <- info_p |> filter(dominio != "Población") |>
   mutate(dominio_f = factor(dominio, rev(setdiff(dominios, "Población"))))
-p_mort <- fig_info(info_mort, "Información de mortalidad disponible por año y nivel geográfico, sin importar la fuente")
+p_mort <- fig_info(filter(info_mort, year >= 1915), "Información de mortalidad disponible por año y nivel geográfico, sin importar la fuente",
+                   eje = scale_x_continuous(breaks = seq(1915, 2025, 5), limits = c(1914.4, 2026), expand = c(0, 0)))
 ggsave("figures/inventory/data_availability_information_mortality.png", p_mort, width = 14, height = 7.4, dpi = 200, bg = "white")
 
 # ---------------------------------------------------------------------------
@@ -451,15 +456,21 @@ print(info_full |> filter(homicidios_estimables) |> summarise(anios = n(), .by =
 
 # one block per geographic level, framed and headed like figure 1, with the domains inside; the blocks are
 # stacked with patchwork, each with its own years because the figure is tall
-fig_fuentes <- function(nv) {
-  d <- filter(plot_df, nivel == nv)
+# one colour per domain, drawn as a vertical bar at the left of its rows
+dom_cols <- c("Población" = "#1b9e77", "Defunciones" = "#54278f", "Homicidios y violencia" = "#c51b1b",
+              "Tablas de vida" = "#e08214")
+fig_fuentes <- function(nv, dat, x0 = 1902) {
+  d <- filter(dat, nivel == nv)
+  barras <- distinct(d, dominio)
   ggplot(d, aes(x = year, y = serie_f)) +
     geom_tile(aes(fill = detalle), width = 1, height = 0.72, show.legend = c(fill = TRUE, shape = FALSE)) +
     dot_parcial(d) +
+    geom_rect(data = barras, aes(xmin = x0 - 2.7, xmax = x0 - 1.1, ymin = -Inf, ymax = Inf), inherit.aes = FALSE,
+              fill = unname(dom_cols[as.character(barras$dominio)]), show.legend = FALSE) +
     scale_fill_manual(values = fill_cols, name = "Desagregación disponible", limits = names(fill_cols)) +
     scale_shape_manual(values = setNames(21, lab_parcial), name = NULL) +
     scale_y_discrete(labels = strip_key) +
-    x_axis +
+    scale_x_continuous(breaks = seq(1905, 2025, 5), limits = c(x0 - 2.7, 2026), expand = c(0, 0)) +
     facet_grid(rows = vars(dominio), cols = vars(nivel), scales = "free_y", space = "free_y", switch = "y") +
     guides(fill = guide_legend(order = 1, nrow = 1), shape = guide_legend(order = 2)) +
     labs(x = NULL, y = NULL) +
@@ -467,20 +478,28 @@ fig_fuentes <- function(nv) {
     theme(strip.text.x.top = element_text(face = "bold", size = 11, colour = "white", hjust = 0, margin = margin(4, 8, 4, 8)),
           strip.background.x = element_rect(fill = "grey25", colour = "grey25", linewidth = 0.8),
           panel.border = element_rect(fill = NA, colour = "grey25", linewidth = 0.6),
-          panel.spacing.y = unit(3, "pt"),
+          panel.spacing.y = unit(9, "pt"),
           axis.text.x = element_text(angle = 90, hjust = 1, vjust = 0.5),
           plot.margin = margin(4, 8, 12, 4))
 }
-n_rows <- n_distinct(plot_df$serie_f)
-p <- patchwork::wrap_plots(lapply(niveles, fig_fuentes), ncol = 1, guides = "collect",
-                           heights = sapply(niveles, \(nv) n_distinct(plot_df$serie_f[plot_df$nivel == nv]))) +
-  patchwork::plot_annotation(
-    title = "Fuentes de información por año, nivel geográfico y desagregación",
-    subtitle = "Una fila por fuente, con sus traslapes; el color marca el detalle de esa fuente ese año",
-    caption = "WPP 2024 y proyecciones DANE recortadas en 2023. Las filas con «OCR» salen de los cuadros censales 1938, 1951, 1964 y 1973 extraídos de los PDF; «en extracción» = documento fuente ya en el proyecto, cuadros aún no extraídos. Script: code/32_data_availability.R",
-    theme = theme(plot.subtitle = element_text(size = 9, colour = "grey30"), plot.caption = element_text(size = 8, colour = "grey40"),
-                  legend.position = "bottom", legend.box = "vertical", legend.box.just = "left"))
-ggsave("figures/inventory/data_availability.png", p, width = 18, height = 4.6 + 0.3 * n_rows, dpi = 200, bg = "white")
+fig_todas <- function(dat, title, x0 = 1902) {
+  patchwork::wrap_plots(lapply(niveles, fig_fuentes, dat = dat, x0 = x0), ncol = 1, guides = "collect",
+                             heights = sapply(niveles, \(nv) n_distinct(dat$serie_f[dat$nivel == nv]))) +
+    patchwork::plot_annotation(
+      title = title,
+      subtitle = "Una fila por fuente, con sus traslapes; el color marca el detalle de esa fuente ese año",
+      caption = "WPP 2024 y proyecciones DANE recortadas en 2023. Las filas con «OCR» salen de los cuadros censales 1938, 1951, 1964 y 1973 extraídos de los PDF; «en extracción» = documento fuente ya en el proyecto, cuadros aún no extraídos. Script: code/32_data_availability.R",
+      theme = theme(plot.subtitle = element_text(size = 9, colour = "grey30"), plot.caption = element_text(size = 8, colour = "grey40"),
+                    legend.position = "bottom", legend.box = "vertical", legend.box.just = "left"))
+}
+save_fuentes <- function(dat, title, file, x0 = 1902) {
+  ggsave(file, fig_todas(dat, title, x0), width = 18, height = 4.6 + 0.3 * n_distinct(dat$serie_f), dpi = 200, bg = "white")
+}
+save_fuentes(plot_df, "Fuentes de información por año, nivel geográfico y desagregación",
+             "figures/inventory/data_availability.png")
+# the same figure without the population sources
+save_fuentes(filter(plot_df, dominio != "Población", year >= 1915), "Fuentes de información de mortalidad por año, nivel geográfico y desagregación",
+             "figures/inventory/data_availability_mortality.png", x0 = 1914.5)
 
 # ---------------------------------------------------------------------------
 # table ====

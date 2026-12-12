@@ -649,3 +649,6 @@ md <- c(
 md <- unlist(md[!vapply(md, is.null, logical(1))])
 writeLines(md, paste0(od, "/diccionario_edad.md"), useBytes = TRUE)
 cat("done\n")
+
+# the conflict homicides (separate cause) are appended again after the files are rewritten
+if (file.exists("data_input/conflict/verdata_homicidios_conflicto_municipio_1985-2018.csv.gz")) source("code/63_add_conflict_homicides.R")

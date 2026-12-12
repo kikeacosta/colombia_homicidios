@@ -691,3 +691,6 @@ paste0("| ", srcs$fuente_src, " | ", srcs$fuente_id, " | ", srcs$anios, " | ", s
 "Desde la raíz del proyecto: `Rscript code/60_build_mortality_database.R` (usa solo archivos ya extraídos; tarda unos minutos).")
 writeLines(dic, paste0(od, "/diccionario.md"), useBytes = TRUE)
 cat("done\n")
+
+# the conflict homicides (separate cause) are appended again after the files are rewritten
+if (file.exists("data_input/conflict/verdata_homicidios_conflicto_municipio_1985-2018.csv.gz")) source("code/63_add_conflict_homicides.R")
