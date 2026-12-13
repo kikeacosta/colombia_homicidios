@@ -1,8 +1,8 @@
-# Spain: deaths by province, sex and cause group, 1933, 1934, 1935, 1939, 1940, 1941, 1942, 1943
+# Spain: deaths by province, sex and cause group, 1933, 1934, 1935, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946
 
-Data: `spain_ine_deaths_province_cause_groups_sex_1933-1943.csv`, one line per province, sex and rubric (sum the rubrics of a group to get the group). Built by `code/92_spain_cause_groups.R`.
+Data: `spain_ine_deaths_province_cause_groups_sex_1933-1946.csv`, one line per province, sex and rubric (sum the rubrics of a group to get the group). Built by `code/92_spain_cause_groups.R`.
 
-Source: INE, *Movimiento natural de la población de España*, yearly volumes, table "Defunciones clasificadas por provincias, sexo y causas de muerte" (detailed international list in 1933-1940, abridged list in 1941-1943). Deaths by year of registration. Rubrics were mapped to groups by reading the page headers; cells were read by a digit reader and, where a column did not add up to its printed total for Spain, transcribed from the page image.
+Source: INE, *Movimiento natural de la población de España*, yearly volumes, table "Defunciones clasificadas por provincias, sexo y causas de muerte" (detailed international list in 1933-1940, abridged list in 1941-1946; the 1944-1946 rubric map is the one of 1941, the same list and page layout). Deaths by year of registration. Rubrics were mapped to groups by reading the page headers; cells were read by a digit reader and, where a column did not add up to its printed total for Spain, transcribed from the page image.
 
 `how_verified`: `column_total` the column adds up to its printed total as read; `column_total_repaired` after a one-digit repair; `agent` transcribed from the image and checked against the printed total (a note says when the printed total itself disagrees); `summary_table` taken from the province x sex summary table; `not_verified` the column does not add up and was not transcribed.
 
@@ -222,6 +222,81 @@ Columns adding up to the printed total for Spain: 40 of 40.
 | 14 pneumonia, bronchopneumonia and bronchitis | 26 Bronquitis; 27 Neumonias | bronchopneumonia presumably included here |
 | 15 diarrhoea and enteritis | 29 Diarrea y enteritis |  |
 | 16 nutritional deficiencies and avitaminoses | 20 Avitaminosis y otras generales | avitaminosis and other general diseases; loose fit for nutritional deficiencies |
+| 17 senility | 39 Senilidad |  |
+| 18 cancer and other malignant tumours | 15 Cancer y otros tumores malignos |  |
+
+Columns adding up to the printed total for Spain: 40 of 40.
+
+## 1944
+
+| group | rubrics (as printed) | notes |
+|---|---|---|
+| 1 total of all causes | total TOTALES (all causes) | single V/M pair |
+| 2 violent deaths (homicide, war, executions) | 41 Homicidios | no split by means |
+| 3 suicide | 40 Suicidios | all means |
+| 4 accidents and other violent or accidental deaths | 42 Accidentes de automoviles; 43 Otras muertes violentas o accidentales | also holds violent death of unknown nature; no infanticide rubric |
+| 5 sudden death | none in this list |  |
+| 6 ill-defined or unspecified causes | 44 Causas no expresas o mal definidas |  |
+| 7 diseases of the heart | 24 Enfermedades del corazon |  |
+| 8 other diseases of the circulatory system | 22 Lesiones intracraneanas de origen vascular; 25 Otras enfermedades del aparato circulatorio | cerebral haemorrhage/apoplexy |
+| 9 tuberculosis of the respiratory system | 6 Tuberculosis del aparato respiratorio |  |
+| 10 other tuberculosis | 7 Otras tuberculosis |  |
+| 11 typhus (exanthematic) | 13 Tifus exantematico |  |
+| 12 typhoid and paratyphoid fever | 1 Fiebres tifoidea y paratifoideas |  |
+| 13 influenza | 10 Gripe o influenza |  |
+| 14 pneumonia, bronchopneumonia and bronchitis | 26 Bronquitis; 27 Neumonias | acute and chronic together; bronchopneumonia presumably included here |
+| 15 diarrhoea and enteritis | 29 Diarrea y enteritis |  |
+| 16 nutritional deficiencies and avitaminoses | 20 Avitaminosis y otras generales | loose fit: avitaminosis and other general diseases |
+| 17 senility | 39 Senilidad |  |
+| 18 cancer and other malignant tumours | 15 Cancer y otros tumores malignos |  |
+
+Columns adding up to the printed total for Spain: 40 of 40.
+
+## 1945
+
+| group | rubrics (as printed) | notes |
+|---|---|---|
+| 1 total of all causes | total TOTALES (all causes) | single V/M pair |
+| 2 violent deaths (homicide, war, executions) | 41 Homicidios | no split by means |
+| 3 suicide | 40 Suicidios | all means |
+| 4 accidents and other violent or accidental deaths | 42 Accidentes de automoviles; 43 Otras muertes violentas o accidentales | also holds violent death of unknown nature; no infanticide rubric |
+| 5 sudden death | none in this list |  |
+| 6 ill-defined or unspecified causes | 44 Causas no expresas o mal definidas |  |
+| 7 diseases of the heart | 24 Enfermedades del corazon |  |
+| 8 other diseases of the circulatory system | 22 Lesiones intracraneanas de origen vascular; 25 Otras enfermedades del aparato circulatorio | cerebral haemorrhage/apoplexy |
+| 9 tuberculosis of the respiratory system | 6 Tuberculosis del aparato respiratorio |  |
+| 10 other tuberculosis | 7 Otras tuberculosis |  |
+| 11 typhus (exanthematic) | 13 Tifus exantematico |  |
+| 12 typhoid and paratyphoid fever | 1 Fiebres tifoidea y paratifoideas |  |
+| 13 influenza | 10 Gripe o influenza |  |
+| 14 pneumonia, bronchopneumonia and bronchitis | 26 Bronquitis; 27 Neumonias | acute and chronic together; bronchopneumonia presumably included here |
+| 15 diarrhoea and enteritis | 29 Diarrea y enteritis |  |
+| 16 nutritional deficiencies and avitaminoses | 20 Avitaminosis y otras generales | loose fit: avitaminosis and other general diseases |
+| 17 senility | 39 Senilidad |  |
+| 18 cancer and other malignant tumours | 15 Cancer y otros tumores malignos |  |
+
+Columns adding up to the printed total for Spain: 39 of 40.
+
+## 1946
+
+| group | rubrics (as printed) | notes |
+|---|---|---|
+| 1 total of all causes | total TOTALES (all causes) | single V/M pair |
+| 2 violent deaths (homicide, war, executions) | 41 Homicidios | no split by means |
+| 3 suicide | 40 Suicidios | all means |
+| 4 accidents and other violent or accidental deaths | 42 Accidentes de automoviles; 43 Otras muertes violentas o accidentales | also holds violent death of unknown nature; no infanticide rubric |
+| 5 sudden death | none in this list |  |
+| 6 ill-defined or unspecified causes | 44 Causas no expresas o mal definidas |  |
+| 7 diseases of the heart | 24 Enfermedades del corazon |  |
+| 8 other diseases of the circulatory system | 22 Lesiones intracraneanas de origen vascular; 25 Otras enfermedades del aparato circulatorio | cerebral haemorrhage/apoplexy |
+| 9 tuberculosis of the respiratory system | 6 Tuberculosis del aparato respiratorio |  |
+| 10 other tuberculosis | 7 Otras tuberculosis |  |
+| 11 typhus (exanthematic) | 13 Tifus exantematico |  |
+| 12 typhoid and paratyphoid fever | 1 Fiebres tifoidea y paratifoideas |  |
+| 13 influenza | 10 Gripe o influenza |  |
+| 14 pneumonia, bronchopneumonia and bronchitis | 26 Bronquitis; 27 Neumonias | acute and chronic together; bronchopneumonia presumably included here |
+| 15 diarrhoea and enteritis | 29 Diarrea y enteritis |  |
+| 16 nutritional deficiencies and avitaminoses | 20 Avitaminosis y otras generales | loose fit: avitaminosis and other general diseases |
 | 17 senility | 39 Senilidad |  |
 | 18 cancer and other malignant tumours | 15 Cancer y otros tumores malignos |  |
 

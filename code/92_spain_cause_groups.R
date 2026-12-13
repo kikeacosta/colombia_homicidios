@@ -1,5 +1,5 @@
 # Spain, deaths by province, sex and cause group (18 groups), 1933-1935 and
-# 1939-1943, from the INE table "Defunciones clasificadas por provincias, sexo
+# 1939-1946, from the INE table "Defunciones clasificadas por provincias, sexo
 # y causas de muerte".
 #
 # Sources, all under $SPAIN_DATA/work/spain_causes2 (default
@@ -19,7 +19,7 @@
 #   data_input/reference/spain_ine_deaths_province_cause_groups_sex_<years>.csv
 #   data_input/reference/spain_ine_deaths_province_cause_groups_sex_<years>_notes.md
 suppressPackageStartupMessages(library(data.table))
-years <- c(1933, 1934, 1935, 1939, 1940, 1941, 1942, 1943)
+years <- c(1933, 1934, 1935, 1939:1946)
 base <- file.path(Sys.getenv("SPAIN_DATA", "C:/Users/kikep/gits/colombia_homicidios/data_input/spain_mortality"), "work/spain_causes2")
 ref <- fread("data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv", encoding = "UTF-8", colClasses = list(character = "province_code"))
 group_names <- c("total of all causes", "violent deaths (homicide, war, executions)", "suicide", "accidents and other violent or accidental deaths",
@@ -62,7 +62,7 @@ fwrite(res, f)
 # notes: rubrics summed in each group, by year
 nl <- c(sprintf("# Spain: deaths by province, sex and cause group, %s", paste(years, collapse = ", ")), "",
         sprintf("Data: `%s`, one line per province, sex and rubric (sum the rubrics of a group to get the group). Built by `code/92_spain_cause_groups.R`.", basename(f)), "",
-        "Source: INE, *Movimiento natural de la población de España*, yearly volumes, table \"Defunciones clasificadas por provincias, sexo y causas de muerte\" (detailed international list in 1933-1940, abridged list in 1941-1943). Deaths by year of registration. Rubrics were mapped to groups by reading the page headers; cells were read by a digit reader and, where a column did not add up to its printed total for Spain, transcribed from the page image.", "",
+        "Source: INE, *Movimiento natural de la población de España*, yearly volumes, table \"Defunciones clasificadas por provincias, sexo y causas de muerte\" (detailed international list in 1933-1940, abridged list in 1941-1946; the 1944-1946 rubric map is the one of 1941, the same list and page layout). Deaths by year of registration. Rubrics were mapped to groups by reading the page headers; cells were read by a digit reader and, where a column did not add up to its printed total for Spain, transcribed from the page image.", "",
         "`how_verified`: `column_total` the column adds up to its printed total as read; `column_total_repaired` after a one-digit repair; `agent` transcribed from the image and checked against the printed total (a note says when the printed total itself disagrees); `summary_table` taken from the province x sex summary table; `not_verified` the column does not add up and was not transcribed.", "",
         "## Groups", "", paste0(seq_along(group_names), ". ", group_names), "")
 for (y in years) {

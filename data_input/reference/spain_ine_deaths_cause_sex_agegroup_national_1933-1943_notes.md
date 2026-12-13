@@ -8,7 +8,7 @@ Cells were transcribed from 300-dpi page images (one transcriber per year). Ever
 
 Columns: `cause_no` is the number in the abridged list (`total` for all causes); `age_group` as printed (`<1m`, `1-2m`, `3-5m`, `6-11m` are months; `1`, `2`, `3`, `4` single years in 1941-; `unknown` age not stated; `total` all ages); `sex` male, female, and `total` where the table prints both sexes. The age bands differ by year: the open top band is 60+ in 1933 and 70+ in later years.
 
-`group` maps the cause to the 18 groups used in `spain_ine_deaths_province_cause_groups_sex_1933-1943.csv` where the abridged rubric fits one group; empty where it does not (for example avitaminoses are inside a wider rubric of general diseases). `group_note` says where the rubric is wider or narrower than the group.
+`group` maps the cause to the 18 groups used in `spain_ine_deaths_province_cause_groups_sex_1933-1946.csv` where the abridged rubric fits one group; empty where it does not (for example avitaminoses are inside a wider rubric of general diseases). `group_note` says where the rubric is wider or narrower than the group.
 
 ## Checks
 
