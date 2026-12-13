@@ -1,6 +1,6 @@
 # Spain INE volumes: digit reader for the tables of deaths
 
-These are prototype scripts. They read the scanned yearly volumes of the INE (*Movimiento natural de la población de España*, 1933-1946) in `D:/data/spain_mortality/`. Their working copies, with the intermediate `.rds` files and logs, are in `D:/data/spain_mortality/work/`.
+These are prototype scripts. They read the scanned yearly volumes of the INE (*Movimiento natural de la población de España*, 1933-1946) in `data_input/spain_mortality/` of the main checkout (`C:/Users/kikep/gits/colombia_homicidios`, not versioned; set `SPAIN_DATA` to use another folder). Their working copies, with the intermediate `.rds` files and logs, are in `data_input/spain_mortality/work/`. Until 2026-11-25 they lived in `D:/data/spain_mortality/`, an external drive that kept disconnecting.
 
 | File | What it does |
 |---|---|

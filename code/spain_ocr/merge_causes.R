@@ -1,8 +1,8 @@
 # merge the per-year transcriptions of violent causes, add province codes by
 # printed row (1-50, alphabetical order as in the deaths file), check, write
 suppressPackageStartupMessages(library(data.table))
-s <- "C:/Users/kikep/AppData/Local/Temp/claude/26bb97bca44464b8/d65f9a45-e428-4f13-9fc0-de9e3574b4f1/scratchpad/spain_causes"
-proj <- "C:/Users/kikep/gits/colombia_homicidios/.claude/worktrees/homicide-mortality-modeling-c3a2c6"
+s <- Sys.getenv("CAUSES_DIR", file.path(Sys.getenv("SPAIN_DATA", "C:/Users/kikep/gits/colombia_homicidios/data_input/spain_mortality"), "work/spain_causes"))
+proj <- Sys.getenv("PROJ", "C:/Users/kikep/gits/colombia_homicidios")
 ref <- fread(file.path(proj, "data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv"), encoding = "UTF-8", colClasses = list(character = "province_code"))
 ord <- ref[year == 1940 & sex == "total" & !is.na(province_code) & province_code != "", .(province_code)][, row := .I]
 fs <- list.files(s, "^causes_19[34][0-9]\\.csv$", full.names = TRUE)
