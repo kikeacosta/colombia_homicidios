@@ -1,15 +1,15 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 93. Spain 1934 and 1939-1943: excess deaths by cause group and sex, and the
+# 93. Spain 1934 and 1939-1946: excess deaths by cause group and sex, and the
 #     male excess inside each cause (where the hidden violence was registered)
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Deaths by province, sex and cause group, transcribed from the INE volumes
 # (code/92_spain_cause_groups.R, Spain session). Years with causes: 1933,
-# 1934, 1935 and 1939-1943 (1936-1938 are not in this file).
+# 1934, 1935 and 1939-1946 (1936-1938 are not in this file).
 #
 # groups. The 18 groups of the file, with two changes so that the groups
 # mean the same in every year:
 #   - sudden death (5) is joined to the ill-defined causes (6): the abridged
-#     list of 1941-1943 has no sudden-death rubric
+#     list of 1941-1946 has no sudden-death rubric
 #   - "other causes" = total minus the 17 groups (about a quarter of deaths)
 # The list changes in 1941 (detailed -> abridged): from 1941 the war deaths
 # and executions have no rubric of their own and fall in "other violent or
@@ -48,7 +48,7 @@
 #    rho_c of a cause with fewer than 100 pre-war deaths of each sex
 #    (typhus) is the all-cause rho.
 #
-# input    data_input/reference/spain_ine_deaths_province_cause_groups_sex_1933-1943.csv
+# input    data_input/reference/spain_ine_deaths_province_cause_groups_sex_1933-1946.csv
 #          data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv
 # output   output/tables/intl_spain_cause_excess.csv
 #          output/tables/intl_spain_cause_male_excess.csv
@@ -69,7 +69,7 @@ lab <- c(`2` = "Violencia registrada (homicidio, guerra, ejecución)", `3` = "Su
          `15` = "Diarrea y enteritis", `16` = "Carencias nutricionales y avitaminosis", `17` = "Senilidad",
          `18` = "Cáncer", `19` = "Otras causas")
 
-ca <- read_csv("data_input/reference/spain_ine_deaths_province_cause_groups_sex_1933-1943.csv", show_col_types = FALSE,
+ca <- read_csv("data_input/reference/spain_ine_deaths_province_cause_groups_sex_1933-1946.csv", show_col_types = FALSE,
                col_types = cols(province_code = col_character(), item = col_character()))
 cat("rows by how they were verified:\n"); print(table(ca$how_verified))
 pg <- ca |> mutate(group = ifelse(group == 5, 6, group)) |>
@@ -90,7 +90,7 @@ chk <- nat |> summarise(d = sum(deaths), .by = c(year, sex)) |> left_join(nt, by
 cat("cause file total minus province x sex file (national):", paste(chk$year, chk$sex, chk$d - chk$deaths, collapse = "; "), "\n")
 trend <- nt |> filter(year <= 1935) |> group_by(sex) |>
   group_modify(~ { f <- lm(log(deaths) ~ year, data = .x)
-                   tibble(year = c(1933:1935, 1939:1943), expected_total = exp(predict(f, tibble(year = c(1933:1935, 1939:1943)))),
+                   tibble(year = c(1933:1935, 1939:1946), expected_total = exp(predict(f, tibble(year = c(1933:1935, 1939:1946)))),
                           slope = coef(f)[2]) }) |> ungroup()
 cat("pre-war trend of deaths, % a year:", paste(trend |> distinct(sex, slope) |> mutate(s = paste(sex, round(100 * (exp(slope) - 1), 2))) |> pull(s), collapse = ", "), "\n")
 
@@ -103,10 +103,10 @@ ex <- nat |> left_join(shares |> select(sex, group, share), by = c("sex", "group
 write_csv(ex |> select(year, sex, group, cause, deaths, expected, excess, ratio), "output/tables/intl_spain_cause_excess.csv")
 
 cat("\n== excess deaths by cause and sex (thousands); expected = pre-war trend of the total x pre-war shares ==\n")
-wide <- ex |> filter(year %in% c(1934, 1939:1943)) |> mutate(v = round(excess / 1000, 1), k = paste0(year, substr(sex, 1, 1))) |>
+wide <- ex |> filter(year %in% c(1934, 1939:1946)) |> mutate(v = round(excess / 1000, 1), k = paste0(year, substr(sex, 1, 1))) |>
   select(cause, k, v) |> pivot_wider(names_from = k, values_from = v)
 print(as.data.frame(wide), row.names = FALSE)
-print(as.data.frame(ex |> filter(year %in% c(1934, 1939:1943)) |> summarise(excess_k = round(sum(excess) / 1000, 1), .by = c(year, sex)) |>
+print(as.data.frame(ex |> filter(year %in% c(1934, 1939:1946)) |> summarise(excess_k = round(sum(excess) / 1000, 1), .by = c(year, sex)) |>
                       pivot_wider(names_from = sex, values_from = excess_k)), row.names = FALSE)
 
 # 2. male excess inside each cause ------------------------------------------
@@ -136,13 +136,13 @@ cat("pre-war (1933 + 1935) sex ratio by cause:\n"); print(as.data.frame(rho_tab 
 write_csv(mk |> select(year, group, cause, K, H, H_total), "output/tables/intl_spain_cause_male_excess.csv")
 
 cat("\n== male excess inside each cause, in violent deaths (pi = 0.95), national ==\n")
-mw <- mk |> filter(year %in% c(1934, 1939:1943)) |> mutate(v = round(H)) |> select(cause, year, v) |>
+mw <- mk |> filter(year %in% c(1934, 1939:1946)) |> mutate(v = round(H)) |> select(cause, year, v) |>
   pivot_wider(names_from = year, values_from = v)
-print(as.data.frame(bind_rows(mw, mk |> filter(year %in% c(1934, 1939:1943)) |> distinct(year, H_total) |>
+print(as.data.frame(bind_rows(mw, mk |> filter(year %in% c(1934, 1939:1946)) |> distinct(year, H_total) |>
   mutate(cause = "TOTAL (estimador, todas las causas)", H_total = round(H_total)) |> pivot_wider(names_from = year, values_from = H_total))), row.names = FALSE)
 
-# provinces: the male excess in the causes where violence can hide, 1939-1943
-mp <- male_excess(pg, by = "province_code") |> filter(year %in% 1939:1943)
+# provinces: the male excess in the causes where violence can hide, 1939-1946
+mp <- male_excess(pg, by = "province_code") |> filter(year %in% 1939:1946)
 prov_names <- ca |> distinct(province_code, province)
 pp <- mp |> mutate(part = case_when(group == 2 ~ "registered_violence", group == 4 ~ "accidents_other_violent",
                                     group == 6 ~ "ill_defined_sudden", group %in% c(7, 8) ~ "circulatory",
@@ -151,13 +151,13 @@ pp <- mp |> mutate(part = case_when(group == 2 ~ "registered_violence", group ==
   pivot_wider(names_from = part, values_from = H) |> left_join(prov_names, by = "province_code") |>
   relocate(province, .after = province_code)
 write_csv(pp, "output/tables/intl_spain_cause_male_excess_provinces.csv")
-cat("\n== provinces, 1939-1943 summed: male excess by where it was registered (violent-equivalent deaths) ==\n")
+cat("\n== provinces, 1939-1946 summed: male excess by where it was registered (violent-equivalent deaths) ==\n")
 print(as.data.frame(pp |> summarise(across(c(H_total, registered_violence, accidents_other_violent, ill_defined_sudden, circulatory, other_causes, composition), sum),
                                     .by = c(province_code, province)) |>
                       arrange(-H_total) |> mutate(across(where(is.numeric), round)) |> head(15)), row.names = FALSE)
 
 # figures ---------------------------------------------------------------------
-yrs <- c(1934, 1939:1943)
+yrs <- c(1934, 1939:1946)
 f1 <- ex |> filter(year %in% yrs) |> mutate(sex = factor(ifelse(sex == "male", "Hombres", "Mujeres"), c("Hombres", "Mujeres")),
                                             cause = fct_rev(cause))
 p1 <- ggplot(f1, aes(excess / 1000, cause, fill = sex)) +
@@ -172,7 +172,7 @@ p1 <- ggplot(f1, aes(excess / 1000, cause, fill = sex)) +
   theme_minimal(base_size = 10) +
   theme(legend.position = "bottom", panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"),
         strip.text = element_text(face = "bold"))
-ggsave("figures/09_international/spain_cause_excess.png", p1, w = 16, h = 7.5, bg = "white", dpi = 160)
+ggsave("figures/09_international/spain_cause_excess.png", p1, w = 20, h = 7.5, bg = "white", dpi = 160)
 
 bl <- c("Violencia registrada", "Accidentes y otras muertes violentas", "Mal definidas y muerte repentina",
         "Corazón y circulatorio", "Respiratorias (tuberculosis, neumonía, gripe)", "Tifus y fiebre tifoidea",

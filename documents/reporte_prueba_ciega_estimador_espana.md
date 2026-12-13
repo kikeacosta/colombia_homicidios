@@ -1,6 +1,6 @@
 # España 1936–1946: muertes violentas y no violentas estimadas con la razón de sexos, y prueba ciega del método
 
-*25 de noviembre de 2026 · scripts `code/80` a `87`, `91` y `93` (`intl_*`)*
+*25 de noviembre de 2026 · scripts `code/80` a `87`, `91`, `93` y `96` (`intl_*`)*
 
 ## Resumen
 
@@ -8,8 +8,9 @@
 - Las cifras coinciden con la literatura: el exceso total con Salas, Díez Nicolás y Ortega y Silvestre, y la violencia registrada por provincia con Salas (correlación 0,93–0,94).
 - Las causas de muerte registradas por el INE en 1936–42 confirman el supuesto clave: los hombres son el 93–97 % de las víctimas, frente a π = 0,95. En 1936–39 la estimación supera a la violencia registrada como tal en un 22 % y coincide con ella provincia por provincia (correlación 0,94). En 1940–42 solo entre un tercio y dos tercios del exceso de hombres figura como violento.
 - Los bombardeos matan a hombres y mujeres por igual, y con π = 0,95 el método cuenta solo una quinta parte de cada víctima. Si se toman de las causas registradas las mujeres muertas violentamente, en vez de suponer π, el total nacional de 1936–39 casi no cambia (+1,7 %). Barcelona sube un 9 %, Oviedo un 15 % y Madrid un 5 %.
-- El modelo de estados ocultos de Colombia, aplicado a España con las causas registradas como piso (1933–43), da casi lo mismo para 1936–39: 192.100 muertes violentas. Estima que el registro contiene el 83 % de la violencia en 1936–39, el 65 % en 1940 y cerca de la mitad en 1941–43, y elimina las estimaciones negativas de las provincias con poca violencia.
+- El modelo de estados ocultos de Colombia, aplicado a España con las causas registradas como piso (1933–46), da casi lo mismo para 1936–39: 192.900 muertes violentas. Estima que el registro contiene el 82 % de la violencia en 1936–39, el 64 % en 1940 y cerca de la mitad en 1941–46, y elimina las estimaciones negativas de las provincias con poca violencia.
 - Las causas de muerte por sexo de 1933–35 y 1939–43 muestran dónde se registró el exceso de hombres. En 1939–40, el 80–87 % está en causas violentas o mal definidas. En 1941, solo el 37 %: el resto está en el corazón, el aparato circulatorio y otras enfermedades del hambre. De 1940–42 salen ~56.000 hombres de más en causas violentas o mal definidas, lo que coincide con el extremo bajo de la prueba por edad (~60.000).
+- La tabla nacional por causa, sexo y edad separa el hambre de la violencia oculta. En 1941 el exceso de hombres en enfermedades crece con la edad y las mujeres mayores también mueren de más en las mismas causas: es la forma del hambre, no la de las ejecuciones, que caen en hombres de 25–34. La violencia de 1940–42 queda en **~52.000–72.000**: 52.000 en causas violentas y, como mucho, ~20.000 ocultas en enfermedades.
 - En una prueba ciega en cinco países con causa de muerte conocida, el método acierta cuando la violencia sube de golpe a pocos años de la base. Falla cuando la mortalidad no violenta cambia su composición por sexo, como con el COVID o con el envejecimiento a lo largo de muchos años. Por eso 1936–39 es más confiable que 1940–42.
 
 ## 1. España: datos y método
@@ -154,14 +155,14 @@ En la comparación de los tres métodos en cinco países ([informe de la validac
 
 **Cómo está armado.** Por provincia y año sigue dos cantidades ocultas: la proporción de muertes violentas y cuánto se aparta la razón de sexos no violenta de la provincia de la nacional de preguerra. Usa tres observaciones:
 - **La razón de sexos de todas las muertes, 1926–46,** con π = 0,95.
-- **Las causas violentas registradas, 1933–43:**
+- **Las causas violentas registradas, 1933–46:**
   - en 1933–40, homicidio, guerra y ejecuciones;
-  - en 1941–43, la lista abreviada no tiene rubros de guerra ni de ejecuciones, así que el registro es el homicidio más el exceso de «otras muertes violentas o accidentales» sobre el nivel de accidentes de cada provincia en 1933 y 1935 (sección 4, script 93).
+  - en 1941–46, la lista abreviada no tiene rubros de guerra ni de ejecuciones, así que el registro es el homicidio más el exceso de «otras muertes violentas o accidentales» sobre el nivel de accidentes de cada provincia en 1933 y 1935 (sección 4, script 93).
 
-  En 1933–35 el registro se toma como completo. Desde 1936 no se toma como la verdad sino como un piso: el modelo estima qué parte de la violencia contiene el registro, con un valor para 1936–39, otro para 1940 y otro para 1941–43.
+  En 1933–35 el registro se toma como completo. Desde 1936 no se toma como la verdad sino como un piso: el modelo estima qué parte de la violencia contiene el registro, con un valor para 1936–39, otro para 1940 y otro para 1941–46.
 - **En 1926–32, sin causas,** un ancla débil en la proporción violenta registrada en 1933 y 1935 (0,09 % de las muertes, unas 400 al año).
 
-*Actualizado el 13 de diciembre de 2026* con las causas de 1933–35 y 1941–43. Antes, 1941–42 no entraban, porque solo se tenía el homicidio, y el ancla de preguerra era un supuesto de 0,3 %. El cambio baja 1936–39 un 1 % y 1940–42 un 5 %.
+*Actualizado el 13 de diciembre de 2026* con las causas de 1933–35 y 1941–43, y el mismo día con las de 1944–46. Antes, 1941–42 no entraban, porque solo se tenía el homicidio, y el ancla de preguerra era un supuesto de 0,3 %. Con 1941–43, 1936–39 bajó un 1 % y 1940–42 un 5 %. Con 1944–46, 1936–39 y 1940–42 casi no cambian (+0,4 % y +1 %) y 1943–46 baja un 6 %, de 47.600 a 44.700.
 
 Hubo que resolver dos problemas:
 1. **La velocidad con que se mueve la razón de sexos no violenta de cada provincia se aprende solo de 1926–35.** Con todo libre, el modelo dejaba que esa razón se moviera rápido en la guerra y absorbiera el exceso de hombres, y terminaba siguiendo al registro casi exactamente. Fijarla en lo que se movía en paz es el mismo supuesto del estimador directo.
@@ -171,25 +172,25 @@ Hubo que resolver dos problemas:
 
 | Periodo | Estados ocultos (87) | Intervalo 90 % | Directo (80) | Registrada como violenta |
 |---|---|---|---|---|
-| 1936–39 | **192.100** | 189.100–195.100 | 193.500 | 158.700 |
-| 1940 | 35.800 | 34.400–37.200 | 34.600 | 23.200 |
-| 1941 | 45.900 | 44.300–47.600 | 46.600 | 18.200 |
-| 1940–42 | **97.300** | 94.800–99.900 | 95.000 | 51.500 |
-| 1943 | 10.200 | 9.200–11.200 | 8.100 | 7.100 |
-| 1943–46 | 47.600 | 44.800–50.400 | 40.100 | — |
+| 1936–39 | **192.900** | 189.900–195.800 | 193.500 | 158.700 |
+| 1940 | 36.100 | 34.700–37.500 | 34.600 | 23.200 |
+| 1941 | 46.300 | 44.600–47.900 | 46.600 | 18.200 |
+| 1940–42 | **98.500** | 96.100–101.000 | 95.000 | 51.500 |
+| 1943 | 10.600 | 9.700–11.600 | 8.100 | 7.100 |
+| 1943–46 | 44.700 | 42.700–46.600 | 40.100 | 26.800 |
 
-El registro de 1941–43 es el homicidio más el exceso de «otras muertes violentas o accidentales».
+El registro de 1941–46 es el homicidio más el exceso de «otras muertes violentas o accidentales».
 
 ![Modelo de estados ocultos en España](../figures/09_international/spain_state_space.png)
 
 **Lo que muestra:**
 
-1. **1936–39 queda confirmado por un segundo método.** 192.100 frente a 193.500 del estimador directo y 196.000 de la simulación del script 84. Las tres cifras salen de los mismos datos, pero con supuestos de ruido y de movimiento muy distintos.
-2. **El registro contiene el 83 % de la violencia en 1936–39, el 65 % en 1940 y cerca de la mitad en 1941–43.** En cifras, son 158.700 de 192.100, 23.200 de 35.800 y 35.400 de 71.800. Es la primera estimación con incertidumbre de cuánto se perdió del registro. La caída después de la guerra es coherente con una represión de posguerra registrada en parte bajo otras causas.
-3. **Las provincias con poca violencia mejoran.** En 1936–46 el estimador directo da negativo en 62 provincia-años (25 provincias); el modelo, nunca. En Canarias da 65–90 muertes violentas en 1936–39 (registradas 48 y 83), donde el directo daba −160 y −400. En Lugo da 620 (registradas 375), donde el directo daba 1.590.
-4. **1940–42 queda en 97.300, frente a 95.000 del directo.** Antes de usar las causas de 1941–42 daba 102.700. El exceso de hombres en enfermedades sigue contando como violencia, igual que en el directo: el modelo no separa el hambre que mata más hombres. Por la sección de causas (script 93), unos 43.000 de esos hombres de más están en enfermedades, sobre todo en 1941. Por eso 1940–42 es un techo.
-5. **1943–46 da 47.600 frente a 40.100,** porque el modelo no da valores negativos y porque la razón de sexos no violenta de cada provincia queda donde la dejó la guerra. 1943 ya tiene registro (7.100) y el modelo da 10.200. 1944–46 son las cifras más inciertas de la tabla.
-6. **Con la tendencia nacional de preguerra de la razón de sexos,** en vez de su promedio, todo sube 2.000–5.000 por periodo, y el modelo ajusta peor (log-verosimilitud 251 frente a 271). Por eso la principal es sin tendencia.
+1. **1936–39 queda confirmado por un segundo método.** 192.900 frente a 193.500 del estimador directo y 196.000 de la simulación del script 84. Las tres cifras salen de los mismos datos, pero con supuestos de ruido y de movimiento muy distintos.
+2. **El registro contiene el 82 % de la violencia en 1936–39, el 64 % en 1940 y cerca de la mitad en 1941–46.** En cifras, son 158.700 de 192.900, 23.200 de 36.100 y 55.100 de 107.100. Es la primera estimación con incertidumbre de cuánto se perdió del registro. La caída después de la guerra es coherente con una represión de posguerra registrada en parte bajo otras causas, pero también con el hambre de 1941, que el modelo cuenta como violencia (punto 4).
+3. **Las provincias con poca violencia mejoran.** En 1936–46 el estimador directo da negativo en 62 provincia-años (25 provincias); el modelo, nunca. En Canarias da 65–95 muertes violentas en 1936–39 (registradas 48 y 83), donde el directo daba −160 y −400. En Lugo da 630 (registradas 375), donde el directo daba 1.590.
+4. **1940–42 queda en 98.500, frente a 95.000 del directo.** Antes de usar las causas de 1941–42 daba 102.700. El exceso de hombres en enfermedades sigue contando como violencia, igual que en el directo: el modelo no separa el hambre que mata más hombres. Por la sección de causas (script 93), unos 43.000 de esos hombres de más están en enfermedades, sobre todo en 1941, y las causas por edad (script 96) dicen que unos 33.000 son hambre de hombres de 45 años y más. Por eso 1940–42 es un techo.
+5. **1943–46 da 44.700 frente a 40.100 del directo y 26.800 registradas.** El modelo no da valores negativos y la razón de sexos no violenta de cada provincia queda donde la dejó la guerra. Con el registro de 1944–46 como dato, estas cifras dejaron de ser las más inciertas de la tabla: el modelo da 12.400, 8.300 y 13.400 en 1944, 1945 y 1946, con 8.800, 5.400 y 5.600 registradas.
+6. **Con la tendencia nacional de preguerra de la razón de sexos,** en vez de su promedio, todo sube 2.000–3.500 por periodo (194.800, 101.200 y 48.000), y el modelo ajusta peor (log-verosimilitud 69 frente a 82; con 1944–46 hay más observaciones, así que no se compara con los valores de la versión anterior). Por eso la principal es sin tendencia.
 7. **Los intervalos son demasiado estrechos** (±1,5 %). No incluyen la incertidumbre de los parámetros ni los sesgos de estructura, y la validación internacional mostró que los intervalos de este modelo cubren de menos fuera de los años con datos. Para la incertidumbre hay que seguir usando el ±7 % estadístico del script 84 y el rango razonable de la conclusión.
 
 ### Hambre o represión en 1940–42: la prueba por edad (script 91)
@@ -236,46 +237,83 @@ El registro de 1941–43 es el homicidio más el exceso de «otras muertes viole
 
 ### Exceso por causa de muerte y dónde se registró el exceso de hombres (script 93)
 
-**Los datos.** Muertes por provincia, sexo y 18 grupos de causa de 1933, 1934, 1935 y 1939–1943, que digitalizó la sesión de datos de España a partir de los anuarios del INE. No hay causas para 1936–1938. Todas las columnas fueron verificadas contra el total impreso; 9 de unas 1.000 no cuadran porque el total impreso no coincide con sus celdas, y quedaron como están impresas. Agrupé muerte repentina con las mal definidas, porque la lista abreviada de 1941–1943 no la separa, y agregué «otras causas» como el total menos los grupos (un cuarto de las muertes).
+**Los datos.** Muertes por provincia, sexo y 18 grupos de causa de 1933, 1934, 1935 y 1939–1946, que digitalizó la sesión de datos de España a partir de los anuarios del INE. No hay causas para 1936–1938. Todas las columnas fueron verificadas contra el total impreso; 10 de unas 1.100 no cuadran porque el total impreso no coincide con sus celdas, y quedaron como están impresas. Agrupé muerte repentina con las mal definidas, porque la lista abreviada de 1941–1946 no la separa, y agregué «otras causas» como el total menos los grupos (un cuarto de las muertes).
 
 **Dos preguntas distintas, dos cálculos:**
 1. **¿En qué causas subió la mortalidad?** Exceso por causa = muertes registradas − esperadas. Las esperadas de cada sexo son la tendencia 1926–1935 del total, repartida entre causas con la composición de 1933 y 1935. Así el exceso por causa suma exactamente el exceso total. Con solo dos años de preguerra por causa no se puede estimar una tendencia suave (P-spline) para cada causa: la composición queda fija en su nivel de preguerra.
 2. **¿Qué parte de ese aumento recayó de más en los hombres?** Dentro de cada causa, los hombres por encima de la razón de sexos de esa causa en 1933 y 1935. Por ejemplo, en las enfermedades del corazón morían 0,87 hombres por mujer; si en 1941 murieron más hombres que eso, ese sobrante es el exceso masculino de la causa. La suma de estos sobrantes, más la violencia registrada y un término de composición, da **exactamente** el exceso de hombres del estimador con todas las causas juntas (secciones 2 y 4). El término de composición es el exceso que solo viene de que crecieron causas donde siempre mueren más hombres; no es violencia, y resultó pequeño (−600 a +250 al año).
 
-**Exceso total de muertes, ambos sexos** (miles, frente a la tendencia de preguerra): 1939, 101; 1940, 60; **1941, 123**; 1942, 27; 1943, −5.
+**Exceso total de muertes, ambos sexos** (miles, frente a la tendencia de preguerra): 1939, 101; 1940, 60; **1941, 123**; 1942, 27; 1943, −5; 1944, −5; 1945, −20; 1946, 5.
 
 ![Exceso por causa y sexo](../figures/09_international/spain_cause_excess.png)
 
 **Dónde se registró el exceso de hombres** (en muertes violentas equivalentes, π = 0,95):
 
-| | 1939 | 1940 | 1941 | 1942 | 1943 |
-|---|---|---|---|---|---|
-| Violencia registrada | 37.600 | 24.100 | 2.300 | 1.800 | 500 |
-| Accidentes y otras muertes violentas | 2.300 | 1.500 | **11.400** | 6.400 | 6.300 |
-| Mal definidas y muerte repentina | 3.300 | 2.800 | 4.300 | 1.600 | 900 |
-| Corazón y circulatorio | 2.400 | 3.200 | **11.900** | 1.800 | −500 |
-| Respiratorias (tuberculosis, neumonía, gripe) | 1.600 | 900 | 3.900 | 1.200 | 400 |
-| Diarrea, carencias nutricionales, tifus | −600 | −100 | 3.600 | 0 | −300 |
-| Otras causas, senilidad, cáncer, suicidio | 3.500 | 3.100 | **11.000** | 2.500 | 1.600 |
-| Composición (no es violencia) | −600 | 200 | −200 | 100 | 0 |
-| **Total (estimador)** | **49.600** | **35.700** | **48.100** | **15.200** | **8.900** |
-| En causas violentas o mal definidas | 87 % | 80 % | 37 % | 65 % | 87 % |
+| | 1939 | 1940 | 1941 | 1942 | 1943 | 1944 | 1945 | 1946 |
+|---|---|---|---|---|---|---|---|---|
+| Violencia registrada | 37.600 | 24.100 | 2.300 | 1.800 | 500 | 400 | 100 | 100 |
+| Accidentes y otras muertes violentas | 2.300 | 1.500 | **11.400** | 6.400 | 6.300 | 8.100 | 5.300 | 3.300 |
+| Mal definidas y muerte repentina | 3.300 | 2.800 | 4.300 | 1.600 | 900 | 1.000 | 1.200 | 1.800 |
+| Corazón y circulatorio | 2.400 | 3.200 | **11.900** | 1.800 | −500 | −300 | −1.000 | 2.200 |
+| Respiratorias (tuberculosis, neumonía, gripe) | 1.600 | 900 | 3.900 | 1.200 | 400 | 300 | 700 | 2.100 |
+| Diarrea, carencias nutricionales, tifus | −600 | −100 | 3.600 | 0 | −300 | −300 | −500 | 500 |
+| Otras causas, senilidad, cáncer, suicidio | 3.500 | 3.100 | **11.000** | 2.500 | 1.600 | 2.600 | 2.600 | 6.100 |
+| Composición (no es violencia) | −600 | 200 | −200 | 100 | 0 | −300 | −700 | −900 |
+| **Total (estimador)** | **49.600** | **35.700** | **48.100** | **15.200** | **8.900** | **11.500** | **7.700** | **15.200** |
+| En causas violentas o mal definidas | 87 % | 80 % | 37 % | 65 % | 87 % | 83 % | 85 % | 34 % |
 
 ![Dónde se registró el exceso de hombres](../figures/09_international/spain_cause_male_excess.png)
 
 **Lo que muestra:**
 1. **En 1939 y 1940 el exceso de hombres está casi todo en causas violentas.** La violencia registrada explica el 76 % y el 68 %. Las muertes mal definidas, los accidentes y otras muertes violentas suman otro 11–12 %. El resto, unas 5.000–6.000 por año, está disperso en enfermedades.
 2. **1941 es otra cosa.** La mortalidad subió en ambos sexos, 85.000 hombres y 39.000 mujeres de más, y en las causas del hambre: corazón, senilidad, diarreas, carencias nutricionales, neumonía. En los hombres subió más que en las mujeres dentro de esas mismas causas: el corazón y el aparato circulatorio concentran 11.900 hombres de más, y las «otras causas», 11.000. Ese exceso masculino dentro de causas no violentas es lo que el estimador con todas las causas leía como violencia. Pueden ser represión registrada como enfermedad o muertes de hambre que golpearon más a los hombres, por ejemplo en prisiones y campos de trabajo; con las causas solas no se distinguen.
-3. **Desde 1941, la violencia que no es homicidio está en «otras muertes violentas o accidentales».** La lista abreviada no tiene rubros de guerra ni de ejecuciones. Ahí hay 11.400 hombres de más en 1941 y unos 6.000 al año en 1942–43, mucho más que los homicidios registrados (2.300 y menos). Es una cota de la violencia de esos años que no figuraba en las cifras registradas que usaba la sección 4.
+3. **Desde 1941, la violencia que no es homicidio está en «otras muertes violentas o accidentales».** La lista abreviada no tiene rubros de guerra ni de ejecuciones. Ahí hay 11.400 hombres de más en 1941, unos 6.000 al año en 1942–43, 8.100 en 1944 y 3.300–5.300 en 1945–46, mucho más que los homicidios registrados (2.300 y menos). Una parte es el aumento de los accidentes comunes de hombres, que el rubro no separa. Es una cota de la violencia de esos años que no figuraba en las cifras registradas que usaba la sección 4.
 4. **Separación de 1940–42, por causas:** de los ~99.000 hombres de más, **~56.000 están en causas violentas o mal definidas**, y ~43.000 en enfermedades, sobre todo en 1941. Coincide con el extremo bajo de la prueba por edad (violencia ~60.000–88.000, hambre ~10.000–39.000). Las dos pruebas apuntan a lo mismo: el exceso de hombres de 1941 en enfermedades es en buena parte hambre, y la violencia de 1940–42 está más cerca de 60.000 que de 88.000. Si parte de esas muertes por enfermedad fue represión encubierta, la violencia sería mayor.
 5. **El tifus y la gripe pesan poco:** el tifus mató ~1.700 personas al año en 1941–42 (58 % hombres), y la gripe estuvo por debajo de lo esperado en todos los años.
-6. **Provincias, 1939–1943 sumados:** en Madrid, Barcelona, Valencia, Ciudad Real, Toledo y Córdoba, la violencia registrada es la mayor parte del exceso de hombres. En el suroeste es al revés: Cádiz (4.500 hombres de más, 300 registrados como violencia), Sevilla (4.300 y 400), Málaga (4.300 y 500) y Badajoz (8.400 y 2.300). Ahí el exceso está en mal definidas, circulatorio y otras causas. Es el patrón esperable de represión no registrada como tal, pero también del hambre de 1941, que la prueba por edad ya ubicaba en el oeste andaluz y extremeño.
+6. **Provincias, 1939–1946 sumados:** en Madrid, Barcelona, Valencia, Ciudad Real, Toledo y Córdoba, la violencia registrada y las otras muertes violentas son la mayor parte del exceso de hombres (66–89 %). En el suroeste es al revés: Cádiz (4.700 hombres de más, 300 registrados como violencia), Sevilla (5.100 y 400), Málaga (5.900 y 600) y Badajoz (10.100 y 2.300). Ahí el exceso está en mal definidas, circulatorio y otras causas. Es el patrón esperable de represión no registrada como tal, pero también del hambre de 1941, que la prueba por edad ya ubicaba en el oeste andaluz y extremeño.
+7. **1944–46:** el exceso de hombres es de 11.500, 7.700 y 15.200. En 1944–45 el 83–85 % está en causas violentas o mal definidas, sobre todo en «otras muertes violentas o accidentales» (8.100 y 5.300), lo que es coherente con la represión y la guerrilla de esos años, pero también con más accidentes de hombres. 1946 vuelve a tener exceso en enfermedades (corazón 2.200, respiratorias 2.100, otras causas 6.100) y solo el 34 % en causas violentas: es el mismo exceso en edades mayores que ya mostraba la prueba por edad, y no parece violencia.
 
 **Lo que este cálculo no resuelve:**
-- **Dentro de una causa no separa violencia de hambre.** Las causas por edad lo harían (hambre en niños y viejos, violencia en hombres jóvenes), pero los anuarios no cruzan causa, sexo y edad por provincia.
+- **Dentro de una causa no separa violencia de hambre.** Las causas por edad lo hacen, pero los anuarios solo cruzan causa, sexo y edad para el total nacional: es la subsección siguiente (script 96).
 - **El cambio de lista en 1941** mueve rubros entre grupos. Las agrupaciones «carencias» (avitaminosis y otras generales) y «otras causas» no significan exactamente lo mismo antes y después. Solo afecta al exceso de hombres si los rubros que se mueven tienen una razón de sexos distinta.
 - **La composición de preguerra es fija.** Una causa que venía bajando, como las diarreas (−2.800 a −3.500 por sexo en 1942–43), aparece con exceso negativo. Eso afecta el exceso por causa, pero casi nada el exceso de hombres dentro de cada causa.
 - **1934**, con la revolución de Asturias, queda como año de control: 1.000 hombres de más, 600 de ellos en violencia registrada.
+
+### Hambre o violencia oculta dentro de cada causa: causa, sexo y edad (script 96)
+
+**Los datos.** La tabla nacional de muertes por causa (lista abreviada de 43 causas hasta 1940 y de 44 desde 1941), sexo y grupo de edad de 1933, 1935 y 1939–1943, que digitalizó la sesión de datos de España (script 94 de esa rama). El total por sexo coincide con la suma de provincias en los siete años. 46–48 de 48 columnas suman su total impreso; las que no, son erratas de la fuente y quedaron como están impresas. Los anuarios no traen esta tabla por provincia. Agrupé las causas en 13 grupos que significan lo mismo en las dos listas, y las edades en 0–4, 5–14, decenios de 15 a 54, 55–59 y 60+ (1933 no separa más allá de 60). La «violencia registrada» incluye aquí homicidio, guerra, ejecuciones y accidentes: en esta tabla la guerra y las ejecuciones están siempre en el rubro de muertes violentas o casuales.
+
+**La idea.** La violencia oculta y el hambre dejan marcas distintas por edad y sexo. Las ejecuciones y la violencia caen en hombres de 20 a 50 años y casi no tocan a las mujeres. El hambre y las epidemias golpean primero a niños y viejos, y también a las mujeres, aunque menos que a los hombres.
+
+**Dos cálculos, iguales a los del script 93 pero por edad:**
+1. **Exceso por causa, edad y sexo.** Las esperadas son las muertes de 1933 y 1935 de cada causa, edad y sexo, multiplicadas por la tendencia 1926–35 del total de ese sexo.
+2. **Exceso de hombres por causa y edad.** Dentro de cada causa y edad, los hombres por encima de la razón de sexos de esa causa y edad en 1933 y 1935, en muertes violentas equivalentes (π = 0,95). La suma por edades es una versión estandarizada por edad del estimador: 51.600, 36.800, 50.800, 17.400 y 10.000 en 1939–43, frente a 49.600, 35.700, 48.100, 15.200 y 8.900 del estimador con todas las edades juntas.
+
+![Exceso de hombres por edad y causa](../figures/09_international/spain_cause_age_male_excess.png)
+
+**Exceso de hombres por edad, en causas violentas y en las demás** (muertes violentas equivalentes; «las demás» incluye las mal definidas):
+
+| | 1939 | 1940 | 1941 | 1942 | 1943 |
+|---|---|---|---|---|---|
+| Causas violentas, todas las edades | 42.400 | 26.500 | 16.200 | 9.200 | 6.700 |
+| Las demás causas, 15–44 | 7.500 | 4.300 | **10.300** | 5.600 | 3.500 |
+| Las demás causas, 45–59 | 2.300 | 3.500 | **12.200** | 3.100 | 800 |
+| Las demás causas, 60+ | 1.600 | 3.200 | **11.600** | −900 | −2.500 |
+| Niños, edad desconocida y composición | −2.200 | −800 | 400 | 500 | 1.500 |
+| **Total (estandarizado por edad)** | **51.600** | **36.800** | **50.800** | **17.400** | **10.000** |
+
+**Lo que muestra:**
+1. **La violencia registrada tiene siempre la misma forma por edad.** En todos los años, el 37–39 % de su exceso de hombres está en 25–34 años y solo el 4–8 % en mayores de 60. Esa es la huella de la violencia en esta población.
+2. **El exceso de hombres de 1941 en enfermedades tiene la forma opuesta: crece con la edad.** De 15–24 a 60+ pasa del 7 % al 34 %. Está en el corazón y el aparato circulatorio (5.100 hombres de más en 15–54 y 6.700 en 55+), la nefritis, las avitaminosis, las diarreas y las respiratorias, y las mujeres de más de 55 también mueren mucho más que lo esperado en las mismas causas: 10.200 de más en el corazón, 5.700 en senilidad, 4.100 en respiratorias. Es la forma del hambre, que en las hambrunas documentadas mata más a los hombres adultos que a las mujeres, y no la de las ejecuciones.
+3. **Cota de la violencia oculta en enfermedades:** si toda fuera de hombres de 15–44, como la violencia registrada, no pasaría del exceso de hombres de 15–44 en causas no violentas: 4.300 en 1940, 10.300 en 1941 y 5.600 en 1942, **unas 20.000 en 1940–42**. Es un techo: incluye la tuberculosis de hombres jóvenes (1.600 en 1941, que sube en todos los años de 1939–43 y también en mujeres jóvenes), las muertes de hambre en prisiones y campos de trabajo, y el hambre de los hombres jóvenes.
+4. **Violencia de 1940–42: ~52.000–72.000.** Las causas violentas registradas dan 52.000 (estandarizado por edad) y la violencia oculta suma como mucho ~20.000. El hambre que golpeó de más a los hombres de 45 años y más suma ~33.000, casi todo en 1941. Coincide con las dos pruebas anteriores (por edad, ~60.000–88.000; por causa, ~56.000) y las acota mejor: el extremo alto de la prueba por edad no es compatible con la forma por edad del exceso de 1941.
+5. **1939 es distinto:** el exceso de hombres en causas no violentas es joven (27 % en 15–24) y está en tuberculosis, respiratorias y mal definidas. Son soldados y prisioneros que murieron de enfermedad, y muertes de guerra inscritas tarde. A eso se suman 4.900 hombres de edad desconocida en causas violentas.
+6. **1942–43:** el exceso de hombres que queda es joven, en causas violentas (6.700–9.200) y algo en tuberculosis y mal definidas. En los mayores ya hay menos muertes que las esperadas (los más frágiles murieron en 1941).
+
+**Lo que este cálculo no resuelve:**
+- **Es solo nacional.** No dice cuánto del exceso del suroeste (Cádiz, Sevilla, Málaga, Badajoz) es hambre y cuánto violencia oculta.
+- **El hambre en prisión es represión, pero no violencia directa**, y por edad se parece a la violencia: cae en hombres jóvenes. Para separarla hace falta la mortalidad en prisiones documentada en la literatura.
+- **La base es de dos años** (1933 y 1935), así que cada celda de causa y edad tiene ruido. Las celdas con menos de 100 muertes de preguerra de algún sexo usan la razón de sexos de todas las causas de esa edad.
 
 ## 5. Prueba ciega del método donde se conoce la causa
 
@@ -318,11 +356,12 @@ Apliqué el estimador igual que en España: periodo base para ρ y la tendencia,
 
 ## 6. Qué faltaría para mejorar
 
-1. **Separar hambre de represión oculta en 1940–42.** Hay dos respuestas que coinciden (sección 4). Con las edades 15–44 (script 91): ~60.000–88.000 violentas y ~10.000–39.000 de hambre. Con las causas (script 93): ~56.000 de los hombres de más están en causas violentas o mal definidas, y ~43.000 en enfermedades, sobre todo en 1941. Falta:
-   - **la segunda lectura independiente** de los datos por edad, que hoy son provisionales;
+1. **Separar hambre de represión oculta en 1940–42.** Hay tres respuestas que coinciden (sección 4). Con las edades 15–44 (script 91): ~60.000–88.000 violentas y ~10.000–39.000 de hambre. Con las causas (script 93): ~56.000 de los hombres de más están en causas violentas o mal definidas, y ~43.000 en enfermedades. Con las causas por edad (script 96): ~52.000–72.000 violentas y ~33.000 de hambre en hombres de 45 años y más. Falta:
+   - **la segunda lectura independiente** de los datos por edad y provincia del script 91, que hoy son provisionales;
+   - **las provincias:** la tabla por causa y edad es solo nacional; la de provincia, sexo, edad y causa existe para 1933–40 (tabla XXIII, unas 40 páginas por año), pero no para 1941–42;
    - **separar las muertes de guerra inscritas tarde** de la represión de posguerra;
    - **la mortalidad en prisiones documentada en la literatura,** para saber cuánto del exceso masculino en enfermedades fue hambre en prisión.
-2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4), con las causas de 1933–35 y 1939–43 desde el 13 de diciembre. Faltan las causas de 1944–46, que la sesión de datos de España está transcribiendo, para que el ancla después de la guerra también sea un dato.
+2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4), con las causas de 1933–35 y 1941–46 desde el 13 de diciembre. Faltaría la tabla nacional por causa y edad de 1944–46 (tabla XLII), para extender el script 96.
 3. **Bombardeos:** ya incorporados en el script 85 con el registro y las cifras publicadas. Faltaría la tabla por provincia y año de *España en llamas* (Solé i Sabaté y Villarroya, 2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937, 3.000–5.000 muertos según la fuente).
 4. **Desplazados y refugiados por provincia, y exilio de 1939.** Hoy inflan el exceso no violento de las provincias que reciben gente (Jaén, Almería, Murcia, Alicante) y lo bajan en las de origen.
 5. **Año de defunción frente a año de registro:** estimar las inscripciones tardías (1939–41, 1943–44) para comparar con Salas en la misma base.
@@ -353,11 +392,11 @@ En esos casos el error puede ser de varias veces el valor real.
 **Qué tan lejos podemos estar en España:**
 
 - **π:** las causas registradas confirman π = 0,95 (registrado: 0,93–0,97). Tomar del registro las mujeres víctimas en cada provincia, para contar bien los bombardeos y asedios, sube el total solo un 1,7 %, pero corrige Oviedo (+15 %), Barcelona (+9 %) y Madrid (+5 %).
-- **1936–39:** se parece a los casos donde funciona, y las causas registradas lo confirman. Las ~193.000 muertes violentas estimadas superan en 22 % a las 158.700 registradas como violentas, y coinciden con ellas provincia por provincia (correlación 0,94). Ese 22 % es lo esperable por violencia nunca registrada como tal. También coinciden con Salas (194.700 en la suma comparable). El modelo de estados ocultos, con otros supuestos, da lo mismo: 194.000, y estima que el registro contiene cerca del 80 % de la violencia. El error estadístico es de solo ±7 % (183.000–210.000). Sumando el error de estructura que muestra la prueba ciega, el rango razonable es **160.000–240.000**: el piso es lo registrado como violento y el techo, el error de la prueba ciega.
-- **1940–42:** las ~95.000 de H son un **techo**, y lo registrado como violento (28.000–64.000) un piso. La prueba por edad, con datos provisionales, separa las dos cosas. Un 60 % del exceso de hombres está en 15–44 años, como en los años de guerra. Eso da **~60.000–88.000 muertes violentas** (central ~65.000), incluida la represión registrada bajo otras causas y las muertes de guerra inscritas tarde, y **~10.000–39.000** de hambre y tifus (central ~33.000), sobre todo en 1941: el único año de posguerra en que el exceso cae menos en 15–44 que en la guerra.
+- **1936–39:** se parece a los casos donde funciona, y las causas registradas lo confirman. Las ~193.000 muertes violentas estimadas superan en 22 % a las 158.700 registradas como violentas, y coinciden con ellas provincia por provincia (correlación 0,94). Ese 22 % es lo esperable por violencia nunca registrada como tal. También coinciden con Salas (194.700 en la suma comparable). El modelo de estados ocultos, con otros supuestos, da lo mismo: 192.900, y estima que el registro contiene el 82 % de la violencia. El error estadístico es de solo ±7 % (183.000–210.000). Sumando el error de estructura que muestra la prueba ciega, el rango razonable es **160.000–240.000**: el piso es lo registrado como violento y el techo, el error de la prueba ciega.
+- **1940–42:** las ~95.000 de H son un **techo**, y lo registrado como violento (28.000–64.000) un piso. La prueba por edad, con datos provisionales, separa las dos cosas. Un 60 % del exceso de hombres está en 15–44 años, como en los años de guerra. Eso da **~60.000–88.000 muertes violentas** (central ~65.000), incluida la represión registrada bajo otras causas y las muertes de guerra inscritas tarde, y **~10.000–39.000** de hambre y tifus (central ~33.000), sobre todo en 1941: el único año de posguerra en que el exceso cae menos en 15–44 que en la guerra. Las causas por edad (script 96) acotan más: **~52.000–72.000 violentas** (52.000 en causas violentas y como mucho ~20.000 ocultas en enfermedades) y ~33.000 de hambre en hombres de 45 años y más. El extremo alto de la prueba por edad no es compatible con la forma por edad del exceso de 1941.
 - **El total del exceso,** violento más no violento, no depende de este supuesto. Es sólido: ~590.000 en 1936–42.
 
 **En resumen:**
 - El método funciona para España en la guerra: π validado, coincidencia con las causas registradas y con Salas, y un error de ±20 %.
 - Para la posguerra, 1940–42, H es un límite superior. La violencia registrada como tal da el límite inferior.
-- La prueba por edad sugiere que la mayor parte de la diferencia es violencia (~60.000–88.000 muertes, sobre todo hombres de 15–44) y no hambre (~10.000–39.000, concentrada en 1941). Queda confirmarlo con la segunda lectura de los datos por edad y separar las muertes de guerra inscritas tarde.
+- Las pruebas por edad y por causa coinciden en que la mayor parte de la diferencia es violencia, y las causas por edad la acotan en **~52.000–72.000 muertes**, sobre todo hombres de 15–44. El hambre suma ~33.000, concentrada en 1941 y en hombres de 45 años y más. Queda separar las muertes de guerra inscritas tarde y el hambre en prisiones, y llevar la prueba a las provincias.
