@@ -3,7 +3,7 @@
 #     with deaths by unit, year, sex and cause (sourced by 72; nothing runs
 #     here)
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# The core of the Colombian model of 60, without what is specific to the
+# The core of the Colombian model of 65, without what is specific to the
 # Colombian sources (anuarios with gross errors, Policia, WHO constraint, two
 # eras). What is left is the question that travels: how well does the sex
 # ratio of all deaths recover the homicides of a unit when they are hidden?
@@ -21,24 +21,24 @@
 #          observations:
 #            y_e  = eta + e,                        var = s_e^2 + 1/h
 #            y_sr = g(rho_t + u, eta) + e,          var = s_0^2 + 1/dm + 1/df
-#          g is the accounting identity of 60 with pi = share of men among
+#          g is the accounting identity of 65 with pi = share of men among
 #          the violent deaths, measured in the data of the country. rho_t
 #          comes from the national deaths by sex and the national share of
-#          violent deaths, as in 60 (so in the hidden blocks rho_t still
-#          knows the national level of violence; a small leak, see 60)
+#          violent deaths, as in 65 (so in the hidden blocks rho_t still
+#          knows the national level of violence; a small leak, see 65)
 #          the units are independent given rho_t: extended Kalman filter and
 #          RTS smoother unit by unit, parameters (s_eta, s_u, s_0) common to
-#          all units, by maximum likelihood; s_e fixed at 0.03 as in 60
+#          all units, by maximum likelihood; s_e fixed at 0.03 as in 65
 # validation  blocks of years in which y_e is hidden for every unit:
 #            N   nothing in the block (y_sr hidden too): interpolation
 #            S   sex ratio in the block
 #            ST  S, then rescaled to the national total of the year
-#          parameters from the fit with all the data, as in 60
+#          parameters from the fit with all the data, as in 65
 # versions the state-space model can run on the log of the violent share (as
-#          in 60) or on its logit, and with the share of men among the
-#          violent deaths fixed (as in 60) or as a third state per unit (the
+#          in 65) or on its logit, and with the share of men among the
+#          violent deaths fixed (as in 65) or as a third state per unit (the
 #          compositional versions; see 78)
-# simple   the benchmark of 64: negative binomial mixed model
+# simple   the benchmark of 69: negative binomial mixed model
 #            h ~ national share + log sex ratio (slope by unit) + offset(log d)
 #          refitted without each block and rescaled to the national total
 #          (B0 the same without the sex ratio). the offset is the deaths, not
@@ -90,7 +90,7 @@ intl_data <- function(panel, ages = "all", violent = intl_violent) {
     dplyr::arrange(unit, year)
 }
 
-# link: "log" (the share of violent deaths in logs, as in 60; it is capped at
+# link: "log" (the share of violent deaths in logs, as in 65; it is capped at
 #   0.9 inside g) or "logit" (the log-ratio of violent to non-violent deaths,
 #   bounded between 0 and 1: the compositional version)
 intl_link <- function(p, link) if (link == "logit") qlogis(p) else log(p)
@@ -216,7 +216,7 @@ intl_validate <- function(md, par, pi_m, blocks, link = "log", free_pi = FALSE) 
   dplyr::bind_rows(out, st) |> dplyr::mutate(family = "state-space")
 }
 
-# hidden blocks, simple benchmark (64)
+# hidden blocks, simple benchmark (69)
 intl_simple <- function(md, blocks) {
   cells <- md |> dplyr::filter(!is.na(y_e), !is.na(y_sr)) |>
     dplyr::mutate(log_nat = log(h_nat / d_nat), lsr_c = y_sr - mean(y_sr))

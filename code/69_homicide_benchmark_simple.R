@@ -1,14 +1,14 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 64. Benchmark: a simple regression that distributes the national total of
+# 69. Benchmark: a simple regression that distributes the national total of
 #     homicides among the units with the sex ratio, against the state-space
-#     model of 60, in the same hidden blocks
+#     model of 65, in the same hidden blocks
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # The municipal model of 07 (homicides of the municipality from its sex
 # ratio, its excess mortality and the homicide rate of the department, with
 # random effects, predictions rescaled to the department total) taken one
 # level up: homicides of the unit from the NATIONAL homicide rate and the sex
 # ratio of the unit, rescaled to the national total. The question is how much
-# the state-space model of 60 gains over it.
+# the state-space model of 65 gains over it.
 #
 # model     negative binomial mixed model (glmmTMB), offset log(population)
 #             B0  national rate + crude death rate + (1 | unit)
@@ -28,14 +28,14 @@
 # given     inside the block the model gets the sex ratio and the deaths of
 #           each unit and the national total of homicides of the year (sum of
 #           the units that have a count). predictions are rescaled to it
-# compared  with the variants of 60 in the same blocks, on the same cells:
+# compared  with the variants of 65 in the same blocks, on the same cells:
 #           N, S, SP (without the national total) and T, ST (with it, and
-#           rescaled to it here as the simple model is). 60
+#           rescaled to it here as the simple model is). 65
 #           estimates its parameters once with all the data; this model is
-#           refitted without each block, so the comparison favours 60 a little
+#           refitted without each block, so the comparison favours 65 a little
 #
-# inputs   output/tables/homicide_backcast_dept_1915-2019.csv              (60)
-#          output/tables/homicide_backcast_validation_predictions.csv      (60)
+# inputs   output/tables/homicide_backcast_dept_1915-2019.csv              (65)
+#          output/tables/homicide_backcast_validation_predictions.csv      (65)
 # outputs  output/tables/homicide_benchmark_simple_predictions.csv
 #          output/tables/homicide_benchmark_comparison.csv
 #          output/tables/homicide_benchmark_comparison_units.csv
@@ -156,19 +156,19 @@ print(as.data.frame(coefs |> filter(model == "B1: sex ratio + national total", t
 # 3. comparison with the state-space model, on the same cells ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ss <- read_csv("output/tables/homicide_backcast_validation_predictions.csv", show_col_types = FALSE) |>
-  transmute(block, family = "state-space (60)", model = variant, unit, year, hom_obs, hom_pred) |>
+  transmute(block, family = "state-space (65)", model = variant, unit, year, hom_obs, hom_pred) |>
   # T and ST get the national total through the filter, and the smoothed
   # estimates end up 1-25 % above it (the total is a sum of exponentials and
   # the filter treats it as linear). they are rescaled to the total here,
   # which is what the simple model does with its own predictions
   mutate(hom_pred = if (grepl("national total", model[1])) hom_pred * sum(hom_obs) / sum(hom_pred) else hom_pred, .by = c(block, model, year))
 simple <- pred |>
-  transmute(block, family = paste0("simple (64), trained on ", train), model, unit, year, hom_obs, hom_pred)
+  transmute(block, family = paste0("simple (69), trained on ", train), model, unit, year, hom_obs, hom_pred)
 # cells predicted by every model of the block
 both <- bind_rows(ss, simple)
 n_mod <- both |> distinct(block, family, model) |> count(block, name = "n_models")
 common <- both |> count(block, unit, year) |> left_join(n_mod, by = "block")
-# the Policia variants of 60 do not exist in every block: a cell is common if
+# the Policia variants of 65 do not exist in every block: a cell is common if
 # all the models that exist in its block predict it
 common <- common |> filter(n == n_models) |> select(block, unit, year)
 cmp <- both |> inner_join(common, by = c("block", "unit", "year")) |>

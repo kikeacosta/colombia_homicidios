@@ -3,7 +3,7 @@
 #     one, in the same hidden blocks of 72
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # The deaths of a unit-year are a composition of four parts: men and women,
-# violent and non-violent. The model of 60 and 70 follows two log-ratios of it
+# violent and non-violent. The model of 65 and 70 follows two log-ratios of it
 # (the violent share, the non-violent sex ratio) and fixes a third (the share
 # of men among the violent deaths). Two changes in the spirit of compositional
 # data analysis are tested:
@@ -15,7 +15,7 @@
 #               third state per unit (logit, random walk), observed in the
 #               years with violent deaths by sex and carried by the model in
 #               the hidden years, instead of one fixed value per country
-# Colombia runs only the first change: its table (60) has no sex of the
+# Colombia runs only the first change: its table (65) has no sex of the
 # victims. In the US, the sex of the victims by state is known in 1979-2004
 # (microdata) and not after (WONDER).
 #

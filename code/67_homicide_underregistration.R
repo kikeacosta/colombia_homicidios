@@ -1,8 +1,8 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 62. From registered to total homicides by department, 1950-2019:
+# 67. From registered to total homicides by department, 1950-2019:
 #     prototype, four scenarios
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# PROTOTYPE. 60 estimates homicides among REGISTERED deaths. This script
+# PROTOTYPE. 65 estimates homicides among REGISTERED deaths. This script
 # asks how many were not registered. The project has two conventions for
 # violent deaths: 42 applies no completeness factor to them ("certified by
 # legal medicine"), 30 applies the factor of all deaths. Both are put to a
@@ -21,11 +21,11 @@
 #            where registration is poor, theta is too low.
 #
 # 2. index   there is no completeness by department before 1985. an index is
-#            built for the 15 units of 60, 1950-1997:
+#            built for the 15 units of 65, 1950-1997:
 #              expected non-violent deaths of the unit = national adjusted
 #              non-violent rates by age and sex (42) x population of the
 #              unit by age and sex (censuses 1938, 1951, 1964 and DANE from
-#              1985; age shares interpolated; totals of 60)
+#              1985; age shares interpolated; totals of 65)
 #              R = (registered non-violent / expected), relative to the same
 #              ratio for the country, median of five years
 #              completeness of the unit = national completeness (42) x R,
@@ -52,15 +52,15 @@
 #            homicides go up to the level of the Policia,
 #              total = registered x exp(max(beta, 0))
 #            with beta the smoothed log ratio of the Policia to the vital
-#            statistics estimated by 60. it exists only for 1962-1997 (the
+#            statistics estimated by 65. it exists only for 1962-1997 (the
 #            years in which the model uses the Policia) and inherits the
 #            breaks of that series, such as the fall of 1969.
 #            not included: the conflict homicides and disappearances that
 #            the MSE estimates add nationally in 1985-2018 (42); they are not
 #            available by department.
 #
-# inputs   output/tables/homicide_backcast_dept_1915-2019.csv           (60)
-#          output/tables/homicide_backcast_police_bias.csv               (60)
+# inputs   output/tables/homicide_backcast_dept_1915-2019.csv           (65)
+#          output/tables/homicide_backcast_police_bias.csv               (65)
 #          output/tables/mortality_adjusted_components_1950-2023.csv     (42)
 #          output/tables/child_mortality_census1973_departments.csv      (43)
 #          output/tables/completeness_ggb.csv, completeness_ddm.csv,
@@ -95,7 +95,7 @@ cod_unit <- c(
   "15" = "boyaca", "17" = "caldas", "63" = "caldas", "66" = "caldas", "19" = "cauca",
   "11" = "cundinamarca", "25" = "cundinamarca", "41" = "huila", "47" = "magdalena", "20" = "magdalena",
   "52" = "narino", "54" = "norte_de_santander", "68" = "santander", "73" = "tolima", "76" = "valle_del_cauca"
-) # every other code is "territorios" (same units as 60)
+) # every other code is "territorios" (same units as 65)
 unit_of_cod <- function(cod) coalesce(unname(cod_unit[sprintf("%02d", as.integer(cod))]), "territorios")
 name_unit <- c(antioquia = "antioquia", atlantico = "atlantico", bolivar = "bolivar", cordoba = "bolivar", boyaca = "boyaca",
                caldas = "caldas", cauca = "cauca", cundinamarca = "cundinamarca", "bogota_d.e." = "cundinamarca", huila = "huila",
@@ -292,7 +292,7 @@ cat("\n== which level of mortality brings the index closer to the GGB of 1985-19
 print(as.data.frame(fit_chk |> mutate(across(where(is.double), ~ round(.x, 2)))), row.names = FALSE)
 
 # the same test as in 1, in 1962-1965 and 1979-1984, with the bias of the
-# Policia estimated by 60 (log Policia / vital statistics) and the index
+# Policia estimated by 65 (log Policia / vital statistics) and the index
 pb <- read_csv("output/tables/homicide_backcast_police_bias.csv", show_col_types = FALSE)
 early <- pb |> transmute(unit, `1962-1965` = log_ratio_anuario_1962_65, `1979-1984` = log_ratio_eevv_1979_84, `1985-1997` = log_ratio_eevv_1985_97) |>
   pivot_longer(-unit, names_to = "per", values_to = "log_ratio") |>
@@ -320,7 +320,7 @@ tot <- bc |>
     hom_total_central = hom_reg * c_use^(-theta),
     hom_total_high = hom_reg / c_use,
     # Policia scenario: where the smoothed ratio of the Policia to the vital
-    # statistics (60) is above one, the homicides go up to the level of the
+    # statistics (65) is above one, the homicides go up to the level of the
     # Policia. defined only where the model uses the Policia (1962-1997);
     # none from 1998, as in the other scenarios
     police_factor = case_when(year < 1962 ~ NA_real_, year <= 1997 ~ exp(pmax(police_bias_log, 0)), TRUE ~ 1),

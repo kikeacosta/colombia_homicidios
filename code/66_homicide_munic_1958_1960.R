@@ -1,9 +1,9 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 61. Municipal allocation of homicides in 1958-1960 from the sex ratio of
+# 66. Municipal allocation of homicides in 1958-1960 from the sex ratio of
 #     deaths: prototype
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # PROTOTYPE. There are no municipal homicide counts before 1979. This script
-# splits the homicides of each unit of 60 among its municipalities in
+# splits the homicides of each unit of 65 among its municipalities in
 # 1958-1960 (three years pooled) using deaths by sex, and measures on EEVV
 # how much the sex ratio improves on a plain split.
 #
@@ -55,7 +55,7 @@
 # inputs   data_input/historical/dane_vitales_1958_1960_municipal.csv
 #          data_input/historical/col_gap_analysis_1920_1985_municipal_*_v03.csv
 #          output/deaths_pop_munic_1985_2023.csv.gz
-#          output/tables/homicide_backcast_dept_1915-2019.csv   (60)
+#          output/tables/homicide_backcast_dept_1915-2019.csv   (65)
 # outputs  output/tables/homicide_munic_validation.csv
 #          output/tables/homicide_munic_validation_cv_grid.csv
 #          output/tables/homicide_munic_1958-1960.csv
@@ -78,7 +78,7 @@ cod_unit <- c(
   "15" = "boyaca", "17" = "caldas", "63" = "caldas", "66" = "caldas", "19" = "cauca",
   "11" = "cundinamarca", "25" = "cundinamarca", "41" = "huila", "47" = "magdalena", "20" = "magdalena",
   "52" = "narino", "54" = "norte_de_santander", "68" = "santander", "73" = "tolima", "76" = "valle_del_cauca"
-) # every other code is "territorios" (same units as 60)
+) # every other code is "territorios" (same units as 65)
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 1. estimator ====
@@ -264,7 +264,7 @@ early <- read_csv(paste0(h_dir, "col_gap_analysis_1920_1985_municipal_deaths_cle
   transmute(cod_munic = sprintf("%05d", as.integer(dane_code)), male, female) |>
   summarise(bm = sum(male), bf = sum(female), .by = cod_munic)
 
-# unit totals: anuario homicides 1958-60 (all units report) and model 60
+# unit totals: anuario homicides 1958-60 (all units report) and model 65
 tot <- read_csv("output/tables/homicide_backcast_dept_1915-2019.csv", show_col_types = FALSE) |>
   filter(year %in% 1958:1960) |>
   summarise(H_anuario = sum(hom_anuario), H_model = sum(hom_est), deaths_unit = sum(deaths_reg), .by = unit)
