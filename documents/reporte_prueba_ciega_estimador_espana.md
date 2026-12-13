@@ -1,6 +1,6 @@
 # España 1936–1946: muertes violentas y no violentas estimadas con la razón de sexos, y prueba ciega del método
 
-*25 de noviembre de 2026 · scripts `code/80` a `87` y `91` (`intl_*`)*
+*25 de noviembre de 2026 · scripts `code/80` a `87`, `91` y `93` (`intl_*`)*
 
 ## Resumen
 
@@ -10,6 +10,7 @@
 - Los bombardeos matan a hombres y mujeres por igual, y con π = 0,95 el método cuenta solo una quinta parte de cada víctima. Si se toman de las causas registradas las mujeres muertas violentamente, en vez de suponer π, el total nacional de 1936–39 casi no cambia (+1,7 %). Barcelona sube un 9 %, Oviedo un 15 % y Madrid un 5 %.
 - El modelo de estados ocultos de Colombia, aplicado a España con las causas registradas como piso, da lo mismo para 1936–39: 194.000 muertes violentas. Estima que el registro contiene cerca del 80 % de la violencia en 1936–39 y del 65 % en 1940, y elimina las estimaciones negativas de las provincias con poca violencia.
 - En una prueba ciega en cinco países con causa de muerte conocida, el método acierta cuando la violencia sube de golpe a pocos años de la base. Falla cuando la mortalidad no violenta cambia su composición por sexo, como con el COVID o con el envejecimiento a lo largo de muchos años. Por eso 1936–39 es más confiable que 1940–42.
+- Donde casi no hay violencia, las crisis de mortalidad no suben la razón de sexos: la bajan (script 93). En Galicia y Canarias el hambre de 1941 no la movió, y corregir por la crisis no baja la violencia estimada de 1940–42. El exceso de hombres de 1941 se concentra en el sur y el oeste (Huelva, Badajoz, Cádiz, Sevilla). Eso apunta a una causa regional, como la represión o el hambre de los jornaleros, y no a un efecto general del hambre.
 
 ## 1. España: datos y método
 
@@ -223,6 +224,47 @@ Hubo que resolver dos problemas:
 - **Si el hambre mató más a los hombres jóvenes que a las mujeres jóvenes por otras razones,** como en Colombia, donde la razón de sexos de 15–44 se movió por otras causas, una parte del exceso de 15–44 sería hambre. En España el horizonte es corto (4–9 años desde la base), lo que limita ese sesgo.
 - **Las causas de muerte por sexo,** que la sesión de datos está transcribiendo, dirán directamente cuánto exceso de 1941 fue tifus, diarreas y deficiencias de nutrición, y si el exceso masculino de posguerra se escondió en causas como enfermedades del corazón o mal definidas.
 
+### ¿Las crisis de mortalidad suben la razón de sexos? (script 93)
+
+**La pregunta.** El método supone que la razón de sexos de las muertes no violentas (ρ) se queda en su nivel de preguerra. Si el hambre y el tifus mataron proporcionalmente más hombres, ρ subió en 1940–42 y parte del exceso de hombres no es violencia. Aquí se mide si ρ se mueve con la intensidad de la crisis, allí donde casi no hay violencia.
+
+**El cálculo.**
+- **Intensidad de la crisis:** muertes de mujeres sobre las esperadas según la preguerra de la provincia (nivel y tendencia propios). Las mujeres casi no son víctimas de la violencia, así que miden la crisis sin contaminarse con ella.
+- **Cambio de ρ:** razón de sexos de las muertes no violentas (todas las muertes menos la violencia registrada como tal) sobre la de preguerra.
+- **La pendiente β** entre las dos, en tres muestras con poca violencia:
+  - **A:** años de paz, 1926–35, todas las provincias.
+  - **B:** provincia-años de 1936–40 con violencia registrada por debajo del 1 % de las muertes.
+  - **C:** 1941–42 en las provincias con menos violencia registrada en 1936–40: Lugo, Orense, Las Palmas, Tenerife y Soria. Tuvieron crisis grandes en 1941: las muertes de mujeres subieron un 25–30 %.
+- **El ruido** de las muertes de mujeres entra en las dos variables con signos opuestos y empuja β hacia abajo. Para descartarlo, en A se instrumenta la crisis de cada provincia con la de las demás provincias del mismo año.
+
+| Muestra | Provincia-años | β | Intervalo 95 % |
+|---|---|---|---|
+| A, paz 1926–35 | 496 | −0,21 | −0,26 a −0,16 |
+| A, instrumentada | 496 | −0,28 | −0,48 a −0,09 |
+| B, 1936–40 con poca violencia | 36 | −0,13 | −0,23 a −0,02 |
+| C, 1941–42 en las provincias menos violentas | 10 | −0,23 | −0,48 a +0,03 |
+
+![Crisis y razón de sexos](../figures/09_international/spain_crisis_sex_ratio.png)
+
+**Lo que muestra:**
+1. **Donde hay poca violencia, las crisis no suben la razón de sexos: la bajan.** Las cuatro estimaciones son negativas. Las crisis matan sobre todo a niños y a viejos, y entre los viejos hay más mujeres. En Galicia y Canarias en 1941, con un hambre del mismo tamaño que en el sur, ρ quedó igual o bajó (Orense −0,01, Las Palmas −0,09, La Coruña +0,04 en logaritmo).
+2. **El supuesto del hambre que mata más hombres no aparece en los datos.** Ajustar ρ por la crisis sube H en vez de bajarlo:
+
+| | 1936–39 | 1940–42 | 1943–46 |
+|---|---|---|---|
+| ρ de preguerra (script 80) | 193.500 | 95.000 | 40.100 |
+| β conjunto de B y C (−0,14) | 207.100 | 105.000 | 34.900 |
+| β de paz (−0,21) | 213.600 | 109.900 | 32.200 |
+| Peor caso: el mayor límite superior (β = +0,02) | 190.900 | 93.100 | 41.100 |
+
+   Ni en el peor caso baja H más de un 2 %. El techo de 1940–42 que daba el método no se debe a un sesgo del hambre en general.
+3. **El sur de 1941 es otra cosa.** En Huelva, Badajoz, Cádiz, Sevilla, Cáceres, Córdoba y Ciudad Real, ρ subió 0,24–0,33 en logaritmo (un 27–39 %), con crisis de tamaño parecido o algo mayor que las de Galicia. Esa subida no la produce la crisis en sí: es un exceso de hombres propio de esas provincias. Puede ser represión y muertes en prisión, o un hambre que mató más a los jornaleros. Este cálculo no lo separa, pero lo acota: la explicación tiene que ser regional, no un efecto general del hambre.
+4. **Cuánto hay que creerle a la corrección.** No la tomo como estimación principal:
+   - B y C pueden tener violencia no registrada que se mueva con la crisis.
+   - Las crisis de las muestras de calibración llegan a 0,44 en logaritmo; las del sur, hasta 0,67.
+
+   Lo que sí deja es una conclusión: corregir ρ por la crisis no baja la violencia estimada, y el exceso de 1940–42 (95.000) no está inflado por un efecto general del hambre. Lo que queda por separar es el sur en 1941, y para eso hacen falta las causas por sexo.
+
 ## 5. Prueba ciega del método donde se conoce la causa
 
 Apliqué el estimador igual que en España: periodo base para ρ y la tendencia, π = 0,95 y solo el sexo de los muertos. Luego lo comparé con las muertes violentas observadas por encima de la proporción del periodo base.
@@ -267,7 +309,8 @@ Apliqué el estimador igual que en España: periodo base para ρ y la tendencia,
 1. **Separar hambre de represión oculta en 1940–42.** Hay una primera respuesta con las edades 15–44 (sección 4, script 91): ~60.000–88.000 violentas y ~10.000–39.000 de hambre. Falta:
    - **la segunda lectura independiente** de los datos por edad, que hoy son provisionales;
    - **separar las muertes de guerra inscritas tarde** de la represión de posguerra;
-   - **las causas detalladas de 1940** (enfermedades por sexo) y la mortalidad en prisiones documentada en la literatura.
+   - **las causas detalladas de 1940** (enfermedades por sexo) y la mortalidad en prisiones documentada en la literatura;
+   - **el sur en 1941:** el script 93 descarta un efecto general del hambre sobre la razón de sexos. Falta saber si el exceso de hombres de Huelva, Badajoz, Cádiz y Sevilla es represión o hambre de los jornaleros. Las causas por sexo de 1941 (mal definidas, deficiencias de nutrición, tifus) pueden separarlo.
 2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4). Faltaría agregar al modelo las causas de 1933–35 y 1943–46, para que el ancla antes y después de la guerra sea un dato y no un supuesto. La sesión de datos de España puede transcribirlas.
 3. **Bombardeos:** ya incorporados en el script 85 con el registro y las cifras publicadas. Faltaría la tabla por provincia y año de *España en llamas* (Solé i Sabaté y Villarroya, 2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937, 3.000–5.000 muertos según la fuente).
 4. **Desplazados y refugiados por provincia, y exilio de 1939.** Hoy inflan el exceso no violento de las provincias que reciben gente (Jaén, Almería, Murcia, Alicante) y lo bajan en las de origen.
