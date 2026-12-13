@@ -8,7 +8,7 @@
 - Las cifras coinciden con la literatura: el exceso total con Salas, Díez Nicolás y Ortega y Silvestre, y la violencia registrada por provincia con Salas (correlación 0,93–0,94).
 - Las causas de muerte registradas por el INE en 1936–42 confirman el supuesto clave: los hombres son el 93–97 % de las víctimas, frente a π = 0,95. En 1936–39 la estimación supera a la violencia registrada como tal en un 22 % y coincide con ella provincia por provincia (correlación 0,94). En 1940–42 solo entre un tercio y dos tercios del exceso de hombres figura como violento.
 - Los bombardeos matan a hombres y mujeres por igual, y con π = 0,95 el método cuenta solo una quinta parte de cada víctima. Si se toman de las causas registradas las mujeres muertas violentamente, en vez de suponer π, el total nacional de 1936–39 casi no cambia (+1,7 %). Barcelona sube un 9 %, Oviedo un 15 % y Madrid un 5 %.
-- El modelo de estados ocultos de Colombia, aplicado a España con las causas registradas como piso, da lo mismo para 1936–39: 194.000 muertes violentas. Estima que el registro contiene cerca del 80 % de la violencia en 1936–39 y del 65 % en 1940, y elimina las estimaciones negativas de las provincias con poca violencia.
+- El modelo de estados ocultos de Colombia, aplicado a España con las causas registradas como piso (1933–43), da casi lo mismo para 1936–39: 192.100 muertes violentas. Estima que el registro contiene el 83 % de la violencia en 1936–39, el 65 % en 1940 y cerca de la mitad en 1941–43, y elimina las estimaciones negativas de las provincias con poca violencia.
 - Las causas de muerte por sexo de 1933–35 y 1939–43 muestran dónde se registró el exceso de hombres. En 1939–40, el 80–87 % está en causas violentas o mal definidas. En 1941, solo el 37 %: el resto está en el corazón, el aparato circulatorio y otras enfermedades del hambre. De 1940–42 salen ~56.000 hombres de más en causas violentas o mal definidas, lo que coincide con el extremo bajo de la prueba por edad (~60.000).
 - En una prueba ciega en cinco países con causa de muerte conocida, el método acierta cuando la violencia sube de golpe a pocos años de la base. Falla cuando la mortalidad no violenta cambia su composición por sexo, como con el COVID o con el envejecimiento a lo largo de muchos años. Por eso 1936–39 es más confiable que 1940–42.
 
@@ -154,8 +154,14 @@ En la comparación de los tres métodos en cinco países ([informe de la validac
 
 **Cómo está armado.** Por provincia y año sigue dos cantidades ocultas: la proporción de muertes violentas y cuánto se aparta la razón de sexos no violenta de la provincia de la nacional de preguerra. Usa tres observaciones:
 - **La razón de sexos de todas las muertes, 1926–46,** con π = 0,95.
-- **Las causas violentas registradas, 1936–40** (homicidio, guerra y ejecuciones). No se toman como la verdad sino como un piso: el modelo estima qué parte de la violencia contiene el registro, un valor para 1936–39 y otro para 1940. 1941–42 no entra, porque la lista abreviada solo tiene homicidio.
-- **Antes de la guerra,** un ancla débil en el nivel conocido de homicidios, unos 0,3 % de las muertes. Las causas de esos años no están transcritas.
+- **Las causas violentas registradas, 1933–43:**
+  - en 1933–40, homicidio, guerra y ejecuciones;
+  - en 1941–43, la lista abreviada no tiene rubros de guerra ni de ejecuciones, así que el registro es el homicidio más el exceso de «otras muertes violentas o accidentales» sobre el nivel de accidentes de cada provincia en 1933 y 1935 (sección 4, script 93).
+
+  En 1933–35 el registro se toma como completo. Desde 1936 no se toma como la verdad sino como un piso: el modelo estima qué parte de la violencia contiene el registro, con un valor para 1936–39, otro para 1940 y otro para 1941–43.
+- **En 1926–32, sin causas,** un ancla débil en la proporción violenta registrada en 1933 y 1935 (0,09 % de las muertes, unas 400 al año).
+
+*Actualizado el 13 de diciembre de 2026* con las causas de 1933–35 y 1941–43. Antes, 1941–42 no entraban, porque solo se tenía el homicidio, y el ancla de preguerra era un supuesto de 0,3 %. El cambio baja 1936–39 un 1 % y 1940–42 un 5 %.
 
 Hubo que resolver dos problemas:
 1. **La velocidad con que se mueve la razón de sexos no violenta de cada provincia se aprende solo de 1926–35.** Con todo libre, el modelo dejaba que esa razón se moviera rápido en la guerra y absorbiera el exceso de hombres, y terminaba siguiendo al registro casi exactamente. Fijarla en lo que se movía en paz es el mismo supuesto del estimador directo.
@@ -165,21 +171,25 @@ Hubo que resolver dos problemas:
 
 | Periodo | Estados ocultos (87) | Intervalo 90 % | Directo (80) | Registrada como violenta |
 |---|---|---|---|---|
-| 1936–39 | **194.000** | 191.000–197.000 | 193.500 | 158.700 |
-| 1940 | 36.100 | 34.600–37.500 | 34.600 | 23.200 |
-| 1940–42 | **102.700** | 99.700–105.700 | 95.000 | — |
-| 1943–46 | 54.900 | 51.500–58.400 | 40.100 | — |
+| 1936–39 | **192.100** | 189.100–195.100 | 193.500 | 158.700 |
+| 1940 | 35.800 | 34.400–37.200 | 34.600 | 23.200 |
+| 1941 | 45.900 | 44.300–47.600 | 46.600 | 18.200 |
+| 1940–42 | **97.300** | 94.800–99.900 | 95.000 | 51.500 |
+| 1943 | 10.200 | 9.200–11.200 | 8.100 | 7.100 |
+| 1943–46 | 47.600 | 44.800–50.400 | 40.100 | — |
+
+El registro de 1941–43 es el homicidio más el exceso de «otras muertes violentas o accidentales».
 
 ![Modelo de estados ocultos en España](../figures/09_international/spain_state_space.png)
 
 **Lo que muestra:**
 
-1. **1936–39 queda confirmado por un segundo método.** 194.000 frente a 193.500 del estimador directo y 196.000 de la simulación del script 84. Las tres cifras salen de los mismos datos, pero con supuestos de ruido y de movimiento muy distintos.
-2. **El registro contiene cerca del 80 % de la violencia en 1936–39 y cerca del 65 % en 1940.** En proporciones, son 158.700 de 194.000 y 23.200 de 36.100. Es la primera estimación con incertidumbre de cuánto se perdió del registro, y la caída de 1940 es coherente con una represión de posguerra registrada en parte bajo otras causas.
-3. **Las provincias con poca violencia mejoran.** En 1936–46 el estimador directo da negativo en 62 provincia-años (25 provincias); el modelo, nunca. En Canarias da 80–100 muertes violentas en 1936–39 (registradas 48 y 83), donde el directo daba −160 y −400. En Lugo da 590 (registradas 375), donde el directo daba 1.590.
-4. **1940–42 sube un poco: 102.700 frente a 95.000.** Es sobre todo 1942 (17.700 frente a 13.800), porque el modelo no puede dar valores negativos y el directo sí. Sigue siendo un techo: el problema del hambre que mata más hombres afecta a los dos métodos por igual.
-5. **1943–46 da 54.900 frente a 40.100,** por la misma razón y porque la razón de sexos no violenta de cada provincia queda donde la dejó la guerra. Es la cifra más incierta de la tabla.
-6. **Con la tendencia nacional de preguerra de la razón de sexos,** en vez de su promedio, todo sube 3.000–5.000 por periodo, y el modelo ajusta peor (log-verosimilitud 564 frente a 587). Por eso la principal es sin tendencia.
+1. **1936–39 queda confirmado por un segundo método.** 192.100 frente a 193.500 del estimador directo y 196.000 de la simulación del script 84. Las tres cifras salen de los mismos datos, pero con supuestos de ruido y de movimiento muy distintos.
+2. **El registro contiene el 83 % de la violencia en 1936–39, el 65 % en 1940 y cerca de la mitad en 1941–43.** En cifras, son 158.700 de 192.100, 23.200 de 35.800 y 35.400 de 71.800. Es la primera estimación con incertidumbre de cuánto se perdió del registro. La caída después de la guerra es coherente con una represión de posguerra registrada en parte bajo otras causas.
+3. **Las provincias con poca violencia mejoran.** En 1936–46 el estimador directo da negativo en 62 provincia-años (25 provincias); el modelo, nunca. En Canarias da 65–90 muertes violentas en 1936–39 (registradas 48 y 83), donde el directo daba −160 y −400. En Lugo da 620 (registradas 375), donde el directo daba 1.590.
+4. **1940–42 queda en 97.300, frente a 95.000 del directo.** Antes de usar las causas de 1941–42 daba 102.700. El exceso de hombres en enfermedades sigue contando como violencia, igual que en el directo: el modelo no separa el hambre que mata más hombres. Por la sección de causas (script 93), unos 43.000 de esos hombres de más están en enfermedades, sobre todo en 1941. Por eso 1940–42 es un techo.
+5. **1943–46 da 47.600 frente a 40.100,** porque el modelo no da valores negativos y porque la razón de sexos no violenta de cada provincia queda donde la dejó la guerra. 1943 ya tiene registro (7.100) y el modelo da 10.200. 1944–46 son las cifras más inciertas de la tabla.
+6. **Con la tendencia nacional de preguerra de la razón de sexos,** en vez de su promedio, todo sube 2.000–5.000 por periodo, y el modelo ajusta peor (log-verosimilitud 251 frente a 271). Por eso la principal es sin tendencia.
 7. **Los intervalos son demasiado estrechos** (±1,5 %). No incluyen la incertidumbre de los parámetros ni los sesgos de estructura, y la validación internacional mostró que los intervalos de este modelo cubren de menos fuera de los años con datos. Para la incertidumbre hay que seguir usando el ±7 % estadístico del script 84 y el rango razonable de la conclusión.
 
 ### Hambre o represión en 1940–42: la prueba por edad (script 91)
@@ -312,7 +322,7 @@ Apliqué el estimador igual que en España: periodo base para ρ y la tendencia,
    - **la segunda lectura independiente** de los datos por edad, que hoy son provisionales;
    - **separar las muertes de guerra inscritas tarde** de la represión de posguerra;
    - **la mortalidad en prisiones documentada en la literatura,** para saber cuánto del exceso masculino en enfermedades fue hambre en prisión.
-2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4). Faltaría agregar al modelo las causas de 1933–35 y 1943–46, para que el ancla antes y después de la guerra sea un dato y no un supuesto. La sesión de datos de España puede transcribirlas.
+2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4), con las causas de 1933–35 y 1939–43 desde el 13 de diciembre. Faltan las causas de 1944–46, que la sesión de datos de España está transcribiendo, para que el ancla después de la guerra también sea un dato.
 3. **Bombardeos:** ya incorporados en el script 85 con el registro y las cifras publicadas. Faltaría la tabla por provincia y año de *España en llamas* (Solé i Sabaté y Villarroya, 2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937, 3.000–5.000 muertos según la fuente).
 4. **Desplazados y refugiados por provincia, y exilio de 1939.** Hoy inflan el exceso no violento de las provincias que reciben gente (Jaén, Almería, Murcia, Alicante) y lo bajan en las de origen.
 5. **Año de defunción frente a año de registro:** estimar las inscripciones tardías (1939–41, 1943–44) para comparar con Salas en la misma base.
