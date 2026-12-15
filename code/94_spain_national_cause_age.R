@@ -1,12 +1,12 @@
 # Spain, deaths by cause, sex and age group for the whole country,
-# 1933, 1935 and 1939-1943 (INE, Movimiento natural de la poblacion).
+# 1933 and 1935-1946 (INE, Movimiento natural de la poblacion).
 #
 # Input (gitignored, under SPAIN_DATA/work/spain_national/y<year>/), transcribed
 # by agents from 300-dpi page images following code/spain_ocr/national_agent_brief.md:
 #   national_<year>.csv  year, pdf_page, cause_no, cause_label, age_group, sex, deaths, note
 #   labels_<year>.csv    cause_no, cause_label, list_numbers
 # Tables: XXIV (1933) / XXI (1935-1940), abridged list of 43 causes; XLII
-# "Resumen de la Nacion" (1941-1943), abridged list of 44 causes.
+# "Resumen de la Nacion" (1941-1946), abridged list of 44 causes.
 #
 # Checks printed here: every age x sex column adds up to the TOTAL row, every
 # cause row adds up across ages to its all-ages total, and the all-ages TOTAL
@@ -88,14 +88,14 @@ fwrite(res, f)
 
 nl <- c(sprintf("# Spain: deaths by cause, sex and age group, whole country, %s", paste(years, collapse = ", ")), "",
   sprintf("Data: `%s`, one line per year, cause, age group and sex. Built by `code/94_spain_national_cause_age.R`.", basename(f)), "",
-  "Source: INE, *Movimiento natural de la población de España*, yearly volumes. 1933: table XXIV; 1934-1940: table XXI, \"Defunciones clasificadas por causas de muerte, sexo y edad\" (abridged list of 43 causes); 1941-1943: table XLII, \"Resumen de la Nación\" (abridged list of 44 causes). Deaths by year of registration.", "",
+  "Source: INE, *Movimiento natural de la población de España*, yearly volumes. 1933: table XXIV; 1934-1940: table XXI, \"Defunciones clasificadas por causas de muerte, sexo y edad\" (abridged list of 43 causes); 1941-1946: table XLII, \"Resumen de la Nación\" (abridged list of 44 causes). Deaths by year of registration. 1934 is not included. In 1933-1940 war wounds and executions (detailed list 196-198) have no row of their own: they are inside \"Muerte violenta o casual\" (list 176-198), and no table by age in the 1936-1938 volumes separates them (the detailed list, with war wounds and executions apart, is printed only by sex, nationally, and by province and sex).", "",
   "Cells were transcribed from 300-dpi page images (one transcriber per year). Every age-and-sex column was checked against the printed TOTAL row, every cause row against its printed all-ages total, and the all-ages total by sex against the sum of the provinces in `spain_ine_deaths_province_sex_1926-1946.csv`. Where a printed total disagrees with the sum of its cells the printed cells are kept and `note` says so; cells that could not be read and were derived from the totals are also noted.", "",
   "Columns: `cause_no` is the number in the abridged list (`total` for all causes); `age_group` as printed (`<1m`, `1-2m`, `3-5m`, `6-11m` are months; `1`, `2`, `3`, `4` single years in 1941-; `unknown` age not stated; `total` all ages); `sex` male, female, and `total` where the table prints both sexes. The age bands differ by year: the open top band is 60+ in 1933 and 70+ in later years.", "",
   "`group` maps the cause to the 18 groups used in `spain_ine_deaths_province_cause_groups_sex_1933-1946.csv` where the abridged rubric fits one group; empty where it does not (for example avitaminoses are inside a wider rubric of general diseases). `group_note` says where the rubric is wider or narrower than the group.", "",
   "## Checks", "", "| year | causes | age groups | columns adding up | rows adding up | national male (provinces) | national female (provinces) | cells with a note |", "|---|---|---|---|---|---|---|---|",
   chk[, sprintf("| %d | %d | %d | %d of %d | %d of %d | %d (%d) | %d (%d) | %d |", year, causes, age_groups, cols_ok, cols, rows_ok, rows, national_male, ref_male, national_female, ref_female, notes)], "",
   "## Notes in the data", "",
-  "Where a column and a row disagree by the same amount through one cell, the cell was read again at 3-4x zoom: 1942 TOTAL row, age 2, men (3353, causes sum to 3553); 1943 cause 14, men 35-39 (180; totals point to 140); 1943 cause 25, women 55-59 (197; totals point to 177). In all three the print shows the figure kept, so the disagreement is in the source.", "",
+  "Where a column and a row disagree by the same amount through one cell, the cell was read again at 3-4x zoom: 1942 TOTAL row, age 2, men (3353, causes sum to 3553); 1943 cause 14, men 35-39 (180; totals point to 140); 1943 cause 25, women 55-59 (197; totals point to 177). In all three the print shows the figure kept, so the disagreement is in the source. 1938, women 50-54 and 55-59: the column totals differ from the sum of the causes by +1 and -1 while every row adds up; all cells were read again and kept. 1937: the fold of the page hides the last digit of the women 5-9 and 50-54 columns; those cells (noted) were completed from the row totals and the visible digits, so their sum is exact but the split between the two ages may be off by a few deaths in some rows.", "",
   res[note != "", sprintf("- %d, cause %s, %s %s: %s", year, cause_no, age_group, sex, note)], "",
   "## Groups", "", unique(res[!is.na(group), .(group, group_name, cause_label, group_note, list)])[order(group, list)][, sprintf("- %d %s: %s (%s)%s", group, group_name, cause_label, list, ifelse(group_note == "", "", paste0("; ", group_note)))])
 writeLines(nl, sub("\\.csv$", "_notes.md", f), useBytes = TRUE)
