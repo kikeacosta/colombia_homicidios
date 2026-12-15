@@ -1,9 +1,11 @@
 # Spain, deaths by province, sex and single age 15-44, 1933-1946: second,
 # independent reading and final file.
 #
-# First reading: data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946_provisional.csv
+# First reading: $SPAIN_DATA/work/spain_second/first_reading_age15-44_1933-1946.csv
 #   (digit reader checked against printed column totals, agents for the
-#   columns it did not close).
+#   columns it did not close). It was committed as
+#   data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946_provisional.csv
+#   up to commit 707c6ed and removed once this final file was written.
 # Second reading: $SPAIN_DATA/work/spain_second/y<year>/second_<year>.csv, a
 #   blind transcription of the same 60 columns per year from the page images
 #   (code/spain_ocr/second_pages.R and second_reading_brief.md).
@@ -18,7 +20,7 @@
 #   data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946_notes.md
 suppressPackageStartupMessages(library(data.table))
 base <- file.path(Sys.getenv("SPAIN_DATA", "C:/Users/kikep/gits/colombia_homicidios/data_input/spain_mortality"), "work", "spain_second")
-f1 <- "data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946_provisional.csv"
+f1 <- file.path(base, "first_reading_age15-44_1933-1946.csv")
 first <- fread(f1, encoding = "UTF-8", colClasses = list(character = c("province_code", "note")))
 years <- sort(unique(first$year))
 
@@ -52,6 +54,9 @@ cat("unresolved differences:", unresolved, "\n")
 if (length(missing) || unresolved > 0) quit(save = "no")
 
 out <- rbindlist(res, fill = TRUE)
+# a first-reading note about the column total no longer holds once the cell is
+# read again (1943 Murcia F32: "printed total 930 but ... sum to 939")
+out[how == "resolved_from_image" & grepl("printed total", note), note := ""]
 out[how == "resolved_from_image", note := trimws(sprintf("%s readings differed (first %s, second %s); read again on the image (%s right)%s", fifelse(is.na(note) | note == "", "", paste0(note, ";")), first_val, second, read_by, fifelse(is.na(res_note) | res_note == "", "", paste0(": ", res_note))))]
 out[, how_verified := fifelse(how == "two_readings_agree", paste0(how_verified, "+second_reading"), "resolved_from_image")]
 out <- out[, .(year, province, province_code, sex, age, deaths, pdf_page, how_verified, note)]

@@ -11,6 +11,7 @@ The volumes of 1933 and 1938-1946 print old-style figures (3/5, 4/8, 7/9 easy to
 - R: `"/c/Program Files/R/R-4.5.2/bin/Rscript.exe"` (magick, pdftools). Write scripts in `.../spain_second/resolve/` and run them there.
 - For each cell, crop the column by the age printed in its header and the sex, with the province names, and zoom on the row (check the row by counting from Álava and by the name). Read the printed figure. Also read the printed TOTALES of the column and say whether the 50 provinces, with your value, add up to it.
 - The two readings are hints only: write what the print shows, which may be neither.
+- Never change a cell to make the column match its printed TOTALES. If the cells as printed do not add up to the printed total, keep each cell as printed and treat the total as the misprint (say so in `note`).
 
 ## Output
 `.../spain_second/y<YEAR>/resolved_<YEAR>.csv` per year: `year, province_code, sex, age, deaths, read_by, note` (`read_by` = first, second or neither: which reading matches the print; `note`: anything uncertain, and for a column whose printed total disagrees with its cells, "printed total X, cells sum to Y").
