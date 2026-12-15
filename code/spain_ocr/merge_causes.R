@@ -4,8 +4,9 @@
 # (1933-1935 transcribed 2026-12 with BRIEF_1933-1935.md, 1936-1942 with
 # causes_agent_brief.md). Run from the project root.
 suppressPackageStartupMessages(library(data.table))
-s <- "D:/data/spain_mortality/work/spain_causes"
-ref <- fread("data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv", encoding = "UTF-8", colClasses = list(character = "province_code"))
+s <- Sys.getenv("CAUSES_DIR", file.path(Sys.getenv("SPAIN_DATA", "C:/Users/kikep/gits/colombia_homicidios/data_input/spain_mortality"), "work/spain_causes"))
+proj <- Sys.getenv("PROJ", "C:/Users/kikep/gits/colombia_homicidios")
+ref <- fread(file.path(proj, "data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv"), encoding = "UTF-8", colClasses = list(character = "province_code"))
 ord <- ref[year == 1940 & sex == "total" & !is.na(province_code) & province_code != "", .(province_code)][, row := .I]
 fs <- list.files(s, "^causes_19[34][0-9]\\.csv$", full.names = TRUE)
 cat("files:", basename(fs), "\n")

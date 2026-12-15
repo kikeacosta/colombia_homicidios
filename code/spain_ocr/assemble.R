@@ -1,7 +1,7 @@
 # deaths by province, single age (15-44) and sex from the read tables:
 # column j of each half page or page is (age, sex), from the page layout
 suppressPackageStartupMessages(library(data.table))
-ref <- fread("C:/Users/kikep/gits/colombia_homicidios/.claude/worktrees/homicide-mortality-modeling-c3a2c6/data_input/reference/spain_ine_deaths_province_sex_1933-1946.csv", encoding = "UTF-8", colClasses = list(character = "province_code"))
+ref <- fread(file.path(Sys.getenv("PROJ", "C:/Users/kikep/gits/colombia_homicidios"), "data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv"), encoding = "UTF-8", colClasses = list(character = "province_code"))
 ord <- ref[year == 1940 & sex == "total" & !is.na(province_code) & province_code != "", .(row = .I, province, province_code)]
 ord[, row := seq_len(.N)]; stopifnot(nrow(ord) == 50)
 out <- list(); bad <- list()
