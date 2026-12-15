@@ -6,19 +6,19 @@
 # cause group: fit the generic state-space model of 70, hide the violent
 # deaths in blocks of years and predict them back, with nothing in the block
 # (N), with the sex ratio (S) and with the sex ratio rescaled to the national
-# total (ST); and the simple regression of 64 (B0, B1), refitted without each
+# total (ST); and the simple regression of 69 (B0, B1), refitted without each
 # block. Twice: with deaths of all ages (the situation of the historical
 # Colombian data) and with deaths at ages 15-44 (what microdata allow).
 #
 # Colombia 1979-2019 goes through the same code as a reference: 15 units,
-# deaths by sex and violent deaths of the EEVV from the table of 60, all ages
-# only, share of men among the violent deaths fixed at 0.90 as in 60.
+# deaths by sex and violent deaths of the EEVV from the table of 65, all ages
+# only, share of men among the violent deaths fixed at 0.90 as in 65.
 #
 # inputs   output/tables/intl_<country>_deaths_state_year.csv
 #          (71 Brazil, 73 Mexico)
 #          output/tables/intl_ecuador_deaths_province_year.csv (77)
 #          output/tables/intl_us_unit_year_1968-2020.csv, intl_us_male_share.csv (76)
-#          output/tables/homicide_backcast_dept_1915-2019.csv   (60, Colombia)
+#          output/tables/homicide_backcast_dept_1915-2019.csv   (65, Colombia)
 # outputs  output/tables/intl_validation_parameters.csv
 #          output/tables/intl_validation_predictions.csv
 #          output/tables/intl_validation_scores.csv
@@ -89,7 +89,7 @@ for (cc in setdiff(names(cfg), "colombia")) {
   datasets[[paste(cc, "all")]] <- list(country = cc, ages = "all", md = intl_model_data(intl_data(panel, "all")))
   datasets[[paste(cc, "15-44")]] <- list(country = cc, ages = "15-44", md = intl_model_data(intl_data(panel, "15-44")))
 }
-# Colombia, EEVV 1979-2019 by the 15 units of 60. partial years are left out
+# Colombia, EEVV 1979-2019 by the 15 units of 65. partial years are left out
 col <- read_csv("output/tables/homicide_backcast_dept_1915-2019.csv", show_col_types = FALSE) |>
   filter(year >= 1979, !is.na(hom_eevv), hom_eevv > 0, !partial_year, !is.na(sex_ratio_deaths)) |>
   transmute(country = "colombia", unit, unit_label, year, d = deaths_reg, dm = d * sex_ratio_deaths / (1 + sex_ratio_deaths),

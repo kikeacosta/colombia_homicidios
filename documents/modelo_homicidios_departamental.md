@@ -12,9 +12,9 @@ header-includes: |
   </style>
 ---
 
-Estado: prototipo. Describe el modelo tal como está en `code/60_homicide_backcast_dept.R` y los dos pasos que
-se apoyan en él: `code/62_homicide_underregistration.R` (de homicidios registrados a totales) y
-`code/61_homicide_munic_1958_1960.R` (reparto municipal de 1958-1960). Las cifras son las de las tablas de
+Estado: prototipo. Describe el modelo tal como está en `code/65_homicide_backcast_dept.R` y los dos pasos que
+se apoyan en él: `code/67_homicide_underregistration.R` (de homicidios registrados a totales) y
+`code/66_homicide_munic_1958_1960.R` (reparto municipal de 1958-1960). Las cifras son las de las tablas de
 `output/tables/` a la fecha del documento.
 
 # 1. Qué hace, en pocas líneas
@@ -435,7 +435,7 @@ Tres más:
 # 6. De homicidios registrados a totales
 
 El modelo estima homicidios entre las defunciones registradas. Cuántos no se registraron lo aborda
-`code/62_homicide_underregistration.R`.
+`code/67_homicide_underregistration.R`.
 
 ## La prueba
 
@@ -533,7 +533,7 @@ cambia 0,1 %, y cada unidad menos de 1 %. Los dos caminos son equivalentes; el a
 
 # 7. Reparto municipal, 1958-1960
 
-No hay homicidios por municipio antes de 1979. `code/61_homicide_munic_1958_1960.R` reparte los homicidios de
+No hay homicidios por municipio antes de 1979. `code/66_homicide_munic_1958_1960.R` reparte los homicidios de
 cada unidad entre sus municipios para 1958-1960, los únicos años de ese periodo con defunciones municipales por
 sexo, con los tres años juntos.
 
@@ -574,15 +574,15 @@ municipio equivocado baja de 20,5 % a 18,6 %.
   de balance de crecimiento de 1985-1995 (correlación 0,87), pero da valores más altos (0,79 frente a 0,71 en
   promedio).
 - **Hay dos criterios en el proyecto para el subregistro de muertes violentas.** El script 42 no las corrige;
-  el script 62 usa $\theta = 0{,}41$ antes de 1998. Las dos series nacionales difieren entre 3 % y 12 %.
+  el script 67 usa $\theta = 0{,}41$ antes de 1998. Las dos series nacionales difieren entre 3 % y 12 %.
 
 # 9. Dónde está cada cosa
 
 | Qué | Archivo |
 |---|---|
-| Modelo departamental | `code/60_homicide_backcast_dept.R` |
-| Reparto municipal 1958-1960 | `code/61_homicide_munic_1958_1960.R` |
-| De registrados a totales | `code/62_homicide_underregistration.R` |
+| Modelo departamental | `code/65_homicide_backcast_dept.R` |
+| Reparto municipal 1958-1960 | `code/66_homicide_munic_1958_1960.R` |
+| De registrados a totales | `code/67_homicide_underregistration.R` |
 | Estimaciones por unidad y año | `output/tables/homicide_backcast_dept_1915-2019.csv` |
 | Parámetros | `output/tables/homicide_backcast_parameters.csv` |
 | Validación por bloques | `output/tables/homicide_backcast_validation.csv` y `homicide_backcast_validation_predictions.csv` |

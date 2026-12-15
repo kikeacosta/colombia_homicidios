@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 87. Spain 1926-1946: the state-space model of 60/70, with the violent
+# 87. Spain 1926-1946: the state-space model of 65/70, with the violent
 #     causes registered in 1936-1940 as observations
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 86 found the state-space model best or tied with the other two methods,

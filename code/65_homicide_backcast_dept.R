@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 60. Departmental homicides from the sex ratio of all-cause deaths,
+# 65. Departmental homicides from the sex ratio of all-cause deaths,
 #     1915-2019: prototype state-space model
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # PROTOTYPE. Question: how much can the sex ratio of registered deaths say
@@ -58,10 +58,10 @@
 #          Two more variants also get the NATIONAL TOTAL of the hidden
 #          homicides of each year (T, and ST with the sex ratio), as the WHO
 #          constraint does in 1966-1977: they are the fair counterpart of a
-#          model that distributes a known national total (64). Their
+#          model that distributes a known national total (69). Their
 #          smoothed estimates add up to 1-25 % more than the total given
 #          (the total is a sum of exponentials, linearised by the filter);
-#          64 rescales them before comparing.
+#          69 rescales them before comparing.
 #          (a variant without the national offset rho_t was dropped: it
 #          predicted the same and fitted worse, log-likelihood about 90 lower.)
 #          Parameters are the full-data estimates (not re-estimated per block).
@@ -765,7 +765,7 @@ nat_obs <- nat_est |>
 #   the same model with the sex ratio alone (no anuarios, Policia or WHO;
 #   EEVV from 1979 as the only homicide counts), and the direct estimator
 #   (the Spain one): each unit's non-violent ratio in 1979-1983, from EEVV,
-#   held fixed in every year. the simple regression (64) has no national
+#   held fixed in every year. the simple regression (69) has no national
 #   line of its own: it distributes the national total it is given.
 dat_s <- md; dat_s$y_a <- NA; dat_s$y_p <- NA; dat_s$y_w <- NA
 alt_s <- run_model(dat_s, fit1$par, smooth = TRUE) |>

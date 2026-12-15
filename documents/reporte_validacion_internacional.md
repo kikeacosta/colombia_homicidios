@@ -49,11 +49,11 @@ Todas las celdas de las dos tablas se calculan igual, cambiando el país, las ed
 | Columna | Método | Qué ve en los años ocultos |
 |---|---|---|
 | Sin pistas | Referencia | Nada: interpola o extiende desde los años conocidos |
-| 1. Estados ocultos | Modelo principal (60/70) | La razón de sexos de todas las muertes de cada unidad |
+| 1. Estados ocultos | Modelo principal (65/70) | La razón de sexos de todas las muertes de cada unidad |
 | 3. Directo (D) | Estimador de España (80) | La razón de sexos de cada unidad, con la razón no violenta de los años vecinos |
 | 3. Directo + tendencia (DN) | Ídem | Lo mismo, con la razón no violenta nacional de cada año |
 | 1. Con total (ST) | Modelo principal | La razón de sexos **y el total nacional de violentas de cada año** |
-| 2. Regresión (B1) | Modelo simple (64) | Ídem |
+| 2. Regresión (B1) | Modelo simple (69) | Ídem |
 | 3. Directo con total (DT) | Estimador de España | Ídem |
 
 Las cuatro primeras se comparan entre sí, porque usan la misma información. Las tres últimas también, porque además conocen el total nacional; en Colombia ese caso existe en 1966–77, con la OMS. **En negrita, el mejor método de la fila**, sin contar "Sin pistas".
@@ -140,9 +140,9 @@ Entonces, la razón observada de todas las muertes es:
 
 Si se conoce *r*, de la razón observada se puede despejar *v*. El problema es que *r* no se observa directamente en los años sin causas. Cada modelo resuelve eso de una manera distinta.
 
-### Modelo principal: espacio de estados (scripts 60 y 70)
+### Modelo principal: espacio de estados (scripts 65 y 70)
 
-Es el mismo núcleo del modelo de Colombia (script 60), sin lo específico de las fuentes colombianas: anuarios con errores, Policía, la restricción de la OMS. Por unidad y año sigue dos cantidades ocultas, que cambian lentamente (caminatas aleatorias):
+Es el mismo núcleo del modelo de Colombia (script 65), sin lo específico de las fuentes colombianas: anuarios con errores, Policía, la restricción de la OMS. Por unidad y año sigue dos cantidades ocultas, que cambian lentamente (caminatas aleatorias):
 
 | Estado | Qué es |
 |---|---|
@@ -165,7 +165,7 @@ Se comparan tres variantes en los años ocultos:
 | **S**, razón de sexos | La razón de sexos de todas las muertes de cada unidad. |
 | **ST**, razón de sexos + total nacional | Lo mismo, y después ajusta las unidades para que sumen el total nacional de violentas de ese año. Sirve cuando se conoce el total nacional, como en Colombia en 1966–77 con la OMS. |
 
-### Modelo simple de referencia (script 64)
+### Modelo simple de referencia (script 69)
 
 Una regresión binomial negativa con efectos por unidad:
 
@@ -198,7 +198,7 @@ Por eso el estimador directo es el único aplicable donde no hay ningún dato de
 
 | País | Unidades | Años | Fuente | Violentas, % de las muertes (todas / 15–44) | Hombres entre las víctimas, π (todas / 15–44) |
 |---|---|---|---|---|---|
-| Colombia | 15 departamentos estables | 1979–2019 | EEVV (DANE) | 12 / — | 0,90 (fijo, como en 60) |
+| Colombia | 15 departamentos estables | 1979–2019 | EEVV (DANE) | 12 / — | 0,90 (fijo, como en 65) |
 | Brasil | 26 estados | 1979–2020 | SIM | 5 / 24 | 0,89 / 0,92 |
 | México | 32 estados | 1990–2024 | INEGI | 4 / 19 | 0,88 / 0,90 |
 | Estados Unidos | 48 (44 en 15–44) | 1968–2019 | NCHS hasta 2004; CDC WONDER desde 2005 | 1 / 9 | 0,78 / 0,81 |
@@ -402,7 +402,7 @@ Error mediano y cobertura con la razón de sexos (S), en las tres versiones:
 ## 8. Qué falta
 
 1. **Calibrar los intervalos hacia atrás:** estimar el factor de ampliación en estas pruebas y aplicarlo a la reconstrucción de Colombia.
-2. ~~Pasar Colombia a la versión logit.~~ Hecho el 25 de noviembre de 2026 en el script 60. Las estimaciones cambiaron menos de 1 % y la cobertura en 1979–84 subió de 0,71 a 0,77.
+2. ~~Pasar Colombia a la versión logit.~~ Hecho el 25 de noviembre de 2026 en el script 65. Las estimaciones cambiaron menos de 1 % y la cobertura en 1979–84 subió de 0,71 a 0,77.
 3. **Medir los cambios, no solo el nivel:** si el modelo acierta la dirección y el tamaño de los cambios de un año a otro, que es lo que interesa para periodos como La Violencia.
 4. **Darle al modelo una tendencia de la razón de sexos no violenta,** por ejemplo con la estructura por edad, para que no la confunda con violencia hacia atrás. Es la falla de Brasil y EE. UU.
 5. **Cerrar la filtración de ρ_t,** que usa la proporción violenta nacional de los años ocultos, y medir cuánto cambia el error.

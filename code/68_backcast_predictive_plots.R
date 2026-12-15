@@ -1,9 +1,9 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 63. Predictive check of the departmental homicide backcast: figures only
+# 68. Predictive check of the departmental homicide backcast: figures only
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# Redraws the predictive-check figure of 60 (its section 6.5) from the tables
-# that 60 saves, so the plot can be changed in seconds. It does NOT estimate
-# anything: 60 takes about five minutes because it fits the model, and has to
+# Redraws the predictive-check figure of 65 (its section 6.5) from the tables
+# that 65 saves, so the plot can be changed in seconds. It does NOT estimate
+# anything: 65 takes about five minutes because it fits the model, and has to
 # be run again only when the model or its inputs change.
 #
 # figure   observed against predicted homicides by unit. Black: the original
@@ -29,7 +29,7 @@
 #
 # limits   a unit that is not in homicide_backcast_gap_readings.csv is drawn
 #          with no readings in the cream strip, and the script says so (the
-#          table holds the 15 units since 60 writes all of them).
+#          table holds the 15 units since 65 writes all of them).
 #
 # inputs   output/tables/homicide_backcast_validation_predictions.csv
 #          output/tables/homicide_backcast_gap_readings.csv
@@ -192,5 +192,5 @@ if (all_pages) {
 no_gap <- setdiff(if (all_pages) all_units else units, gap$unit)
 if (length(no_gap) > 0) {
   message("Sin lecturas de 1966-1978 en homicide_backcast_gap_readings.csv para: ", paste(no_gap, collapse = ", "),
-          ". Esa tabla sale del script 60.")
+          ". Esa tabla sale del script 65.")
 }

@@ -23,7 +23,7 @@
 # Colombia (1979-1983; the rise of 1985-1993 and 1998-2002), Brazil
 # (1996-2000), United States (1999-2004).
 # Colombia: EEVV microdata by age (deaths and violent deaths by sex), the 15
-# units of 60. United States: no violent deaths by sex from 2005.
+# units of 65. United States: no violent deaths by sex from 2005.
 #
 # input    data_inter/intl_datasets.rds (72), data_inter/deaths_munic_age_1979-2023.rds
 # output   output/tables/intl_blind_test_spain_estimator.csv (country, ages, year)
@@ -35,8 +35,8 @@ options(width = 220)
 
 ds <- readRDS("data_inter/intl_datasets.rds")$datasets
 # Colombia from the EEVV microdata by age (deaths and violent deaths by sex),
-# the 15 units of 60; violent = homicide + undetermined intent + legal
-# intervention (dx_v, as in 60)
+# the 15 units of 65; violent = homicide + undetermined intent + legal
+# intervention (dx_v, as in 65)
 cod_unit <- c("05" = "antioquia", "08" = "atlantico", "13" = "bolivar", "23" = "bolivar", "70" = "bolivar",
               "15" = "boyaca", "17" = "caldas", "63" = "caldas", "66" = "caldas", "19" = "cauca",
               "11" = "cundinamarca", "25" = "cundinamarca", "41" = "huila", "47" = "magdalena", "20" = "magdalena",
