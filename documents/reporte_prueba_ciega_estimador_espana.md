@@ -281,7 +281,7 @@ El registro de 1941–46 es el homicidio más el exceso de «otras muertes viole
 
 ### Hambre o violencia oculta dentro de cada causa: causa, sexo y edad (script 96)
 
-**Los datos.** La tabla nacional de muertes por causa (lista abreviada de 43 causas hasta 1940 y de 44 desde 1941), sexo y grupo de edad de 1933, 1935 y 1939–1943, que digitalizó la sesión de datos de España (script 94 de esa rama). El total por sexo coincide con la suma de provincias en los siete años. 46–48 de 48 columnas suman su total impreso; las que no, son erratas de la fuente y quedaron como están impresas. Los anuarios no traen esta tabla por provincia. Agrupé las causas en 13 grupos que significan lo mismo en las dos listas, y las edades en 0–4, 5–14, decenios de 15 a 54, 55–59 y 60+ (1933 no separa más allá de 60). La «violencia registrada» incluye aquí homicidio, guerra, ejecuciones y accidentes: en esta tabla la guerra y las ejecuciones están siempre en el rubro de muertes violentas o casuales.
+**Los datos.** La tabla nacional de muertes por causa (lista abreviada de 43 causas hasta 1940 y de 44 desde 1941), sexo y grupo de edad de 1933 y 1935–1946 (falta 1934), que digitalizó la sesión de datos de España (script 94 de esa rama). El total por sexo coincide con la suma de provincias en los 13 años. Las tablas y la figura de abajo muestran 1939–1943; la figura de exceso de hombres por edad cubre 1936–1946. 46–48 de 48 columnas suman su total impreso; las que no, son erratas de la fuente y quedaron como están impresas. Los anuarios no traen esta tabla por provincia. Agrupé las causas en 13 grupos que significan lo mismo en las dos listas, y las edades en 0–4, 5–14, decenios de 15 a 54, 55–59 y 60+ (1933 no separa más allá de 60). La «violencia registrada» incluye aquí homicidio, guerra, ejecuciones y accidentes: en esta tabla la guerra y las ejecuciones están siempre en el rubro de muertes violentas o casuales.
 
 **La idea.** La violencia oculta y el hambre dejan marcas distintas por edad y sexo. Las ejecuciones y la violencia caen en hombres de 20 a 50 años y casi no tocan a las mujeres. El hambre y las epidemias golpean primero a niños y viejos, y también a las mujeres, aunque menos que a los hombres.
 
@@ -350,6 +350,17 @@ La violencia registrada es 51.900 en todas las filas, y el exceso total de hombr
 7. **Las provincias suman 67.500 de violencia,** no 61.100. Parten de la descomposición por causa con todas las edades juntas (script 93), que trata distinto los accidentes y no está estandarizada por edad. Sirven para comparar provincias, no para el total.
 
 **Lo que no resuelve:**
+**Comprobación con los años de guerra.** La tabla por causa y edad de 1936–38 no separa la guerra y las ejecuciones (están en «muerte violenta o casual»), pero en esos años el exceso de hombres en causas violentas es casi todo guerra y represión. Su forma por edad es la que supone el cálculo:
+
+| Año | 15–24 | 25–34 | 35–44 | 45–54 | 55–59 | 60+ | En 15–44 |
+|---|---|---|---|---|---|---|---|
+| 1936 (represión de retaguardia y frente) | 22 % | 31 % | 22 % | 14 % | 4 % | 6 % | 75 % |
+| 1937 | 34 % | 33 % | 15 % | 8 % | 3 % | 6 % | 82 % |
+| 1938 | 36 % | 33 % | 13 % | 8 % | 3 % | 7 % | 82 % |
+| 1940–42 (promedio) | 19 % | 38 % | 22 % | 12 % | 3 % | 6 % | 79 % |
+
+1936, el año de las ejecuciones en la retaguardia, pone en 15–44 el 75 %, como la posguerra; 1937–38, con el frente y los reclutas, son más jóvenes. Usar la forma de 1936 en vez de la de cada año sube la violencia oculta de 1940–42 en unas 600 muertes, un 1 % de la violencia total. Además, en 1936–38 hay 10.600–16.100 hombres de más de edad desconocida en causas violentas: muertos de guerra sin edad, que la posguerra casi no tiene (300–1.300).
+
 - **R constante entre 15–44 y 45–59 es un supuesto.** Si el hambre golpeó todavía más a los hombres de 15–44 que a los de 45–59, la violencia oculta es aún menor. Si los golpeó menos, es mayor, hasta el techo de 26.000.
 - **Por provincia se usa la forma nacional por edad.** Donde el hambre mató a hombres más jóvenes que en el promedio nacional, la violencia oculta de la provincia queda sobreestimada, y al revés.
 - **El hambre en prisión** sigue contando como hambre si mató también a mujeres jóvenes en la misma proporción, y como violencia oculta si no.
@@ -397,11 +408,11 @@ Apliqué el estimador igual que en España: periodo base para ρ y la tendencia,
 
 1. **Separar hambre de represión oculta en 1940–42.** Hay tres respuestas que coinciden (sección 4). Con las edades 15–44 (script 91): ~60.000–88.000 violentas y ~10.000–39.000 de hambre. Con las causas (script 93): ~56.000 de los hombres de más están en causas violentas o mal definidas, y ~43.000 en enfermedades. Con las causas por edad (scripts 96 y 97): ~61.000 violentas (60.000–76.000) y ~44.000 de hambre y otras causas. Falta:
    - **la segunda lectura independiente** de los datos por edad y provincia del script 91, que hoy son provisionales;
-   - **la forma por edad de la violencia de guerra,** con la tabla por causa y edad de 1936–38 que está transcribiendo la sesión de datos, para comprobar el supuesto del script 97;
+   - ~~la forma por edad de la violencia de guerra~~: comprobada con 1936–38 (script 97); confirma el supuesto;
    - **las provincias:** el reparto del script 97 usa la forma nacional por edad de cada causa; la tabla de provincia, sexo, edad y causa existe para 1933–40 (tabla XXIII, unas 40 páginas por año), pero no para 1941–42;
    - **separar las muertes de guerra inscritas tarde** de la represión de posguerra;
    - **la mortalidad en prisiones documentada en la literatura,** para saber cuánto del exceso masculino en enfermedades fue hambre en prisión.
-2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4), con las causas de 1933–35 y 1941–46 desde el 13 de diciembre. Faltaría la tabla nacional por causa y edad de 1944–46 (tabla XLII), para extender el script 96.
+2. ~~Modelo de espacio de estados con las causas registradas como anclas.~~ Hecho en el script 87 (sección 4), con las causas de 1933–35 y 1941–46 desde el 13 de diciembre. La tabla nacional por causa y edad ya cubre 1936–38 y 1944–46 (script 96).
 3. **Bombardeos:** ya incorporados en el script 85 con el registro y las cifras publicadas. Faltaría la tabla por provincia y año de *España en llamas* (Solé i Sabaté y Villarroya, 2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937, 3.000–5.000 muertos según la fuente).
 4. **Desplazados y refugiados por provincia, y exilio de 1939.** Hoy inflan el exceso no violento de las provincias que reciben gente (Jaén, Almería, Murcia, Alicante) y lo bajan en las de origen.
 5. **Año de defunción frente a año de registro:** estimar las inscripciones tardías (1939–41, 1943–44) para comparar con Salas en la misma base.
@@ -439,4 +450,4 @@ En esos casos el error puede ser de varias veces el valor real.
 **En resumen:**
 - El método funciona para España en la guerra: π validado, coincidencia con las causas registradas y con Salas, y un error de ±20 %.
 - Para la posguerra, 1940–42, H es un límite superior. La violencia registrada como tal da el límite inferior.
-- Las pruebas por edad y por causa coinciden en que la mayor parte de la diferencia es violencia. Comparando hombres y mujeres por edad, la violencia queda en **~61.000 muertes** (60.000–76.000), sobre todo hombres de 15–44, y el hambre y otras causas en ~44.000, concentradas en 1941. En el suroeste, el hambre pesa más que la violencia. Queda separar las muertes de guerra inscritas tarde y el hambre en prisiones, y comprobar la forma por edad de la violencia con los años de guerra.
+- Las pruebas por edad y por causa coinciden en que la mayor parte de la diferencia es violencia. Comparando hombres y mujeres por edad, la violencia queda en **~61.000 muertes** (60.000–76.000), sobre todo hombres de 15–44, y el hambre y otras causas en ~44.000, concentradas en 1941. En el suroeste, el hambre pesa más que la violencia. La forma por edad que supone el cálculo es la de la represión de 1936. Queda separar las muertes de guerra inscritas tarde y el hambre en prisiones.

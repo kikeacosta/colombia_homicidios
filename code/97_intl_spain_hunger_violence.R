@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 97. Spain 1939-1943: one estimate of the violence of 1940-1942 from the
+# 97. Spain 1936-1946: one estimate of the violence of 1940-1942 from the
 #     causes by age (96), and its split by province
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 91 (ages 15-44), 93 (causes) and 96 (causes by age) each give a range for
@@ -48,7 +48,7 @@ rm(list = ls()); gc(); source("code/00_setup.R")
 options(width = 220)
 pi_m <- 0.95
 base_yrs <- c(1933, 1935)
-yrs <- 1939:1943
+yrs <- 1939:1946   # province causes (93): no 1936-1938
 viol <- "Violencia registrada (homicidio, guerra, ejecución, accidentes)"
 young <- c("15-24", "25-34", "35-44"); old55 <- c("55-59", "60+")
 

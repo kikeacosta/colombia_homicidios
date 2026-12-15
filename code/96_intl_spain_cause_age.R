@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 96. Spain 1939-1943: the excess deaths of each cause by age and sex, to
+# 96. Spain 1936-1946: the excess deaths of each cause by age and sex, to
 #     tell hidden violence from hunger inside the non-violent causes
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 93 found that in 1941 most of the male excess was registered outside the
@@ -10,7 +10,7 @@
 #   - hunger, typhus: children and the old first, and women too (fewer than
 #     men, but clearly above expected).
 # Here the national table of deaths by cause, sex and age group of the INE
-# volumes (code/94, Spain session: 1933, 1935, 1939-1943) gives both marks.
+# volumes (code/94, Spain session: 1933, 1935-1946; 1934 not transcribed) gives both marks.
 #
 # causes. Groups that mean the same in the lists of 1933-1940 (43 causes) and
 # 1941- (44 causes):
@@ -43,7 +43,7 @@
 #    the estimator (each age against its own pre-war ratio), not the same
 #    number as the all-ages H of 80 and 93.
 #
-# input    data_input/reference/spain_ine_deaths_cause_sex_agegroup_national_1933-1943.csv
+# input    data_input/reference/spain_ine_deaths_cause_sex_agegroup_national_1933-1946.csv
 #          data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv
 # output   output/tables/intl_spain_cause_age_excess.csv
 #          output/tables/intl_spain_cause_age_male_excess.csv
@@ -54,14 +54,14 @@ rm(list = ls()); gc(); source("code/00_setup.R")
 options(width = 220)
 pi_m <- 0.95
 base_yrs <- c(1933, 1935)
-yrs <- 1939:1943
+yrs <- 1936:1946
 
 cl <- c("Violencia registrada (homicidio, guerra, ejecución, accidentes)", "Suicidio", "Mal definidas y muerte repentina",
         "Corazón y circulatorio", "Respiratorias y gripe", "Tuberculosis", "Tifus y fiebre tifoidea",
         "Diarrea y enteritis", "Enfermedades generales y avitaminosis", "Nefritis", "Senilidad", "Cáncer", "Otras causas")
 al <- c("0-4", "5-14", "15-24", "25-34", "35-44", "45-54", "55-59", "60+", "desconocida")
 
-d <- read_csv("data_input/reference/spain_ine_deaths_cause_sex_agegroup_national_1933-1943.csv", show_col_types = FALSE,
+d <- read_csv("data_input/reference/spain_ine_deaths_cause_sex_agegroup_national_1933-1946.csv", show_col_types = FALSE,
               col_types = cols(cause_no = col_character())) |>
   filter(sex %in% c("male", "female"), age_group != "total", cause_no != "total")
 old <- d$year <= 1940
@@ -149,13 +149,13 @@ print(as.data.frame(ex |> filter(sex == "male") |> mutate(b = broad(as.character
                       mutate(k = paste0(year, ":", b)) |> select(cause, k, v) |> pivot_wider(names_from = k, values_from = v)), row.names = FALSE)
 
 # figures ---------------------------------------------------------------------
-f1 <- ex |> filter(age != "desconocida") |> mutate(sex = factor(ifelse(sex == "male", "Hombres", "Mujeres"), c("Hombres", "Mujeres")))
+f1 <- ex |> filter(age != "desconocida", year %in% c(1937, 1939:1943, 1946)) |> mutate(sex = factor(ifelse(sex == "male", "Hombres", "Mujeres"), c("Hombres", "Mujeres")))
 p1 <- ggplot(f1, aes(age, excess / 1000, fill = sex)) +
   geom_col(position = position_dodge(width = 0.8), width = 0.75) +
   geom_hline(yintercept = 0, colour = "grey50") +
   facet_grid(cause ~ year, scales = "free_y", labeller = labeller(cause = label_wrap_gen(22))) +
   scale_fill_manual(values = c(Hombres = "#2a78d6", Mujeres = "#e07b39"), name = NULL) +
-  labs(title = "España: exceso de muertes por causa, edad y sexo, 1939-1943",
+  labs(title = "España: exceso de muertes por causa, edad y sexo, 1937, 1939-1943 y 1946",
        subtitle = paste0("Muertes registradas menos esperadas. Esperadas: muertes de 1933 y 1935 de cada causa, edad y sexo, por la tendencia 1926-1935 del total de cada sexo.\n",
                          "La violencia deja exceso en hombres de 15 a 54 años; el hambre y las epidemias, en niños y viejos de ambos sexos. Escala vertical libre por causa."),
        x = "edad", y = "miles de muertes") +
@@ -163,7 +163,7 @@ p1 <- ggplot(f1, aes(age, excess / 1000, fill = sex)) +
   theme(legend.position = "bottom", panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"),
         strip.text.y = element_text(angle = 0, hjust = 0), strip.text.x = element_text(face = "bold"),
         axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1, size = 7))
-ggsave("figures/09_international/spain_cause_age_excess.png", p1, w = 14, h = 17, bg = "white", dpi = 150)
+ggsave("figures/09_international/spain_cause_age_excess.png", p1, w = 18, h = 17, bg = "white", dpi = 150)
 
 bl <- c("Violencia registrada (homicidio, guerra, ejecución, accidentes)", "Mal definidas y muerte repentina", "Corazón y circulatorio",
         "Respiratorias y gripe", "Tuberculosis", "Tifus y fiebre tifoidea", "Enfermedades generales y avitaminosis",
@@ -177,7 +177,7 @@ p2 <- ggplot(f2, aes(age, H / 1000, fill = block)) +
   geom_col(width = 0.7, colour = "white", linewidth = 0.2) +
   geom_point(data = tot2, aes(age, H / 1000), inherit.aes = FALSE, shape = 23, size = 2.4, fill = "black") +
   geom_hline(yintercept = 0, colour = "grey40") +
-  facet_wrap(~year, nrow = 1) +
+  facet_wrap(~year, nrow = 2) +
   scale_fill_manual(values = cols, breaks = bl, name = NULL, labels = label_wrap_gen(40)) +
   labs(title = "España: el exceso de muertes de hombres por edad y por la causa en que se registró",
        subtitle = paste0("Hombres por encima de la razón de sexos de 1933 y 1935 de cada causa y edad, en muertes violentas equivalentes (π = 0,95). Rombos: todas las causas.\n",
@@ -187,5 +187,5 @@ p2 <- ggplot(f2, aes(age, H / 1000, fill = block)) +
   theme(legend.position = "bottom", panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"),
         strip.text = element_text(face = "bold"), axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1)) +
   guides(fill = guide_legend(ncol = 3))
-ggsave("figures/09_international/spain_cause_age_male_excess.png", p2, w = 15, h = 7.5, bg = "white", dpi = 160)
+ggsave("figures/09_international/spain_cause_age_male_excess.png", p2, w = 17, h = 11, bg = "white", dpi = 160)
 cat("\nfigures written\n")
