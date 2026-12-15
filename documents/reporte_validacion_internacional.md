@@ -121,7 +121,7 @@ Es la misma comparación, pero se suman las muertes violentas de todos los años
 2. **En Colombia el estimador directo alcanza al modelo principal:** 6 % frente a 7 % en años intermedios, y 10 % (con tendencia) frente a 15 % hacia atrás. Es la condición en que se usa en España.
 3. **En los demás países queda por detrás:** 8–95 % en Brasil, México y Ecuador, y 32–937 % en EE. UU. Lo más cerca es Brasil 15–44 en años intermedios: 8 % frente a 5 %.
 
-**España no aparece en las tablas,** porque ahí no se conoce la verdad. Solo se pueden comparar los métodos entre sí: para 1936–39 dan 194.000 muertes violentas con el modelo de estados ocultos y 193.500 con el directo, frente a 158.700 registradas como violentas (scripts 80 y 87). Las violentas son el 10,5 % de las muertes, y se usan totales de cuatro años por provincia: es el caso de la tabla 2 en Colombia.
+**España no aparece en las tablas,** porque ahí no se conoce la verdad. Solo se pueden comparar los métodos entre sí: para 1936–39 dan 192.900 muertes violentas con el modelo de estados ocultos y 193.500 con el directo, frente a 158.700 registradas como violentas (scripts 80 y 87). Las violentas son el 10,5 % de las muertes, y se usan totales de cuatro años por provincia: es el caso de la tabla 2 en Colombia.
 
 ## 1. Los modelos y cómo usan la razón de sexos
 
