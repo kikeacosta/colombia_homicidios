@@ -198,32 +198,32 @@ El registro de 1941–46 es el homicidio más el exceso de «otras muertes viole
 
 **La pregunta.** En 1940–42 el exceso de muertes de hombres (~95.000–98.000) supera con creces a la violencia registrada como tal (28.000–64.000). La diferencia puede ser hambre y tifus matando más hombres que mujeres, que el método lee como violencia, o represión registrada bajo otras causas. Las dos se distinguen por la edad: la violencia recae sobre todo en hombres jóvenes, y el hambre y las epidemias, en niños y viejos.
 
-**Los datos.** Muertes por provincia, sexo y edad simple de 15 a 44 años, de 1933 a 1946. Las digitalizó la sesión de datos de España a partir de los anuarios del INE, y casi todas sus columnas cuadran con el total impreso. Son **provisionales**: falta la segunda lectura independiente. La base de preguerra es 1933 y 1935; 1934 queda fuera por la revolución de Asturias.
+**Los datos.** Muertes por provincia, sexo y edad simple de 15 a 44 años, de 1933 a 1946. Las digitalizó la sesión de datos de España a partir de los anuarios del INE, y luego las leyó una segunda vez a ciegas, sin ver la primera lectura (15 de diciembre). Las dos lecturas difieren en 19 de 42.000 celdas (0,05 %); en las 19 la imagen dio la razón a la segunda, y en 15 de ellas el error de la primera venía de forzar la columna a cuadrar con su total impreso. Diez totales impresos no cuadran con sus celdas: se dejan las celdas como están impresas y el total se toma como errata. La base de preguerra es 1933 y 1935; 1934 queda fuera por la revolución de Asturias.
 
 **El cálculo.** El mismo estimador, aplicado por separado a las muertes de 15–44 años y a las demás edades, cada uno con su propia razón de sexos de preguerra (1,054 y 1,053).
 
 | Año | Exceso de hombres a 15–44 | En las demás edades | Total | % a 15–44 | Registradas como violentas |
 |---|---|---|---|---|---|
-| 1936 | 26.700 | 20.000 | 46.700 | 57 % | 39.600 |
+| 1936 | 25.600 | 21.100 | 46.700 | 55 % | 39.600 |
 | 1937 | 32.900 | 22.200 | 55.100 | 60 % | 44.400 |
 | 1938 | 27.800 | 19.700 | 47.400 | 59 % | 38.300 |
 | 1939 | 33.100 | 16.700 | 49.800 | 66 % | 36.300 |
 | 1940 | 24.700 | 11.100 | 35.800 | 69 % | 23.200 |
-| **1941** | 22.400 | **25.500** | 47.800 | **47 %** | 2.700 (solo homicidios) |
-| 1942 | 12.400 | 2.500 | 14.900 | 84 % | 2.100 (solo homicidios) |
+| **1941** | 22.300 | **25.500** | 47.800 | **47 %** | 2.700 (solo homicidios) |
+| 1942 | 12.600 | 2.200 | 14.900 | 85 % | 2.100 (solo homicidios) |
 | 1943 | 9.200 | 0 | 9.100 | 100 % | — |
 | 1944 | 10.800 | 1.100 | 11.800 | 91 % | — |
 | 1945 | 7.800 | 100 | 7.900 | 99 % | — |
 | 1946 | 8.500 | 6.700 | 15.100 | 56 % | — |
-| **1940–42** | **59.500** | **39.000** | **98.500** | **60 %** | |
+| **1940–42** | **59.700** | **38.800** | **98.500** | **61 %** | |
 
 ![Exceso de hombres por edad](../figures/09_international/spain_ages_15_44.png)
 
 **Lo que muestra:**
-1. **En la guerra, la violencia no cae toda en 15–44.** En 1936–38, cuando la violencia domina el exceso, solo el 57–60 % está en esas edades. El resto son víctimas mayores de 44 años y algo de mortalidad no violenta de la guerra. Esa proporción sirve de referencia para la posguerra.
-2. **1941 es el único año de posguerra por debajo de esa referencia:** 47 %, con 25.500 muertes de hombres de más fuera de 15–44. Es el pico del hambre y del tifus. En 1940 y 1942 la proporción es igual o mayor que en la guerra (69 % y 84 %), y en 1943–45 casi todo el exceso está en 15–44.
+1. **En la guerra, la violencia no cae toda en 15–44.** En 1936–38, cuando la violencia domina el exceso, solo el 55–60 % está en esas edades. El resto son víctimas mayores de 44 años y algo de mortalidad no violenta de la guerra. Esa proporción sirve de referencia para la posguerra.
+2. **1941 es el único año de posguerra por debajo de esa referencia:** 47 %, con 25.500 muertes de hombres de más fuera de 15–44. Es el pico del hambre y del tifus. En 1940 y 1942 la proporción es igual o mayor que en la guerra (69 % y 85 %), y en 1943–45 casi todo el exceso está en 15–44.
 3. **Separación de 1940–42.** Depende de qué parte de la violencia de posguerra caiga en 15–44:
-   - **Si toda cayera en 15–44** (el perfil de 1943–45), la violencia sería 59.500 y el hambre 39.000.
+   - **Si toda cayera en 15–44** (el perfil de 1943–45), la violencia sería 59.700 y el hambre 38.800.
    - **Si se repartiera como en la guerra** (60 % en 15–44), la violencia sería ~88.000 y el hambre ~10.000, casi todo en 1941.
    - **Rango: violencia de ~60.000–88.000, incluida la represión registrada bajo otras causas, y hambre de ~10.000–39.000.** Las dos cifras centrales razonables son ~65.000 y ~33.000.
 4. **Incluso en el extremo bajo, la violencia de 1940–42 supera lo registrado como tal** (28.000–64.000). Hay represión registrada bajo otras causas, del orden de decenas de miles de muertes.
@@ -451,7 +451,7 @@ Apliqué el estimador igual que en España: periodo base para ρ y la tendencia,
 ## 6. Qué faltaría para mejorar
 
 1. **Separar hambre de represión oculta en 1940–42.** Hay tres respuestas que coinciden (sección 4). Con las edades 15–44 (script 91): ~60.000–88.000 violentas y ~10.000–39.000 de hambre. Con las causas (script 93): ~56.000 de los hombres de más están en causas violentas o mal definidas, y ~43.000 en enfermedades. Con las causas por edad (scripts 96 y 97): ~61.000 violentas (60.000–76.000) y ~44.000 de hambre y otras causas. Falta:
-   - **la segunda lectura independiente** de los datos por edad y provincia del script 91, que hoy son provisionales;
+   - ~~la segunda lectura independiente de los datos del script 91~~: hecha el 15 de diciembre; corrige 19 celdas y apenas mueve 1940–42 (59.500 → 59.700 a 15–44);
    - ~~la forma por edad de la violencia de guerra~~: comprobada con 1936–38 (script 97); confirma el supuesto;
    - **las provincias:** el reparto del script 97 usa la forma nacional por edad de cada causa; la tabla de provincia, sexo, edad y causa existe para 1933–40 (tabla XXIII, unas 40 páginas por año), pero no para 1941–42;
    - **separar las muertes de guerra inscritas tarde** de la represión de posguerra;
@@ -489,7 +489,7 @@ En esos casos el error puede ser de varias veces el valor real.
 
 - **π:** las causas registradas confirman π = 0,95 (registrado: 0,93–0,97). Tomar del registro las mujeres víctimas en cada provincia, para contar bien los bombardeos y asedios, sube el total solo un 1,7 %, pero corrige Oviedo (+15 %), Barcelona (+9 %) y Madrid (+5 %).
 - **1936–39:** se parece a los casos donde funciona, y las causas registradas lo confirman. Las ~193.000 muertes violentas estimadas superan en 22 % a las 158.700 registradas como violentas, y coinciden con ellas provincia por provincia (correlación 0,94). Ese 22 % es lo esperable por violencia nunca registrada como tal. También coinciden con Salas (194.700 en la suma comparable). El modelo de estados ocultos, con otros supuestos, da lo mismo: 192.900, y estima que el registro contiene el 82 % de la violencia. El error estadístico es de solo ±7 % (183.000–210.000). Sumando el error de estructura que muestra la prueba ciega, el rango razonable es **160.000–240.000**: el piso es lo registrado como violento y el techo, el error de la prueba ciega.
-- **1940–42:** las ~95.000 de H son un **techo**, y lo registrado como violento (28.000–64.000) un piso. La prueba por edad, con datos provisionales, separa las dos cosas. Un 60 % del exceso de hombres está en 15–44 años, como en los años de guerra. Eso da **~60.000–88.000 muertes violentas** (central ~65.000), incluida la represión registrada bajo otras causas y las muertes de guerra inscritas tarde, y **~10.000–39.000** de hambre y tifus (central ~33.000), sobre todo en 1941: el único año de posguerra en que el exceso cae menos en 15–44 que en la guerra. Las causas por edad (scripts 96 y 97) acotan más: **~61.000 violentas** (rango 60.000–76.000; 52.000 registradas en causas violentas y ~9.000 ocultas en enfermedades) y ~44.000 de hambre y otras causas. El extremo alto de la prueba por edad no es compatible con la forma por edad del exceso de 1941.
+- **1940–42:** las ~95.000 de H son un **techo**, y lo registrado como violento (28.000–64.000) un piso. La prueba por edad, con datos leídos dos veces, separa las dos cosas. Un 61 % del exceso de hombres está en 15–44 años, como en los años de guerra. Eso da **~60.000–88.000 muertes violentas** (central ~65.000), incluida la represión registrada bajo otras causas y las muertes de guerra inscritas tarde, y **~10.000–39.000** de hambre y tifus (central ~33.000), sobre todo en 1941: el único año de posguerra en que el exceso cae menos en 15–44 que en la guerra. Las causas por edad (scripts 96 y 97) acotan más: **~61.000 violentas** (rango 60.000–76.000; 52.000 registradas en causas violentas y ~9.000 ocultas en enfermedades) y ~44.000 de hambre y otras causas. El extremo alto de la prueba por edad no es compatible con la forma por edad del exceso de 1941.
 - **El total del exceso,** violento más no violento, no depende de este supuesto. Es sólido: ~590.000 en 1936–42.
 
 **En resumen:**
