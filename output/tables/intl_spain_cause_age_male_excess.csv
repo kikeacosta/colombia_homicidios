@@ -1,0 +1,1387 @@
+year,age,cause,H
+1936,0-4,Tifus y fiebre tifoidea,-30.33849133692662
+1936,5-14,Tifus y fiebre tifoidea,-33.21106204465827
+1936,15-24,Tifus y fiebre tifoidea,14.021541976572603
+1936,25-34,Tifus y fiebre tifoidea,27.636718961686448
+1936,35-44,Tifus y fiebre tifoidea,-21.69941045773129
+1936,45-54,Tifus y fiebre tifoidea,-5.047851134930063
+1936,55-59,Tifus y fiebre tifoidea,18.83082470765143
+1936,60+,Tifus y fiebre tifoidea,23.169683601523793
+1936,desconocida,Tifus y fiebre tifoidea,-9.146213041717296
+1936,0-4,Otras causas,-94.83927020015453
+1936,5-14,Otras causas,-84.75682383327076
+1936,15-24,Otras causas,105.67818283051581
+1936,25-34,Otras causas,177.7717710576192
+1936,35-44,Otras causas,238.81426043776548
+1936,45-54,Otras causas,91.0334712294116
+1936,55-59,Otras causas,79.17961767157615
+1936,60+,Otras causas,91.20884808213155
+1936,desconocida,Otras causas,-50.52733900364522
+1936,0-4,Respiratorias y gripe,-439.38539164743287
+1936,5-14,Respiratorias y gripe,-26.82928261106189
+1936,15-24,Respiratorias y gripe,123.36437108697056
+1936,25-34,Respiratorias y gripe,112.51103298037137
+1936,35-44,Respiratorias y gripe,152.68168775524043
+1936,45-54,Respiratorias y gripe,207.53864993686568
+1936,55-59,Respiratorias y gripe,210.49817373350243
+1936,60+,Respiratorias y gripe,660.1839470766995
+1936,desconocida,Respiratorias y gripe,-30.311721198719987
+1936,0-4,Tuberculosis,-22.97515255735569
+1936,5-14,Tuberculosis,50.560169412961365
+1936,15-24,Tuberculosis,192.69845648602754
+1936,25-34,Tuberculosis,-25.351000842304558
+1936,35-44,Tuberculosis,147.82662399550534
+1936,45-54,Tuberculosis,99.76493650853212
+1936,55-59,Tuberculosis,129.64775468814048
+1936,60+,Tuberculosis,47.42130824089108
+1936,desconocida,Tuberculosis,-8.906439854191976
+1936,0-4,Cáncer,2.06289793804843
+1936,5-14,Cáncer,-0.8943639532184913
+1936,15-24,Cáncer,-13.555845061377275
+1936,25-34,Cáncer,-16.622931688546764
+1936,35-44,Cáncer,52.16262565843397
+1936,45-54,Cáncer,46.752016506553375
+1936,55-59,Cáncer,39.40146520522307
+1936,60+,Cáncer,42.87956709580029
+1936,desconocida,Cáncer,-32.3904414742811
+1936,0-4,Enfermedades generales y avitaminosis,-97.7978750847932
+1936,5-14,Enfermedades generales y avitaminosis,14.517507936888482
+1936,15-24,Enfermedades generales y avitaminosis,-11.719751904367886
+1936,25-34,Enfermedades generales y avitaminosis,39.93122805376372
+1936,35-44,Enfermedades generales y avitaminosis,29.89442707072693
+1936,45-54,Enfermedades generales y avitaminosis,46.01739411189845
+1936,55-59,Enfermedades generales y avitaminosis,30.35657963404431
+1936,60+,Enfermedades generales y avitaminosis,137.25253486512972
+1936,desconocida,Enfermedades generales y avitaminosis,307.40056703118665
+1936,0-4,Corazón y circulatorio,71.6660366143972
+1936,5-14,Corazón y circulatorio,-7.195829943077145
+1936,15-24,Corazón y circulatorio,35.97730118917452
+1936,25-34,Corazón y circulatorio,288.5830489064194
+1936,35-44,Corazón y circulatorio,327.24488999825616
+1936,45-54,Corazón y circulatorio,377.93939321448454
+1936,55-59,Corazón y circulatorio,79.3440839750146
+1936,60+,Corazón y circulatorio,791.1451494729188
+1936,desconocida,Corazón y circulatorio,86.71061766766267
+1936,0-4,Diarrea y enteritis,-3.1229201887408418
+1936,5-14,Diarrea y enteritis,-26.59694187635704
+1936,15-24,Diarrea y enteritis,51.40867136924312
+1936,25-34,Diarrea y enteritis,11.868215136457152
+1936,35-44,Diarrea y enteritis,5.029972550027178
+1936,45-54,Diarrea y enteritis,44.489833593752635
+1936,55-59,Diarrea y enteritis,-25.87033301705033
+1936,60+,Diarrea y enteritis,-281.00190018801464
+1936,desconocida,Diarrea y enteritis,-11.12515188335359
+1936,0-4,Nefritis,-49.314077143405
+1936,5-14,Nefritis,17.285032194092732
+1936,15-24,Nefritis,-21.91005743098539
+1936,25-34,Nefritis,41.78678255202959
+1936,35-44,Nefritis,77.2195844602898
+1936,45-54,Nefritis,73.73530439416521
+1936,55-59,Nefritis,74.03959967857969
+1936,60+,Nefritis,60.271538635802536
+1936,desconocida,Nefritis,-8.049412717699477
+1936,0-4,Senilidad,0
+1936,5-14,Senilidad,0
+1936,15-24,Senilidad,0
+1936,25-34,Senilidad,0
+1936,35-44,Senilidad,-0.5603337296662415
+1936,45-54,Senilidad,0
+1936,55-59,Senilidad,0.18686949793421617
+1936,60+,Senilidad,606.0229346446495
+1936,desconocida,Senilidad,-32.61482381530985
+1936,0-4,Suicidio,0
+1936,5-14,Suicidio,1.2047064747465608
+1936,15-24,Suicidio,-1.87315897549113
+1936,25-34,Suicidio,23.119084485959885
+1936,35-44,Suicidio,15.30617440383719
+1936,45-54,Suicidio,84.05102269099577
+1936,55-59,Suicidio,23.406280567032134
+1936,60+,Suicidio,57.46805649713166
+1936,desconocida,Suicidio,25.82098015390847
+1936,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-53.58629122411007
+1936,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",182.26614162696742
+1936,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",6793.706000721727
+1936,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",9490.905760580936
+1936,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",6683.43513592483
+1936,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",4272.309067097679
+1936,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1352.167467188344
+1936,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1857.4894342914838
+1936,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",10428.277035236939
+1936,0-4,Mal definidas y muerte repentina,18.073580012422937
+1936,5-14,Mal definidas y muerte repentina,51.67111282482168
+1936,15-24,Mal definidas y muerte repentina,149.6019204277426
+1936,25-34,Mal definidas y muerte repentina,103.68572121047703
+1936,35-44,Mal definidas y muerte repentina,113.54108411168569
+1936,45-54,Mal definidas y muerte repentina,121.1581253192725
+1936,55-59,Mal definidas y muerte repentina,103.99693766787772
+1936,60+,Mal definidas y muerte repentina,454.83155313132
+1936,desconocida,Mal definidas y muerte repentina,6.898339408667468
+1937,0-4,Tifus y fiebre tifoidea,-0.9121740567219235
+1937,5-14,Tifus y fiebre tifoidea,-22.984854672626543
+1937,15-24,Tifus y fiebre tifoidea,306.13114512774837
+1937,25-34,Tifus y fiebre tifoidea,169.53063864954208
+1937,35-44,Tifus y fiebre tifoidea,8.593226155344832
+1937,45-54,Tifus y fiebre tifoidea,2.734858828146537
+1937,55-59,Tifus y fiebre tifoidea,-21.04128647969985
+1937,60+,Tifus y fiebre tifoidea,13.26728770543686
+1937,desconocida,Tifus y fiebre tifoidea,82.66423653300932
+1937,0-4,Otras causas,-421.7773309832665
+1937,5-14,Otras causas,-147.246412640969
+1937,15-24,Otras causas,402.6934296571759
+1937,25-34,Otras causas,522.4961632083072
+1937,35-44,Otras causas,382.8340714794994
+1937,45-54,Otras causas,209.4108671391156
+1937,55-59,Otras causas,224.06573016412352
+1937,60+,Otras causas,85.18266243378736
+1937,desconocida,Otras causas,120.21061158363709
+1937,0-4,Respiratorias y gripe,-93.52213516379243
+1937,5-14,Respiratorias y gripe,7.120442859486692
+1937,15-24,Respiratorias y gripe,671.6375748657013
+1937,25-34,Respiratorias y gripe,300.9306755030928
+1937,35-44,Respiratorias y gripe,95.57804980110213
+1937,45-54,Respiratorias y gripe,180.56362264986535
+1937,55-59,Respiratorias y gripe,142.97981974691407
+1937,60+,Respiratorias y gripe,671.6196938643245
+1937,desconocida,Respiratorias y gripe,6.463075469150818
+1937,0-4,Tuberculosis,-62.22057452915741
+1937,5-14,Tuberculosis,14.892779199865549
+1937,15-24,Tuberculosis,310.59470063522275
+1937,25-34,Tuberculosis,222.51007822117398
+1937,35-44,Tuberculosis,306.4671414161785
+1937,45-54,Tuberculosis,-53.959435863349675
+1937,55-59,Tuberculosis,3.787225684353325
+1937,60+,Tuberculosis,-58.10921026551247
+1937,desconocida,Tuberculosis,63.757796678817336
+1937,0-4,Cáncer,-4.842755154878928
+1937,5-14,Cáncer,-9.06130140084893
+1937,15-24,Cáncer,-17.891215129329595
+1937,25-34,Cáncer,3.9405692353396846
+1937,35-44,Cáncer,64.45822075756911
+1937,45-54,Cáncer,49.715344752205176
+1937,55-59,Cáncer,159.3717114514753
+1937,60+,Cáncer,-50.37152999334212
+1937,desconocida,Cáncer,6.144997974888618
+1937,0-4,Enfermedades generales y avitaminosis,4.20976079717702
+1937,5-14,Enfermedades generales y avitaminosis,14.078312711280187
+1937,15-24,Enfermedades generales y avitaminosis,5.6067024847218985
+1937,25-34,Enfermedades generales y avitaminosis,27.09196085169282
+1937,35-44,Enfermedades generales y avitaminosis,7.9642100776561895
+1937,45-54,Enfermedades generales y avitaminosis,-21.43556056926241
+1937,55-59,Enfermedades generales y avitaminosis,-8.462339849976827
+1937,60+,Enfermedades generales y avitaminosis,80.33979631591649
+1937,desconocida,Enfermedades generales y avitaminosis,17.266909680032402
+1937,0-4,Corazón y circulatorio,-53.96066134533308
+1937,5-14,Corazón y circulatorio,-35.49197090058677
+1937,15-24,Corazón y circulatorio,233.59498231484005
+1937,25-34,Corazón y circulatorio,300.7185040762428
+1937,35-44,Corazón y circulatorio,190.22265198844136
+1937,45-54,Corazón y circulatorio,431.9187315253228
+1937,55-59,Corazón y circulatorio,341.77014477403924
+1937,60+,Corazón y circulatorio,105.07879824814745
+1937,desconocida,Corazón y circulatorio,223.25756809328374
+1937,0-4,Diarrea y enteritis,16.11566649638863
+1937,5-14,Diarrea y enteritis,50.30722311824619
+1937,15-24,Diarrea y enteritis,95.85767357898224
+1937,25-34,Diarrea y enteritis,34.3985259849347
+1937,35-44,Diarrea y enteritis,1.5897840702158528
+1937,45-54,Diarrea y enteritis,1.041118719922823
+1937,55-59,Diarrea y enteritis,-31.730338213186425
+1937,60+,Diarrea y enteritis,-91.87234421802623
+1937,desconocida,Diarrea y enteritis,66.66828675577158
+1937,0-4,Nefritis,-99.57022897493782
+1937,5-14,Nefritis,1.0266458551263595
+1937,15-24,Nefritis,24.176812979764634
+1937,25-34,Nefritis,62.60886532539587
+1937,35-44,Nefritis,62.001166063093876
+1937,45-54,Nefritis,85.82610859603386
+1937,55-59,Nefritis,93.02159516594351
+1937,60+,Nefritis,332.2972099154734
+1937,desconocida,Nefritis,-1.1688942891859089
+1937,0-4,Senilidad,0
+1937,5-14,Senilidad,0
+1937,15-24,Senilidad,0
+1937,25-34,Senilidad,0
+1937,35-44,Senilidad,-0.5603337296662415
+1937,45-54,Senilidad,0
+1937,55-59,Senilidad,0.18686949793421617
+1937,60+,Senilidad,375.72165441992655
+1937,desconocida,Senilidad,-89.65492102065615
+1937,0-4,Suicidio,0
+1937,5-14,Suicidio,1.1160371828813982
+1937,15-24,Suicidio,-16.098564402569977
+1937,25-34,Suicidio,11.958147147910285
+1937,35-44,Suicidio,-25.04300356699617
+1937,45-54,Suicidio,1.5060717957483598
+1937,55-59,Suicidio,-9.428734105143288
+1937,60+,Suicidio,32.48603603051117
+1937,desconocida,Suicidio,11.32442284325638
+1937,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",29.94959518600152
+1937,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",568.3817264155026
+1937,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",11332.879196560181
+1937,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",11260.406221210644
+1937,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",5141.296789703445
+1937,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2805.251053860637
+1937,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",973.0207892316452
+1937,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2108.763440462409
+1937,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",13624.508707978941
+1937,0-4,Mal definidas y muerte repentina,159.7279441766722
+1937,5-14,Mal definidas y muerte repentina,63.32454455911617
+1937,15-24,Mal definidas y muerte repentina,191.09295345594666
+1937,25-34,Mal definidas y muerte repentina,134.41951868656096
+1937,35-44,Mal definidas y muerte repentina,257.38280055536114
+1937,45-54,Mal definidas y muerte repentina,215.11067490293235
+1937,55-59,Mal definidas y muerte repentina,77.58254979262654
+1937,60+,Mal definidas y muerte repentina,427.4398930920209
+1937,desconocida,Mal definidas y muerte repentina,22.697448359659763
+1938,0-4,Tifus y fiebre tifoidea,-6.8099712020918535
+1938,5-14,Tifus y fiebre tifoidea,-34.497949364178375
+1938,15-24,Tifus y fiebre tifoidea,1038.8519647728463
+1938,25-34,Tifus y fiebre tifoidea,359.416050235734
+1938,35-44,Tifus y fiebre tifoidea,59.088165346117336
+1938,45-54,Tifus y fiebre tifoidea,-65.56387626838557
+1938,55-59,Tifus y fiebre tifoidea,-4.821306042600416
+1938,60+,Tifus y fiebre tifoidea,31.726122773870756
+1938,desconocida,Tifus y fiebre tifoidea,416.3134872417983
+1938,0-4,Otras causas,-365.80393332194853
+1938,5-14,Otras causas,-97.23707525279794
+1938,15-24,Otras causas,804.0815213656462
+1938,25-34,Otras causas,927.4564227172501
+1938,35-44,Otras causas,460.8488308817596
+1938,45-54,Otras causas,210.11069139233706
+1938,55-59,Otras causas,177.65784843839822
+1938,60+,Otras causas,17.753967327583176
+1938,desconocida,Otras causas,372.3515593357635
+1938,0-4,Respiratorias y gripe,-197.5108568766588
+1938,5-14,Respiratorias y gripe,-150.25838850528226
+1938,15-24,Respiratorias y gripe,822.9522619678361
+1938,25-34,Respiratorias y gripe,257.30059621868674
+1938,35-44,Respiratorias y gripe,97.96192921037776
+1938,45-54,Respiratorias y gripe,189.70234181610877
+1938,55-59,Respiratorias y gripe,-16.73441537278625
+1938,60+,Respiratorias y gripe,-105.53099370032324
+1938,desconocida,Respiratorias y gripe,229.207988060965
+1938,0-4,Tuberculosis,-64.93687585469581
+1938,5-14,Tuberculosis,-0.4695779090236397
+1938,15-24,Tuberculosis,608.9472333788837
+1938,25-34,Tuberculosis,209.0979389351996
+1938,35-44,Tuberculosis,305.9239644847494
+1938,45-54,Tuberculosis,-94.68361259123071
+1938,55-59,Tuberculosis,50.85888919709374
+1938,60+,Tuberculosis,-132.16794110879226
+1938,desconocida,Tuberculosis,129.07978938841634
+1938,0-4,Cáncer,1.3003086985674897
+1938,5-14,Cáncer,-7.006565618816458
+1938,15-24,Cáncer,-1.3881600274011163
+1938,25-34,Cáncer,-0.7346303020640967
+1938,35-44,Cáncer,-12.535284598227484
+1938,45-54,Cáncer,-6.768913109765723
+1938,55-59,Cáncer,-4.39352919735911
+1938,60+,Cáncer,27.517410088169168
+1938,desconocida,Cáncer,-20.579991899554482
+1938,0-4,Enfermedades generales y avitaminosis,-1.170834704998324
+1938,5-14,Enfermedades generales y avitaminosis,-1.967353955807101
+1938,15-24,Enfermedades generales y avitaminosis,34.03925653254314
+1938,25-34,Enfermedades generales y avitaminosis,38.955474640973506
+1938,35-44,Enfermedades generales y avitaminosis,5.981873860703597
+1938,45-54,Enfermedades generales y avitaminosis,-11.76980655489106
+1938,55-59,Enfermedades generales y avitaminosis,-11.041847576921525
+1938,60+,Enfermedades generales y avitaminosis,19.877898072555656
+1938,desconocida,Enfermedades generales y avitaminosis,2.9258809234507868
+1938,0-4,Corazón y circulatorio,-169.38323377294844
+1938,5-14,Corazón y circulatorio,18.72655709538619
+1938,15-24,Corazón y circulatorio,314.1148235604309
+1938,25-34,Corazón y circulatorio,246.51890874713328
+1938,35-44,Corazón y circulatorio,65.41994897864947
+1938,45-54,Corazón y circulatorio,536.6974485028826
+1938,55-59,Corazón y circulatorio,220.92261912593247
+1938,60+,Corazón y circulatorio,1105.62227039293
+1938,desconocida,Corazón y circulatorio,216.47794714546205
+1938,0-4,Diarrea y enteritis,181.48672002341718
+1938,5-14,Diarrea y enteritis,-63.39765228191536
+1938,15-24,Diarrea y enteritis,230.6360564064522
+1938,25-34,Diarrea y enteritis,75.45483119275998
+1938,35-44,Diarrea y enteritis,-44.64426413573356
+1938,45-54,Diarrea y enteritis,-75.96088540635047
+1938,55-59,Diarrea y enteritis,-82.58897504140874
+1938,60+,Diarrea y enteritis,-208.34165135581745
+1938,desconocida,Diarrea y enteritis,-212.26731470230865
+1938,0-4,Nefritis,-39.39756345750074
+1938,5-14,Nefritis,5.141355759973041
+1938,15-24,Nefritis,45.05965713674621
+1938,25-34,Nefritis,22.408262149352748
+1938,35-44,Nefritis,85.06562167861273
+1938,45-54,Nefritis,103.2926703584257
+1938,55-59,Nefritis,109.19700415897856
+1938,60+,Nefritis,-101.89570383231516
+1938,desconocida,Nefritis,28.522478736330495
+1938,0-4,Senilidad,0
+1938,5-14,Senilidad,0
+1938,15-24,Senilidad,0
+1938,25-34,Senilidad,0
+1938,35-44,Senilidad,-0.5603337296662415
+1938,45-54,Senilidad,0
+1938,55-59,Senilidad,0.18686949793421617
+1938,60+,Senilidad,372.94799931722014
+1938,desconocida,Senilidad,-28.339408667476718
+1938,0-4,Suicidio,0
+1938,5-14,Suicidio,-2.4980822413582855
+1938,15-24,Suicidio,-30.350476796283143
+1938,25-34,Suicidio,-4.837124386857394
+1938,35-44,Suicidio,-61.066077663892344
+1938,45-54,Suicidio,-3.6053471016004512
+1938,55-59,Suicidio,-29.39676190198111
+1938,60+,Suicidio,28.18122459417266
+1938,desconocida,Suicidio,8.75658161198866
+1938,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",8.287526824942974
+1938,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",621.5141442075821
+1938,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",9015.920964910672
+1938,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",8080.196824364602
+1938,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",3342.266040634249
+1938,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1931.1892726162139
+1938,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",827.6072674715682
+1938,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1645.5258033335376
+1938,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",14875.944916970435
+1938,0-4,Mal definidas y muerte repentina,-12.54622301833242
+1938,5-14,Mal definidas y muerte repentina,16.594987675888593
+1938,15-24,Mal definidas y muerte repentina,192.78035874529192
+1938,25-34,Mal definidas y muerte repentina,314.6016255081029
+1938,35-44,Mal definidas y muerte repentina,269.752753538031
+1938,45-54,Mal definidas y muerte repentina,108.84893851689236
+1938,55-59,Mal definidas y muerte repentina,113.22596510686427
+1938,60+,Mal definidas y muerte repentina,595.3392669934864
+1938,desconocida,Mal definidas y muerte repentina,240.98987444309438
+1939,0-4,Tifus y fiebre tifoidea,-1.267295254377005
+1939,5-14,Tifus y fiebre tifoidea,-65.66432106390327
+1939,15-24,Tifus y fiebre tifoidea,223.07060011967806
+1939,25-34,Tifus y fiebre tifoidea,9.085094564569447
+1939,35-44,Tifus y fiebre tifoidea,-60.50738900117931
+1939,45-54,Tifus y fiebre tifoidea,-20.715100911067463
+1939,55-59,Tifus y fiebre tifoidea,-18.734908098164897
+1939,60+,Tifus y fiebre tifoidea,48.40637217164825
+1939,desconocida,Tifus y fiebre tifoidea,148.77845281490482
+1939,0-4,Otras causas,-1051.2036979698755
+1939,5-14,Otras causas,-219.62405691526254
+1939,15-24,Otras causas,847.1880966986773
+1939,25-34,Otras causas,765.5616108976548
+1939,35-44,Otras causas,397.51434297050264
+1939,45-54,Otras causas,217.89739027316872
+1939,55-59,Otras causas,120.96094993627261
+1939,60+,Otras causas,-137.87632398085324
+1939,desconocida,Otras causas,240.74686107735926
+1939,0-4,Respiratorias y gripe,-289.89374813185555
+1939,5-14,Respiratorias y gripe,76.8227230960078
+1939,15-24,Respiratorias y gripe,545.4526301779698
+1939,25-34,Respiratorias y gripe,491.0200805465711
+1939,35-44,Respiratorias y gripe,391.0148947485778
+1939,45-54,Respiratorias y gripe,249.8197033270718
+1939,55-59,Respiratorias y gripe,108.32770904751179
+1939,60+,Respiratorias y gripe,110.25240255483511
+1939,desconocida,Respiratorias y gripe,184.22333877011886
+1939,0-4,Tuberculosis,-105.77402536822781
+1939,5-14,Tuberculosis,-41.08490844377165
+1939,15-24,Tuberculosis,647.2219121052357
+1939,25-34,Tuberculosis,184.20464729207188
+1939,35-44,Tuberculosis,9.445730025305494
+1939,45-54,Tuberculosis,-199.5871685111563
+1939,55-59,Tuberculosis,96.02327931469104
+1939,60+,Tuberculosis,-67.24729264352723
+1939,desconocida,Tuberculosis,196.14175779667883
+1939,0-4,Cáncer,-0.7625892394809385
+1939,5-14,Cáncer,-4.331144793727848
+1939,15-24,Cáncer,2.4229190749677403
+1939,25-34,Cáncer,-27.802222101128983
+1939,35-44,Cáncer,-9.545515250277445
+1939,45-54,Cáncer,43.11127006910899
+1939,55-59,Cáncer,16.5741010201452
+1939,60+,Cáncer,-77.20067256974563
+1939,desconocida,Cáncer,-29.012555690562987
+1939,0-4,Enfermedades generales y avitaminosis,37.01721277558357
+1939,5-14,Enfermedades generales y avitaminosis,5.935151918665749
+1939,15-24,Enfermedades generales y avitaminosis,42.48954975114314
+1939,25-34,Enfermedades generales y avitaminosis,53.226190121438506
+1939,35-44,Enfermedades generales y avitaminosis,-2.052066636644379
+1939,45-54,Enfermedades generales y avitaminosis,-18.017525816354297
+1939,55-59,Enfermedades generales y avitaminosis,11.20701379672592
+1939,60+,Enfermedades generales y avitaminosis,64.0731482030382
+1939,desconocida,Enfermedades generales y avitaminosis,9.893884163628996
+1939,0-4,Corazón y circulatorio,-25.586349184202437
+1939,5-14,Corazón y circulatorio,171.16629960971434
+1939,15-24,Corazón y circulatorio,325.57424627593815
+1939,25-34,Corazón y circulatorio,445.08523278853676
+1939,35-44,Corazón y circulatorio,142.77939756450408
+1939,45-54,Corazón y circulatorio,323.81258927362734
+1939,55-59,Corazón y circulatorio,334.08416882469817
+1939,60+,Corazón y circulatorio,340.57127096549175
+1939,desconocida,Corazón y circulatorio,167.8262124159317
+1939,0-4,Diarrea y enteritis,-226.6356595817737
+1939,5-14,Diarrea y enteritis,27.5600262281351
+1939,15-24,Diarrea y enteritis,115.13990138744356
+1939,25-34,Diarrea y enteritis,88.67390008458624
+1939,35-44,Diarrea y enteritis,31.912960557037792
+1939,45-54,Diarrea y enteritis,-15.611983016722872
+1939,55-59,Diarrea y enteritis,-44.84721030918869
+1939,60+,Diarrea y enteritis,-140.0463006535225
+1939,desconocida,Diarrea y enteritis,0.7598217901984486
+1939,0-4,Nefritis,-67.45019248322353
+1939,5-14,Nefritis,20.186187103961636
+1939,15-24,Nefritis,42.45432291106071
+1939,25-34,Nefritis,114.50406293579537
+1939,35-44,Nefritis,112.54722698767588
+1939,45-54,Nefritis,105.77593552911723
+1939,55-59,Nefritis,141.86543995819275
+1939,60+,Nefritis,285.1002824594297
+1939,desconocida,Nefritis,-2.3531794248683804
+1939,0-4,Senilidad,0
+1939,5-14,Senilidad,0
+1939,15-24,Senilidad,0
+1939,25-34,Senilidad,0
+1939,35-44,Senilidad,-0.5603337296662415
+1939,45-54,Senilidad,0
+1939,55-59,Senilidad,0.18686949793421617
+1939,60+,Senilidad,278.84770184790074
+1939,desconocida,Senilidad,-41.05386796273797
+1939,0-4,Suicidio,0
+1939,5-14,Suicidio,5.58018591440699
+1939,15-24,Suicidio,-17.680146745083718
+1939,25-34,Suicidio,46.70141251008202
+1939,35-44,Suicidio,125.56934524067825
+1939,45-54,Suicidio,126.21484931741001
+1939,55-59,Suicidio,43.82264916711681
+1939,60+,Suicidio,74.14626036797335
+1939,desconocida,Suicidio,36.12960712839207
+1939,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-51.0020739424748
+1939,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",837.9119837295391
+1939,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",6811.8444375126155
+1939,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",10461.768384544519
+1939,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",8381.782977356952
+1939,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",6067.789821101344
+1939,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2083.8812648729145
+1939,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2858.5356530021545
+1939,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",4913.500202511139
+1939,0-4,Mal definidas y muerte repentina,-35.9229462490713
+1939,5-14,Mal definidas y muerte repentina,134.9450176866355
+1939,15-24,Mal definidas y muerte repentina,293.6738294616902
+1939,25-34,Mal definidas y muerte repentina,574.6022000069376
+1939,35-44,Mal definidas y muerte repentina,585.8363712788076
+1939,45-54,Mal definidas y muerte repentina,461.76852417561145
+1939,55-59,Mal definidas y muerte repentina,206.18181352104725
+1939,60+,Mal definidas y muerte repentina,821.3706447820061
+1939,desconocida,Mal definidas y muerte repentina,202.82867557715673
+1940,0-4,Tifus y fiebre tifoidea,25.30412612311025
+1940,5-14,Tifus y fiebre tifoidea,-48.2403627741278
+1940,15-24,Tifus y fiebre tifoidea,-93.39498079327004
+1940,25-34,Tifus y fiebre tifoidea,-89.94937137592804
+1940,35-44,Tifus y fiebre tifoidea,-65.19775010510368
+1940,45-54,Tifus y fiebre tifoidea,-31.23994326300377
+1940,55-59,Tifus y fiebre tifoidea,-4.095142852971671
+1940,60+,Tifus y fiebre tifoidea,14.036405833288276
+1940,desconocida,Tifus y fiebre tifoidea,2.869987849331712
+1940,0-4,Otras causas,-207.51977634067697
+1940,5-14,Otras causas,-239.17424251310396
+1940,15-24,Otras causas,197.95882569514902
+1940,25-34,Otras causas,235.7631268852816
+1940,35-44,Otras causas,409.6130281008741
+1940,45-54,Otras causas,421.77429095607135
+1940,55-59,Otras causas,158.75957013148403
+1940,60+,Otras causas,155.31738357953463
+1940,desconocida,Otras causas,1.4451194815714647
+1940,0-4,Respiratorias y gripe,-278.54302900049214
+1940,5-14,Respiratorias y gripe,-86.152207658946665
+1940,15-24,Respiratorias y gripe,121.39967851351936
+1940,25-34,Respiratorias y gripe,16.3797440199654
+1940,35-44,Respiratorias y gripe,10.662485405412786
+1940,45-54,Respiratorias y gripe,418.2006380292136
+1940,55-59,Respiratorias y gripe,328.91279701333934
+1940,60+,Respiratorias y gripe,-39.23136849251888
+1940,desconocida,Respiratorias y gripe,60.006932813737194
+1940,0-4,Tuberculosis,-55.80409499242493
+1940,5-14,Tuberculosis,58.110792674314176
+1940,15-24,Tuberculosis,773.1832490196684
+1940,25-34,Tuberculosis,60.423283166761614
+1940,35-44,Tuberculosis,-28.17000255266686
+1940,45-54,Tuberculosis,61.744882413625284
+1940,55-59,Tuberculosis,52.07793092373037
+1940,60+,Tuberculosis,-124.8729022851074
+1940,desconocida,Tuberculosis,49.261239368165256
+1940,0-4,Cáncer,13.003086985674903
+1940,5-14,Cáncer,3.7471233620374265
+1940,15-24,Cáncer,-6.48342171415989
+1940,25-34,Cáncer,4.06351991350939
+1940,35-44,Cáncer,27.436510907694494
+1940,45-54,Cáncer,14.540405143384163
+1940,55-59,Cáncer,-32.12814376085558
+1940,60+,Cáncer,-52.648216085206656
+1940,desconocida,Cáncer,-33.6557310652086
+1940,0-4,Enfermedades generales y avitaminosis,17.414828445827954
+1940,5-14,Enfermedades generales y avitaminosis,-42.71323978364683
+1940,15-24,Enfermedades generales y avitaminosis,15.485497652180483
+1940,25-34,Enfermedades generales y avitaminosis,31.417200254034746
+1940,35-44,Enfermedades generales y avitaminosis,71.82233228255292
+1940,45-54,Enfermedades generales y avitaminosis,95.75820477020258
+1940,55-59,Enfermedades generales y avitaminosis,9.297886608987168
+1940,60+,Enfermedades generales y avitaminosis,110.55772651095361
+1940,desconocida,Enfermedades generales y avitaminosis,-0.8570271364925083
+1940,0-4,Corazón y circulatorio,-24.072430976763243
+1940,5-14,Corazón y circulatorio,-27.90838639062881
+1940,15-24,Corazón y circulatorio,237.98078036847903
+1940,25-34,Corazón y circulatorio,368.09499490054395
+1940,35-44,Corazón y circulatorio,40.66771263790253
+1940,45-54,Corazón y circulatorio,610.9787884128142
+1940,55-59,Corazón y circulatorio,465.37020667562933
+1940,60+,Corazón y circulatorio,1337.5826957034008
+1940,desconocida,Corazón y circulatorio,117.25072964849974
+1940,0-4,Diarrea y enteritis,-86.77903543860778
+1940,5-14,Diarrea y enteritis,20.576044414703077
+1940,15-24,Diarrea y enteritis,50.028188546928334
+1940,25-34,Diarrea y enteritis,42.455403740171874
+1940,35-44,Diarrea y enteritis,57.90983941015761
+1940,45-54,Diarrea y enteritis,111.5988109896994
+1940,55-59,Diarrea y enteritis,48.201192611369876
+1940,60+,Diarrea y enteritis,139.7926807048334
+1940,desconocida,Diarrea y enteritis,-9.822600243013365
+1940,0-4,Nefritis,56.639885436958174
+1940,5-14,Nefritis,-39.64369944531371
+1940,15-24,Nefritis,3.259537092928142
+1940,25-34,Nefritis,80.1542354404743
+1940,35-44,Nefritis,140.17215761127002
+1940,45-54,Nefritis,90.08579192253843
+1940,55-59,Nefritis,140.16762837520372
+1940,60+,Nefritis,253.33991729550553
+1940,desconocida,Nefritis,17.815309842041316
+1940,0-4,Senilidad,0
+1940,5-14,Senilidad,0
+1940,15-24,Senilidad,0
+1940,25-34,Senilidad,0
+1940,35-44,Senilidad,-0.5603337296662415
+1940,45-54,Senilidad,0
+1940,55-59,Senilidad,0.18686949793421617
+1940,60+,Senilidad,884.1705453119804
+1940,desconocida,Senilidad,-107.45484001620092
+1940,0-4,Suicidio,0
+1940,5-14,Suicidio,11.249041120679143
+1940,15-24,Suicidio,-17.26487093447955
+1940,25-34,Suicidio,-45.624101956216236
+1940,35-44,Suicidio,19.877426092591474
+1940,45-54,Suicidio,34.2738604856934
+1940,55-59,Suicidio,-8.211600508051452
+1940,60+,Suicidio,29.192737663913352
+1940,desconocida,Suicidio,2.4430943701903614
+1940,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-127.82138714865441
+1940,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",134.56985165399308
+1940,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",4973.925576616085
+1940,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",9504.357015119493
+1940,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",5725.567291252615
+1940,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",3026.358028570495
+1940,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",822.4502532957648
+1940,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1264.032068094083
+1940,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1222.4868367760228
+1940,0-4,Mal definidas y muerte repentina,-54.288979012504555
+1940,5-14,Mal definidas y muerte repentina,28.9120936956554
+1940,15-24,Mal definidas y muerte repentina,302.93557334506335
+1940,25-34,Mal definidas y muerte repentina,797.6196505198584
+1940,35-44,Mal definidas y muerte repentina,566.0734219389443
+1940,45-54,Mal definidas y muerte repentina,386.09330577442387
+1940,55-59,Mal definidas y muerte repentina,165.24037583360118
+1940,60+,Mal definidas y muerte repentina,497.1441325569207
+1940,desconocida,Mal definidas y muerte repentina,84.8797083839611
+1941,0-4,Tifus y fiebre tifoidea,-38.40879463265717
+1941,5-14,Tifus y fiebre tifoidea,-39.00894410091131
+1941,15-24,Tifus y fiebre tifoidea,-74.37983512182254
+1941,25-34,Tifus y fiebre tifoidea,7.628705359562131
+1941,35-44,Tifus y fiebre tifoidea,49.91946130625038
+1941,45-54,Tifus y fiebre tifoidea,32.97832427344802
+1941,55-59,Tifus y fiebre tifoidea,-30.534694950143823
+1941,60+,Tifus y fiebre tifoidea,-25.71738740003158
+1941,desconocida,Tifus y fiebre tifoidea,12.27460510328068
+1941,0-4,Otras causas,160.3385613022304
+1941,5-14,Otras causas,349.516685902782
+1941,15-24,Otras causas,457.6269562516018
+1941,25-34,Otras causas,857.8968494933507
+1941,35-44,Otras causas,1086.3428242756827
+1941,45-54,Otras causas,880.2025696128644
+1941,55-59,Otras causas,451.0596823109409
+1941,60+,Otras causas,860.7357331951716
+1941,desconocida,Otras causas,-31.836371000405038
+1941,0-4,Tuberculosis,-46.51509551014134
+1941,5-14,Tuberculosis,-38.96180563312983
+1941,15-24,Tuberculosis,940.71150630094
+1941,25-34,Tuberculosis,297.9556712466115
+1941,35-44,Tuberculosis,186.50388783463043
+1941,45-54,Tuberculosis,156.93966068745016
+1941,55-59,Tuberculosis,179.1640066793763
+1941,60+,Tuberculosis,-77.49098233032863
+1941,desconocida,Tuberculosis,46.61239368165249
+1941,0-4,Respiratorias y gripe,-71.89451070265325
+1941,5-14,Respiratorias y gripe,-10.633970801091072
+1941,15-24,Respiratorias y gripe,140.7095295211633
+1941,25-34,Respiratorias y gripe,284.45639432696265
+1941,35-44,Respiratorias y gripe,360.1004599050312
+1941,45-54,Respiratorias y gripe,851.7624860182359
+1941,55-59,Respiratorias y gripe,546.7038973166647
+1941,60+,Respiratorias y gripe,943.4276392702672
+1941,desconocida,Respiratorias y gripe,13.635136959559798
+1941,0-4,Cáncer,-0.04562996069887077
+1941,5-14,Cáncer,7.361242786277111
+1941,15-24,Cáncer,1.2310929252524525
+1941,25-34,Cáncer,-3.4272501539810722
+1941,35-44,Cáncer,-19.247384246651553
+1941,45-54,Cáncer,82.22389108944324
+1941,55-59,Cáncer,175.44791432488498
+1941,60+,Cáncer,-183.0880910097585
+1941,desconocida,Cáncer,-2.854597002835157
+1941,0-4,Enfermedades generales y avitaminosis,9.298717855922968
+1941,5-14,Enfermedades generales y avitaminosis,-5.131966129368357
+1941,15-24,Enfermedades generales y avitaminosis,41.205239313554344
+1941,25-34,Enfermedades generales y avitaminosis,163.96004246318142
+1941,35-44,Enfermedades generales y avitaminosis,291.22909784279824
+1941,45-54,Enfermedades generales y avitaminosis,578.636861985554
+1941,55-59,Enfermedades generales y avitaminosis,276.37652186264734
+1941,60+,Enfermedades generales y avitaminosis,673.475083994223
+1941,desconocida,Enfermedades generales y avitaminosis,-2.0413122721749697
+1941,0-4,Corazón y circulatorio,-34.030346791434695
+1941,5-14,Corazón y circulatorio,46.64488591080696
+1941,15-24,Corazón y circulatorio,427.41672672139873
+1941,25-34,Corazón y circulatorio,1009.4104888452595
+1941,35-44,Corazón y circulatorio,1232.5630287016713
+1941,45-54,Corazón y circulatorio,2434.5576664191894
+1941,55-59,Corazón y circulatorio,1769.957442924187
+1941,60+,Corazón y circulatorio,4894.0433438413465
+1941,desconocida,Corazón y circulatorio,136.87491764836767
+1941,0-4,Diarrea y enteritis,313.5233194959812
+1941,5-14,Diarrea y enteritis,144.28896056867097
+1941,15-24,Diarrea y enteritis,155.02758477875088
+1941,25-34,Diarrea y enteritis,247.92990888720817
+1941,35-44,Diarrea y enteritis,311.02431301567105
+1941,45-54,Diarrea y enteritis,547.5228954727755
+1941,55-59,Diarrea y enteritis,359.97391092440006
+1941,60+,Diarrea y enteritis,1133.4290877810133
+1941,desconocida,Diarrea y enteritis,-4.406642365330099
+1941,0-4,Nefritis,-8.747163479265758
+1941,5-14,Nefritis,12.74232744726724
+1941,15-24,Nefritis,53.33474954520114
+1941,25-34,Nefritis,216.4230447700139
+1941,35-44,Nefritis,349.1049761195126
+1941,45-54,Nefritis,730.954218333279
+1941,55-59,Nefritis,500.1960818781577
+1941,60+,Nefritis,1094.7193053426256
+1941,desconocida,Nefritis,31.788578371810452
+1941,0-4,Senilidad,0
+1941,5-14,Senilidad,0
+1941,15-24,Senilidad,0
+1941,25-34,Senilidad,0
+1941,35-44,Senilidad,-0.5603337296662415
+1941,45-54,Senilidad,0
+1941,55-59,Senilidad,0.18686949793421617
+1941,60+,Senilidad,1128.79719879578
+1941,desconocida,Senilidad,-16.809234507897937
+1941,0-4,Suicidio,0
+1941,5-14,Suicidio,2.993434381183543
+1941,15-24,Suicidio,-49.15275179555258
+1941,25-34,Suicidio,-75.14241113213892
+1941,35-44,Suicidio,57.72982246021484
+1941,45-54,Suicidio,85.21797382252913
+1941,55-59,Suicidio,43.08582857643401
+1941,60+,Suicidio,-69.15926569855384
+1941,desconocida,Suicidio,0.6917780477926295
+1941,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-66.86971802017804
+1941,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",173.51179962470943
+1941,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2637.660324042643
+1941,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",5744.71771527665
+1941,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",3301.0578327822286
+1941,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2057.0803347217234
+1941,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",649.2841292319372
+1941,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1159.2291320950678
+1941,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",576.8959092750102
+1941,0-4,Mal definidas y muerte repentina,12.819178919275146
+1941,5-14,Mal definidas y muerte repentina,55.81907710902318
+1941,15-24,Mal definidas y muerte repentina,263.45697236760867
+1941,25-34,Mal definidas y muerte repentina,427.3345743128761
+1941,35-44,Mal definidas y muerte repentina,645.3553183204659
+1941,45-54,Mal definidas y muerte repentina,1106.3902668992741
+1941,55-59,Mal definidas y muerte repentina,487.17760145213185
+1941,60+,Mal definidas y muerte repentina,1240.0517064853996
+1941,desconocida,Mal definidas y muerte repentina,89.23612798703928
+1942,0-4,Tifus y fiebre tifoidea,36.30592008967993
+1942,5-14,Tifus y fiebre tifoidea,-8.189783969193847
+1942,15-24,Tifus y fiebre tifoidea,52.45310504494868
+1942,25-34,Tifus y fiebre tifoidea,-24.515884950956487
+1942,35-44,Tifus y fiebre tifoidea,56.45308240120041
+1942,45-54,Tifus y fiebre tifoidea,60.61058142272655
+1942,55-59,Tifus y fiebre tifoidea,1.4888973239703933
+1942,60+,Tifus y fiebre tifoidea,51.002145853146764
+1942,desconocida,Tifus y fiebre tifoidea,-7.114621304171733
+1942,0-4,Otras causas,-145.1617581206319
+1942,5-14,Otras causas,28.163376672118922
+1942,15-24,Otras causas,366.31604733283865
+1942,25-34,Otras causas,273.2427851686665
+1942,35-44,Otras causas,460.0694090249253
+1942,45-54,Otras causas,251.244292914472
+1942,55-59,Otras causas,235.98600802390607
+1942,60+,Otras causas,1.0588797546030748
+1942,desconocida,Otras causas,-30.32158768732282
+1942,0-4,Tuberculosis,-114.57884726861356
+1942,5-14,Tuberculosis,14.629562883148084
+1942,15-24,Tuberculosis,812.5867750076607
+1942,25-34,Tuberculosis,315.81661797357714
+1942,35-44,Tuberculosis,172.63608432321638
+1942,45-54,Tuberculosis,58.33411535350476
+1942,55-59,Tuberculosis,-51.145110306869775
+1942,60+,Tuberculosis,-115.61337269158017
+1942,desconocida,Tuberculosis,24.331308221952213
+1942,0-4,Respiratorias y gripe,-105.33759806657137
+1942,5-14,Respiratorias y gripe,-58.56661617273157
+1942,15-24,Respiratorias y gripe,166.66079822705052
+1942,25-34,Respiratorias y gripe,161.93269479430995
+1942,35-44,Respiratorias y gripe,228.3015400242739
+1942,45-54,Respiratorias y gripe,365.9824027574789
+1942,55-59,Respiratorias y gripe,190.24152519163326
+1942,60+,Respiratorias y gripe,-510.69011163461795
+1942,desconocida,Respiratorias y gripe,2.198884181873235
+1942,0-4,Cáncer,6.455913532138582
+1942,5-14,Cáncer,-0.8943639532184913
+1942,15-24,Cáncer,1.3881600274011163
+1942,25-34,Cáncer,-10.598348458230257
+1942,35-44,Cáncer,43.9060367211565
+1942,45-54,Cáncer,-72.08105904111157
+1942,55-59,Cáncer,48.70118991204581
+1942,60+,Cáncer,-476.46859968488224
+1942,desconocida,Cáncer,-25.01741595787769
+1942,0-4,Enfermedades generales y avitaminosis,-104.24388735920446
+1942,5-14,Enfermedades generales y avitaminosis,-24.561842582821065
+1942,15-24,Enfermedades generales y avitaminosis,46.17481651592148
+1942,25-34,Enfermedades generales y avitaminosis,95.3303360654264
+1942,35-44,Enfermedades generales y avitaminosis,114.83603974386547
+1942,45-54,Enfermedades generales y avitaminosis,159.29442782467035
+1942,55-59,Enfermedades generales y avitaminosis,35.93336846743892
+1942,60+,Enfermedades generales y avitaminosis,176.14607748409492
+1942,desconocida,Enfermedades generales y avitaminosis,-1.3867962737950603
+1942,0-4,Corazón y circulatorio,-127.96840582379274
+1942,5-14,Corazón y circulatorio,63.283533799911766
+1942,15-24,Corazón y circulatorio,141.55965325884645
+1942,25-34,Corazón y circulatorio,673.0027514134189
+1942,35-44,Corazón y circulatorio,333.4422178605293
+1942,45-54,Corazón y circulatorio,499.701797665766
+1942,55-59,Corazón y circulatorio,539.7363215872538
+1942,60+,Corazón y circulatorio,-393.7810608885704
+1942,desconocida,Corazón y circulatorio,12.061361743994642
+1942,0-4,Diarrea y enteritis,159.37112503265402
+1942,5-14,Diarrea y enteritis,68.66934011324953
+1942,15-24,Diarrea y enteritis,137.51390178413058
+1942,25-34,Diarrea y enteritis,65.75763102028893
+1942,35-44,Diarrea y enteritis,39.56216751783048
+1942,45-54,Diarrea y enteritis,108.34831360376528
+1942,55-59,Diarrea y enteritis,21.997732683944875
+1942,60+,Diarrea y enteritis,27.663897831745302
+1942,desconocida,Diarrea y enteritis,-21.147023086269744
+1942,0-4,Nefritis,-7.96053111467909
+1942,5-14,Nefritis,10.271876207490944
+1942,15-24,Nefritis,12.475763450749657
+1942,25-34,Nefritis,85.80673869919802
+1942,35-44,Nefritis,170.9011050467059
+1942,45-54,Nefritis,121.92180944792034
+1942,55-59,Nefritis,98.9985849223845
+1942,60+,Nefritis,325.25221328745323
+1942,desconocida,Nefritis,-11.91980558930741
+1942,0-4,Senilidad,0
+1942,5-14,Senilidad,0
+1942,15-24,Senilidad,0
+1942,25-34,Senilidad,0
+1942,35-44,Senilidad,-0.5603337296662415
+1942,45-54,Senilidad,0
+1942,55-59,Senilidad,0.18686949793421617
+1942,60+,Senilidad,-240.90756331896569
+1942,desconocida,Senilidad,-24.87403807209397
+1942,0-4,Suicidio,0
+1942,5-14,Suicidio,5.3141780388115025
+1942,15-24,Suicidio,-23.07873228293787
+1942,25-34,Suicidio,-74.39906684997152
+1942,35-44,Suicidio,-3.6514411185266793
+1942,45-54,Suicidio,17.720921113158372
+1942,55-59,Suicidio,-25.574112734864308
+1942,60+,Suicidio,-101.03368917526828
+1942,desconocida,Suicidio,-2.119076549210206
+1942,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-66.61889841768459
+1942,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",167.54625240457435
+1942,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1597.6995908181802
+1942,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",3310.729312306942
+1942,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1931.0501086299325
+1942,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",905.6797872420652
+1942,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",295.1040921500212
+1942,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",411.081781913552
+1942,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",599.7132442284327
+1942,0-4,Mal definidas y muerte repentina,33.57357581595731
+1942,5-14,Mal definidas y muerte repentina,53.69344107206257
+1942,15-24,Mal definidas y muerte repentina,121.30940401917003
+1942,25-34,Mal definidas y muerte repentina,262.1857965137097
+1942,35-44,Mal definidas y muerte repentina,305.4862794466326
+1942,45-54,Mal definidas y muerte repentina,300.00002635627663
+1942,55-59,Mal definidas y muerte repentina,106.07071222268668
+1942,60+,Mal definidas y muerte repentina,368.1863509551314
+1942,desconocida,Mal definidas y muerte repentina,33.26852976913728
+1943,0-4,Tifus y fiebre tifoidea,16.252017163274452
+1943,5-14,Tifus y fiebre tifoidea,-59.538516971198725
+1943,15-24,Tifus y fiebre tifoidea,38.191070249737706
+1943,25-34,Tifus y fiebre tifoidea,-69.76797810654095
+1943,35-44,Tifus y fiebre tifoidea,-3.301425758574061
+1943,45-54,Tifus y fiebre tifoidea,-8.90283831290259
+1943,55-59,Tifus y fiebre tifoidea,-4.031198446647304
+1943,60+,Tifus y fiebre tifoidea,16.728319280768208
+1943,desconocida,Tifus y fiebre tifoidea,4.621304171729444
+1943,0-4,Otras causas,-10.033391079656763
+1943,5-14,Otras causas,2.888616787655823
+1943,15-24,Otras causas,336.383592870318
+1943,25-34,Otras causas,261.66670246090604
+1943,35-44,Otras causas,396.7975532271635
+1943,45-54,Otras causas,76.12112117923512
+1943,55-59,Otras causas,93.09228335679299
+1943,60+,Otras causas,-138.64232210120483
+1943,desconocida,Otras causas,0.06804374240583122
+1943,0-4,Tuberculosis,-61.08949163618205
+1943,5-14,Tuberculosis,-8.61085858509013
+1943,15-24,Tuberculosis,582.9887692210807
+1943,25-34,Tuberculosis,136.23126430127212
+1943,35-44,Tuberculosis,149.76132677546022
+1943,45-54,Tuberculosis,-120.61094710934546
+1943,55-59,Tuberculosis,27.56439387646645
+1943,60+,Tuberculosis,-89.22759747268556
+1943,desconocida,Tuberculosis,16.67152693398137
+1943,0-4,Respiratorias y gripe,201.69524440170565
+1943,5-14,Respiratorias y gripe,0.8509521784670668
+1943,15-24,Respiratorias y gripe,73.53656098223419
+1943,25-34,Respiratorias y gripe,120.16263405744203
+1943,35-44,Respiratorias y gripe,68.43434988045347
+1943,45-54,Respiratorias y gripe,182.7757458892268
+1943,55-59,Respiratorias y gripe,149.2817612548409
+1943,60+,Respiratorias y gripe,-341.992024402732
+1943,desconocida,Respiratorias y gripe,0.48293250723384246
+1943,0-4,Cáncer,1.7923981969551712
+1943,5-14,Cáncer,20.66501968898872
+1943,15-24,Cáncer,-0.8384251698807913
+1943,25-34,Cáncer,-12.504083969861002
+1943,35-44,Cáncer,59.971582551048925
+1943,45-54,Cáncer,-48.27470206432668
+1943,55-59,Cáncer,-73.78597366071268
+1943,60+,Cáncer,-342.09912905212764
+1943,desconocida,Cáncer,-43.839611178614824
+1943,0-4,Enfermedades generales y avitaminosis,-13.446940265953977
+1943,5-14,Enfermedades generales y avitaminosis,24.381351394214906
+1943,15-24,Enfermedades generales y avitaminosis,-3.2962850134459685
+1943,25-34,Enfermedades generales y avitaminosis,10.666349311846755
+1943,35-44,Enfermedades generales y avitaminosis,30.69134615291893
+1943,45-54,Enfermedades generales y avitaminosis,45.55511891990679
+1943,55-59,Enfermedades generales y avitaminosis,-9.220161329079223
+1943,60+,Enfermedades generales y avitaminosis,121.90422180855319
+1943,desconocida,Enfermedades generales y avitaminosis,-4.278655326042934
+1943,0-4,Corazón y circulatorio,-91.08899621746147
+1943,5-14,Corazón y circulatorio,17.297333531562746
+1943,15-24,Corazón y circulatorio,173.1869626734751
+1943,25-34,Corazón y circulatorio,598.8183991138243
+1943,35-44,Corazón y circulatorio,188.62763349751884
+1943,45-54,Corazón y circulatorio,42.62752184900114
+1943,55-59,Corazón y circulatorio,176.0484078873452
+1943,60+,Corazón y circulatorio,-1845.2966119277523
+1943,desconocida,Corazón y circulatorio,51.14330661576943
+1943,0-4,Diarrea y enteritis,351.82610437397165
+1943,5-14,Diarrea y enteritis,29.217879372043665
+1943,15-24,Diarrea y enteritis,23.716313187048424
+1943,25-34,Diarrea y enteritis,5.258680690544031
+1943,35-44,Diarrea y enteritis,-22.47850427149457
+1943,45-54,Diarrea y enteritis,-23.37719337706888
+1943,55-59,Diarrea y enteritis,-4.330649834870597
+1943,60+,Diarrea y enteritis,-139.1927762028267
+1943,desconocida,Diarrea y enteritis,3.907654921020654
+1943,0-4,Nefritis,-25.16045973317072
+1943,5-14,Nefritis,-37.91546710871582
+1943,15-24,Nefritis,-30.437649191709394
+1943,25-34,Nefritis,101.27546607860997
+1943,35-44,Nefritis,112.47897683789925
+1943,45-54,Nefritis,112.16546051887397
+1943,55-59,Nefritis,59.79877191105943
+1943,60+,Nefritis,-75.00734646345082
+1943,desconocida,Nefritis,15.577966788173352
+1943,0-4,Senilidad,0
+1943,5-14,Senilidad,0
+1943,15-24,Senilidad,0
+1943,25-34,Senilidad,0
+1943,35-44,Senilidad,-0.5603337296662415
+1943,45-54,Senilidad,0
+1943,55-59,Senilidad,-1.3187438865935739
+1943,60+,Senilidad,19.830033543958944
+1943,desconocida,Senilidad,-13.262859457270153
+1943,0-4,Suicidio,0
+1943,5-14,Suicidio,6.607553805423226
+1943,15-24,Suicidio,-17.26487093447955
+1943,25-34,Suicidio,-81.1322578116327
+1943,35-44,Suicidio,-16.150797439168688
+1943,45-54,Suicidio,21.092671866634163
+1943,55-59,Suicidio,5.712658948567098
+1943,60+,Suicidio,16.6546803110803
+1943,desconocida,Suicidio,6.843256379100851
+1943,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-32.31878275654215
+1943,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",134.3158027245941
+1943,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1662.5316060845153
+1943,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2457.7070395057717
+1943,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1261.0320856079084
+1943,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",472.9960057613563
+1943,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",132.09286538096558
+1943,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",235.7063772282496
+1943,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",398.123936816525
+1943,0-4,Mal definidas y muerte repentina,72.7232507511733
+1943,5-14,Mal definidas y muerte repentina,101.83643635100105
+1943,15-24,Mal definidas y muerte repentina,35.47955675887135
+1943,25-34,Mal definidas y muerte repentina,140.59169301725703
+1943,35-44,Mal definidas y muerte repentina,107.97183555903338
+1943,45-54,Mal definidas y muerte repentina,181.9973287559642
+1943,55-59,Mal definidas y muerte repentina,-37.822140663300345
+1943,60+,Mal definidas y muerte repentina,292.92539925241175
+1943,desconocida,Mal definidas y muerte repentina,23.90117456460106
+1944,0-4,Tifus y fiebre tifoidea,30.686649373843395
+1944,5-14,Tifus y fiebre tifoidea,-5.773081229966733
+1944,15-24,Tifus y fiebre tifoidea,48.12153214295495
+1944,25-34,Tifus y fiebre tifoidea,-59.50390180458462
+1944,35-44,Tifus y fiebre tifoidea,-25.41621874949423
+1944,45-54,Tifus y fiebre tifoidea,-10.772143416183608
+1944,55-59,Tifus y fiebre tifoidea,-4.13777245718791
+1944,60+,Tifus y fiebre tifoidea,-0.5287687128978472
+1944,desconocida,Tifus y fiebre tifoidea,-0.10287565816119901
+1944,0-4,Otras causas,438.27844062459417
+1944,5-14,Otras causas,93.86348340317508
+1944,15-24,Otras causas,388.1236524802565
+1944,25-34,Otras causas,293.08924294354887
+1944,35-44,Otras causas,281.58205234996257
+1944,45-54,Otras causas,59.710334766290345
+1944,55-59,Otras causas,71.10172834722431
+1944,60+,Otras causas,-25.203674537278385
+1944,desconocida,Otras causas,-19.76994734710409
+1944,0-4,Tuberculosis,-26.020914946894905
+1944,5-14,Tuberculosis,52.07050463828529
+1944,15-24,Tuberculosis,693.7310025846846
+1944,25-34,Tuberculosis,61.886062978993884
+1944,35-44,Tuberculosis,105.04706018635491
+1944,45-54,Tuberculosis,-68.81806733145102
+1944,55-59,Tuberculosis,38.97030510103718
+1944,60+,Tuberculosis,-43.21934399606744
+1944,desconocida,Tuberculosis,1.5204536249493752
+1944,0-4,Respiratorias y gripe,64.37624442986484
+1944,5-14,Respiratorias y gripe,19.723078124639784
+1944,15-24,Respiratorias y gripe,13.50290486365942
+1944,25-34,Respiratorias y gripe,17.27075671681663
+1944,35-44,Respiratorias y gripe,128.62868315725552
+1944,45-54,Respiratorias y gripe,424.8942354504409
+1944,55-59,Respiratorias y gripe,191.35816830172365
+1944,60+,Respiratorias y gripe,-518.0461553755474
+1944,desconocida,Respiratorias y gripe,-15.70044406496412
+1944,0-4,Cáncer,7.981092011100459
+1944,5-14,Cáncer,-3.5697847783071013
+1944,15-24,Cáncer,-19.39717548334221
+1944,25-34,Cáncer,-26.92927228612394
+1944,35-44,Cáncer,43.878258136824584
+1944,45-54,Cáncer,17.139432939227813
+1944,55-59,Cáncer,-33.8771164881597
+1944,60+,Cáncer,-299.23688302856175
+1944,desconocida,Cáncer,-27.423248278655336
+1944,0-4,Enfermedades generales y avitaminosis,-36.55433708096565
+1944,5-14,Enfermedades generales y avitaminosis,-2.0936977878314216
+1944,15-24,Enfermedades generales y avitaminosis,4.469936849362632
+1944,25-34,Enfermedades generales y avitaminosis,5.772134964315805
+1944,35-44,Enfermedades generales y avitaminosis,21.39229661259118
+1944,45-54,Enfermedades generales y avitaminosis,-29.280230493969594
+1944,55-59,Enfermedades generales y avitaminosis,-2.7009534768008754
+1944,60+,Enfermedades generales y avitaminosis,95.74118653496186
+1944,desconocida,Enfermedades generales y avitaminosis,-9.289590927501013
+1944,0-4,Corazón y circulatorio,150.36896419718386
+1944,5-14,Corazón y circulatorio,-50.08247928257745
+1944,15-24,Corazón y circulatorio,100.04651286779688
+1944,25-34,Corazón y circulatorio,230.03302585222798
+1944,35-44,Corazón y circulatorio,124.7603690208308
+1944,45-54,Corazón y circulatorio,187.44416972645
+1944,55-59,Corazón y circulatorio,114.65483686111433
+1944,60+,Corazón y circulatorio,-1220.9099823195209
+1944,desconocida,Corazón y circulatorio,-76.17650627436869
+1944,0-4,Diarrea y enteritis,473.30295827780554
+1944,5-14,Diarrea y enteritis,30.812218204731398
+1944,15-24,Diarrea y enteritis,51.529543137095565
+1944,25-34,Diarrea y enteritis,-20.841743654266185
+1944,35-44,Diarrea y enteritis,7.883765266234335
+1944,45-54,Diarrea y enteritis,29.515955598917955
+1944,55-59,Diarrea y enteritis,14.634870858050407
+1944,60+,Diarrea y enteritis,-125.75948271279336
+1944,desconocida,Diarrea y enteritis,-14.708788983394092
+1944,0-4,Nefritis,19.682295421708215
+1944,5-14,Nefritis,-3.602741391340402
+1944,15-24,Nefritis,-27.413395586122867
+1944,25-34,Nefritis,90.81224773876937
+1944,35-44,Nefritis,121.39517640471992
+1944,45-54,Nefritis,75.0931947122213
+1944,55-59,Nefritis,50.53010663657845
+1944,60+,Nefritis,-2.8903026454221705
+1944,desconocida,Nefritis,7.837181044957472
+1944,0-4,Senilidad,0
+1944,5-14,Senilidad,0
+1944,15-24,Senilidad,0
+1944,25-34,Senilidad,0
+1944,35-44,Senilidad,-0.5603337296662415
+1944,45-54,Senilidad,0
+1944,55-59,Senilidad,-4.329970655649153
+1944,60+,Senilidad,-93.53110479235507
+1944,desconocida,Senilidad,-16.765492102065615
+1944,0-4,Suicidio,0
+1944,5-14,Suicidio,12.099070427965053
+1944,15-24,Suicidio,-4.576869572190591
+1944,25-34,Suicidio,-47.54171474209734
+1944,35-44,Suicidio,-9.775970654007159
+1944,45-54,Suicidio,62.640747267000656
+1944,55-59,Suicidio,1.9432967867205813
+1944,60+,Suicidio,-28.08713035512695
+1944,desconocida,Suicidio,1.670311867152694
+1944,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-90.56545447408591
+1944,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",92.79308269375262
+1944,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1221.3143360428633
+1944,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",3772.1918387254104
+1944,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2347.735492624448
+1944,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",554.4062811853514
+1944,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",117.70960772004615
+1944,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",82.57380861252385
+1944,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",503.0976103685703
+1944,0-4,Mal definidas y muerte repentina,-21.38804452387032
+1944,5-14,Mal definidas y muerte repentina,58.33289999220345
+1944,15-24,Mal definidas y muerte repentina,48.94538510750804
+1944,25-34,Mal definidas y muerte repentina,195.20862829869992
+1944,35-44,Mal definidas y muerte repentina,225.13910981479495
+1944,45-54,Mal definidas y muerte repentina,122.64971748805483
+1944,55-59,Mal definidas y muerte repentina,-13.763167448956535
+1944,60+,Mal definidas y muerte repentina,359.17899688614233
+1944,desconocida,Mal definidas y muerte repentina,13.062778452814914
+1945,0-4,Tifus y fiebre tifoidea,-3.9341858171594044
+1945,5-14,Tifus y fiebre tifoidea,-39.24317412694811
+1945,15-24,Tifus y fiebre tifoidea,88.27842852257436
+1945,25-34,Tifus y fiebre tifoidea,-12.760743510540292
+1945,35-44,Tifus y fiebre tifoidea,-26.316214238070117
+1945,45-54,Tifus y fiebre tifoidea,-21.107873189577877
+1945,55-59,Tifus y fiebre tifoidea,17.335868724177708
+1945,60+,Tifus y fiebre tifoidea,-6.056805256829873
+1945,desconocida,Tifus y fiebre tifoidea,-3.6055083029566632
+1945,0-4,Otras causas,419.0732258558552
+1945,5-14,Otras causas,61.96214657743294
+1945,15-24,Otras causas,427.5804154425082
+1945,25-34,Otras causas,152.3748871296238
+1945,35-44,Otras causas,342.5872221355015
+1945,45-54,Otras causas,74.32355149450909
+1945,55-59,Otras causas,188.1377464927401
+1945,60+,Otras causas,-118.32835234089933
+1945,desconocida,Otras causas,-27.878493317132442
+1945,0-4,Tuberculosis,-48.44579742927051
+1945,5-14,Tuberculosis,-49.20460538186721
+1945,15-24,Tuberculosis,490.5501614866535
+1945,25-34,Tuberculosis,144.59159577009208
+1945,35-44,Tuberculosis,225.16435991377867
+1945,45-54,Tuberculosis,96.37045934379042
+1945,55-59,Tuberculosis,102.06254473096315
+1945,60+,Tuberculosis,44.845204917251635
+1945,desconocida,Tuberculosis,-23.696233292831103
+1945,0-4,Respiratorias y gripe,116.75870413123077
+1945,5-14,Respiratorias y gripe,44.18334672310863
+1945,15-24,Respiratorias y gripe,83.56515647500076
+1945,25-34,Respiratorias y gripe,34.192907670276504
+1945,35-44,Respiratorias y gripe,137.17583982354876
+1945,45-54,Respiratorias y gripe,319.10405721475973
+1945,55-59,Respiratorias y gripe,360.7366496734593
+1945,60+,Respiratorias y gripe,-65.45323197655144
+1945,desconocida,Respiratorias y gripe,-45.66280983291919
+1945,0-4,Cáncer,5.155604833571091
+1945,5-14,Cáncer,-6.829227035086133
+1945,15-24,Cáncer,-2.3443855238934024
+1945,25-34,Cáncer,-11.114741306543108
+1945,35-44,Cáncer,51.3467289529143
+1945,45-54,Cáncer,35.23778896328164
+1945,55-59,Cáncer,10.661560527660878
+1945,60+,Cáncer,-140.120393426935
+1945,desconocida,Cáncer,-10.720129607128404
+1945,0-4,Enfermedades generales y avitaminosis,-49.43512418517936
+1945,5-14,Enfermedades generales y avitaminosis,-30.599272841696994
+1945,15-24,Enfermedades generales y avitaminosis,7.038557724540252
+1945,25-34,Enfermedades generales y avitaminosis,17.200550266099
+1945,35-44,Enfermedades generales y avitaminosis,16.05293876190486
+1945,45-54,Enfermedades generales y avitaminosis,25.2234154757639
+1945,55-59,Enfermedades generales y avitaminosis,8.79267228958557
+1945,60+,Enfermedades generales y avitaminosis,5.916601431440284
+1945,desconocida,Enfermedades generales y avitaminosis,5.213446739570676
+1945,0-4,Corazón y circulatorio,33.20934600569641
+1945,5-14,Corazón y circulatorio,33.91858217728186
+1945,15-24,Corazón y circulatorio,173.49272945151898
+1945,25-34,Corazón y circulatorio,160.4770797104267
+1945,35-44,Corazón y circulatorio,26.938878901002596
+1945,45-54,Corazón y circulatorio,-56.79620180415578
+1945,55-59,Corazón y circulatorio,15.828636807555426
+1945,60+,Corazón y circulatorio,-1461.3011066663464
+1945,desconocida,Corazón y circulatorio,-58.20683948775986
+1945,0-4,Diarrea y enteritis,278.2168825139594
+1945,5-14,Diarrea y enteritis,52.79465093932559
+1945,15-24,Diarrea y enteritis,35.8480216762387
+1945,25-34,Diarrea y enteritis,5.403415021476427
+1945,35-44,Diarrea y enteritis,8.561378148621406
+1945,45-54,Diarrea y enteritis,12.505419094372503
+1945,55-59,Diarrea y enteritis,-38.04839291108763
+1945,60+,Diarrea y enteritis,-131.0679348855663
+1945,desconocida,Diarrea y enteritis,-21.390036452004864
+1945,0-4,Nefritis,14.257122811452762
+1945,5-14,Nefritis,-22.71352373412746
+1945,15-24,Nefritis,7.242140512808665
+1945,25-34,Nefritis,91.60185896321879
+1945,35-44,Nefritis,43.16002971575374
+1945,45-54,Nefritis,82.12446238653872
+1945,55-59,Nefritis,60.3185101507499
+1945,60+,Nefritis,-304.4676006356295
+1945,desconocida,Nefritis,-0.8383961117861526
+1945,0-4,Senilidad,0
+1945,5-14,Senilidad,0
+1945,15-24,Senilidad,0
+1945,25-34,Senilidad,0
+1945,35-44,Senilidad,-0.5603337296662415
+1945,45-54,Senilidad,0
+1945,55-59,Senilidad,0.18686949793421617
+1945,60+,Senilidad,57.73619743679637
+1945,desconocida,Senilidad,9.834750911300118
+1945,0-4,Suicidio,0
+1945,5-14,Suicidio,8.839628171186021
+1945,15-24,Suicidio,-10.585115342633829
+1945,25-34,Suicidio,-51.829410746483184
+1945,35-44,Suicidio,-18.397281792697644
+1945,45-54,Suicidio,9.745917154111257
+1945,55-59,Suicidio,-15.792954435960702
+1945,60+,Suicidio,-27.428470681807397
+1945,desconocida,Suicidio,4.48116646415553
+1945,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-55.76996929145585
+1945,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",57.52323930087371
+1945,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",800.1479537850847
+1945,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",2250.9159486262397
+1945,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1382.658497001467
+1945,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",405.4236431779963
+1945,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",102.89932405798791
+1945,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-35.710318979126924
+1945,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",266.5192385581207
+1945,0-4,Mal definidas y muerte repentina,-1.2185531292085336
+1945,5-14,Mal definidas y muerte repentina,60.55558274071902
+1945,15-24,Mal definidas y muerte repentina,89.56309856651896
+1945,25-34,Mal definidas y muerte repentina,188.42377489841266
+1945,35-44,Mal definidas y muerte repentina,138.58778877311664
+1945,45-54,Mal definidas y muerte repentina,122.7065400468656
+1945,55-59,Mal definidas y muerte repentina,51.691587397576995
+1945,60+,Mal definidas y muerte repentina,444.53379283737854
+1945,desconocida,Mal definidas y muerte repentina,47.20453624949372
+1946,0-4,Tifus y fiebre tifoidea,3.8436647275610536
+1946,5-14,Tifus y fiebre tifoidea,-43.561273548121335
+1946,15-24,Tifus y fiebre tifoidea,24.545129416881355
+1946,25-34,Tifus y fiebre tifoidea,-42.651398146642826
+1946,35-44,Tifus y fiebre tifoidea,-22.63834805879364
+1946,45-54,Tifus y fiebre tifoidea,-58.719455637306055
+1946,55-59,Tifus y fiebre tifoidea,9.423405404616261
+1946,60+,Tifus y fiebre tifoidea,17.44936752562891
+1946,desconocida,Tifus y fiebre tifoidea,-4.135277440259215
+1946,0-4,Otras causas,267.6489861576078
+1946,5-14,Otras causas,7.227912044384222
+1946,15-24,Otras causas,288.43500284482025
+1946,25-34,Otras causas,455.2549940469459
+1946,35-44,Otras causas,582.9981043871395
+1946,45-54,Otras causas,401.65942155641824
+1946,55-59,Otras causas,334.86044641629354
+1946,60+,Otras causas,280.7616748859661
+1946,desconocida,Otras causas,-21.889023896314313
+1946,0-4,Tuberculosis,-156.56610630191733
+1946,5-14,Tuberculosis,-69.64335237496647
+1946,15-24,Tuberculosis,667.5959281907412
+1946,25-34,Tuberculosis,299.68698778625065
+1946,35-44,Tuberculosis,457.72731528871344
+1946,45-54,Tuberculosis,222.0020645531623
+1946,55-59,Tuberculosis,277.8907744764055
+1946,60+,Tuberculosis,-25.188808968709182
+1946,desconocida,Tuberculosis,-15.506682867557723
+1946,0-4,Respiratorias y gripe,-350.2277420304926
+1946,5-14,Respiratorias y gripe,22.05147089642987
+1946,15-24,Respiratorias y gripe,80.7864060308973
+1946,25-34,Respiratorias y gripe,117.91383145517707
+1946,35-44,Respiratorias y gripe,246.94336674940348
+1946,45-54,Respiratorias y gripe,792.6963429114413
+1946,55-59,Respiratorias y gripe,488.74031476739674
+1946,60+,Respiratorias y gripe,642.767892211416
+1946,desconocida,Respiratorias y gripe,-37.93588971717769
+1946,0-4,Cáncer,15.828574163204271
+1946,5-14,Cáncer,18.876291782551743
+1946,15-24,Cáncer,18.244616109164085
+1946,25-34,Cáncer,-30.141358753307994
+1946,35-44,Cáncer,40.108307406067304
+1946,45-54,Cáncer,88.27248285526984
+1946,55-59,Cáncer,61.37438553679284
+1946,60+,Cáncer,-0.9866474919372331
+1946,desconocida,Cáncer,-22.412312677197257
+1946,0-4,Enfermedades generales y avitaminosis,18.76439203175397
+1946,5-14,Enfermedades generales y avitaminosis,1.4379131358957107
+1946,15-24,Enfermedades generales y avitaminosis,-10.291249955509295
+1946,25-34,Enfermedades generales y avitaminosis,31.324516552555988
+1946,35-44,Enfermedades generales y avitaminosis,87.37719661808778
+1946,45-54,Enfermedades generales y avitaminosis,229.2352635390955
+1946,55-59,Enfermedades generales y avitaminosis,166.47297607282198
+1946,60+,Enfermedades generales y avitaminosis,254.0112762818853
+1946,desconocida,Enfermedades generales y avitaminosis,10.62940461725395
+1946,0-4,Corazón y circulatorio,-95.51715040029691
+1946,5-14,Corazón y circulatorio,6.353209441970718
+1946,15-24,Corazón y circulatorio,158.5275893316581
+1946,25-34,Corazón y circulatorio,275.04236708203416
+1946,35-44,Corazón y circulatorio,269.0779891656012
+1946,45-54,Corazón y circulatorio,801.2248051096157
+1946,55-59,Corazón y circulatorio,753.5332063413972
+1946,60+,Corazón y circulatorio,81.56380751401453
+1946,desconocida,Corazón y circulatorio,3.03002553552463
+1946,0-4,Diarrea y enteritis,220.75265977691228
+1946,5-14,Diarrea y enteritis,34.52326867463782
+1946,15-24,Diarrea y enteritis,47.85249672558431
+1946,25-34,Diarrea y enteritis,82.88452684729006
+1946,35-44,Diarrea y enteritis,60.30754653245036
+1946,45-54,Diarrea y enteritis,211.45025245990098
+1946,55-59,Diarrea y enteritis,135.30252307512626
+1946,60+,Diarrea y enteritis,237.89617062324328
+1946,desconocida,Diarrea y enteritis,-21.022276225192385
+1946,0-4,Nefritis,-47.40873108666675
+1946,5-14,Nefritis,29.63999722108804
+1946,15-24,Nefritis,14.782689351026269
+1946,25-34,Nefritis,71.4754688986185
+1946,35-44,Nefritis,115.62940375158908
+1946,45-54,Nefritis,210.71481538272045
+1946,55-59,Nefritis,215.85884068213326
+1946,60+,Nefritis,609.7268000092815
+1946,desconocida,Nefritis,-3.487241798298909
+1946,0-4,Senilidad,0
+1946,5-14,Senilidad,0
+1946,15-24,Senilidad,0
+1946,25-34,Senilidad,0
+1946,35-44,Senilidad,-0.5603337296662415
+1946,45-54,Senilidad,0
+1946,55-59,Senilidad,0.18686949793421617
+1946,60+,Senilidad,435.8342814971327
+1946,desconocida,Senilidad,-19.863102470635894
+1946,0-4,Suicidio,0
+1946,5-14,Suicidio,7.723590988304624
+1946,15-24,Suicidio,-24.64264331436206
+1946,25-34,Suicidio,-62.268550013442706
+1946,35-44,Suicidio,18.240715829304918
+1946,45-54,Suicidio,20.382154877923107
+1946,55-59,Suicidio,-15.024161642115718
+1946,60+,Suicidio,-30.039585815324205
+1946,desconocida,Suicidio,1.7513163223977317
+1946,0-4,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",-82.39856259709006
+1946,5-14,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",71.76571480273644
+1946,15-24,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",860.0047095665366
+1946,25-34,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",1412.5690131685906
+1946,35-44,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",988.2772826027212
+1946,45-54,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",335.62702508401986
+1946,55-59,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",211.03559279968462
+1946,60+,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",158.90424706840682
+1946,desconocida,"Violencia registrada (homicidio, guerra, ejecución, accidentes)",178.73471040907253
+1946,0-4,Mal definidas y muerte repentina,-1.1015720288046358
+1946,5-14,Mal definidas y muerte repentina,71.73160726494511
+1946,15-24,Mal definidas y muerte repentina,55.70411916474162
+1946,25-34,Mal definidas y muerte repentina,149.13062390196637
+1946,35-44,Mal definidas y muerte repentina,240.53017773536118
+1946,45-54,Mal definidas y muerte repentina,317.9932447446953
+1946,55-59,Mal definidas y muerte repentina,272.4562473556122
+1946,60+,Mal definidas y muerte repentina,677.5652261227392
+1946,desconocida,Mal definidas y muerte repentina,31.193195625759422
+1936,0-4,Composición (no es violencia),-48.92477625984201
+1936,5-14,Composición (no es violencia),38.98840237375473
+1936,15-24,Composición (no es violencia),65.1326889415275
+1936,25-34,Composición (no es violencia),54.66803850162628
+1936,35-44,Composición (no es violencia),-48.06924849773015
+1936,45-54,Composición (no es violencia),-143.38906609019816
+1936,55-59,Composición (no es violencia),-117.11358082967901
+1936,60+,Composición (no es violencia),-480.96135697015455
+1936,desconocida,Composición (no es violencia),-80.07811882617239
+1937,0-4,Composición (no es violencia),-126.05919545721846
+1937,5-14,Composición (no es violencia),-60.92294262750037
+1937,15-24,Composición (no es violencia),-124.82593434016869
+1937,25-34,Composición (no es violencia),5.206465286688579
+1937,35-44,Composición (no es violencia),-143.77876034704005
+1937,45-54,Composición (no es violencia),-175.25546700537865
+1937,55-59,Composición (no es violencia),-38.940692348150236
+1937,60+,Composición (no es violencia),-1214.5265970267858
+1937,desconocida,Composición (no es violencia),-117.22165611812515
+1938,0-4,Composición (no es violencia),-65.68086259066037
+1938,5-14,Composición (no es violencia),-69.19965662864716
+1938,15-24,Composición (no es violencia),-212.14533656909958
+1938,25-34,Composición (no es violencia),113.35389492628968
+1938,35-44,Composición (no es violencia),-165.0132547242987
+1938,45-54,Composición (no es violencia),-210.97821766134388
+1938,55-59,Composición (no es violencia),-79.9337557817234
+1938,60+,Composición (no es violencia),-969.1696322101418
+1938,desconocida,Composición (no es violencia),-193.31331471229993
+1939,0-4,Composición (no es violencia),-13.004426687345873
+1939,5-14,Composición (no es violencia),-41.11590906530664
+1939,15-24,Composición (no es violencia),-132.76496991184607
+1939,25-34,Composición (no es violencia),160.64280308794213
+1939,35-44,Composición (no es violencia),-162.4012240380457
+1939,45-54,Composición (no es violencia),-212.35214051195967
+1939,55-59,Composición (no es violencia),-83.68135142044564
+1939,60+,Composición (no es violencia),-982.5461580515899
+1939,desconocida,Composición (no es violencia),-172.68948638248654
+1940,0-4,Composición (no es violencia),76.37249073629374
+1940,5-14,Composición (no es violencia),20.03170740541119
+1940,15-24,Composición (no es violencia),-47.34699732302513
+1940,25-34,Composición (no es violencia),139.93086811426025
+1940,35-44,Composición (no es violencia),-4.119984516746372
+1940,45-54,Composición (no es violencia),-33.14052225056915
+1940,55-59,Composición (no es violencia),-17.045480005288912
+1940,60+,Composición (no es violencia),-84.22468037730177
+1940,desconocida,Composición (no es violencia),-87.05110110136212
+1941,0-4,Composición (no es violencia),-196.58878186760938
+1941,5-14,Composición (no es violencia),-34.221879542784045
+1941,15-24,Composición (no es violencia),-97.74062498890672
+1941,25-34,Composición (no es violencia),208.83697404844406
+1941,35-44,Composición (no es violencia),17.628246751738864
+1941,45-54,Composición (no es violencia),-67.23239920819485
+1941,55-59,Composición (no es violencia),44.214193082204574
+1941,60+,Composición (no es violencia),-508.0429833522144
+1941,desconocida,Composición (no es violencia),-97.17510118548925
+1942,0-4,Composición (no es violencia),46.84505040305652
+1942,5-14,Composición (no es violencia),15.493663276316484
+1942,15-24,Composición (no es violencia),-69.65469474056299
+1942,25-34,Composición (no es violencia),267.54920423295533
+1942,35-44,Composición (no es violencia),41.20265546312377
+1942,45-54,Composición (no es violencia),-58.30262646505231
+1942,55-59,Composición (no es violencia),78.014318448181
+1942,60+,Composición (no es violencia),471.33902598830934
+1942,desconocida,Composición (no es violencia),-71.17073600282212
+1943,0-4,Composición (no es violencia),46.83776889951536
+1943,5-14,Composición (no es violencia),28.646532834562493
+1943,15-24,Composición (no es violencia),-67.73243514712391
+1943,25-34,Composición (no es violencia),315.3354177473531
+1943,35-44,Composición (no es violencia),50.97068767245401
+1943,45-54,Composición (no es violencia),-80.14483754295915
+1943,55-59,Composición (no es violencia),-11.955218135417773
+1943,60+,Composición (no es violencia),678.0947987222412
+1943,desconocida,Composición (no es violencia),-75.71048375645816
+1944,0-4,Composición (no es violencia),44.91490837790906
+1944,5-14,Composición (no es violencia),65.11785189787987
+1944,15-24,Composición (no es violencia),-25.083115020144792
+1944,25-34,Composición (no es violencia),396.3454650914618
+1944,35-44,Composición (no es violencia),43.92085813756185
+1944,45-54,Composición (no es violencia),-103.92628259054494
+1944,55-59,Composición (no es violencia),-31.66676809280702
+1944,60+,Composición (no es violencia),853.9975463458943
+1944,desconocida,Composición (no es violencia),-84.02422422526827
+1945,0-4,Composición (no es violencia),87.21049369070059
+1945,5-14,Composición (no es violencia),73.68849341505108
+1945,15-24,Composición (no es violencia),-61.46519497322891
+1945,25-34,Composición (no es violencia),438.2011953963917
+1945,35-44,Composición (no es violencia),-27.005598692763066
+1945,45-54,Composición (no es violencia),-178.88852317698942
+1945,55-59,Composición (no es violencia),-124.31089308816397
+1945,60+,Composición (no es violencia),583.8098321490087
+1945,desconocida,Composición (no es violencia),-85.47502463638865
+1946,0-4,Composición (no es violencia),57.30672079212188
+1946,5-14,Composición (no es violencia),60.82244256401213
+1946,15-24,Composición (no es violencia),-55.73710280118829
+1946,25-34,Composición (no es violencia),520.8818872698841
+1946,35-44,Composición (no es violencia),1.5501870215595113
+1946,45-54,Composición (no es violencia),-252.30620361322036
+1946,55-59,Composición (no es violencia),-141.82206504589135
+1946,60+,Composición (no es violencia),90.58220547326503
+1946,desconocida,Composición (no es violencia),-70.31244282523232

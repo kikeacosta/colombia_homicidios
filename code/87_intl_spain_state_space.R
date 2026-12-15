@@ -16,23 +16,37 @@
 # can drift away from it through u, as slowly as it did before the war.
 # observations:
 #   log(Dm / Df)        = g(rho_t + u, eta) + e      every year, pi = 0.95
-#   logit(V_reg / D)    = eta + beta_p + e           1936-1939 and 1940
-#                         (registered homicide + war + executions, 83).
+#   logit(V_reg / D)    = eta + beta_p + e           1933-1946 (no causes for
+#                         1926-1932 and 1936-1938 in the cause file;
+#                         1936-1940 come from 83):
+#                         1933-1935  registered homicide + war + executions
+#                                    (92), beta = 0: in peace the registry is
+#                                    taken as complete
+#                         1936-1940  the same (83); beta_1936_1939, beta_1940
+#                         1941-1946  the abridged list has no war or execution
+#                                    rubric, so they fall in "other violent or
+#                                    accidental deaths": V_reg = homicide + the
+#                                    excess of that rubric over the province's
+#                                    1933 + 1935 level of accidents and other
+#                                    violent deaths (detailed list, rubrics
+#                                    172-195), carried on with the national
+#                                    pre-war trend of deaths; beta_1941_1946 (1944-1946
+#                                    added on 13 December 2026)
 #                         beta_p < 0 is how much of the violence the registry
-#                         holds, one value for 1936-1939 and one for 1940,
-#                         estimated: the registry is a floor, not the truth.
-#   logit(0.003)        = eta + e, sd 1               1926-1935: a weak anchor
-#                         at the pre-war level of homicide in Spain (about
-#                         1,000-1,200 a year among 400,000 deaths); the
-#                         causes of those years are not transcribed
-# 1941-1942 have homicide only (abridged list) and are not used as
-# observations: violence there comes from the sex ratio alone, as in 80.
+#                         holds, estimated: the registry is a floor, not the
+#                         truth.
+#   logit(v_pre)        = eta + e, sd 1               1926-1932: a weak anchor
+#                         at the national registered share of 1933 + 1935
+# (before the cause file of 92, 1941-1943 were not observed and 1926-1935
+# had the weak anchor at 0.003; that version is in git history, commit
+# 4761056, and is compared in the report.)
 # eta moves with sd s_eta_war from 1936 on and with a fixed 0.1 before.
 # s_u and s_0 by maximum likelihood on 1926-1935 (see below why), then
-# s_eta_war, s_reg, beta_3639 and beta_40 on all years; extended Kalman
+# s_eta_war, s_reg and the three betas on all years; extended Kalman
 # filter and smoother by province.
 #
 # input    data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv
+#          data_input/reference/spain_ine_deaths_province_cause_groups_sex_1933-1946.csv (92)
 #          output/tables/intl_spain_causes_check.csv (83)
 #          output/tables/intl_spain_excess_male_1936-1946.csv (80)
 # output   output/tables/intl_spain_state_space.csv
@@ -43,7 +57,7 @@
 rm(list = ls()); gc(); source("code/00_setup.R")
 options(width = 220)
 pi_m <- 0.95
-v_pre <- 0.003
+v_pre <- 0.003     # replaced below by the registered share of 1933 + 1935
 war <- 1936:1946   # years where eta moves with s_eta_war (from 1936 on)
 s_eta_pre <- 0.1   # 1927-1935: fixed; the anchor there is a constant, so it cannot be estimated
 z90 <- qnorm(0.95)
@@ -59,6 +73,24 @@ lab <- sp |> filter(!is.na(province_code), year == max(year)) |> distinct(provin
 pv <- sort(unique(w$province_code)); yrs <- 1926:1946
 reg <- read_csv("output/tables/intl_spain_causes_check.csv", show_col_types = FALSE, col_types = cols(province_code = col_character())) |>
   filter(year <= 1940) |> select(year, province_code, violent_reg)
+# registered violence from the cause groups (92): 1933-1935 and 1941-1946
+cg <- read_csv("data_input/reference/spain_ine_deaths_province_cause_groups_sex_1933-1946.csv", show_col_types = FALSE,
+               col_types = cols(province_code = col_character(), item = col_character())) |>
+  filter(group %in% c(2, 4)) |> summarise(d = sum(deaths), .by = c(year, province_code, group)) |>
+  pivot_wider(names_from = group, values_from = d, names_prefix = "g", values_fill = 0)
+nt <- w |> summarise(d = sum(total), .by = year)
+slope <- coef(lm(log(d) ~ year, data = filter(nt, year <= 1935)))[2]
+acc0 <- cg |> filter(year %in% c(1933, 1935)) |> summarise(acc0 = mean(g4), .by = province_code)
+reg_cg <- cg |> left_join(acc0, by = "province_code") |>
+  mutate(acc_exp = acc0 * exp(slope * (year - 1934)),
+         violent_reg = ifelse(year >= 1941, g2 + pmax(0, g4 - acc_exp), g2)) |>
+  filter(year %in% c(1933:1935, 1941:1946)) |> select(year, province_code, violent_reg)
+cat("registered violence from the cause groups, national:",
+    paste(summarise(reg_cg, v = round(sum(violent_reg)), .by = year) |> mutate(s = paste(year, v)) |> pull(s), collapse = "; "), "\n")
+reg <- bind_rows(reg, reg_cg)
+v_pre <- with(reg_cg |> filter(year %in% c(1933, 1935)) |> summarise(v = sum(violent_reg)) |>
+                cbind(d = sum(nt$d[nt$year %in% c(1933, 1935)])), v / d)
+cat("weak anchor for 1926-1932: registered violent share 1933 + 1935 =", signif(v_pre, 3), "\n")
 
 # national non-violent log sex ratio: pre-war level and trend
 nat <- w |> filter(year <= 1935) |> summarise(m = sum(male), f = sum(female), .by = year) |>
@@ -71,10 +103,13 @@ md <- expand_grid(province_code = pv, year = yrs) |>
   left_join(reg, by = c("year", "province_code")) |>
   mutate(rho = if (trend) predict(fr, newdata = tibble(year = year)) else mean(nat$rho),
          y_sr = ifelse(!is.na(male) & male > 0 & female > 0, log(male / female), NA), q_sr = 1 / male + 1 / female,
-         y_reg = ifelse(!is.na(violent_reg) & violent_reg > 0, qlogis(violent_reg / total), NA),
-         q_reg = 1 / violent_reg + 1 / (total - violent_reg),
-         per = case_when(year %in% 1936:1939 ~ 1L, year == 1940 ~ 2L, TRUE ~ NA_integer_),
-         y_pre = ifelse(year <= 1935 & !is.na(total), qlogis(v_pre), NA)) |>
+         # 0.5 added so that a province with no registered violence in a
+         # peace year still counts (as a small share with a large variance)
+         y_reg = ifelse(!is.na(violent_reg), qlogis((violent_reg + 0.5) / (total + 1)), NA),
+         q_reg = 1 / (violent_reg + 0.5) + 1 / (total - violent_reg + 0.5),
+         per = case_when(year %in% 1933:1935 ~ 0L, year %in% 1936:1939 ~ 1L, year == 1940 ~ 2L, year %in% 1941:1946 ~ 3L,
+                         TRUE ~ NA_integer_),
+         y_pre = ifelse(year <= 1932 & !is.na(total), qlogis(v_pre), NA)) |>
   arrange(province_code, year)
 
 g_sr <- function(delta, eta) {
@@ -83,7 +118,7 @@ g_sr <- function(delta, eta) {
 }
 
 kf <- function(z, par, smooth = FALSE) {
-  s_ep <- par[1]; s_ew <- par[2]; s_u <- par[3]; s_0 <- par[4]; s_r <- par[5]; beta <- par[6:7]
+  s_ep <- par[1]; s_ew <- par[2]; s_u <- par[3]; s_0 <- par[4]; s_r <- par[5]; beta <- c(0, par[6:8])   # first: 1933-1935, beta = 0
   n <- nrow(z); x <- c(qlogis(v_pre), 0); P <- diag(c(1, 0.3)^2); ll <- 0
   if (smooth) { xp <- xf <- matrix(NA, n, 2); Pp <- Pf <- array(NA, c(2, 2, n)) }
   upd <- function(H, innov, R) {
@@ -94,7 +129,7 @@ kf <- function(z, par, smooth = FALSE) {
     if (t > 1) P <- P + diag(c(ifelse(z$year[t] %in% war, s_ew, s_ep)^2, s_u^2))
     if (smooth) { xp[t, ] <- x; Pp[, , t] <- P }
     if (!is.na(z$y_pre[t])) upd(c(1, 0), z$y_pre[t] - x[1], 1)
-    if (!is.na(z$y_reg[t])) upd(c(1, 0), z$y_reg[t] - x[1] - beta[z$per[t]], s_r^2 + z$q_reg[t])
+    if (!is.na(z$y_reg[t])) upd(c(1, 0), z$y_reg[t] - x[1] - beta[z$per[t] + 1], s_r^2 + z$q_reg[t])
     if (!is.na(z$y_sr[t])) {
       # iterated extended Kalman update: the identity is relinearised at the
       # updated state until it settles. with one linearisation at the prior,
@@ -135,21 +170,21 @@ parts <- split(md, md$province_code)
 # faster than in peace.
 # stage 1: s_u and s_0 from 1926-1935
 parts_pre <- split(filter(md, year <= 1935), filter(md, year <= 1935)$province_code)
-nll_pre <- function(lp) -sum(vapply(parts_pre, kf, numeric(1), par = c(s_eta_pre, 1, exp(lp), 1, 0, 0)))
+nll_pre <- function(lp) -sum(vapply(parts_pre, kf, numeric(1), par = c(s_eta_pre, 1, exp(lp), 1, 0, 0, 0)))
 o1 <- optim(log(c(0.01, 0.02)), nll_pre, method = "BFGS")
 s_u <- exp(o1$par[1]); s_0 <- exp(o1$par[2])
 cat("stage 1 (1926-1935): s_u", round(s_u, 4), "| s_0", round(s_0, 4), "\n")
 # stage 2: the rest, from all years
-expand <- function(lp) c(s_eta_pre, exp(lp[1]), s_u, s_0, exp(lp[2]), lp[3:4])
+expand <- function(lp) c(s_eta_pre, exp(lp[1]), s_u, s_0, exp(lp[2]), lp[3:5])
 nll <- function(lp) -sum(vapply(parts, kf, numeric(1), par = expand(lp)))
 best <- NULL
-for (s in list(c(log(1), log(0.3), -0.3, -0.5), c(log(0.6), log(0.15), -0.1, -0.1))) {
+for (s in list(c(log(1), log(0.3), -0.3, -0.5, -0.5), c(log(0.6), log(0.15), -0.1, -0.1, -1))) {
   o <- optim(s, nll, method = "BFGS", control = list(maxit = 500))
   if (is.null(best) || o$value < best$value) best <- o
 }
-par <- setNames(expand(best$par), c("s_eta_pre", "s_eta_war", "s_u", "s_0", "s_reg", "beta_1936_1939", "beta_1940"))
+par <- setNames(expand(best$par), c("s_eta_pre", "s_eta_war", "s_u", "s_0", "s_reg", "beta_1936_1939", "beta_1940", "beta_1941_1946"))
 cat("loglik", round(-best$value, 1), "| convergence", best$convergence, "\n"); print(round(par, 4))
-cat("share of violence the registry holds (exp(beta), on the odds scale): 1936-1939", round(exp(par[6]), 2), "| 1940", round(exp(par[7]), 2), "\n")
+cat("share of violence the registry holds (exp(beta), on the odds scale): 1936-1939", round(exp(par[6]), 2), "| 1940", round(exp(par[7]), 2), "| 1941-1946", round(exp(par[8]), 2), "\n")
 write_csv(tibble(term = names(par), estimate = par, loglik = -best$value, convergence = best$convergence),
           paste0("output/tables/intl_spain_state_space_parameters", sfx, ".csv"))
 
