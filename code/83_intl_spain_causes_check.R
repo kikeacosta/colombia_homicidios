@@ -3,7 +3,7 @@
 #     against the violent causes registered by province and sex
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Registered causes by province and sex, transcribed from the INE volumes
-# (data_input/reference/spain_ine_deaths_province_cause_sex_1936-1942.csv):
+# (data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv):
 #   1936-1940, detailed international list: homicide (by firearm, by cutting
 #     instrument, other), war wounds and other war items, execution of
 #     civilians by the belligerent armies, judicial execution; also violent
@@ -20,7 +20,7 @@
 # registered pi, and whether the male excess of 1940-1942 shows up in the
 # ill-defined causes.
 #
-# input    data_input/reference/spain_ine_deaths_province_cause_sex_1936-1942.csv
+# input    data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv
 #          output/tables/intl_spain_excess_male_1936-1946.csv (80)
 #          data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv
 # output   output/tables/intl_spain_causes_check.csv
@@ -29,7 +29,7 @@
 rm(list = ls()); gc(); source("code/00_setup.R")
 options(width = 220)
 
-ca <- read_csv("data_input/reference/spain_ine_deaths_province_cause_sex_1936-1942.csv", show_col_types = FALSE,
+ca <- read_csv("data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv", show_col_types = FALSE,
                col_types = cols(province_code = col_character(), item = col_character()))
 grp <- function(label, year) case_when(
   grepl("infantic", label, ignore.case = TRUE) ~ "other",

@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 93. Spain 1926-1946: does a mortality crisis move the sex ratio of the
+# 95. Spain 1926-1946: does a mortality crisis move the sex ratio of the
 #     non-violent deaths? Calibration where there is little violence, and the
 #     excess-male estimate (80) with a crisis-adjusted sex ratio
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -30,7 +30,7 @@
 # be correlated with the crisis; this is why the samples are compared.
 #
 # input    data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv
-#          data_input/reference/spain_ine_deaths_province_cause_sex_1936-1942.csv
+#          data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv
 # output   output/tables/intl_spain_crisis_sex_ratio_beta.csv
 #          output/tables/intl_spain_crisis_sex_ratio.csv
 #          figures/09_international/spain_crisis_sex_ratio.png
@@ -46,9 +46,11 @@ w <- sp |> filter(!is.na(province_code), !grepl("+", province_code, fixed = TRUE
 lab <- sp |> filter(!is.na(province_code), year == max(year)) |> distinct(province_code, province)
 
 # registered violence by province, sex and year (same groups as 83)
-ca <- read_csv("data_input/reference/spain_ine_deaths_province_cause_sex_1936-1942.csv", show_col_types = FALSE,
+ca <- read_csv("data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv", show_col_types = FALSE,
                col_types = cols(province_code = col_character(), item = col_character())) |>
-  filter(province != "TOTALES")
+  # 1933-1935 are also in the file now; kept out so that peace years 1926-1935
+  # are treated alike (no causes before 1933)
+  filter(province != "TOTALES", year >= 1936)
 violent_item <- function(label) !grepl("infantic", label, ignore.case = TRUE) & (
   (grepl("homicid", label, ignore.case = TRUE) & !grepl("accidente, homi", label, ignore.case = TRUE)) |
     grepl("guerra|bombard", label, ignore.case = TRUE) | grepl("ejecuci", label, ignore.case = TRUE))
