@@ -139,3 +139,9 @@ Confirmamos que no hay una base legible por máquina provincia × sexo × edad �
   - La serie de causas del MPIDR para España (Vallin/Meslé, Kirk).
   - Repositorios en Zenodo o Digital.CSIC con el MNP provincial 1936–46. Busqué en general y no hallé ninguno.
 - No confirmé si la cobertura de INEbase Historia para 1936, 1937, 1940 y 1943–46 está completa.
+
+## Addendum 2026-12-16: Manzano y Cebolla-Boado
+
+- Cebolla-Boado y Manzano (2025), *Demographic Research* 53(35): 1113-1144, DOI 10.4054/DemRes.2025.53.35 [texto completo]. Efectos de la guerra en fratría, trabajo infantil y mortalidad infantil (ES-91, regresión en discontinuidad). Intensidad de la guerra: provincias por encima/debajo de la mediana del % de población muerta en operaciones militares según Salas (1977). No estiman violencia.
+- Manzano y Cebolla-Boado (2026), "Violent Conflict and Family Investment in Education", *Sociological Science* 13: 1354-1381 [solo resumen; el PDF y el suplemento dan 404]. Inversión educativa; diseño parecido.
+- Conclusión: no compiten; son usuarios potenciales de una medida provincial de violencia.

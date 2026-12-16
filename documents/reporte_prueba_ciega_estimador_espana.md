@@ -501,7 +501,7 @@ El exceso de hombres sigue: 8.900, 11.500, 7.700 y 15.200. En 1943–45, el 83�
 4. **Una serie anual de la mortalidad en prisiones.** La literatura da unas 7.600 muertes documentadas en 24 provincias y unas 20.000 proyectadas (Rodríguez Teijeiro, 2015), sin serie por año ni por provincia de origen. Las Memorias de la Dirección General de Prisiones podrían darla.
 5. **Desplazados, refugiados y exilio de 1939 por provincia.** Hoy inflan el exceso no violento de las provincias que recibieron gente (Jaén, Almería, Murcia, Alicante).
 6. **Bombardeos:** la tabla por provincia de *España en llamas* (2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937). La corrección de Badajoz (+9 %) no tiene cifra de bombardeos que la respalde (puede reflejar mujeres de la represión de 1936), y la de Oviedo (+15 %) no tiene recuento del asedio. Las ~9.300 muertes publicadas son un mínimo: solo la Comunitat Valenciana suma 2.065.
-7. **Leer en el original** las fuentes que la revisión de literatura solo vio de segunda mano: Salas (1977), Díez Nicolás (1985), Ortega y Silvestre (2006), Del Arco Blanco (2021, 2025) y Manzano y Cebolla-Boado (2026, *Sociological Science*), este último posible trabajo competidor. La lista completa está en la [revisión de literatura](revision_literatura_demografia_historica_espana.html).
+7. **Leer en el original** las fuentes que la revisión de literatura solo vio de segunda mano: Salas (1977), Díez Nicolás (1985), Ortega y Silvestre (2006), Del Arco Blanco (2021, 2025) y Ledesma y Leira-Castiñeira (2025). La lista completa está en la [revisión de literatura](revision_literatura_demografia_historica_espana.html).
 
 ## 9. Qué aporta este análisis
 
@@ -536,7 +536,7 @@ Hasta donde muestra la revisión de literatura (diciembre de 2026), estos result
 - **Las muertes nunca inscritas.** Si una provincia no registró a sus fusilados de ninguna forma, el método tampoco los ve.
 - **Los nombres.** Es un método demográfico; complementa los recuentos nominales, no los sustituye.
 - **Una cifra de violencia de 1943–46.** Las 40.000–45.000 superan lo que la literatura atribuye a represión y guerrilla; se leen como exceso en causas violentas o accidentales (sección 6.8).
-- **Certeza sobre la novedad.** La [revisión de literatura](revision_literatura_demografia_historica_espana.html) no encontró precedentes para la separación de hambre y violencia, la huella por edad ni la prueba ciega, pero leyó varias fuentes clave solo de segunda mano y no revisó un trabajo reciente que puede competir: Manzano y Cebolla-Boado (2026, *Sociological Science*).
+- **Certeza sobre la novedad.** La [revisión de literatura](revision_literatura_demografia_historica_espana.html) no encontró precedentes para la separación de hambre y violencia, la huella por edad ni la prueba ciega, pero leyó varias fuentes clave solo de segunda mano. Los trabajos recientes más cercanos, de Cebolla-Boado y Manzano (2025, *Demographic Research*; 2026, *Sociological Science*), no compiten: usan como exposición a la guerra las muertes por operaciones militares de Salas por provincia, porque no hay una medida provincial validada. Son usuarios potenciales de estas estimaciones.
 
 ### 9.4 Dónde está la contribución, según la literatura
 
