@@ -9,6 +9,37 @@ coding is poor. This repository builds a municipal model of violent deaths
 1985-2017 on that signal, decomposes the sex ratio by cause of death, and
 studies why the relationship breaks down in some departments before ~1998.
 
+## Four projects in one repository
+
+The repository has grown into four projects that share code, data and output
+folders. Only the script numbers (and the `intl_` prefix) separate them.
+
+![Map of the four projects](figures/00_proyecto/mapa_proyectos.svg)
+
+| Project | What it does | Scripts | Main documents |
+|---|---|---|---|
+| 1. Demographic reconstruction of Colombia | Population and mortality from the censuses and the 1923-1984 yearbooks: registration completeness (GGB, DDM), comparison with WPP, cohort-component reconstruction, adjusted mortality database | `10`-`14`, `18`, `19` (completeness), `21`-`47`, `50`-`53`, `60`-`63`, `historical/` | `output/mortalidad_colombia/`, `documents/inventario_*` |
+| 2. Homicides from the sex ratio of deaths (Colombia) | Two generations: the municipal zero-inflated model 1985-2017 (`07`), and the departmental state-space model 1915-2019 (`65`) with the correction from registered to total homicides (`67`) | `00`-`09`, `15`-`17`, `20`, `65`-`69` | `documents/modelo_homicidios_departamental.md` |
+| 3. The model in the Americas | The state-space model of `65` as functions (`70`), applied to Brazil, Mexico, the United States and Ecuador with hidden-block validation; tells where the sex ratio helps (violence above ~10 % of deaths) | `70`-`78`, `86`, `88`-`90` | `documents/reporte_validacion_internacional.md` |
+| 4. The Spanish Civil War, 1936-1946 | Violent deaths by province from the excess of male deaths (direct estimator, `80`) and the state-space model (`87`); hunger and violence separated by age and cause in 1940-1942. Data collection (OCR of the INE volumes) is separate from the modelling | modelling: `79`-`85`, `87`, `91`, `93`, `95`-`97`, `99`; data: `92`, `94`, `94b`, `98`, `spain_ocr/` | `documents/reporte_prueba_ciega_estimador_espana.md` |
+
+How they connect:
+
+- All methods solve the same accounting identity: the male/female ratio of
+  all deaths depends on the share of violent deaths, the share of men among
+  the victims and the sex ratio of non-violent deaths.
+- The reconstruction does not enter the estimation of `65`. It corrects the
+  level afterwards: `67` takes registered homicides to totals with a
+  completeness index built from the adjusted rates of `42`.
+- `70` turns the core of `65` into functions used by the Americas (`72`) and
+  by Spain (`87`).
+- The comparison of methods (`82`, `86`, `88`, `90`) feeds back into the
+  Colombia model: wider backward intervals, the logit version, and the
+  periods where the sex ratio adds little (before 1966).
+
+How much each component adds to the whole:
+`documents/mapa_proyecto_y_utilidad.md`.
+
 ## Findings so far
 
 The pre-1998 failure is a registration-completeness problem concentrated in
