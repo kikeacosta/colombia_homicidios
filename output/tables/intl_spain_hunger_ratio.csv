@@ -1,0 +1,24 @@
+year,R,method,R_lo,R_hi
+1940,1.5264963132618796,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",0.1995034400507296,5.612276487034762
+1941,1.9892446246077018,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",1.0759823104485216,7.481854960355057
+1942,3.2257362923439086,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",-20.472493409900526,12.674674739197823
+1940-1942,2.084292617252558,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",0.7302882386594183,7.634362107707981
+1940,2.7346262216703225,low violence: lowest fifth of registered violence 1936-1940,NA,NA
+1941,2.2674270082457584,low violence: lowest fifth of registered violence 1936-1940,NA,NA
+1942,2.8228242042849865,low violence: lowest fifth of registered violence 1936-1940,NA,NA
+1940-1942,2.474445710253929,low violence: lowest fifth of registered violence 1936-1940,NA,NA
+1940,0.559576930083668,"all provinces: regression on women, controlling for violence 1936-1940",0.020498907435677605,0.9284913693171045
+1941,1.7239898186383085,"all provinces: regression on women, controlling for violence 1936-1940",1.0912124871735966,2.0999626308445536
+1942,0.9513589577082416,"all provinces: regression on women, controlling for violence 1936-1940",0.44679715632212913,1.0886083708140135
+1940-1942,1.2465117723378667,"all provinces: regression on women, controlling for violence 1936-1940",0.7803977214695776,1.352410699378781
+1936,0.01803599889152251,"97: national, joint 15-44 + 45-59",NA,NA
+1937,2.1411317860771626,"97: national, joint 15-44 + 45-59",NA,NA
+1938,1.0571724824123956,"97: national, joint 15-44 + 45-59",NA,NA
+1939,0.90707624416318,"97: national, joint 15-44 + 45-59",NA,NA
+1940,3.2945925162296654,"97: national, joint 15-44 + 45-59",NA,NA
+1941,2.614733358256428,"97: national, joint 15-44 + 45-59",NA,NA
+1942,1.9897174920412748,"97: national, joint 15-44 + 45-59",NA,NA
+1943,-7.531269718410885,"97: national, joint 15-44 + 45-59",NA,NA
+1944,9.24509640705636,"97: national, joint 15-44 + 45-59",NA,NA
+1945,-0.559360715239611,"97: national, joint 15-44 + 45-59",NA,NA
+1946,6.792147355450796,"97: national, joint 15-44 + 45-59",NA,NA

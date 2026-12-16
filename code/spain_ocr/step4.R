@@ -7,7 +7,8 @@ cl[, ng := lengths(gl)]
 # the ditto sign (zero) is a short mark: a cell whose glyphs are all well below
 # the height of a digit reads 0
 hmed <- median(unlist(lapply(gl, function(g) sapply(g, nrow))))
-ditto <- sapply(gl, function(g) !OLDSTYLE && length(g) > 0 && all(sapply(g, nrow) < 0.8 * hmed))
+# (a ditto sign is about one digit wide; "22" printed small is two)
+ditto <- sapply(gl, function(g) { if (OLDSTYLE || !length(g) || !all(sapply(g, nrow) < 0.8 * hmed)) return(FALSE); x <- do.call(rbind, lapply(g, attr, "x")); diff(range(x)) + 1 < 1.5 * tr$dw })
 for (i in which(ditto)) gl[[i]] <- list()
 cl[, ng := lengths(gl)]; cat("ditto cells", sum(ditto), "
 ")

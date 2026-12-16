@@ -1,6 +1,6 @@
 # Spain INE volumes: digit reader for the tables of deaths
 
-These are prototype scripts. They read the scanned yearly volumes of the INE (*Movimiento natural de la población de España*, 1933-1946) in `D:/data/spain_mortality/`. Their working copies, with the intermediate `.rds` files and logs, are in `D:/data/spain_mortality/work/`.
+These are prototype scripts. They read the scanned yearly volumes of the INE (*Movimiento natural de la población de España*, 1933-1946) in `data_input/spain_mortality/` of the main checkout (`C:/Users/kikep/gits/colombia_homicidios`, not versioned; set `SPAIN_DATA` to use another folder). Their working copies, with the intermediate `.rds` files and logs, are in `data_input/spain_mortality/work/`. Until 2026-11-25 they lived in `D:/data/spain_mortality/`, an external drive that kept disconnecting.
 
 | File | What it does |
 |---|---|
@@ -12,7 +12,7 @@ These are prototype scripts. They read the scanned yearly volumes of the INE (*M
 | `assemble.R`, `review.R` | Assemble the cells into a table and list the cells to review. |
 | `run_all.sh` | Runs steps 1, 2 and 4 for the 15-44 pages of every year (page numbers per year inside). |
 | `find_age2.R` | Finds the pages of the table "Defunciones clasificadas por edades y provincias" in each volume, from the PDF text layer. |
-| `merge_causes.R`, `causes_agent_brief.md` | Merge and check the violent causes by province and sex for 1936-1942, which agents transcribed from the page images. This is the source of `data_input/reference/spain_ine_deaths_province_cause_sex_1936-1942.csv`. |
+| `merge_causes.R`, `causes_agent_brief.md`, `causes_agent_brief_1933-1935.md` | Merge and check the violent causes by province and sex for 1933-1942, which agents transcribed from the page images (1936-1942 with the first brief, 1933-1935 with the second). This is the source of `data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv`. Run it from the project root. Every column adds up to its printed total. The all-causes column matches the deaths by province and sex in every year that prints it. The 1934 volume has no all-causes column in this table, so 1934 has 9 items. In 1933-1935 the homicide items 172-175 add up to the separate table "Homicidio (Rúbrica núm. 41)"; in 1934 they also match it province by province. |
 
 ## State
 

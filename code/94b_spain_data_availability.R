@@ -1,14 +1,13 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 94. Spain 1926-1946: which data exist, which we have, which are in progress
+# 94b. Spain 1926-1946: which data exist, which we have, which are in progress
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # A status chart for the Spain report: one row per data source, one segment
 # per run of years with the same status. The status table is written by hand
-# from the state of the repository and of the Spain data session on
-# 2026-12-13:
-#   - main: data_input/reference/spain_*.csv (used by scripts 79-93)
-#   - branch claude/spain-mortality-data-2ef66c: violent causes 1933-1935
-#   - branch claude/spain-mortality-2d8c03: cause groups 1933-1943 and ages
-#     15-44 for 1943-1946; national table of causes by age in progress
+# from the state of the repository on 2026-12-15, after merging the Spain
+# data branches (claude/spain-mortality-data-2ef66c, claude/spain-mortality-2d8c03):
+#   - data_input/reference/spain_*.csv, used by scripts 79-99
+#   (written as 94 on another branch; renamed 94b because the data session's
+#   94_spain_national_cause_age.R has the number)
 #   - D:/data/spain_mortality: INE volumes 1933-1946 (whole), 1926-1932 (only
 #     the summary page of deaths by province)
 #   - existing_datasets.md in that folder: sources found online, not downloaded
@@ -38,18 +37,17 @@ status_ink  <- c(used = "#ffffff", branch = "#ffffff", progress = "#ffffff",
 rows <- tibble::tribble(
   ~group, ~source, ~from, ~to, ~status,
   "INE, por provincia", "Defunciones por sexo", 1926, 1946, "used",
-  "INE, por provincia", "Causas violentas por sexo\n(homicidio, guerra, ejecuciones)", 1933, 1935, "branch",
-  "INE, por provincia", "Causas violentas por sexo\n(homicidio, guerra, ejecuciones)", 1936, 1942, "used",
-  "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1933, 1935, "branch",
+  "INE, por provincia", "Causas violentas por sexo\n(homicidio, guerra, ejecuciones)", 1933, 1942, "used",
+  "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1933, 1935, "used",
   "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1936, 1938, "pdf",
-  "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1939, 1943, "branch",
-  "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1944, 1946, "pdf",
-  "INE, por provincia", "Edad simple 15–44 por sexo\n(provisional: falta 2.ª lectura)", 1933, 1942, "used",
-  "INE, por provincia", "Edad simple 15–44 por sexo\n(provisional: falta 2.ª lectura)", 1943, 1946, "branch",
+  "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1939, 1946, "used",
+  "INE, por provincia", "Edad simple 15–44 por sexo\n(leída dos veces a ciegas)", 1933, 1946, "used",
   "INE, por provincia", "Todas las edades por sexo", 1926, 1932, "online",
   "INE, por provincia", "Todas las edades por sexo", 1933, 1946, "pdf",
   "INE, nacional", "Causas × edad × sexo", 1926, 1932, "online",
-  "INE, nacional", "Causas × edad × sexo", 1933, 1946, "progress",
+  "INE, nacional", "Causas × edad × sexo", 1933, 1933, "used",
+  "INE, nacional", "Causas × edad × sexo", 1934, 1934, "pdf",
+  "INE, nacional", "Causas × edad × sexo", 1935, 1946, "used",
   "INE, nacional", "Serie histórica INE (datos.gob.es)\nprovincia × sexo, por mes desde 1941", 1930, 1946, "online",
   "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad)", 1926, 1946, "online",
   "Otras fuentes", "Censos 1930 y 1940\n(población por provincia, sexo, edad)", 1930, 1930, "online",
@@ -86,8 +84,8 @@ fig <- ggplot(rows) +
   facet_grid(group ~ ., scales = "free_y", space = "free_y", switch = "y") +
   labs(x = NULL, y = NULL,
        title = "España 1926–1946: qué datos de mortalidad existen y cuáles tenemos",
-       subtitle = "Estado al 13 de diciembre de 2026. Cada barra es un tramo de años con el mismo estado.",
-       caption = "\"Usado\": en data_input/reference de la rama principal, usado por los scripts 79–93. \"Transcrito\": en las ramas de la sesión de datos de España, aún sin fusionar.\nLos volúmenes 1926–1932 descargados solo tienen la hoja resumen de defunciones por provincia y sexo.") +
+       subtitle = "Estado al 15 de diciembre de 2026. Cada barra es un tramo de años con el mismo estado.",
+       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. Ya no queda nada transcrito sin fusionar.\nLos volúmenes 1926–1932 descargados solo tienen la hoja resumen de defunciones por provincia y sexo.") +
   guides(fill = guide_legend(nrow = 2, byrow = TRUE,
                              override.aes = list(colour = c(NA, NA, NA, NA, "#8a8a8a", "#8a8a8a"),
                                                  linetype = c(1, 1, 1, 1, 1, 2)))) +

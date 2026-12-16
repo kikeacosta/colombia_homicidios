@@ -23,9 +23,9 @@
 # years, but hunger can also raise the deaths of young men (prisons,
 # conscripts, forced labour), which this test counts at 15-44.
 #
-# input    data_input/reference/spain_ine_deaths_province_sex_age15-44_provisional.csv
-#            (PROVISIONAL, 1933-1946: digitised by the Spain data session, 2026-11-25/27;
-#            nearly every column adds up to its printed total; second reading pending)
+# input    data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946.csv
+#            (1933-1946: digitised by the Spain data session, 2026-11-25/27, and read
+#            a second time blind on 2026-12-15; the 19 cells that differed resolved on the image)
 #          data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv
 #          output/tables/intl_spain_causes_check.csv (83)
 # output   output/tables/intl_spain_ages_15_44_national.csv
@@ -38,7 +38,7 @@ pi_m <- 0.95
 base_yrs <- c(1933, 1935)
 H <- function(m, f, r) (m - r * f) / (pi_m - r * (1 - pi_m))
 
-a <- read_csv("data_input/reference/spain_ine_deaths_province_sex_age15-44_provisional.csv", show_col_types = FALSE,
+a <- read_csv("data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946.csv", show_col_types = FALSE,
               col_types = cols(province_code = col_character())) |>
   summarise(d = sum(deaths), .by = c(year, province_code, sex)) |> pivot_wider(names_from = sex, values_from = d) |>
   rename(m15 = male, f15 = female)
