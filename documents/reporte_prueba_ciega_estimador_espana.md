@@ -203,6 +203,7 @@ Los anuarios registran, por provincia y sexo, las causas violentas de cada año.
 1. **π = 0,95 es correcto.** Entre las víctimas registradas, los hombres son el 93–97 %. Usar el π de cada año cambia H entre −5 % y +5 %.
 2. **En 1936–39 las dos series coinciden.** El registro inscribió 158.700 muertes violentas (81.300 de guerra, 39.000 homicidios, 38.400 ejecuciones). H da 193.500, un 22 % más, y ordena igual las provincias (correlación 0,94). La diferencia, ~35.000, es lo esperable por violencia nunca inscrita como tal. Las "muertes violentas de naturaleza desconocida" suman otras 7.900.
 3. **H es mayor que lo registrado, como debe ser.** Si H fuera menor, el método estaría fallando.
+4. **El calendario del registro va con retraso respecto al de las muertes.** La historiografía sitúa más de la mitad de las víctimas de la retaguardia en los cuatro primeros meses de la guerra (Ledesma y Leira-Castiñeira, 2025). En el registro, de los 77.400 homicidios y ejecuciones inscritos en 1936–39, solo el 35 % (27.000) es de 1936; 1939 casi iguala a 1936 (26.100). Parte de las muertes de 1936 se inscribió en 1939–40. Por eso la serie anual de H es una serie por año de registro, y el pico de 1939–40 mezcla represión de posguerra e inscripciones tardías de 1936.
 
 ### 5.3 Bombardeos y mujeres víctimas (script 85)
 
@@ -501,7 +502,7 @@ El exceso de hombres sigue: 8.900, 11.500, 7.700 y 15.200. En 1943–45, el 83�
 4. **Una serie anual de la mortalidad en prisiones.** La literatura da unas 7.600 muertes documentadas en 24 provincias y unas 20.000 proyectadas (Rodríguez Teijeiro, 2015), sin serie por año ni por provincia de origen. Las Memorias de la Dirección General de Prisiones podrían darla.
 5. **Desplazados, refugiados y exilio de 1939 por provincia.** Hoy inflan el exceso no violento de las provincias que recibieron gente (Jaén, Almería, Murcia, Alicante).
 6. **Bombardeos:** la tabla por provincia de *España en llamas* (2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937). La corrección de Badajoz (+9 %) no tiene cifra de bombardeos que la respalde (puede reflejar mujeres de la represión de 1936), y la de Oviedo (+15 %) no tiene recuento del asedio. Las ~9.300 muertes publicadas son un mínimo: solo la Comunitat Valenciana suma 2.065.
-7. **Leer en el original** las fuentes que la revisión de literatura solo vio de segunda mano: Salas (1977), Díez Nicolás (1985), Ortega y Silvestre (2006), Del Arco Blanco (2021, 2025) y Ledesma y Leira-Castiñeira (2025). La lista completa está en la [revisión de literatura](revision_literatura_demografia_historica_espana.html).
+7. **Leer en el original** las fuentes que la revisión de literatura solo vio de segunda mano: Salas (1977), Díez Nicolás (1985), Ortega y Silvestre (2006), Del Arco Blanco (2021, 2025) y Ledesma y Leira-Castiñeira (2025, capítulo de pago; solo se leyó el resumen). La lista completa está en la [revisión de literatura](revision_literatura_demografia_historica_espana.html).
 
 ## 9. Qué aporta este análisis
 
