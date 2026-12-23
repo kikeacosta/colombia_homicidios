@@ -8885,7 +8885,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1935,Zamora,49,female,18,6,28,agent+second_reading,""
 1935,Zamora,49,female,19,12,28,column_total+second_reading,""
 1935,Zamora,49,female,20,10,28,column_total+second_reading,""
-1935,Zamora,49,female,21,12,28,agent+second_reading,""
+1935,Zamora,49,female,21,14,28,column_and_row_total,read 12 twice; set by the column and row totals
 1935,Zamora,49,female,22,8,28,column_total+second_reading,""
 1935,Zamora,49,female,23,10,28,column_total+second_reading,""
 1935,Zamora,49,female,24,11,28,agent+second_reading,""
@@ -8970,7 +8970,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1935,Zaragoza,50,female,43,14,30,agent+second_reading,""
 1935,Zaragoza,50,female,44,18,30,agent+second_reading,""
 1935,Zaragoza,50,male,15,8,28,agent+second_reading,""
-1935,Zaragoza,50,male,16,13,28,agent+second_reading,""
+1935,Zaragoza,50,male,16,12,28,column_and_row_total,read 13 twice; set by the column and row totals
 1935,Zaragoza,50,male,17,26,28,agent+second_reading,""
 1935,Zaragoza,50,male,18,28,28,agent+second_reading,""
 1935,Zaragoza,50,male,19,29,28,agent+second_reading,""
@@ -12308,7 +12308,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1937,Badajoz,06,female,21,25,29,column_total+second_reading,""
 1937,Badajoz,06,female,22,39,29,agent+second_reading,""
 1937,Badajoz,06,female,23,32,29,column_total+second_reading,""
-1937,Badajoz,06,female,24,37,30,agent+second_reading,""
+1937,Badajoz,06,female,24,34,30,column_and_row_total,read 37 twice; set by the column and row totals
 1937,Badajoz,06,female,25,34,30,agent+second_reading,""
 1937,Badajoz,06,female,26,37,30,agent+second_reading,""
 1937,Badajoz,06,female,27,27,30,agent+second_reading,""
@@ -15798,7 +15798,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1938,Córdoba,14,female,31,20,30,agent+second_reading,""
 1938,Córdoba,14,female,32,21,30,agent+second_reading,""
 1938,Córdoba,14,female,33,13,30,agent+second_reading,""
-1938,Córdoba,14,female,34,26,30,agent+second_reading,"sum of 50 provinces = 1003 vs printed total 997; cells re-read twice at zoom, kept as printed"
+1938,Córdoba,14,female,34,20,30,resolved_from_image,"both readings gave 26; the all-ages row check led back to the image: 20, a damaged 0; its column and row add up with it"
 1938,Córdoba,14,female,35,27,30,agent+second_reading,""
 1938,Córdoba,14,female,36,22,30,column_total+second_reading,""
 1938,Córdoba,14,female,37,25,30,agent+second_reading,""
@@ -41799,7 +41799,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1946,Valladolid,47,male,22,18,61,agent+second_reading,"printed column total 1426 but 50 printed cells sum to 1423; cells re-read, kept as printed"
 1946,Valladolid,47,male,23,25,61,column_total+second_reading,""
 1946,Valladolid,47,male,24,16,61,column_total+second_reading,""
-1946,Valladolid,47,male,25,16,62,agent+second_reading,"printed column total 1381 but 50 printed cells sum to 1385; cells re-read, kept as printed"
+1946,Valladolid,47,male,25,12,62,column_and_row_total,read 16 twice; set by the column and row totals
 1946,Valladolid,47,male,26,18,62,column_total+second_reading,""
 1946,Valladolid,47,male,27,13,62,column_total+second_reading,""
 1946,Valladolid,47,male,28,13,62,column_total+second_reading,""
@@ -41856,7 +41856,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1946,Vizcaya,48,male,19,21,60,column_total+second_reading,""
 1946,Vizcaya,48,male,20,29,61,column_total+second_reading,""
 1946,Vizcaya,48,male,21,31,61,column_total+second_reading,""
-1946,Vizcaya,48,male,22,25,61,agent+second_reading,"printed column total 1426 but 50 printed cells sum to 1423; cells re-read, kept as printed"
+1946,Vizcaya,48,male,22,28,61,column_and_row_total,read 25 twice; set by the column and row totals
 1946,Vizcaya,48,male,23,27,61,column_total+second_reading,""
 1946,Vizcaya,48,male,24,23,61,column_total+second_reading,""
 1946,Vizcaya,48,male,25,33,62,agent+second_reading,"printed column total 1381 but 50 printed cells sum to 1385; cells re-read, kept as printed"

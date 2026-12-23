@@ -8,7 +8,19 @@ Two independent readings. The first was made by a digit reader checked column by
 
 Cells: 42000. The readings differed in 19 (0.05 %): the first reading was right in 0, the second in 19, neither in 0. The error rate of the first reading, before this check, was therefore 0.05 %.
 
-`how_verified`: the first reading's check (`column_total`, `column_total_repaired`, `agent`) followed by `+second_reading` where the two readings agree; `resolved_from_image` where they differed and the cell was read again.
+`how_verified`: the first reading's check (`column_total`, `column_total_repaired`, `agent`) followed by `+second_reading` where the two readings agree; `resolved_from_image` where they differed and the cell was read again; `column_and_row_total` (see below).
+
+## Cells set by the totals (`column_and_row_total`)
+
+In these cells the printed value, read twice, disagrees with both its column total for Spain and its row total for the province (all ages, `spain_ine_deaths_province_sex_age_1933-1946.csv`), and both totals imply the same other value. The file holds the implied value; the note gives the printed one. Their columns are in the list below and add up once the cell is set.
+
+| year | province | sex | age | printed | implied |
+|---|---|---|---|---|---|
+| 1935 | Zaragoza | male | 16 | 13 | 12 |
+| 1935 | Zamora | female | 21 | 12 | 14 |
+| 1937 | Badajoz | female | 24 | 37 | 34 |
+| 1946 | Vizcaya | male | 22 | 25 | 28 |
+| 1946 | Valladolid | male | 25 | 16 | 12 |
 
 ## By year
 
@@ -31,7 +43,7 @@ Cells: 42000. The readings differed in 19 (0.05 %): the first reading was right 
 
 ## Columns whose printed total disagrees with its cells
 
-In these columns the 50 provinces, as printed and read twice, do not add up to the printed total for Spain; the cells are kept as printed.
+In these columns the 50 provinces, as printed and read twice, do not add up to the printed total for Spain; the cells are kept as printed, except those set by the totals above and 1938 Córdoba, age 34, female, which both readings gave as 26 and is 20 on the image (its column then adds up). In 1946, age 22, female, the provinces from Álava to Jaén (rows 1-23) do not fit their row totals either (gaps from -50 to +20, -13 in all): that half of the column seems misprinted, and it is kept as printed.
 
 - 1935, age 16, male: cells sum to 655, printed total 654
 - 1935, age 21, female: cells sum to 858, printed total 860

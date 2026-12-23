@@ -1,11 +1,11 @@
 # Spain, deaths by cause, sex and age group for the whole country,
-# 1933 and 1935-1946 (INE, Movimiento natural de la poblacion).
+# 1933-1946 (INE, Movimiento natural de la poblacion).
 #
 # Input (gitignored, under SPAIN_DATA/work/spain_national/y<year>/), transcribed
 # by agents from 300-dpi page images following code/spain_ocr/national_agent_brief.md:
 #   national_<year>.csv  year, pdf_page, cause_no, cause_label, age_group, sex, deaths, note
 #   labels_<year>.csv    cause_no, cause_label, list_numbers
-# Tables: XXIV (1933) / XXI (1935-1940), abridged list of 43 causes; XLII
+# Tables: XXIV (1933) / XXI (1934-1940), abridged list of 43 causes; XLII
 # "Resumen de la Nacion" (1941-1946), abridged list of 44 causes.
 #
 # Checks printed here: every age x sex column adds up to the TOTAL row, every
@@ -88,7 +88,7 @@ fwrite(res, f)
 
 nl <- c(sprintf("# Spain: deaths by cause, sex and age group, whole country, %s", paste(years, collapse = ", ")), "",
   sprintf("Data: `%s`, one line per year, cause, age group and sex. Built by `code/94_spain_national_cause_age.R`.", basename(f)), "",
-  "Source: INE, *Movimiento natural de la población de España*, yearly volumes. 1933: table XXIV; 1934-1940: table XXI, \"Defunciones clasificadas por causas de muerte, sexo y edad\" (abridged list of 43 causes); 1941-1946: table XLII, \"Resumen de la Nación\" (abridged list of 44 causes). Deaths by year of registration. 1934 is not included. In 1933-1940 war wounds and executions (detailed list 196-198) have no row of their own: they are inside \"Muerte violenta o casual\" (list 176-198), and no table by age in the 1936-1938 volumes separates them (the detailed list, with war wounds and executions apart, is printed only by sex, nationally, and by province and sex).", "",
+  "Source: INE, *Movimiento natural de la población de España*, yearly volumes. 1933: table XXIV; 1934-1940: table XXI, \"Defunciones clasificadas por causas de muerte, sexo y edad\" (abridged list of 43 causes); 1941-1946: table XLII, \"Resumen de la Nación\" (abridged list of 44 causes). Deaths by year of registration. In 1933-1940 war wounds and executions (detailed list 196-198) have no row of their own: they are inside \"Muerte violenta o casual\" (list 176-198), and no table by age in the 1936-1938 volumes separates them (the detailed list, with war wounds and executions apart, is printed only by sex, nationally, and by province and sex).", "",
   "Cells were transcribed from 300-dpi page images (one transcriber per year). Every age-and-sex column was checked against the printed TOTAL row, every cause row against its printed all-ages total, and the all-ages total by sex against the sum of the provinces in `spain_ine_deaths_province_sex_1926-1946.csv`. Where a printed total disagrees with the sum of its cells the printed cells are kept and `note` says so; cells that could not be read and were derived from the totals are also noted.", "",
   "Columns: `cause_no` is the number in the abridged list (`total` for all causes); `age_group` as printed (`<1m`, `1-2m`, `3-5m`, `6-11m` are months; `1`, `2`, `3`, `4` single years in 1941-; `unknown` age not stated; `total` all ages); `sex` male, female, and `total` where the table prints both sexes. The age bands differ by year: the open top band is 60+ in 1933 and 70+ in later years.", "",
   "`group` maps the cause to the 18 groups used in `spain_ine_deaths_province_cause_groups_sex_1933-1946.csv` where the abridged rubric fits one group; empty where it does not (for example avitaminoses are inside a wider rubric of general diseases). `group_note` says where the rubric is wider or narrower than the group.", "",

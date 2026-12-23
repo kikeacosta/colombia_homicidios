@@ -278,3 +278,42 @@ GitHub releases of that repository). Catalogues: `documents/catalogo_dane_pdfs.m
 `reference/LAMBdA_documentation.pdf` is not a DANE publication and was moved to `reference/`.
 Scripts read PDFs from these paths (`code/historical/23`-`30`); the three PDFs that used to be
 duplicated in `historical/` (`LD_771_1964`, `LD_558_1958_1960_EJ_2`, `LD_8789_1970_1978_EJ_3`) exist only here.
+
+## spain_mortality/ (Spain, INE; not versioned)
+
+`data_input/spain_mortality/` of the main checkout holds the INE volumes *Movimiento natural de la población de España*
+1933-1946 (`ine_historia_<year>.pdf`, from `https://www.ine.es/inebase_historia/<year>.pdf`) and, in `pre1933/`, the
+summary page of deaths by province for 1926-1932. The transcriptions taken from them are in `reference/spain_*.csv`
+(see each file's `_notes.md` and `code/spain_ocr/README.md`).
+
+`spain_mortality/ine_serie_historica/` (downloaded 2026-12-18, `download_log.csv`): the INE historical series of deaths
+by place of registration, CSV from `https://www.ine.es/jaxiT3/files/t/csv_bdsc/<table>.csv` (also on datos.gob.es; INE
+legal notice). `;`-separated, `.` as the thousands mark.
+
+| table | contents | years |
+|---|---|---|
+| `ine_6553.csv` (6554 by autonomous community) | deaths by province and sex | 1930-1974; **sex only from 1951**, 1930-1950 totals only |
+| `ine_6555.csv` (6556) | by province, sex and single year of age | 1960-1974 |
+| `ine_6557.csv` (6558) | by province, sex and five-year age group | 1960-1974 |
+| `ine_6559.csv` (6560) | deaths before 24 hours (at birth, and later within 24 h) by province and sex | 1941-1974 |
+| `ine_6563.csv` (6564) | deaths by province and month, no sex | 1941-1974 |
+
+Check against `reference/spain_ine_deaths_province_sex_1926-1946.csv` (men + women), 50 provinces:
+1930 and 1931 equal in every province. From 1932 the INE series is 0.6-1.2 % higher in every province, because it
+adds the deaths before 24 hours, which the volumes counted apart: in 1941-1946 the INE total equals our total plus
+table 6559 in all 300 province-years. The national total of 1946 also adds Ceuta and Melilla (1,950 deaths), listed
+apart from that year. So the series confirms the transcription but is not an independent source: it adds
+deaths under 24 hours by province and sex (1941-1946) and the monthly deaths by province from 1941.
+
+`spain_mortality/pre1933/` also holds, from the INE archive (`https://www.ine.es/inebaseweb/`), the national tables of
+deaths by cause, sex and age group and by month for 1926-1932 (`code/101_spain_national_1926_1932.R`). The archive has no
+ages by province for those years.
+
+`spain_mortality/census/` (`download_log.csv`): population by province, sex and age in the censuses of 1930 (50 provinces,
+single years) and 1940 (19 provinces, Navarra to Zaragoza in alphabetical order). For the other 31 provinces of 1940, for
+the 1940 summary tables and for the age groups of Cádiz in 1930 the INE server returned empty files (0 bytes) on 2026-12-23.
+Read by `code/100_spain_census_population.R`.
+
+`spain_mortality/work/` holds the transcriptions cell by cell: `spain_census/`, `spain_national_pre/`,
+`spain_prov_age_cause/` (deaths by province, sex, age group and cause, table XXIII of the volumes 1933-1940, the 43 causes complete) and
+`spain_months/` (national deaths by month); the last two are assembled by `code/102_spain_province_age_cause.R`. `spain_births/` holds the births by province 1933-1946, assembled by `code/103_spain_province_births.R`.
