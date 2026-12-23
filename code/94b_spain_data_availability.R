@@ -46,7 +46,7 @@ rows <- tibble::tribble(
   "INE, por provincia", "Edad simple 15–44 por sexo\n(leída dos veces a ciegas)", 1933, 1946, "used",
   "INE, por provincia", "Todas las edades por sexo", 1933, 1950, "branch",
   "INE, por provincia", "Causa × edad × sexo: las 43 causas\n(suman todas las muertes de cada edad)", 1933, 1940, "branch",
-  "INE, por provincia", "Causa × sexo: las 44 causas\n(sin edad)", 1941, 1946, "branch",
+  "INE, por provincia", "Causa × sexo: las 44 causas\n(sin edad)", 1941, 1950, "branch",
   "INE, por provincia", "Serie histórica INE (tabla 6553): total\n(= nuestro total + muertos < 24 h)", 1930, 1950, "csv",
   "INE, por provincia", "Muertos < 24 h por sexo (6559)\ny muertes por mes (6563)", 1941, 1950, "csv",
   "INE, por provincia", "Nacimientos por sexo\n(por mes desde 1941)", 1933, 1946, "branch",
@@ -102,7 +102,7 @@ fig <- ggplot(rows) +
   labs(x = NULL, y = NULL,
        title = "España 1926–1950: qué datos existen, cuáles tenemos y cuáles no vamos a leer",
        subtitle = "Estado al 23 de diciembre de 2026. Cada barra es un tramo de años con el mismo estado.",
-       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.\nDe los volúmenes de 1947–1950 solo se han leído las tablas marcadas; las causas por provincia de esos años no se han leído.") +
+       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.\nDe los volúmenes de 1947–1950 solo se han leído las tablas marcadas.") +
   guides(fill = guide_legend(nrow = 3, byrow = TRUE,
                              override.aes = list(colour = ifelse(names(status_levels) %in% c("skip", "offline"), "#8a8a8a", NA),
                                                  linetype = ifelse(names(status_levels) == "offline", 2, 1)))) +
