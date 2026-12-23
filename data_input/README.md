@@ -313,6 +313,8 @@ ages by province for those years.
 single years) and 1940 (19 provinces, Navarra to Zaragoza in alphabetical order). For the other 31 provinces of 1940, for
 the 1940 summary tables and for the age groups of Cádiz in 1930 the INE server returned empty files (0 bytes) on 2026-12-23.
 Read by `code/100_spain_census_population.R`.
+The INE tables by province, sex and single age (`census/ine_t20_e245_<year>.csv`, 1920, 1930, 1940 and, in age groups, 1950;
+https://www.ine.es/jaxi/Tabla.htm?path=/t20/e245/p06/l0/&file=1940.px&L=0) equal every transcribed cell and give those 31 provinces.
 
 `spain_mortality/work/` holds the transcriptions cell by cell: `spain_census/`, `spain_national_pre/`,
 `spain_prov_age_cause/` (deaths by province, sex, age group and cause, table XXIII of the volumes 1933-1940, the 43 causes complete) and
