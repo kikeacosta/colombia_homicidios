@@ -71,6 +71,8 @@ Not versioned (see `data_input/README.md` for the manifest and download links).
 
 Run from the project root with `Rscript run_all.R` (`Rscript` must be on the PATH; needs several GB of RAM for step 01). Packages: see the top of `code/00_setup.R`; `colmaps` comes from GitHub (`remotes::install_github("nebulae-co/colmaps")`). Tested with R 4.5.2.
 
+Session rules are in `CLAUDE.md`; pending work is in `documents/pendientes.md`.
+
 | Script | What it does |
 |---|---|
 | `00_setup.R` | packages, age recode, cause crosswalk, municipal panel builder |
@@ -105,6 +107,7 @@ Run from the project root with `Rscript run_all.R` (`Rscript` must be on the PAT
 | `79_intl_spain_deaths_figure.R` | figure only: Spain 1936-1942, sex ratio of registered deaths by province, from the INE volumes transcribed into `data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv` (checked: men + women = total, provinces = printed totals) |
 | `80_intl_spain_excess_male.R` | Spain 1936-1946: violent deaths by province and year estimated from the male deaths above the pre-war (1926-1935) sex ratio, with the share of men among the victims at 0.95 (0.90 as sensitivity) and a range from the peace-year variation; the excess deaths over the 1926-1935 trend split into violent and non-violent |
 | `81_intl_spain_literature_check.R` | Spain: the estimate of 80 against the published counts by province (Salas 1977, registered war deaths and Nationalist-zone executions; Espinosa 2008, documented repression) and the national excess deaths of men and women of Ortega and Silvestre (2005); sources in `data_input/reference/spain_literature_deaths_province.csv` and its `_notes.md` |
+| `81b_intl_spain_literature_plot.R` | Spain: figure of section 5.1 of the Spain report, our national totals against the published ones and violent deaths 1936-1939 by province against Salas (reads the tables of 80 and 81) |
 | `82_intl_blind_test_spain_estimator.R` | blind test of the Spain estimator of 80 where the causes are known (Ecuador, Mexico, Colombia from the EEVV microdata by age, Brazil, United States): violent deaths and the split of the excess estimated from deaths by sex only, against the causes; also the observed share of men among violent deaths and the change of the sex ratio of non-violent deaths. Report: `documents/reporte_prueba_ciega_estimador_espana.md` |
 | `83_intl_spain_causes_check.R` | Spain 1936-1942: the excess-male estimate of 80 against the violent causes registered by province and sex (homicide, war wounds, executions; abridged list in 1941-1942), transcribed into `data_input/reference/spain_ine_deaths_province_cause_sex_1933-1942.csv`; share of men among the registered victims (pi) |
 | `84_intl_spain_uncertainty.R` | Spain 1936-1946: one 90 % interval for the violent deaths of 80, the excess and its non-violent part, by period, year and province, from 2,000 draws of the pre-war sex ratio (error, year-to-year variation, drift), pi (0.92-0.98) and the expected deaths (trend, coefficients, noise) |
