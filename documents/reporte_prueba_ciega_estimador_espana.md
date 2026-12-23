@@ -225,14 +225,14 @@ Rango provisional de la posguerra, 1940–46: **25.000–55.000**. Esto resuelve
 
 - **Las dos cifras no miden lo mismo.** Salas cuenta por año de ocurrencia, con las inscripciones tardías y sin las causas falsas; H cuenta por año de registro, sin las inscripciones tardías y con las causas falsas. La coincidencia del total (194.700 frente a 193.500) es en parte casualidad, porque las dos diferencias se compensan. La sección 4.4 combina los dos ajustes.
 - **La coincidencia con Salas valida las dos lecturas del registro, no el registro.** Los dos métodos no comparten supuestos sobre la causa (Salas usa la causa inscrita; aquí solo se usa el sexo), pero sí la fuente: los dos son ciegos a las muertes que nunca se inscribieron. García-Sanz Marcotegui encontró en el País Vasco y Navarra que el exceso registrado en 1936–41 era ~60 % del real (en Navarra, un tercio), y que muchos muertos en el frente se inscribieron en otra provincia.
-- **Donde quedamos por encima de Salas** (Albacete, Cáceres, Cuenca, Lugo, Jaén) probablemente pesan las ejecuciones de la zona republicana, cuya tabla provincial de Salas no se consiguió, y el año de registro.
-- **Ortega y Silvestre no es una prueba independiente:** usan los mismos datos del INE. Pasados por nuestra fórmula, coinciden año a año.
+- **Donde quedamos por encima de Salas** en 1936–39 (Albacete, Lugo, Cuenca, Cáceres) probablemente pesan las ejecuciones de la zona republicana, cuya tabla provincial de Salas no se consiguió, y el año de registro.
+- **Ortega y Silvestre no es una prueba independiente:** usan los mismos datos del INE. Pasados por nuestra fórmula, coinciden año a año (figura `spain_literature_comparison.png`, script 81).
 - **La cifra de "hambre" de Del Arco es en realidad exceso total.** Las ~200.000 que se citan como muertes de hambre son la sobremortalidad de posguerra de los demógrafos, con la represión dentro. Del Arco escribe que nadie ha dado una cifra de muertes atribuibles solo al hambre (sección 6).
 - **π = 0,95 tiene respaldo externo:** el 99,87 % de 21.758 combatientes catalanes muertos eran hombres (Oliva i Llorens, 2023), y las mujeres son el 2–9 % de las víctimas de la represión en el suroeste.
 
 La revisión completa de la literatura, con el veredicto para cada hallazgo, está en [revisión de literatura](revision_literatura_demografia_historica_espana.html).
 
-![Comparación con Salas y Ortega y Silvestre](../figures/09_international/spain_literature_comparison.png)
+![Nuestras cifras frente a la literatura: totales nacionales y provincias](../figures/09_international/spain_literature_section_5_1.png)
 
 ### 5.2 Frente a las causas de muerte registradas (script 83)
 
@@ -601,7 +601,7 @@ La parte más expuesta es la cifra de la guerra: comparte fuente con Salas y es 
 |---|---|---|---|
 | Defunciones por provincia y sexo | 79 | — | `spain_deaths_province_sex_1936-1942.png` |
 | Estimador básico y exceso | 80 | `intl_spain_excess_male_1936-1946.csv`, `intl_spain_excess_split_1936-1946.csv` | `spain_excess_male_deaths.png`, `spain_excess_split.png` |
-| Comparación con la literatura | 81 | `intl_spain_literature_comparison.csv` | `spain_literature_comparison.png` |
+| Comparación con la literatura | 81, 81b | `intl_spain_literature_comparison.csv` | `spain_literature_comparison.png` (81), `spain_literature_section_5_1.png` (81b) |
 | Prueba ciega en cinco países | 82 | `intl_blind_test_spain_estimator*.csv` | `intl_blind_test_spain_estimator.png` |
 | Causas violentas registradas | 83 | `intl_spain_causes_check.csv` | `spain_causes_check.png` |
 | Incertidumbre | 84 | `intl_spain_uncertainty*.csv` | `spain_uncertainty.png` |
