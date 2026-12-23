@@ -56,7 +56,7 @@ Solo están los PDF de los que salen datos del proyecto. Los demás (sin extraer
 ## Detalle (inglés)
 
 
-None of these files are versioned. Place them as below; script 01 expects
+Only `reference/`, `historical/`, `conflict/` and this file are versioned. Place the rest as below; script 01 expects
 exactly the 45 files listed in `micro/`.
 
 ## micro/ (DANE EEVV, defunciones no fetales, 1979-2023)

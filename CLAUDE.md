@@ -21,7 +21,7 @@ Si una sesión de datos encuentra algo que afecta a un informe, lo anota en `doc
 ## Dónde va cada cosa
 
 - Datos, documentos fuente y entregables van en la carpeta principal, `C:\Users\kikep\gits\colombia_homicidios`. No deben quedar solo en una copia de `.claude/worktrees/`.
-- Casi todo `data_input/` está fuera de git. Se versionan `data_input/reference/`, `data_input/historical/` y `data_input/README.md`. Una copia de trabajo no tiene los datos sin versionar: hay que leerlos de la carpeta principal.
+- Casi todo `data_input/` está fuera de git. Se versionan `data_input/reference/`, `data_input/historical/`, `data_input/conflict/` y `data_input/README.md`. Una copia de trabajo no tiene los datos sin versionar: hay que leerlos de la carpeta principal.
 - Los volúmenes del INE de España y las lecturas intermedias están en `data_input/spain_mortality/` de la carpeta principal. `D:/data/spain_mortality` es una copia vieja. No usar discos externos para corridas largas.
 - Los PDF de la biblioteca del DANE están en `D:/data/colombia/dane_pdfs`.
 - Cuando cambie un informe, copiar su HTML a `G:\My Drive\00_Research Projects\colombia_homicidios_municipales\reportes_html`. La versión oficial es la de `documents/`.
