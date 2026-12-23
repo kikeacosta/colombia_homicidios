@@ -90,7 +90,7 @@ chk <- nat |> summarise(d = sum(deaths), .by = c(year, sex)) |> left_join(nt, by
 cat("cause file total minus province x sex file (national):", paste(chk$year, chk$sex, chk$d - chk$deaths, collapse = "; "), "\n")
 trend <- nt |> filter(year <= 1935) |> group_by(sex) |>
   group_modify(~ { f <- lm(log(deaths) ~ year, data = .x)
-                   tibble(year = c(1933:1935, 1939:1946), expected_total = exp(predict(f, tibble(year = c(1933:1935, 1939:1946)))),
+                   tibble(year = 1933:1946, expected_total = exp(predict(f, tibble(year = 1933:1946))),
                           slope = coef(f)[2]) }) |> ungroup()
 cat("pre-war trend of deaths, % a year:", paste(trend |> distinct(sex, slope) |> mutate(s = paste(sex, round(100 * (exp(slope) - 1), 2))) |> pull(s), collapse = ", "), "\n")
 
