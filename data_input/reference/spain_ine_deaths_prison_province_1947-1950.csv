@@ -1,0 +1,205 @@
+year,province,province_code,sex,deaths,printed,pdf_page
+1947,Spain,00,both,265,yes,48
+1947,Álava,01,both,13,yes,48
+1947,Albacete,02,both,5,yes,48
+1947,Alicante,03,both,0,yes,48
+1947,Almería,04,both,3,yes,48
+1947,Ávila,05,both,1,yes,48
+1947,Badajoz,06,both,1,yes,48
+1947,Baleares,07,both,0,yes,48
+1947,Barcelona,08,both,25,yes,48
+1947,Burgos,09,both,6,yes,48
+1947,Cáceres,10,both,2,yes,48
+1947,Cádiz,11,both,12,yes,48
+1947,Castellón de la Plana,12,both,1,yes,48
+1947,Ciudad Real,13,both,2,yes,48
+1947,Córdoba,14,both,7,yes,48
+1947,Coruña (La),15,both,5,yes,48
+1947,Cuenca,16,both,2,yes,48
+1947,Gerona,17,both,0,yes,48
+1947,Granada,18,both,11,yes,48
+1947,Guadalajara,19,both,3,yes,48
+1947,Guipúzcoa,20,both,0,yes,48
+1947,Huelva,21,both,1,yes,48
+1947,Huesca,22,both,1,yes,48
+1947,Jaén,23,both,5,yes,48
+1947,León,24,both,4,yes,48
+1947,Lérida,25,both,2,yes,48
+1947,Logroño,26,both,0,yes,48
+1947,Lugo,27,both,4,yes,48
+1947,Madrid,28,both,52,yes,48
+1947,Málaga,29,both,10,yes,48
+1947,Murcia,30,both,1,yes,48
+1947,Navarra,31,both,0,yes,48
+1947,Orense,32,both,2,yes,48
+1947,Oviedo,33,both,1,yes,48
+1947,Palencia,34,both,1,yes,48
+1947,Palmas (Las),35,both,0,yes,48
+1947,Pontevedra,36,both,4,yes,48
+1947,Salamanca,37,both,0,yes,48
+1947,Santa Cruz de Tenerife,38,both,0,yes,48
+1947,Santander,39,both,10,yes,48
+1947,Segovia,40,both,42,yes,48
+1947,Sevilla,41,both,11,yes,48
+1947,Soria,42,both,0,yes,48
+1947,Tarragona,43,both,4,yes,48
+1947,Teruel,44,both,0,yes,48
+1947,Toledo,45,both,0,yes,48
+1947,Valencia,46,both,3,yes,48
+1947,Valladolid,47,both,1,yes,48
+1947,Vizcaya,48,both,6,yes,48
+1947,Zamora,49,both,1,yes,48
+1947,Zaragoza,50,both,0,yes,48
+1948,Spain,00,both,236,yes,48
+1948,Álava,01,both,17,yes,48
+1948,Albacete,02,both,3,yes,48
+1948,Alicante,03,both,0,yes,48
+1948,Almería,04,both,0,yes,48
+1948,Ávila,05,both,0,yes,48
+1948,Badajoz,06,both,3,yes,48
+1948,Baleares,07,both,0,yes,48
+1948,Barcelona,08,both,29,yes,48
+1948,Burgos,09,both,2,yes,48
+1948,Cáceres,10,both,2,yes,48
+1948,Cádiz,11,both,13,yes,48
+1948,Castellón de la Plana,12,both,3,yes,48
+1948,Ciudad Real,13,both,4,yes,48
+1948,Córdoba,14,both,18,yes,48
+1948,Coruña (La),15,both,1,yes,48
+1948,Cuenca,16,both,1,yes,48
+1948,Gerona,17,both,1,yes,48
+1948,Granada,18,both,5,yes,48
+1948,Guadalajara,19,both,2,yes,48
+1948,Guipúzcoa,20,both,0,yes,48
+1948,Huelva,21,both,1,yes,48
+1948,Huesca,22,both,0,yes,48
+1948,Jaén,23,both,1,yes,48
+1948,León,24,both,1,yes,48
+1948,Lérida,25,both,0,yes,48
+1948,Logroño,26,both,3,yes,48
+1948,Lugo,27,both,1,yes,48
+1948,Madrid,28,both,44,yes,48
+1948,Málaga,29,both,3,yes,48
+1948,Murcia,30,both,2,yes,48
+1948,Navarra,31,both,0,yes,48
+1948,Orense,32,both,1,yes,48
+1948,Oviedo,33,both,2,yes,48
+1948,Palencia,34,both,0,yes,48
+1948,Palmas (Las),35,both,0,yes,48
+1948,Pontevedra,36,both,4,yes,48
+1948,Salamanca,37,both,0,yes,48
+1948,Santa Cruz de Tenerife,38,both,1,yes,48
+1948,Santander,39,both,3,yes,48
+1948,Segovia,40,both,49,yes,48
+1948,Sevilla,41,both,8,yes,48
+1948,Soria,42,both,0,yes,48
+1948,Tarragona,43,both,3,yes,48
+1948,Teruel,44,both,0,yes,48
+1948,Toledo,45,both,1,yes,48
+1948,Valencia,46,both,1,yes,48
+1948,Valladolid,47,both,2,yes,48
+1948,Vizcaya,48,both,0,yes,48
+1948,Zamora,49,both,0,yes,48
+1948,Zaragoza,50,both,1,yes,48
+1949,Spain,00,both,277,yes,47
+1949,Álava,01,both,18,yes,47
+1949,Albacete,02,both,2,yes,47
+1949,Alicante,03,both,0,yes,47
+1949,Almería,04,both,2,yes,47
+1949,Ávila,05,both,0,yes,47
+1949,Badajoz,06,both,3,yes,47
+1949,Baleares,07,both,1,yes,47
+1949,Barcelona,08,both,38,yes,47
+1949,Burgos,09,both,9,yes,47
+1949,Cáceres,10,both,1,yes,47
+1949,Cádiz,11,both,7,yes,47
+1949,Castellón de la Plana,12,both,1,yes,47
+1949,Ciudad Real,13,both,2,yes,47
+1949,Córdoba,14,both,31,yes,47
+1949,Coruña (La),15,both,3,yes,47
+1949,Cuenca,16,both,0,yes,47
+1949,Gerona,17,both,0,yes,47
+1949,Granada,18,both,0,yes,47
+1949,Guadalajara,19,both,0,yes,47
+1949,Guipúzcoa,20,both,1,yes,47
+1949,Huelva,21,both,5,yes,47
+1949,Huesca,22,both,1,yes,47
+1949,Jaén,23,both,1,yes,47
+1949,León,24,both,0,yes,47
+1949,Lérida,25,both,0,yes,47
+1949,Logroño,26,both,0,yes,47
+1949,Lugo,27,both,1,yes,47
+1949,Madrid,28,both,45,yes,47
+1949,Málaga,29,both,16,yes,47
+1949,Murcia,30,both,1,yes,47
+1949,Navarra,31,both,1,yes,47
+1949,Orense,32,both,0,yes,47
+1949,Oviedo,33,both,16,yes,47
+1949,Palencia,34,both,1,yes,47
+1949,Palmas (Las),35,both,0,yes,47
+1949,Pontevedra,36,both,7,yes,47
+1949,Salamanca,37,both,2,yes,47
+1949,Santa Cruz de Tenerife,38,both,0,yes,47
+1949,Santander,39,both,9,yes,47
+1949,Segovia,40,both,37,yes,47
+1949,Sevilla,41,both,7,yes,47
+1949,Soria,42,both,0,yes,47
+1949,Tarragona,43,both,2,yes,47
+1949,Teruel,44,both,0,yes,47
+1949,Toledo,45,both,0,yes,47
+1949,Valencia,46,both,2,yes,47
+1949,Valladolid,47,both,0,yes,47
+1949,Vizcaya,48,both,3,yes,47
+1949,Zamora,49,both,0,yes,47
+1949,Zaragoza,50,both,1,yes,47
+1950,Spain,00,both,311,yes,49
+1950,Álava,01,both,9,yes,49
+1950,Albacete,02,both,3,yes,49
+1950,Alicante,03,both,0,yes,49
+1950,Almería,04,both,3,yes,49
+1950,Ávila,05,both,0,yes,49
+1950,Badajoz,06,both,3,yes,49
+1950,Baleares,07,both,0,yes,49
+1950,Barcelona,08,both,27,yes,49
+1950,Burgos,09,both,3,yes,49
+1950,Cáceres,10,both,1,yes,49
+1950,Cádiz,11,both,24,yes,49
+1950,Castellón de la Plana,12,both,1,yes,49
+1950,Ciudad Real,13,both,1,yes,49
+1950,Córdoba,14,both,27,yes,49
+1950,Coruña (La),15,both,1,yes,49
+1950,Cuenca,16,both,0,yes,49
+1950,Gerona,17,both,2,yes,49
+1950,Granada,18,both,0,yes,49
+1950,Guadalajara,19,both,1,yes,49
+1950,Guipúzcoa,20,both,0,yes,49
+1950,Huelva,21,both,0,yes,49
+1950,Huesca,22,both,0,yes,49
+1950,Jaén,23,both,5,yes,49
+1950,León,24,both,0,yes,49
+1950,Lérida,25,both,0,yes,49
+1950,Logroño,26,both,0,yes,49
+1950,Lugo,27,both,0,yes,49
+1950,Madrid,28,both,30,yes,49
+1950,Málaga,29,both,46,yes,49
+1950,Murcia,30,both,3,yes,49
+1950,Navarra,31,both,0,yes,49
+1950,Orense,32,both,0,yes,49
+1950,Oviedo,33,both,51,yes,49
+1950,Palencia,34,both,1,yes,49
+1950,Palmas (Las),35,both,0,yes,49
+1950,Pontevedra,36,both,3,yes,49
+1950,Salamanca,37,both,1,yes,49
+1950,Santa Cruz de Tenerife,38,both,0,yes,49
+1950,Santander,39,both,2,yes,49
+1950,Segovia,40,both,45,yes,49
+1950,Sevilla,41,both,12,yes,49
+1950,Soria,42,both,0,yes,49
+1950,Tarragona,43,both,3,yes,49
+1950,Teruel,44,both,0,yes,49
+1950,Toledo,45,both,0,yes,49
+1950,Valencia,46,both,2,yes,49
+1950,Valladolid,47,both,0,yes,49
+1950,Vizcaya,48,both,1,yes,49
+1950,Zamora,49,both,0,yes,49
+1950,Zaragoza,50,both,0,yes,49

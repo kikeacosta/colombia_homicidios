@@ -1,0 +1,445 @@
+year,cause_no,cause_label,group,deferred_registrations,sex,deaths,pdf_page
+1947,163,Suicidios por envenenamiento,suicide,no,male,27,93
+1947,164,Otros suicidios,suicide,no,male,996,93
+1947,165,Infanticidio (menores de un año),homicide,no,male,3,93
+1947,166,Homicidio por arma de fuego,homicide,no,male,279,93
+1947,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,male,20,93
+1947,168,Otros homicidios,homicide,no,male,154,93
+1947,169,Accidentes de ferrocarriles y tranvías,accident,no,male,243,93
+1947,170,Accidentes de automóviles,accident,no,male,176,93
+1947,171,Otros accidentes de transportes terrestres,accident,no,male,29,93
+1947,172,Accidentes de transportes por agua,accident,no,male,84,93
+1947,173,Accidentes de transportes aéreos,accident,no,male,31,93
+1947,174,Accidentes en minas y canteras,accident,no,male,56,94
+1947,175,Accidentes agrícolas y forestales,accident,no,male,15,94
+1947,176,Accidentes por otras máquinas,accident,no,male,39,94
+1947,177,Envenenamiento por alimentos,accident,no,male,67,94
+1947,178,Absorción accidental de gases tóxicos,accident,no,male,222,94
+1947,179,Otros envenenamientos accidentales agudos,accident,no,male,47,94
+1947,180,Consecuencia de incendio,accident,no,male,15,94
+1947,181,"Quemaduras accidentales, aparte incendio",accident,no,male,183,94
+1947,182,Sofocación mecánica accidental,accident,no,male,38,94
+1947,183,Sumersión accidental,accident,no,male,1006,94
+1947,184,Traumatismo accidental por arma de fuego,accident,no,male,267,94
+1947,185,Traumatismo accidental por cortantes o punzantes,accident,no,male,7,94
+1947,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,male,999,94
+1947,187,Cataclismo,accident,no,male,21,94
+1947,188,Violencias ejercidas por animales,accident,no,male,11,94
+1947,189,Hambre o sed,hunger or thirst,no,male,127,94
+1947,190,Frío excesivo,accident,no,male,34,94
+1947,191,Calor excesivo,accident,no,male,21,94
+1947,192,Rayo,accident,no,male,63,94
+1947,193,Otros accidentes por corrientes eléctricas,accident,no,male,112,94
+1947,194,Ataques de animales venenosos,accident,no,male,2,94
+1947,195,Otros accidentes,accident,no,male,2095,94
+1947,196,Muerte de militares en guerra,war,yes,male,976,94
+1947,197,Muerte de civiles por guerra,war,yes,male,641,94
+1947,198,Ejecuciones judiciales,execution,yes,male,79,94
+1947,total,Total del grupo XVII,total,no,male,9185,94
+1947,163,Suicidios por envenenamiento,suicide,no,female,20,93
+1947,164,Otros suicidios,suicide,no,female,352,93
+1947,165,Infanticidio (menores de un año),homicide,no,female,3,93
+1947,166,Homicidio por arma de fuego,homicide,no,female,26,93
+1947,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,female,5,93
+1947,168,Otros homicidios,homicide,no,female,22,93
+1947,169,Accidentes de ferrocarriles y tranvías,accident,no,female,60,93
+1947,170,Accidentes de automóviles,accident,no,female,41,93
+1947,171,Otros accidentes de transportes terrestres,accident,no,female,11,93
+1947,172,Accidentes de transportes por agua,accident,no,female,2,93
+1947,173,Accidentes de transportes aéreos,accident,no,female,1,93
+1947,174,Accidentes en minas y canteras,accident,no,female,2,94
+1947,175,Accidentes agrícolas y forestales,accident,no,female,1,94
+1947,176,Accidentes por otras máquinas,accident,no,female,5,94
+1947,177,Envenenamiento por alimentos,accident,no,female,50,94
+1947,178,Absorción accidental de gases tóxicos,accident,no,female,56,94
+1947,179,Otros envenenamientos accidentales agudos,accident,no,female,53,94
+1947,180,Consecuencia de incendio,accident,no,female,9,94
+1947,181,"Quemaduras accidentales, aparte incendio",accident,no,female,238,94
+1947,182,Sofocación mecánica accidental,accident,no,female,8,94
+1947,183,Sumersión accidental,accident,no,female,267,94
+1947,184,Traumatismo accidental por arma de fuego,accident,no,female,9,94
+1947,185,Traumatismo accidental por cortantes o punzantes,accident,no,female,1,94
+1947,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,female,368,94
+1947,187,Cataclismo,accident,no,female,3,94
+1947,188,Violencias ejercidas por animales,accident,no,female,2,94
+1947,189,Hambre o sed,hunger or thirst,no,female,105,94
+1947,190,Frío excesivo,accident,no,female,10,94
+1947,191,Calor excesivo,accident,no,female,13,94
+1947,192,Rayo,accident,no,female,7,94
+1947,193,Otros accidentes por corrientes eléctricas,accident,no,female,16,94
+1947,194,Ataques de animales venenosos,accident,no,female,1,94
+1947,195,Otros accidentes,accident,no,female,643,94
+1947,196,Muerte de militares en guerra,war,yes,female,6,94
+1947,197,Muerte de civiles por guerra,war,yes,female,25,94
+1947,198,Ejecuciones judiciales,execution,yes,female,0,94
+1947,total,Total del grupo XVII,total,no,female,2441,94
+1947,163,Suicidios por envenenamiento,suicide,no,both,47,93
+1947,164,Otros suicidios,suicide,no,both,1348,93
+1947,165,Infanticidio (menores de un año),homicide,no,both,6,93
+1947,166,Homicidio por arma de fuego,homicide,no,both,305,93
+1947,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,both,25,93
+1947,168,Otros homicidios,homicide,no,both,176,93
+1947,169,Accidentes de ferrocarriles y tranvías,accident,no,both,303,93
+1947,170,Accidentes de automóviles,accident,no,both,217,93
+1947,171,Otros accidentes de transportes terrestres,accident,no,both,40,93
+1947,172,Accidentes de transportes por agua,accident,no,both,86,93
+1947,173,Accidentes de transportes aéreos,accident,no,both,32,93
+1947,174,Accidentes en minas y canteras,accident,no,both,58,94
+1947,175,Accidentes agrícolas y forestales,accident,no,both,16,94
+1947,176,Accidentes por otras máquinas,accident,no,both,44,94
+1947,177,Envenenamiento por alimentos,accident,no,both,117,94
+1947,178,Absorción accidental de gases tóxicos,accident,no,both,278,94
+1947,179,Otros envenenamientos accidentales agudos,accident,no,both,100,94
+1947,180,Consecuencia de incendio,accident,no,both,24,94
+1947,181,"Quemaduras accidentales, aparte incendio",accident,no,both,421,94
+1947,182,Sofocación mecánica accidental,accident,no,both,46,94
+1947,183,Sumersión accidental,accident,no,both,1273,94
+1947,184,Traumatismo accidental por arma de fuego,accident,no,both,276,94
+1947,185,Traumatismo accidental por cortantes o punzantes,accident,no,both,8,94
+1947,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,both,1367,94
+1947,187,Cataclismo,accident,no,both,24,94
+1947,188,Violencias ejercidas por animales,accident,no,both,13,94
+1947,189,Hambre o sed,hunger or thirst,no,both,232,94
+1947,190,Frío excesivo,accident,no,both,44,94
+1947,191,Calor excesivo,accident,no,both,34,94
+1947,192,Rayo,accident,no,both,70,94
+1947,193,Otros accidentes por corrientes eléctricas,accident,no,both,128,94
+1947,194,Ataques de animales venenosos,accident,no,both,3,94
+1947,195,Otros accidentes,accident,no,both,2738,94
+1947,196,Muerte de militares en guerra,war,yes,both,982,94
+1947,197,Muerte de civiles por guerra,war,yes,both,666,94
+1947,198,Ejecuciones judiciales,execution,yes,both,79,94
+1947,total,Total del grupo XVII,total,no,both,11626,94
+1948,163,Suicidios por envenenamiento,suicide,no,male,31,93
+1948,164,Otros suicidios,suicide,no,male,1233,93
+1948,165,Infanticidio (menores de un año),homicide,no,male,3,93
+1948,166,Homicidio por arma de fuego,homicide,no,male,216,93
+1948,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,male,11,93
+1948,168,Otros homicidios,homicide,no,male,107,93
+1948,169,Accidentes de ferrocarriles y tranvías,accident,no,male,246,93
+1948,170,Accidentes de automóviles,accident,no,male,227,93
+1948,171,Otros accidentes de transportes terrestres,accident,no,male,52,93
+1948,172,Accidentes de transportes por agua,accident,no,male,52,93
+1948,173,Accidentes de transportes aéreos,accident,no,male,39,93
+1948,174,Accidentes en minas y canteras,accident,no,male,93,94
+1948,175,Accidentes agrícolas y forestales,accident,no,male,11,94
+1948,176,Accidentes por otras máquinas,accident,no,male,27,94
+1948,177,Envenenamiento por alimentos,accident,no,male,34,94
+1948,178,Absorción accidental de gases tóxicos,accident,no,male,166,94
+1948,179,Otros envenenamientos accidentales agudos,accident,no,male,76,94
+1948,180,Consecuencia de incendio,accident,no,male,19,94
+1948,181,"Quemaduras accidentales, aparte incendio",accident,no,male,152,94
+1948,182,Sofocación mecánica accidental,accident,no,male,50,94
+1948,183,Sumersión accidental,accident,no,male,837,94
+1948,184,Traumatismo accidental por arma de fuego,accident,no,male,233,94
+1948,185,Traumatismo accidental por cortantes o punzantes,accident,no,male,17,94
+1948,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,male,851,94
+1948,187,Cataclismo,accident,no,male,1,94
+1948,188,Violencias ejercidas por animales,accident,no,male,6,94
+1948,189,Hambre o sed,hunger or thirst,no,male,140,94
+1948,190,Frío excesivo,accident,no,male,17,94
+1948,191,Calor excesivo,accident,no,male,17,94
+1948,192,Rayo,accident,no,male,24,94
+1948,193,Otros accidentes por corrientes eléctricas,accident,no,male,107,94
+1948,194,Ataques de animales venenosos,accident,no,male,2,94
+1948,195,Otros accidentes,accident,no,male,1983,94
+1948,196,Muerte de militares en guerra,war,yes,male,1013,94
+1948,197,Muerte de civiles por guerra,war,yes,male,492,94
+1948,198,Ejecuciones judiciales,execution,yes,male,108,94
+1948,total,Total del grupo XVII,total,no,male,8693,94
+1948,163,Suicidios por envenenamiento,suicide,no,female,25,93
+1948,164,Otros suicidios,suicide,no,female,425,93
+1948,165,Infanticidio (menores de un año),homicide,no,female,1,93
+1948,166,Homicidio por arma de fuego,homicide,no,female,12,93
+1948,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,female,4,93
+1948,168,Otros homicidios,homicide,no,female,20,93
+1948,169,Accidentes de ferrocarriles y tranvías,accident,no,female,61,93
+1948,170,Accidentes de automóviles,accident,no,female,59,93
+1948,171,Otros accidentes de transportes terrestres,accident,no,female,8,93
+1948,172,Accidentes de transportes por agua,accident,no,female,0,93
+1948,173,Accidentes de transportes aéreos,accident,no,female,6,93
+1948,174,Accidentes en minas y canteras,accident,no,female,0,94
+1948,175,Accidentes agrícolas y forestales,accident,no,female,3,94
+1948,176,Accidentes por otras máquinas,accident,no,female,1,94
+1948,177,Envenenamiento por alimentos,accident,no,female,42,94
+1948,178,Absorción accidental de gases tóxicos,accident,no,female,44,94
+1948,179,Otros envenenamientos accidentales agudos,accident,no,female,51,94
+1948,180,Consecuencia de incendio,accident,no,female,12,94
+1948,181,"Quemaduras accidentales, aparte incendio",accident,no,female,198,94
+1948,182,Sofocación mecánica accidental,accident,no,female,13,94
+1948,183,Sumersión accidental,accident,no,female,198,94
+1948,184,Traumatismo accidental por arma de fuego,accident,no,female,16,94
+1948,185,Traumatismo accidental por cortantes o punzantes,accident,no,female,4,94
+1948,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,female,240,94
+1948,187,Cataclismo,accident,no,female,0,94
+1948,188,Violencias ejercidas por animales,accident,no,female,0,94
+1948,189,Hambre o sed,hunger or thirst,no,female,104,94
+1948,190,Frío excesivo,accident,no,female,6,94
+1948,191,Calor excesivo,accident,no,female,18,94
+1948,192,Rayo,accident,no,female,9,94
+1948,193,Otros accidentes por corrientes eléctricas,accident,no,female,21,94
+1948,194,Ataques de animales venenosos,accident,no,female,0,94
+1948,195,Otros accidentes,accident,no,female,653,94
+1948,196,Muerte de militares en guerra,war,yes,female,0,94
+1948,197,Muerte de civiles por guerra,war,yes,female,37,94
+1948,198,Ejecuciones judiciales,execution,yes,female,1,94
+1948,total,Total del grupo XVII,total,no,female,2292,94
+1948,163,Suicidios por envenenamiento,suicide,no,both,56,93
+1948,164,Otros suicidios,suicide,no,both,1658,93
+1948,165,Infanticidio (menores de un año),homicide,no,both,4,93
+1948,166,Homicidio por arma de fuego,homicide,no,both,228,93
+1948,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,both,15,93
+1948,168,Otros homicidios,homicide,no,both,127,93
+1948,169,Accidentes de ferrocarriles y tranvías,accident,no,both,307,93
+1948,170,Accidentes de automóviles,accident,no,both,286,93
+1948,171,Otros accidentes de transportes terrestres,accident,no,both,60,93
+1948,172,Accidentes de transportes por agua,accident,no,both,52,93
+1948,173,Accidentes de transportes aéreos,accident,no,both,45,93
+1948,174,Accidentes en minas y canteras,accident,no,both,93,94
+1948,175,Accidentes agrícolas y forestales,accident,no,both,14,94
+1948,176,Accidentes por otras máquinas,accident,no,both,28,94
+1948,177,Envenenamiento por alimentos,accident,no,both,76,94
+1948,178,Absorción accidental de gases tóxicos,accident,no,both,210,94
+1948,179,Otros envenenamientos accidentales agudos,accident,no,both,127,94
+1948,180,Consecuencia de incendio,accident,no,both,31,94
+1948,181,"Quemaduras accidentales, aparte incendio",accident,no,both,350,94
+1948,182,Sofocación mecánica accidental,accident,no,both,63,94
+1948,183,Sumersión accidental,accident,no,both,1035,94
+1948,184,Traumatismo accidental por arma de fuego,accident,no,both,249,94
+1948,185,Traumatismo accidental por cortantes o punzantes,accident,no,both,21,94
+1948,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,both,1091,94
+1948,187,Cataclismo,accident,no,both,1,94
+1948,188,Violencias ejercidas por animales,accident,no,both,6,94
+1948,189,Hambre o sed,hunger or thirst,no,both,244,94
+1948,190,Frío excesivo,accident,no,both,23,94
+1948,191,Calor excesivo,accident,no,both,35,94
+1948,192,Rayo,accident,no,both,33,94
+1948,193,Otros accidentes por corrientes eléctricas,accident,no,both,128,94
+1948,194,Ataques de animales venenosos,accident,no,both,2,94
+1948,195,Otros accidentes,accident,no,both,2636,94
+1948,196,Muerte de militares en guerra,war,yes,both,1013,94
+1948,197,Muerte de civiles por guerra,war,yes,both,529,94
+1948,198,Ejecuciones judiciales,execution,yes,both,109,94
+1948,total,Total del grupo XVII,total,no,both,10985,94
+1949,163,Suicidios por envenenamiento,suicide,no,male,29,92
+1949,164,Otros suicidios,suicide,no,male,1272,92
+1949,165,Infanticidio (menores de un año),homicide,no,male,2,92
+1949,166,Homicidio por arma de fuego,homicide,no,male,172,92
+1949,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,male,16,92
+1949,168,Otros homicidios,homicide,no,male,76,92
+1949,169,Accidentes de ferrocarriles y tranvías,accident,no,male,301,92
+1949,170,Accidentes de automóviles,accident,no,male,234,92
+1949,171,Otros accidentes de transportes terrestres,accident,no,male,53,92
+1949,172,Accidentes de transportes por agua,accident,no,male,23,92
+1949,173,Accidentes de transportes aéreos,accident,no,male,10,92
+1949,174,Accidentes en minas y canteras,accident,no,male,110,93
+1949,175,Accidentes agrícolas y forestales,accident,no,male,18,93
+1949,176,Accidentes por otras máquinas,accident,no,male,45,93
+1949,177,Envenenamiento por alimentos,accident,no,male,48,93
+1949,178,Absorción accidental de gases tóxicos,accident,no,male,200,93
+1949,179,Otros envenenamientos accidentales agudos,accident,no,male,86,93
+1949,180,Consecuencia de incendio,accident,no,male,11,93
+1949,181,"Quemaduras accidentales, aparte incendio",accident,no,male,151,93
+1949,182,Sofocación mecánica accidental,accident,no,male,33,93
+1949,183,Sumersión accidental,accident,no,male,773,93
+1949,184,Traumatismo accidental por arma de fuego,accident,no,male,192,93
+1949,185,Traumatismo accidental por cortantes o punzantes,accident,no,male,10,93
+1949,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,male,919,93
+1949,187,Cataclismo,accident,no,male,2,93
+1949,188,Violencias ejercidas por animales,accident,no,male,11,93
+1949,189,Hambre o sed,hunger or thirst,no,male,184,93
+1949,190,Frío excesivo,accident,no,male,23,93
+1949,191,Calor excesivo,accident,no,male,26,93
+1949,192,Rayo,accident,no,male,103,93
+1949,193,Otros accidentes por corrientes eléctricas,accident,no,male,83,93
+1949,194,Ataques de animales venenosos,accident,no,male,2,93
+1949,195,Otros accidentes,accident,no,male,1844,93
+1949,196,Muerte de militares en guerra,war,yes,male,663,93
+1949,197,Muerte de civiles por guerra,war,yes,male,421,93
+1949,198,Ejecuciones judiciales,execution,yes,male,90,93
+1949,total,Total del grupo XVII,total,no,male,8236,93
+1949,163,Suicidios por envenenamiento,suicide,no,female,25,92
+1949,164,Otros suicidios,suicide,no,female,382,92
+1949,165,Infanticidio (menores de un año),homicide,no,female,1,92
+1949,166,Homicidio por arma de fuego,homicide,no,female,2,92
+1949,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,female,13,92
+1949,168,Otros homicidios,homicide,no,female,20,92
+1949,169,Accidentes de ferrocarriles y tranvías,accident,no,female,79,92
+1949,170,Accidentes de automóviles,accident,no,female,51,92
+1949,171,Otros accidentes de transportes terrestres,accident,no,female,13,92
+1949,172,Accidentes de transportes por agua,accident,no,female,1,92
+1949,173,Accidentes de transportes aéreos,accident,no,female,2,92
+1949,174,Accidentes en minas y canteras,accident,no,female,0,93
+1949,175,Accidentes agrícolas y forestales,accident,no,female,4,93
+1949,176,Accidentes por otras máquinas,accident,no,female,5,93
+1949,177,Envenenamiento por alimentos,accident,no,female,34,93
+1949,178,Absorción accidental de gases tóxicos,accident,no,female,65,93
+1949,179,Otros envenenamientos accidentales agudos,accident,no,female,64,93
+1949,180,Consecuencia de incendio,accident,no,female,13,93
+1949,181,"Quemaduras accidentales, aparte incendio",accident,no,female,275,93
+1949,182,Sofocación mecánica accidental,accident,no,female,7,93
+1949,183,Sumersión accidental,accident,no,female,245,93
+1949,184,Traumatismo accidental por arma de fuego,accident,no,female,14,93
+1949,185,Traumatismo accidental por cortantes o punzantes,accident,no,female,3,93
+1949,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,female,266,93
+1949,187,Cataclismo,accident,no,female,0,93
+1949,188,Violencias ejercidas por animales,accident,no,female,1,93
+1949,189,Hambre o sed,hunger or thirst,no,female,130,93
+1949,190,Frío excesivo,accident,no,female,7,93
+1949,191,Calor excesivo,accident,no,female,14,93
+1949,192,Rayo,accident,no,female,29,93
+1949,193,Otros accidentes por corrientes eléctricas,accident,no,female,10,93
+1949,194,Ataques de animales venenosos,accident,no,female,2,93
+1949,195,Otros accidentes,accident,no,female,593,93
+1949,196,Muerte de militares en guerra,war,yes,female,0,93
+1949,197,Muerte de civiles por guerra,war,yes,female,33,93
+1949,198,Ejecuciones judiciales,execution,yes,female,1,93
+1949,total,Total del grupo XVII,total,no,female,2404,93
+1949,163,Suicidios por envenenamiento,suicide,no,both,54,92
+1949,164,Otros suicidios,suicide,no,both,1654,92
+1949,165,Infanticidio (menores de un año),homicide,no,both,3,92
+1949,166,Homicidio por arma de fuego,homicide,no,both,174,92
+1949,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,both,29,92
+1949,168,Otros homicidios,homicide,no,both,96,92
+1949,169,Accidentes de ferrocarriles y tranvías,accident,no,both,380,92
+1949,170,Accidentes de automóviles,accident,no,both,285,92
+1949,171,Otros accidentes de transportes terrestres,accident,no,both,66,92
+1949,172,Accidentes de transportes por agua,accident,no,both,24,92
+1949,173,Accidentes de transportes aéreos,accident,no,both,12,92
+1949,174,Accidentes en minas y canteras,accident,no,both,110,93
+1949,175,Accidentes agrícolas y forestales,accident,no,both,22,93
+1949,176,Accidentes por otras máquinas,accident,no,both,50,93
+1949,177,Envenenamiento por alimentos,accident,no,both,82,93
+1949,178,Absorción accidental de gases tóxicos,accident,no,both,265,93
+1949,179,Otros envenenamientos accidentales agudos,accident,no,both,150,93
+1949,180,Consecuencia de incendio,accident,no,both,24,93
+1949,181,"Quemaduras accidentales, aparte incendio",accident,no,both,426,93
+1949,182,Sofocación mecánica accidental,accident,no,both,40,93
+1949,183,Sumersión accidental,accident,no,both,1018,93
+1949,184,Traumatismo accidental por arma de fuego,accident,no,both,206,93
+1949,185,Traumatismo accidental por cortantes o punzantes,accident,no,both,13,93
+1949,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,both,1185,93
+1949,187,Cataclismo,accident,no,both,2,93
+1949,188,Violencias ejercidas por animales,accident,no,both,12,93
+1949,189,Hambre o sed,hunger or thirst,no,both,314,93
+1949,190,Frío excesivo,accident,no,both,30,93
+1949,191,Calor excesivo,accident,no,both,40,93
+1949,192,Rayo,accident,no,both,132,93
+1949,193,Otros accidentes por corrientes eléctricas,accident,no,both,93,93
+1949,194,Ataques de animales venenosos,accident,no,both,4,93
+1949,195,Otros accidentes,accident,no,both,2437,93
+1949,196,Muerte de militares en guerra,war,yes,both,663,93
+1949,197,Muerte de civiles por guerra,war,yes,both,454,93
+1949,198,Ejecuciones judiciales,execution,yes,both,91,93
+1949,total,Total del grupo XVII,total,no,both,10640,93
+1950,163,Suicidios por envenenamiento,suicide,no,male,22,94
+1950,164,Otros suicidios,suicide,no,male,1115,94
+1950,165,Infanticidio (menores de un año),homicide,no,male,1,94
+1950,166,Homicidio por arma de fuego,homicide,no,male,98,94
+1950,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,male,9,94
+1950,168,Otros homicidios,homicide,no,male,75,94
+1950,169,Accidentes de ferrocarriles y tranvías,accident,no,male,293,94
+1950,170,Accidentes de automóviles,accident,no,male,281,94
+1950,171,Otros accidentes de transportes terrestres,accident,no,male,40,94
+1950,172,Accidentes de transportes por agua,accident,no,male,41,94
+1950,173,Accidentes de transportes aéreos,accident,no,male,47,94
+1950,174,Accidentes en minas y canteras,accident,no,male,91,95
+1950,175,Accidentes agrícolas y forestales,accident,no,male,19,95
+1950,176,Accidentes por otras máquinas,accident,no,male,29,95
+1950,177,Envenenamiento por alimentos,accident,no,male,43,95
+1950,178,Absorción accidental de gases tóxicos,accident,no,male,191,95
+1950,179,Otros envenenamientos accidentales agudos,accident,no,male,55,95
+1950,180,Consecuencia de incendio,accident,no,male,16,95
+1950,181,"Quemaduras accidentales, aparte incendio",accident,no,male,183,95
+1950,182,Sofocación mecánica accidental,accident,no,male,27,95
+1950,183,Sumersión accidental,accident,no,male,851,95
+1950,184,Traumatismo accidental por arma de fuego,accident,no,male,178,95
+1950,185,Traumatismo accidental por cortantes o punzantes,accident,no,male,8,95
+1950,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,male,908,95
+1950,187,Cataclismo,accident,no,male,6,95
+1950,188,Violencias ejercidas por animales,accident,no,male,6,95
+1950,189,Hambre o sed,hunger or thirst,no,male,166,95
+1950,190,Frío excesivo,accident,no,male,34,95
+1950,191,Calor excesivo,accident,no,male,29,95
+1950,192,Rayo,accident,no,male,64,95
+1950,193,Otros accidentes por corrientes eléctricas,accident,no,male,111,95
+1950,194,Ataques de animales venenosos,accident,no,male,4,95
+1950,195,Otros accidentes,accident,no,male,1685,95
+1950,196,Muerte de militares en guerra,war,yes,male,548,95
+1950,197,Muerte de civiles por guerra,war,yes,male,392,95
+1950,198,Ejecuciones judiciales,execution,yes,male,57,95
+1950,total,Total del grupo XVII,total,no,male,7723,95
+1950,163,Suicidios por envenenamiento,suicide,no,female,25,94
+1950,164,Otros suicidios,suicide,no,female,356,94
+1950,165,Infanticidio (menores de un año),homicide,no,female,2,94
+1950,166,Homicidio por arma de fuego,homicide,no,female,10,94
+1950,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,female,6,94
+1950,168,Otros homicidios,homicide,no,female,12,94
+1950,169,Accidentes de ferrocarriles y tranvías,accident,no,female,54,94
+1950,170,Accidentes de automóviles,accident,no,female,94,94
+1950,171,Otros accidentes de transportes terrestres,accident,no,female,5,94
+1950,172,Accidentes de transportes por agua,accident,no,female,1,94
+1950,173,Accidentes de transportes aéreos,accident,no,female,0,94
+1950,174,Accidentes en minas y canteras,accident,no,female,0,95
+1950,175,Accidentes agrícolas y forestales,accident,no,female,3,95
+1950,176,Accidentes por otras máquinas,accident,no,female,1,95
+1950,177,Envenenamiento por alimentos,accident,no,female,31,95
+1950,178,Absorción accidental de gases tóxicos,accident,no,female,81,95
+1950,179,Otros envenenamientos accidentales agudos,accident,no,female,66,95
+1950,180,Consecuencia de incendio,accident,no,female,16,95
+1950,181,"Quemaduras accidentales, aparte incendio",accident,no,female,209,95
+1950,182,Sofocación mecánica accidental,accident,no,female,7,95
+1950,183,Sumersión accidental,accident,no,female,184,95
+1950,184,Traumatismo accidental por arma de fuego,accident,no,female,4,95
+1950,185,Traumatismo accidental por cortantes o punzantes,accident,no,female,0,95
+1950,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,female,231,95
+1950,187,Cataclismo,accident,no,female,4,95
+1950,188,Violencias ejercidas por animales,accident,no,female,1,95
+1950,189,Hambre o sed,hunger or thirst,no,female,112,95
+1950,190,Frío excesivo,accident,no,female,7,95
+1950,191,Calor excesivo,accident,no,female,16,95
+1950,192,Rayo,accident,no,female,14,95
+1950,193,Otros accidentes por corrientes eléctricas,accident,no,female,10,95
+1950,194,Ataques de animales venenosos,accident,no,female,2,95
+1950,195,Otros accidentes,accident,no,female,659,95
+1950,196,Muerte de militares en guerra,war,yes,female,0,95
+1950,197,Muerte de civiles por guerra,war,yes,female,15,95
+1950,198,Ejecuciones judiciales,execution,yes,female,0,95
+1950,total,Total del grupo XVII,total,no,female,2238,95
+1950,163,Suicidios por envenenamiento,suicide,no,both,47,94
+1950,164,Otros suicidios,suicide,no,both,1471,94
+1950,165,Infanticidio (menores de un año),homicide,no,both,3,94
+1950,166,Homicidio por arma de fuego,homicide,no,both,108,94
+1950,167,Homicidio por instrumentos cortantes o punzantes,homicide,no,both,15,94
+1950,168,Otros homicidios,homicide,no,both,87,94
+1950,169,Accidentes de ferrocarriles y tranvías,accident,no,both,347,94
+1950,170,Accidentes de automóviles,accident,no,both,375,94
+1950,171,Otros accidentes de transportes terrestres,accident,no,both,45,94
+1950,172,Accidentes de transportes por agua,accident,no,both,42,94
+1950,173,Accidentes de transportes aéreos,accident,no,both,47,94
+1950,174,Accidentes en minas y canteras,accident,no,both,91,95
+1950,175,Accidentes agrícolas y forestales,accident,no,both,22,95
+1950,176,Accidentes por otras máquinas,accident,no,both,30,95
+1950,177,Envenenamiento por alimentos,accident,no,both,74,95
+1950,178,Absorción accidental de gases tóxicos,accident,no,both,272,95
+1950,179,Otros envenenamientos accidentales agudos,accident,no,both,121,95
+1950,180,Consecuencia de incendio,accident,no,both,32,95
+1950,181,"Quemaduras accidentales, aparte incendio",accident,no,both,392,95
+1950,182,Sofocación mecánica accidental,accident,no,both,34,95
+1950,183,Sumersión accidental,accident,no,both,1035,95
+1950,184,Traumatismo accidental por arma de fuego,accident,no,both,182,95
+1950,185,Traumatismo accidental por cortantes o punzantes,accident,no,both,8,95
+1950,186,"Traumatismo accidental por caída, aplastamiento, etc.",accident,no,both,1139,95
+1950,187,Cataclismo,accident,no,both,10,95
+1950,188,Violencias ejercidas por animales,accident,no,both,7,95
+1950,189,Hambre o sed,hunger or thirst,no,both,278,95
+1950,190,Frío excesivo,accident,no,both,41,95
+1950,191,Calor excesivo,accident,no,both,45,95
+1950,192,Rayo,accident,no,both,78,95
+1950,193,Otros accidentes por corrientes eléctricas,accident,no,both,121,95
+1950,194,Ataques de animales venenosos,accident,no,both,6,95
+1950,195,Otros accidentes,accident,no,both,2344,95
+1950,196,Muerte de militares en guerra,war,yes,both,548,95
+1950,197,Muerte de civiles por guerra,war,yes,both,407,95
+1950,198,Ejecuciones judiciales,execution,yes,both,57,95
+1950,total,Total del grupo XVII,total,no,both,9961,95

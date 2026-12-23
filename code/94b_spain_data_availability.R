@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 94b. Spain 1926-1946: which data exist, which we have, which are in progress
+# 94b. Spain 1926-1950: which data exist, which we have, which are in progress
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # A status chart for the Spain report: one row per data source, one segment
 # per run of years with the same status. The status table is written by hand
@@ -8,7 +8,7 @@
 #   - data_input/reference/spain_*.csv, used by scripts 79-99
 #   (written as 94 on another branch; renamed 94b because the data session's
 #   94_spain_national_cause_age.R has the number)
-#   - D:/data/spain_mortality: INE volumes 1933-1946 (whole), 1926-1932 (only
+#   - D:/data/spain_mortality: INE volumes 1933-1950 (whole), 1926-1932 (only
 #     the summary page of deaths by province)
 #   - existing_datasets.md in that folder: sources found online, not downloaded
 # Update the table when a branch is merged or a transcription ends.
@@ -38,22 +38,28 @@ status_ink  <- c(used = "#ffffff", csv = "#ffffff", branch = "#ffffff", queued =
 rows <- tibble::tribble(
   ~group, ~source, ~from, ~to, ~status,
   "INE, por provincia", "Defunciones por sexo", 1926, 1946, "used",
+  "INE, por provincia", "Defunciones por sexo", 1947, 1950, "branch",
   "INE, por provincia", "Causas violentas por sexo\n(homicidio, guerra, ejecuciones)", 1933, 1942, "used",
   "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1933, 1935, "used",
   "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1936, 1938, "branch",
   "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1939, 1946, "used",
   "INE, por provincia", "Edad simple 15–44 por sexo\n(leída dos veces a ciegas)", 1933, 1946, "used",
-  "INE, por provincia", "Todas las edades por sexo", 1933, 1946, "branch",
+  "INE, por provincia", "Todas las edades por sexo", 1933, 1950, "branch",
   "INE, por provincia", "Causa × edad × sexo: las 43 causas\n(suman todas las muertes de cada edad)", 1933, 1940, "branch",
-  "INE, por provincia", "Serie histórica INE (tabla 6553): total\n(= nuestro total + muertos < 24 h)", 1930, 1946, "csv",
-  "INE, por provincia", "Muertos < 24 h por sexo (6559)\ny muertes por mes (6563)", 1941, 1946, "csv",
+  "INE, por provincia", "Causa × sexo: las 44 causas\n(sin edad)", 1941, 1950, "branch",
+  "INE, por provincia", "Serie histórica INE (tabla 6553): total\n(= nuestro total + muertos < 24 h)", 1930, 1950, "csv",
+  "INE, por provincia", "Muertos < 24 h por sexo (6559)\ny muertes por mes (6563)", 1941, 1950, "csv",
   "INE, por provincia", "Nacimientos por sexo\n(por mes desde 1941)", 1933, 1946, "branch",
+  "INE, por provincia", "Muertes en prisión\n(por sexo hasta 1940)", 1933, 1950, "branch",
   "INE, por provincia", "Profesión del fallecido", 1933, 1946, "skip",
   "INE, por provincia", "Matrimonios; nacimientos por edad\nde los padres (nacional y capitales)", 1933, 1946, "skip",
   "INE, nacional", "Causas × edad × sexo", 1926, 1932, "branch",
   "INE, nacional", "Causas × edad × sexo", 1933, 1933, "used",
   "INE, nacional", "Causas × edad × sexo", 1934, 1934, "branch",
   "INE, nacional", "Causas × edad × sexo", 1935, 1946, "used",
+  "INE, nacional", "Causas × edad × sexo", 1947, 1950, "branch",
+  "INE, nacional", "Lista detallada de 200 causas por sexo\n(escorbuto, pelagra, hambre, guerra)", 1941, 1946, "branch",
+  "INE, nacional", "Causas violentas detalladas por sexo\n(guerra, ejecuciones; inscripciones diferidas)", 1941, 1950, "branch",
   "INE, nacional", "Defunciones por mes y sexo", 1926, 1940, "branch",
   "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad; pide cuenta)", 1926, 1946, "todo",
   "Otras fuentes", "Censo de 1930, población por provincia,\nsexo y edad (50 provincias)", 1930, 1930, "branch",
@@ -88,15 +94,15 @@ fig <- ggplot(rows) +
   geom_text(data = rows[alone, ], aes(x = to + 0.6, y = as.numeric(source), label = status_short[as.character(status)]), hjust = 0, colour = "#444444", size = 2.9) +
   scale_fill_manual(values = setNames(status_fill, names(status_levels)),
                     labels = status_levels, drop = FALSE, name = NULL) +
-  scale_x_continuous(breaks = seq(1926, 1946, 2), expand = expansion(add = 0.3),
+  scale_x_continuous(breaks = seq(1926, 1950, 2), expand = expansion(add = 0.3),
                      sec.axis = dup_axis(breaks = c(1937.5, 1941), labels = c("Guerra", "Posguerra"), name = NULL)) +
   scale_y_continuous(breaks = seq_along(levels(rows$source)), labels = levels(rows$source),
                      expand = expansion(add = 0.5)) +
   facet_grid(group ~ ., scales = "free_y", space = "free_y", switch = "y") +
   labs(x = NULL, y = NULL,
-       title = "España 1926–1946: qué datos existen, cuáles tenemos y cuáles no vamos a leer",
+       title = "España 1926–1950: qué datos existen, cuáles tenemos y cuáles no vamos a leer",
        subtitle = "Estado al 23 de diciembre de 2026. Cada barra es un tramo de años con el mismo estado.",
-       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.") +
+       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.\nDe los volúmenes de 1947–1950 solo se han leído las tablas marcadas.") +
   guides(fill = guide_legend(nrow = 3, byrow = TRUE,
                              override.aes = list(colour = ifelse(names(status_levels) %in% c("skip", "offline"), "#8a8a8a", NA),
                                                  linetype = ifelse(names(status_levels) == "offline", 2, 1)))) +
@@ -112,4 +118,4 @@ fig <- ggplot(rows) +
         plot.caption = element_text(hjust = 0, colour = "#555555"))
 
 ggsave("figures/09_international/spain_data_availability.png", fig,
-       width = 12, height = 9.6, bg = "white", dpi = 160)
+       width = 12, height = 11.2, bg = "white", dpi = 160)

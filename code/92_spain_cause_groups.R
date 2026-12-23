@@ -72,6 +72,14 @@ pe <- data.table(year = c(1934L, 1934L, 1936L, 1940L), province = c("Huesca", "�
 pe[, province_code := res[match(pe$province, province), province_code]]; stopifnot(merge(pe, res, by = k)[, .N == 4 && all(printed == deaths)])
 res[pe, on = k, `:=`(deaths = i.new, note = trimws(paste(note, sprintf("set from the column total and from cause %d of table XXIII; printed %d", i.cause, i.printed))))]
 stopifnot(merge(pe, res[, .(s = sum(deaths)), by = .(year, sex, item)], by = c("year", "sex", "item"))[, all(s == total)])
+# 1941-1946: the 44 causes add up to the all-causes column by province and sex (code/107_spain_province_cause44_1941_1946.R,
+# 2026-12-23). That row check found two pairs of misread cells that cancelled within their column (seen on the image), and a
+# misprint where the row and the column both imply the same other value
+r4 <- data.table(year = c(1942L, 1942L, 1946L, 1946L, 1945L), province = c("Cáceres", "Palencia", "Álava", "Valladolid", "Barcelona"), item = c("6", "6", "40", "40", "44"),
+                 sex = c("male", "male", "female", "female", "male"), old = c(202L, 190L, 2L, 3L, 334L), new = c(292L, 100L, 0L, 5L, 339L),
+                 why = c(rep("corrected on the image from %d (row check over the 44 causes)", 4), "set from the column total and from the 44 causes of the province; printed %d"))
+r4[, province_code := res[match(r4$province, province), province_code]]; stopifnot(merge(r4, res, by = k)[, .N == 5 && all(old == deaths)])
+res[r4, on = k, `:=`(deaths = i.new, how_verified = "agent", note = trimws(paste(note, sprintf(i.why, i.old))))]
 # 1934: rubric 120b, left out of the first reading
 b <- fread(file.path(xdir, "item120b_1934.csv"), encoding = "UTF-8")[row <= 50]; b[, province_code := res[match(b$province, province), province_code]]; stopifnot(!anyNA(b$province_code), nrow(b) == 100)
 b[, note := ""]; b[province_code == "38" & sex == "male", `:=`(deaths = 8L, note = "set from the column total and from cause 29 of table XXIII; printed 3")]
@@ -105,6 +113,7 @@ for (y in years) {
   if (y == 1934) nl <- c(nl, "", "Rubric 120b (intestinal ulceration) was read later (2026-12-23) and is in group 15. Women, Albacete and Jaén: 119 + 120a + 120b is 50 below table XXIII in each, and the columns 119 and 120a are each 50 below their printed total; which cell of each province is misprinted cannot be told, so they stay as printed.")
   if (y %in% cr$year) nl <- c(nl, "", sprintf("Corrected on the image after comparing with table XXIII (2026-12-23): %d cells of rubrics %s, mostly read one row off.", cr[year == y, .N], paste(unique(cr[year == y, item]), collapse = ", ")))
   if (y %in% pe$year) nl <- c(nl, "", paste0("Set from the column total and from table XXIII, which both imply the value: ", pe[year == y, paste(sprintf("rubric %s, %s women, printed %d, used %d", item, province, printed, new), collapse = "; ")], "."))
+  if (y %in% r4$year) nl <- c(nl, "", paste0("Corrected after adding up the 44 causes by province (2026-12-23): ", r4[year == y, paste(sprintf("cause %s, %s, %s, from %d to %d", item, province, fifelse(sex == "male", "men", "women"), old, new), collapse = "; ")], "."))
   nl <- c(nl, "", sprintf("Columns adding up to the printed total for Spain: %d of %d.", chk[year == y, sum(adds_up)], chk[year == y, .N]), "")
 }
 writeLines(nl, sub("\\.csv$", "_notes.md", f), useBytes = TRUE)
