@@ -6,7 +6,9 @@ Source: INE archive (Fondo documental), provincial tables by single year of age,
 
 Columns: `age` single years as printed; `over` is the open group at the end; `unknown` age not stated; `total` the printed total. Ages above the last person may have no row. `population` is the value to use; `printed` is the value in the volume, and `note` says why they differ.
 
-Provinces: 1930, 50 of 50; 1940, 19 of 50. Missing in 1940 (on 2026-12-23 the INE archive returned empty files for them): Alava, Albacete, Alicante, Almería, Avila, Badajoz, Baleares, Barcelona, Burgos, Cáceres, Cádiz, Castellón de la Plana, Ciudad Real, Córdoba, Coruña (La), Cuenca, Gerona, Granada, Guadalajara, Guipúzcoa, Huelva, Huesca, Jaén, León, Lérida, Logroño, Lugo, Madrid, Málaga, Murcia, Palmas (Las).
+Provinces: 50 of 50 in both censuses. 1940: 19 provinces transcribed from the page images, which carry every single age, and 31 (`note` = INE table) taken from the INE table by province, sex and age (0-99 and `100+`; `SPAIN_DATA/census/ine_t20_e245_1940.csv`), because the archive served their pages empty on 2026-12-23: Álava, Albacete, Alicante, Almería, Ávila, Badajoz, Baleares, Barcelona, Burgos, Cáceres, Cádiz, Castellón de la Plana, Ciudad Real, Córdoba, Coruña (La), Cuenca, Gerona, Granada, Guadalajara, Guipúzcoa, Huelva, Huesca, Jaén, León, Lérida, Logroño, Lugo, Madrid, Málaga, Murcia, Palmas (Las).
+
+Check: the transcribed cells equal the INE tables "Población (1930) / (1940) por provincias, edad y sexo" (https://www.ine.es/jaxi/Tabla.htm?path=/t20/e245/p06/l0/&file=1940.px&L=0, and 1930.px; downloaded 2026-12-23) in 10284 of 10284 cells of 1930 and 3876 of 3876 of 1940. Ages 51-60 of Lérida in 1930 come from that table; they add up to the two age groups printed in the volume. The tables list apart from the provinces: 1930 Ceuta (50614), 1930 Melilla (62614), 1930 Posesiones (699), 1940 Ceuta (59115), 1940 Melilla (77192), 1940 Posesiones (1629); they are not in this file. The deaths of Cádiz and Málaga leave them out too, so rates need no correction: the volumes compute their rates on populations without them (Cádiz 507,050 in 1933, Málaga 674,954 in 1940), and in 1946, the first year with deaths of Ceuta (802) and Melilla (1,148), the INE series lists them apart from both provinces.
 
 The 1940 census is widely held to overstate the population (see Ortega and Silvestre 2006).
 
@@ -14,11 +16,11 @@ The 1940 census is widely held to overstate the population (see Ortega and Silve
 
 | census | province | ages adding up | gap in men | gap in women | men (total) | women (total) | cells set by totals |
 |---|---|---|---|---|---|---|---|
-| 1930 | Alava | 100 of 101 | 0 | 0 | 52826 | 51350 | 0 |
+| 1930 | Álava | 100 of 101 | 0 | 0 | 52826 | 51350 | 0 |
 | 1930 | Albacete | 101 of 103 | 0 | 0 | 166706 | 165913 | 1 |
 | 1930 | Alicante | 104 of 104 | 0 | 0 | 264839 | 280999 | 0 |
 | 1930 | Almería | 109 of 109 | 0 | 0 | 160984 | 180566 | 0 |
-| 1930 | Avila | 102 of 102 | 0 | 0 | 110118 | 111268 | 0 |
+| 1930 | Ávila | 102 of 102 | 0 | 0 | 110118 | 111268 | 0 |
 | 1930 | Badajoz | 102 of 104 | 0 | 0 | 350954 | 351464 | 2 |
 | 1930 | Baleares | 112 of 112 | 0 | 0 | 176348 | 189164 | 0 |
 | 1930 | Barcelona | 108 of 108 | 0 | 0 | 862796 | 937842 | 0 |
@@ -103,7 +105,7 @@ With the total of Valencia set, the provinces of 1930 add up to 23,563,867, the 
 
 ## Other notes
 
-- 1930, Alava, age 8: print disagrees: male + female = 2371, printed both 2361 (column total agrees with 2371)
+- 1930, Álava, age 8: print disagrees: male + female = 2371, printed both 2361 (column total agrees with 2371)
 - 1930, Albacete, age 50: print disagrees: male printed 2448; marital columns, TOTAL GENERAL and column total imply 2438
 - 1930, Albacete, age 64: print disagrees: male + female = 1973, printed both 1937
 - 1930, Badajoz, age 20: print disagrees: male printed 6553; marital columns, TOTAL GENERAL and column total imply 6653
@@ -159,8 +161,6 @@ With the total of Valencia set, the provinces of 1930 add up to 23,563,867, the 
 - 1930, Huelva, age 67: TOTAL GENERAL faint in print; last digit from male+female
 - 1930, Jaén, age 0: print disagrees: male total 8941 vs solteros 8491 printed; both and column total agree with 8941
 - 1930, León, age 42: last digit of both faint (looks like 0); 9 from row and column checks
-- 1930, Lérida, age 51-55: ages 51-60 missing in the single-year scan: printed age group taken from the age-group table (censo1930_age_groups_lerida.pdf), no both printed
-- 1930, Lérida, age 56-60: ages 51-60 missing in the single-year scan: printed age group taken from the age-group table (censo1930_age_groups_lerida.pdf), no both printed
 - 1930, Madrid, age 21: print disagrees: both printed 18239, male+female=28239
 - 1930, Madrid, age 26: print disagrees: both printed 26797, male+female=26767
 - 1930, Madrid, age 70: print disagrees: both printed 6252, male+female=6352

@@ -20,7 +20,7 @@ library(ggplot2)
 status_levels <- c(
   used     = "En el repositorio y usado en el análisis",
   csv      = "Descargado en CSV, usado como control",
-  branch   = "Transcrito, en una rama sin fusionar",
+  branch   = "En el repositorio, aún sin usar en el análisis",
   queued   = "En proceso: PDF listo, lectura programada",
   todo     = "Por descargar: bloqueado por ahora",
   skip     = "Disponible, sin intención de leerlo",
@@ -57,8 +57,7 @@ rows <- tibble::tribble(
   "INE, nacional", "Defunciones por mes y sexo", 1926, 1940, "branch",
   "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad; pide cuenta)", 1926, 1946, "todo",
   "Otras fuentes", "Censo de 1930, población por provincia,\nsexo y edad (50 provincias)", 1930, 1930, "branch",
-  "Otras fuentes", "Censo de 1940, lo mismo\n(19 provincias, Navarra a Zaragoza)", 1940, 1940, "branch",
-  "Otras fuentes", "Censo de 1940, otras 31 provincias\n(el INE entrega archivos vacíos)", 1940, 1940, "todo",
+  "Otras fuentes", "Censo de 1940, lo mismo\n(50 provincias; tabla del INE y 19 leídas)", 1940, 1940, "branch",
   "Otras fuentes", "Cifras publicadas por provincia\n(Salas, Espinosa, Ortega y Silvestre)", 1936, 1942, "used",
   "Otras fuentes", "Muertos por bombardeo por provincia\n(suma de ciudades, de segunda mano)", 1936, 1939, "used",
   "Otras fuentes", "España en llamas (2003): bombardeos\npor provincia y año", 1936, 1939, "offline",
@@ -97,7 +96,7 @@ fig <- ggplot(rows) +
   labs(x = NULL, y = NULL,
        title = "España 1926–1946: qué datos existen, cuáles tenemos y cuáles no vamos a leer",
        subtitle = "Estado al 23 de diciembre de 2026. Cada barra es un tramo de años con el mismo estado.",
-       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en la rama claude/spain-available-data-4a43bf.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.") +
+       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.") +
   guides(fill = guide_legend(nrow = 3, byrow = TRUE,
                              override.aes = list(colour = ifelse(names(status_levels) %in% c("skip", "offline"), "#8a8a8a", NA),
                                                  linetype = ifelse(names(status_levels) == "offline", 2, 1)))) +
