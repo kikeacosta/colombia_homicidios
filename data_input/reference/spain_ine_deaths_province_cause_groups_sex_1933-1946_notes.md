@@ -297,6 +297,8 @@ Columns adding up to the printed total for Spain: 40 of 40.
 | 17 senility | 39 Senilidad |  |
 | 18 cancer and other malignant tumours | 15 Cáncer y otros tumores malignos |  |
 
+Corrected after adding up the 44 causes by province (2026-12-23): cause 6, Cáceres, men, from 202 to 292; cause 6, Palencia, men, from 190 to 100.
+
 Columns adding up to the printed total for Spain: 40 of 40.
 
 ## 1943
@@ -372,6 +374,8 @@ Columns adding up to the printed total for Spain: 40 of 40.
 | 17 senility | 39 Senilidad |  |
 | 18 cancer and other malignant tumours | 15 Cancer y otros tumores malignos |  |
 
+Corrected after adding up the 44 causes by province (2026-12-23): cause 44, Barcelona, men, from 334 to 339.
+
 Columns adding up to the printed total for Spain: 39 of 40.
 
 ## 1946
@@ -396,6 +400,8 @@ Columns adding up to the printed total for Spain: 39 of 40.
 | 16 nutritional deficiencies and avitaminoses | 20 Avitaminosis y otras generales | loose fit: avitaminosis and other general diseases |
 | 17 senility | 39 Senilidad |  |
 | 18 cancer and other malignant tumours | 15 Cancer y otros tumores malignos |  |
+
+Corrected after adding up the 44 causes by province (2026-12-23): cause 40, Álava, women, from 2 to 0; cause 40, Valladolid, women, from 3 to 5.
 
 Columns adding up to the printed total for Spain: 40 of 40.
 

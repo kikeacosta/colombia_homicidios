@@ -11,8 +11,8 @@ for y in "$@"; do
   d="$WORK/y$y"; mkdir -p "$d"; cp "$SRC"/{ocr2.R,glyphs.R,step1.R,step2.R,step4.R,review.R,strip.R,assemble_ages.R,age_layout.csv} "$d"/
   cd "$d" || exit 1
   # old-style figures (0, 1, 2 short) in these volumes, from figure_style.R:
-  # 1933 and 1938-1946; 1934-1937 print lining figures
-  case "$y" in 1934|1935|1936|1937) export OLDSTYLE=0 ;; *) export OLDSTYLE=1 ;; esac
+  # 1933 and 1938-1946 (1948 mixes both); 1934-1937, 1947, 1949 and 1950 print lining figures
+  case "$y" in 1934|1935|1936|1937|1947|1949|1950) export OLDSTYLE=0 ;; *) export OLDSTYLE=1 ;; esac
   # half pages already read are kept, so a stopped run can be resumed
   n_auto=$(awk -F, -v y="$y" '$1 == y && $6 == "auto"' age_layout.csv | wc -l)
   n_have=$(ls cells_${y}_*.rds 2>/dev/null | wc -l)

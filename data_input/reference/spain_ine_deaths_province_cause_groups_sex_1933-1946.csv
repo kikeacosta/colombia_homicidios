@@ -92518,7 +92518,7 @@ year,province,province_code,sex,group,item,item_label,deaths,pdf_page,how_verifi
 1942,Burgos,09,female,9,6,Tuberculosis del aparato respiratorio,113,95,agent,""
 1942,Burgos,09,male,9,6,Tuberculosis del aparato respiratorio,199,95,column_total_repaired,""
 1942,Cáceres,10,female,9,6,Tuberculosis del aparato respiratorio,215,95,agent,""
-1942,Cáceres,10,male,9,6,Tuberculosis del aparato respiratorio,202,95,column_total_repaired,""
+1942,Cáceres,10,male,9,6,Tuberculosis del aparato respiratorio,292,95,agent,corrected on the image from 202 (row check over the 44 causes)
 1942,Cádiz,11,female,9,6,Tuberculosis del aparato respiratorio,362,95,agent,""
 1942,Cádiz,11,male,9,6,Tuberculosis del aparato respiratorio,513,95,column_total_repaired,""
 1942,Castellón de la Plana,12,female,9,6,Tuberculosis del aparato respiratorio,117,95,agent,""
@@ -92566,7 +92566,7 @@ year,province,province_code,sex,group,item,item_label,deaths,pdf_page,how_verifi
 1942,Oviedo,33,female,9,6,Tuberculosis del aparato respiratorio,461,95,agent,""
 1942,Oviedo,33,male,9,6,Tuberculosis del aparato respiratorio,557,95,column_total_repaired,""
 1942,Palencia,34,female,9,6,Tuberculosis del aparato respiratorio,84,95,agent,""
-1942,Palencia,34,male,9,6,Tuberculosis del aparato respiratorio,190,95,column_total_repaired,""
+1942,Palencia,34,male,9,6,Tuberculosis del aparato respiratorio,100,95,agent,corrected on the image from 190 (row check over the 44 causes)
 1942,Palmas (Las),35,female,9,6,Tuberculosis del aparato respiratorio,239,95,agent,""
 1942,Palmas (Las),35,male,9,6,Tuberculosis del aparato respiratorio,237,95,column_total_repaired,""
 1942,Pontevedra,36,female,9,6,Tuberculosis del aparato respiratorio,315,95,agent,""
@@ -98114,7 +98114,7 @@ year,province,province_code,sex,group,item,item_label,deaths,pdf_page,how_verifi
 1945,Baleares,07,female,6,44,Causas no expresas o mal definidas,5,102,agent,""
 1945,Baleares,07,male,6,44,Causas no expresas o mal definidas,16,102,agent,"printed total inconsistent: rows sum to 6237 vs printed 6242; re-read at 500 dpi, values kept"
 1945,Barcelona,08,female,6,44,Causas no expresas o mal definidas,280,102,agent,""
-1945,Barcelona,08,male,6,44,Causas no expresas o mal definidas,334,102,agent,"printed total inconsistent: rows sum to 6237 vs printed 6242; re-read at 500 dpi, values kept"
+1945,Barcelona,08,male,6,44,Causas no expresas o mal definidas,339,102,agent,"printed total inconsistent: rows sum to 6237 vs printed 6242; re-read at 500 dpi, values kept set from the column total and from the 44 causes of the province; printed 334"
 1945,Burgos,09,female,6,44,Causas no expresas o mal definidas,51,102,agent,""
 1945,Burgos,09,male,6,44,Causas no expresas o mal definidas,61,102,agent,"printed total inconsistent: rows sum to 6237 vs printed 6242; re-read at 500 dpi, values kept"
 1945,Cáceres,10,female,6,44,Causas no expresas o mal definidas,219,102,agent,""
@@ -99799,7 +99799,7 @@ year,province,province_code,sex,group,item,item_label,deaths,pdf_page,how_verifi
 1946,Zamora,49,male,2,41,Homicidios,3,102,agent,no split by means
 1946,Zaragoza,50,female,2,41,Homicidios,0,102,agent,no split by means
 1946,Zaragoza,50,male,2,41,Homicidios,1,102,agent,no split by means
-1946,Álava,01,female,3,40,Suicidios,2,101,column_total,all means
+1946,Álava,01,female,3,40,Suicidios,0,101,agent,all means corrected on the image from 2 (row check over the 44 causes)
 1946,Álava,01,male,3,40,Suicidios,4,101,column_total,all means
 1946,Albacete,02,female,3,40,Suicidios,1,101,column_total,all means
 1946,Albacete,02,male,3,40,Suicidios,21,101,column_total,all means
@@ -99891,7 +99891,7 @@ year,province,province_code,sex,group,item,item_label,deaths,pdf_page,how_verifi
 1946,Toledo,45,male,3,40,Suicidios,25,101,column_total,all means
 1946,Valencia,46,female,3,40,Suicidios,4,101,column_total,all means
 1946,Valencia,46,male,3,40,Suicidios,27,101,column_total,all means
-1946,Valladolid,47,female,3,40,Suicidios,3,101,column_total,all means
+1946,Valladolid,47,female,3,40,Suicidios,5,101,agent,all means corrected on the image from 3 (row check over the 44 causes)
 1946,Valladolid,47,male,3,40,Suicidios,21,101,column_total,all means
 1946,Vizcaya,48,female,3,40,Suicidios,4,101,column_total,all means
 1946,Vizcaya,48,male,3,40,Suicidios,10,101,column_total,all means

@@ -44,8 +44,9 @@ rows <- tibble::tribble(
   "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1936, 1938, "branch",
   "INE, por provincia", "Grupos de causas por sexo\n(tifus, nutrición, corazón, mal definidas)", 1939, 1946, "used",
   "INE, por provincia", "Edad simple 15–44 por sexo\n(leída dos veces a ciegas)", 1933, 1946, "used",
-  "INE, por provincia", "Todas las edades por sexo", 1933, 1946, "branch",
+  "INE, por provincia", "Todas las edades por sexo", 1933, 1950, "branch",
   "INE, por provincia", "Causa × edad × sexo: las 43 causas\n(suman todas las muertes de cada edad)", 1933, 1940, "branch",
+  "INE, por provincia", "Causa × sexo: las 44 causas\n(sin edad)", 1941, 1946, "branch",
   "INE, por provincia", "Serie histórica INE (tabla 6553): total\n(= nuestro total + muertos < 24 h)", 1930, 1950, "csv",
   "INE, por provincia", "Muertos < 24 h por sexo (6559)\ny muertes por mes (6563)", 1941, 1950, "csv",
   "INE, por provincia", "Nacimientos por sexo\n(por mes desde 1941)", 1933, 1946, "branch",
@@ -56,6 +57,8 @@ rows <- tibble::tribble(
   "INE, nacional", "Causas × edad × sexo", 1933, 1933, "used",
   "INE, nacional", "Causas × edad × sexo", 1934, 1934, "branch",
   "INE, nacional", "Causas × edad × sexo", 1935, 1946, "used",
+  "INE, nacional", "Causas × edad × sexo", 1947, 1950, "branch",
+  "INE, nacional", "Lista detallada de 200 causas por sexo\n(escorbuto, pelagra, hambre, guerra)", 1941, 1946, "branch",
   "INE, nacional", "Causas violentas detalladas por sexo\n(guerra, ejecuciones; inscripciones diferidas)", 1941, 1950, "branch",
   "INE, nacional", "Defunciones por mes y sexo", 1926, 1940, "branch",
   "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad; pide cuenta)", 1926, 1946, "todo",
@@ -99,7 +102,7 @@ fig <- ggplot(rows) +
   labs(x = NULL, y = NULL,
        title = "España 1926–1950: qué datos existen, cuáles tenemos y cuáles no vamos a leer",
        subtitle = "Estado al 23 de diciembre de 2026. Cada barra es un tramo de años con el mismo estado.",
-       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.\nDe los volúmenes de 1947–1950 solo se han leído las tres tablas marcadas; el resto está sin leer.") +
+       caption = "\"Usado\": en data_input/reference, usado por los scripts 79–99. \"Transcrito\": en data_input/reference, todavía sin usar.\nEl archivo del INE no tiene edades por provincia para 1926–1932. En 1941–1946 las causas por edad solo se publicaron para el total nacional.\nDe los volúmenes de 1947–1950 solo se han leído las tablas marcadas; las causas por provincia de esos años no se han leído.") +
   guides(fill = guide_legend(nrow = 3, byrow = TRUE,
                              override.aes = list(colour = ifelse(names(status_levels) %in% c("skip", "offline"), "#8a8a8a", NA),
                                                  linetype = ifelse(names(status_levels) == "offline", 2, 1)))) +
@@ -115,4 +118,4 @@ fig <- ggplot(rows) +
         plot.caption = element_text(hjust = 0, colour = "#555555"))
 
 ggsave("figures/09_international/spain_data_availability.png", fig,
-       width = 12, height = 10.4, bg = "white", dpi = 160)
+       width = 12, height = 11.2, bg = "white", dpi = 160)
