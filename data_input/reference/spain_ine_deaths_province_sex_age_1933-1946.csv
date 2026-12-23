@@ -74083,7 +74083,7 @@ year,province,province_code,sex,age,deaths,pdf_page,how_verified,note
 1939,Madrid,28,male,66,246,35,column_total,""
 1939,Madrid,28,male,67,231,35,column_total,""
 1939,Madrid,28,male,68,255,35,column_total,""
-1939,Madrid,28,male,69,251,35,column_total_repaired,""
+1939,Madrid,28,male,69,257,35,row_check,row check: Madrid: printed 257 (machine read 251 to fit a misread total); found by the sum of the 43 causes and the Human Mortality Database
 1939,Madrid,28,male,70,276,35,column_total,""
 1939,Madrid,28,male,71,158,35,column_total_repaired,""
 1939,Madrid,28,male,72,230,35,column_total,""

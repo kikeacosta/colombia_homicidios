@@ -17,10 +17,9 @@ Columns: `year`, `province`, `province_code` (`00` = Spain, the printed TOTALES 
 
 - Every column adds up to the printed TOTALES and every row (ages + unknown) to its total, after the cells below.
 - **The 43 causes add up to all deaths by province, sex and age group** (`spain_ine_deaths_province_sex_age_1933-1946.csv`,
-  another table of the volumes, read apart) in 13,399 of 13,400 cells. The other one is Madrid, men 65-69, 1939: 1,295 here,
-  1,289 there. The table of single ages is known to fall 6 short of the total of Madrid men that year, so its misprint is at
-  ages 65-69 and this table is right.
-- This check led to two misreadings in the single-age file (Barcelona women 1938, ages 51 and 69), corrected there.
+  another table of the volumes, read apart) in all 13,400 cells.
+- This check led to three misreadings in the single-age file (Barcelona women 1938, ages 51 and 69; Madrid men 1939, age 69),
+  corrected there.
 - An error could now only remain if two causes were misread by opposite amounts in the same province, sex and age, and each
   again in another age and another province.
 - Province totals against the detailed list (`spain_ine_deaths_province_cause_groups_sex_1933-1946.csv`), read apart from

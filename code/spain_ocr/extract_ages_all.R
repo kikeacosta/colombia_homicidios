@@ -14,8 +14,7 @@
 #   column_and_row_total   the printed cell disagrees with both its column and its row
 #                          total, which imply the same other value; the note gives the printed value
 # Every cell is also covered by the row check (rows add up in every year but
-# 1939 Madrid men, a printed inconsistency of 6, and 1946, whose printed column
-# of women aged 22 is inconsistent from Álava to Jaén).
+# 1946, whose printed column of women aged 22 is inconsistent from Álava to Jaén).
 suppressPackageStartupMessages(library(data.table))
 a <- commandArgs(TRUE); run <- a[1]; years <- as.integer(strsplit(a[2], ",")[[1]]); out <- a[3]
 ref <- fread("data_input/reference/spain_ine_deaths_province_sex_1926-1946.csv", encoding = "UTF-8", colClasses = list(character = "province_code"))

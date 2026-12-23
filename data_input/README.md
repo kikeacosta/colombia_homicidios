@@ -316,6 +316,10 @@ Read by `code/100_spain_census_population.R`.
 The INE tables by province, sex and single age (`census/ine_t20_e245_<year>.csv`, 1920, 1930, 1940 and, in age groups, 1950;
 https://www.ine.es/jaxi/Tabla.htm?path=/t20/e245/p06/l0/&file=1940.px&L=0) equal every transcribed cell and give those 31 provinces.
 
+`spain_mortality/hmd/ESP/`: Human Mortality Database, Spain (file of 20 Feb 2025, downloaded with the user's account on 2026-12-23).
+Used only as a check of the transcriptions (`code/104_spain_hmd_check.R`). Its age 0 adds the babies who died in their first
+24 hours (area 130), which the INE tables of deaths leave out.
+
 `spain_mortality/work/` holds the transcriptions cell by cell: `spain_census/`, `spain_national_pre/`,
 `spain_prov_age_cause/` (deaths by province, sex, age group and cause, table XXIII of the volumes 1933-1940, the 43 causes complete) and
 `spain_months/` (national deaths by month); the last two are assembled by `code/102_spain_province_age_cause.R`. `spain_births/` holds the births by province 1933-1946, assembled by `code/103_spain_province_births.R`.
