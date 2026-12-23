@@ -23,9 +23,8 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 ## Datos
 
-1. **Decidir qué hacer con `data_input/reference/LAMBdA_documentation.pdf`** (17 MB), sin versionar en la carpeta principal.
-2. **Añadir 1951–1979 a la figura de disponibilidad de España** (`94b`), que termina en 1950.
-3. **España 1951 y 1952:** no se sabe por qué casi desaparecen las muertes de guerra en esos dos años. Los volúmenes del INE no lo explican.
+1. **Añadir 1951–1979 a la figura de disponibilidad de España** (`94b`), que termina en 1950.
+2. **España 1951 y 1952:** no se sabe por qué casi desaparecen las muertes de guerra en esos dos años. Los volúmenes del INE no lo explican.
 
 ## DANE (repositorio `dane_biblioteca`)
 
