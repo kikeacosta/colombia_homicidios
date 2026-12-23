@@ -19,14 +19,14 @@ library(ggplot2)
 
 status_levels <- c(
   used     = "En el repositorio y usado en el análisis",
-  csv      = "Descargado en CSV, usado como control",
+  csv      = "Descargado, usado como control",
   branch   = "En el repositorio, aún sin usar en el análisis",
   queued   = "En proceso: PDF listo, lectura programada",
   todo     = "Por descargar: bloqueado por ahora",
   skip     = "Disponible, sin intención de leerlo",
   offline  = "Existe, pero no está en línea"
 )
-status_short <- c(used = "usado", csv = "CSV", branch = "transcrito", queued = "programado", todo = "por descargar",
+status_short <- c(used = "usado", csv = "control", branch = "transcrito", queued = "programado", todo = "por descargar",
                   skip = "sin intención de leer", offline = "no en línea")
 # blues for our own work (darker = further along), green for the control series, amber for what we want
 # and cannot get yet, gray and dashed white for what stays outside
@@ -61,7 +61,7 @@ rows <- tibble::tribble(
   "INE, nacional", "Lista detallada de 200 causas por sexo\n(escorbuto, pelagra, hambre, guerra)", 1941, 1946, "branch",
   "INE, nacional", "Causas violentas detalladas por sexo\n(guerra, ejecuciones; inscripciones diferidas)", 1941, 1950, "branch",
   "INE, nacional", "Defunciones por mes y sexo", 1926, 1940, "branch",
-  "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad; pide cuenta)", 1926, 1946, "todo",
+  "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad)", 1926, 1946, "csv",
   "Otras fuentes", "Censo de 1930, población por provincia,\nsexo y edad (50 provincias)", 1930, 1930, "branch",
   "Otras fuentes", "Censo de 1940, lo mismo\n(50 provincias; tabla del INE y 19 leídas)", 1940, 1940, "branch",
   "Otras fuentes", "Cifras publicadas por provincia\n(Salas, Espinosa, Ortega y Silvestre)", 1936, 1942, "used",

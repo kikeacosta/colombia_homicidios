@@ -12,7 +12,8 @@ Source: INE, *Movimiento natural de la población de España*, yearly volumes, t
 2. The columns that did not add up, and the last half page of each year (the oldest ages, "no consta" and the totals), were transcribed from the page images by agents; every column checked against its printed total.
 3. Row check: each province and sex, summed over all ages and "no consta", against the deaths in `spain_ine_deaths_province_sex_1926-1946.csv`. Rows that did not add up were read again on the image. This found errors the column check cannot see: pairs that cancel within a column, whole columns placed one row or one column off (1934 p.36, 1937 p.36, 1944 p.59, 1946 p.58 and p.76), and columns whose printed total the machine had also misread. `row_check` marks these cells.
 4. Ages 15-44 equal `spain_ine_deaths_province_sex_age15-44_1933-1946.csv`, read twice, in every cell.
-5. The 43 causes of table XXIII add up to these deaths by province, sex and age group, 1933-1940, in 13,399 of 13,400 cells (not in Madrid men 65-69, 1939). This found two misreadings no total could show, because the machine had also misread both column totals and the errors cancelled within the row: Barcelona women 1938, age 51 (125, read 325) and age 69 (302, read 102); corrected on 2026-12-23. In 1941-1946 there is no such check.
+5. The 43 causes of table XXIII add up to these deaths by province, sex and age group, 1933-1940, in all 13,400 cells. This found three misreadings no total could show, because the machine had also misread the column totals: Barcelona women 1938, age 51 (125, read 325) and age 69 (302, read 102), and Madrid men 1939, age 69 (257, read 251); corrected on the image on 2026-12-23. In 1941-1946 there is no such check.
+6. The provinces, added up, equal the national deaths by sex and single age in the input data of the Human Mortality Database (`code/104_spain_hmd_check.R`) in 2,849 of 2,856 cells of 1933-1946. In the other seven HMD follows a misprinted column total: 1934 women 11 and 13, 1936 men 36 and 38, 1938 women 60 and 61 (see below), and 1946 women 22. HMD took its numbers from the same volumes, so this checks the reading, not the registration.
 
 ## Checks
 
@@ -24,7 +25,7 @@ Source: INE, *Movimiento natural de la población de España*, yearly volumes, t
 | 1936 | 11300 | 226 of 228 | 100 of 100 |
 | 1937 | 11300 | 227 of 228 | 100 of 100 |
 | 1938 | 11300 | 226 of 228 | 100 of 100 |
-| 1939 | 11300 | 228 of 228 | 99 of 100 |
+| 1939 | 11300 | 228 of 228 | 100 of 100 |
 | 1940 | 11300 | 228 of 228 | 100 of 100 |
 | 1941 | 10900 | 220 of 220 | 100 of 100 |
 | 1942 | 10900 | 220 of 220 | 100 of 100 |
@@ -36,7 +37,6 @@ Source: INE, *Movimiento natural de la población de España*, yearly volumes, t
 Columns that do not add up while all their rows do, so the printed total is wrong, not the cells (cells / printed total): 1934 women 11 (516 / 506) and 13 (555 / 565); 1936 men 36 (1892 / 2892) and 38 (1788 / 788); 1937 women 9 (695 / 595); 1938 women 60 (3834 / 2834) and 61 (1610 / 2610); 1945 women 44 (882 / 832).
 
 Rows that do not add up:
-- 1939, Madrid, men: the cells, every one read again on the image, add up to 21,241; the printed row total and the summary table give 21,247. Kept as printed. The deaths by cause (`spain_ine_deaths_province_sex_age_cause_1933-1940.csv`) show that the 6 missing deaths are at ages 65-69.
 - 1946, women, 22 of the 23 provinces from Álava to Jaén: gaps from -50 to +20 that add up to -13, the excess of the column of women aged 22 (cells 981, printed total 968). Both readings agree with the print, so the upper half of that column seems misprinted. Kept as printed: do not use 1946, women, age 22 by province for these provinces.
 
 `how_verified`: `column_total` (machine reading, its column adds up), `column_total_repaired` (machine reading after a one-digit repair), `agent` (transcribed from the image), `row_check` (found by the row check and read again on the image), `column_and_row_total` (see below); `+second_reading` where the cell, at ages 15-44, equals the double-read file.
