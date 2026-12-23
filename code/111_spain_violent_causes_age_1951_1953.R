@@ -3,7 +3,7 @@
 #
 # Source: volume 1951-1953, part II, "Defunciones por causas (Nomenclatura detallada), sexo y
 # edades. Resumen de la Nacion" (https://www.ine.es/inebaseweb/, file 1951_1953_T2.pdf, kept in
-# D:/data/spain_mortality/ine_historia_1951_1953_T2.pdf). Pages of the PDF: 1951 = 52-61,
+# data_input/spain_mortality/ine_historia_1951_1953_T2.pdf). Pages of the PDF: 1951 = 52-61,
 # 1952 = 161-170, 1953 = 268-276.
 # The figures were read from page images on 2026-12-23 and are typed below as printed.
 # Each block starts with "#year page rubrics"; then 23 ages and the printed total by sex, with

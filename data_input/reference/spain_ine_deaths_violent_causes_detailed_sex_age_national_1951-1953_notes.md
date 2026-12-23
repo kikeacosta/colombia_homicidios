@@ -2,7 +2,7 @@
 
 Data: `spain_ine_deaths_violent_causes_detailed_sex_age_national_1951-1953.csv`. Built by `code/111_spain_violent_causes_age_1951_1953.R`, which holds the figures as printed.
 
-Source: INE, *Movimiento natural de la población de España*, volume 1951-1953, part II, "Defunciones por causas (Nomenclatura detallada), sexo y edades. Resumen de la Nación" (file `1951_1953_T2.pdf` of the INE; local copy `D:/data/spain_mortality/ine_historia_1951_1953_T2.pdf`). PDF pages 52-61 (1951), 161-170 (1952) and 268-276 (1953); `pdf_page` gives the page of each figure. Read once from page images on 2026-12-23. Only E800-E999 was transcribed; the other causes, and the tables by province, are in the same volume.
+Source: INE, *Movimiento natural de la población de España*, volume 1951-1953, part II, "Defunciones por causas (Nomenclatura detallada), sexo y edades. Resumen de la Nación" (file `1951_1953_T2.pdf` of the INE; local copy `data_input/spain_mortality/ine_historia_1951_1953_T2.pdf`). PDF pages 52-61 (1951), 161-170 (1952) and 268-276 (1953); `pdf_page` gives the page of each figure. Read once from page images on 2026-12-23. Only E800-E999 was transcribed; the other causes, and the tables by province, are in the same volume.
 
 Columns: `level` is the total (E800-E999), a printed group (such as E980-E985) or a single rubric; add up one level only. `group` is our own grouping, with the names of the 1941-1950 files. The printed group E980-E985 mixes homicide and judicial executions, so use the rubrics to separate them (E985 is executions; E984, injury by police intervention, is counted here as homicide). `age_group` "total" is the printed total by sex. A rubric missing in a year was not printed that year.
 
