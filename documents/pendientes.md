@@ -22,10 +22,8 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 ## Datos
 
-1. **Decidir si se versionan los tres archivos `mse_*` de `data_input/conflict/`** (unos 600 KB). Los usan los modelos y solo están en un equipo. `data_input/README.md` dice que esa carpeta está versionada, pero solo lo están los dos archivos `verdata_*`.
-2. **Decidir qué hacer con `data_input/reference/LAMBdA_documentation.pdf`** (17 MB), sin versionar en la carpeta principal.
-3. **Añadir 1951–1979 a la figura de disponibilidad de España** (`94b`), que termina en 1950.
-4. **España 1951 y 1952:** no se sabe por qué casi desaparecen las muertes de guerra en esos dos años. Los volúmenes del INE no lo explican.
+1. **Añadir 1951–1979 a la figura de disponibilidad de España** (`94b`), que termina en 1950.
+2. **España 1951 y 1952:** no se sabe por qué casi desaparecen las muertes de guerra en esos dos años. Los volúmenes del INE no lo explican.
 
 ## DANE (repositorio `dane_biblioteca`)
 
