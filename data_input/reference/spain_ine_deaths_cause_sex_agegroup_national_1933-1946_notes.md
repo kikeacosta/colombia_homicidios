@@ -1,8 +1,8 @@
-# Spain: deaths by cause, sex and age group, whole country, 1933, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946
+# Spain: deaths by cause, sex and age group, whole country, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946
 
 Data: `spain_ine_deaths_cause_sex_agegroup_national_1933-1946.csv`, one line per year, cause, age group and sex. Built by `code/94_spain_national_cause_age.R`.
 
-Source: INE, *Movimiento natural de la población de España*, yearly volumes. 1933: table XXIV; 1934-1940: table XXI, "Defunciones clasificadas por causas de muerte, sexo y edad" (abridged list of 43 causes); 1941-1946: table XLII, "Resumen de la Nación" (abridged list of 44 causes). Deaths by year of registration. 1934 is not included. In 1933-1940 war wounds and executions (detailed list 196-198) have no row of their own: they are inside "Muerte violenta o casual" (list 176-198), and no table by age in the 1936-1938 volumes separates them (the detailed list, with war wounds and executions apart, is printed only by sex, nationally, and by province and sex).
+Source: INE, *Movimiento natural de la población de España*, yearly volumes. 1933: table XXIV; 1934-1940: table XXI, "Defunciones clasificadas por causas de muerte, sexo y edad" (abridged list of 43 causes); 1941-1946: table XLII, "Resumen de la Nación" (abridged list of 44 causes). Deaths by year of registration. In 1933-1940 war wounds and executions (detailed list 196-198) have no row of their own: they are inside "Muerte violenta o casual" (list 176-198), and no table by age in the 1936-1938 volumes separates them (the detailed list, with war wounds and executions apart, is printed only by sex, nationally, and by province and sex).
 
 Cells were transcribed from 300-dpi page images (one transcriber per year). Every age-and-sex column was checked against the printed TOTAL row, every cause row against its printed all-ages total, and the all-ages total by sex against the sum of the provinces in `spain_ine_deaths_province_sex_1926-1946.csv`. Where a printed total disagrees with the sum of its cells the printed cells are kept and `note` says so; cells that could not be read and were derived from the totals are also noted.
 
@@ -15,6 +15,7 @@ Columns: `cause_no` is the number in the abridged list (`total` for all causes);
 | year | causes | age groups | columns adding up | rows adding up | national male (provinces) | national female (provinces) | cells with a note |
 |---|---|---|---|---|---|---|---|
 | 1933 | 43 | 15 | 32 of 32 | 88 of 88 | 201985 (201985) | 192765 (192765) | 0 |
+| 1934 | 43 | 17 | 36 of 36 | 88 of 88 | 199848 (199848) | 188977 (188977) | 3 |
 | 1935 | 43 | 17 | 36 of 36 | 88 of 88 | 197710 (197710) | 186857 (186857) | 2 |
 | 1936 | 43 | 17 | 36 of 36 | 88 of 88 | 232491 (232491) | 181088 (181088) | 5 |
 | 1937 | 43 | 17 | 36 of 36 | 88 of 88 | 266139 (266139) | 205995 (205995) | 54 |
@@ -32,6 +33,9 @@ Columns: `cause_no` is the number in the abridged list (`total` for all causes);
 
 Where a column and a row disagree by the same amount through one cell, the cell was read again at 3-4x zoom: 1942 TOTAL row, age 2, men (3353, causes sum to 3553); 1943 cause 14, men 35-39 (180; totals point to 140); 1943 cause 25, women 55-59 (197; totals point to 177). In all three the print shows the figure kept, so the disagreement is in the source. 1938, women 50-54 and 55-59: the column totals differ from the sum of the causes by +1 and -1 while every row adds up; all cells were read again and kept. 1937: the fold of the page hides the last digit of the women 5-9 and 50-54 columns; those cells (noted) were completed from the row totals and the visible digits, so their sum is exact but the split between the two ages may be off by a few deaths in some rows.
 
+- 1934, cause total, unknown male: middle digit broken in print; read as 4 (749), agrees with column and row sums
+- 1934, cause 13, unknown male: cell left blank in print
+- 1934, cause 13, unknown female: cell left blank in print
 - 1935, cause 14, 65-69 male: figure illegible in print; derived as printed row total minus other age groups (also fits column total)
 - 1935, cause 15, 65-69 male: figure illegible in print; derived as printed row total minus other age groups (also fits column total)
 - 1936, cause total, 70+ female: printed 57.3?5, middle digit unclear; 57355 matches column sum
@@ -112,6 +116,7 @@ Where a column and a row disagree by the same amount through one cell, the cell 
 ## Groups
 
 - 1 total of all causes: TOTALES (abridged list of 43 causes (1933-1940))
+- 1 total of all causes: Total (abridged list of 43 causes (1933-1940))
 - 1 total of all causes: TOTAL (abridged list of 43 causes (1933-1940))
 - 1 total of all causes: TOTAL(ES) (abridged list of 43 causes (1933-1940))
 - 1 total of all causes: TOTALES (abridged list of 44 causes (1941-))

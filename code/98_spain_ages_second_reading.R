@@ -60,6 +60,29 @@ out[how == "resolved_from_image" & grepl("printed total", note), note := ""]
 out[how == "resolved_from_image", note := trimws(sprintf("%s readings differed (first %s, second %s); read again on the image (%s right)%s", fifelse(is.na(note) | note == "", "", paste0(note, ";")), first_val, second, read_by, fifelse(is.na(res_note) | res_note == "", "", paste0(": ", res_note))))]
 out[, how_verified := fifelse(how == "two_readings_agree", paste0(how_verified, "+second_reading"), "resolved_from_image")]
 out <- out[, .(year, province, province_code, sex, age, deaths, pdf_page, how_verified, note)]
+# Cells whose printed value, read twice, disagrees with both its column total
+# and its row total (all ages, spain_ine_deaths_province_sex_age_1933-1946.csv),
+# and both totals imply the same value: the implied value is kept (decided
+# 2026-12-18), as in the all-ages file.
+set_by_totals <- fread("year,province_code,sex,age,printed,implied
+1935,50,male,16,13,12
+1935,49,female,21,12,14
+1937,06,female,24,37,34
+1946,48,male,22,25,28
+1946,47,male,25,16,12", colClasses = list(character = "province_code"))
+for (i in seq_len(nrow(set_by_totals))) {
+  s <- set_by_totals[i]
+  k <- out[, which(year == s$year & province_code == s$province_code & sex == s$sex & age == s$age)]
+  stopifnot(length(k) == 1L, out$deaths[k] == s$printed)
+  set(out, k, c("deaths", "how_verified", "note"),
+      list(s$implied, "column_and_row_total", sprintf("read %d twice; set by the column and row totals", s$printed)))
+}
+# Cells both readings got wrong, found by the row check of the all-ages file and
+# read again on the image: 1938 Cordoba F34 is 20 (a damaged old-style 0, at
+# x-height; the 6 rises above it), and its column and row then add up.
+k <- out[, which(year == 1938L & province_code == "14" & sex == "female" & age == 34L)]
+stopifnot(length(k) == 1L, out$deaths[k] == 26L)
+set(out, k, c("deaths", "how_verified", "note"), list(20L, "resolved_from_image", "both readings gave 26; the all-ages row check led back to the image: 20, a damaged 0; its column and row add up with it"))
 setorder(out, year, province_code, sex, age)
 f <- "data_input/reference/spain_ine_deaths_province_sex_age15-44_1933-1946.csv"
 fwrite(out, f)
@@ -70,11 +93,15 @@ nl <- c("# Spain: deaths by province, sex and single year of age 15-44, 1933-194
   "Two independent readings. The first was made by a digit reader checked column by column against the printed totals for Spain, with the columns it could not close transcribed from the page images. The second was a blind transcription of all the cells from the page images, also checked against the printed totals. Every cell where the two readings differ was looked up again on the image.", "",
   sprintf("Cells: %d. The readings differed in %d (%.2f %%): the first reading was right in %d, the second in %d, neither in %d. The error rate of the first reading, before this check, was therefore %.2f %%.",
           tot$cells, tot$differ, 100 * tot$differ / tot$cells, tot$first_right, tot$second_right, tot$neither, 100 * (tot$second_right + tot$neither) / tot$cells), "",
-  "`how_verified`: the first reading's check (`column_total`, `column_total_repaired`, `agent`) followed by `+second_reading` where the two readings agree; `resolved_from_image` where they differed and the cell was read again.", "",
+  "`how_verified`: the first reading's check (`column_total`, `column_total_repaired`, `agent`) followed by `+second_reading` where the two readings agree; `resolved_from_image` where they differed and the cell was read again; `column_and_row_total` (see below).", "",
+  "## Cells set by the totals (`column_and_row_total`)", "",
+  "In these cells the printed value, read twice, disagrees with both its column total for Spain and its row total for the province (all ages, `spain_ine_deaths_province_sex_age_1933-1946.csv`), and both totals imply the same other value. The file holds the implied value; the note gives the printed one. Their columns are in the list below and add up once the cell is set.", "",
+  "| year | province | sex | age | printed | implied |", "|---|---|---|---|---|---|",
+  set_by_totals[, sprintf("| %d | %s | %s | %d | %d | %d |", year, out[set_by_totals, on = .(year, province_code, sex, age), province], sex, age, printed, implied)], "",
   "## By year", "", "| year | cells | second reading: columns adding up | differ | first right | second right | neither |", "|---|---|---|---|---|---|---|",
   stats[, sprintf("| %d | %d | %d of %d | %d | %d | %d | %d |", year, cells, second_cols_adding_up, second_cols, differ, first_right, second_right, neither)], "",
   "## Columns whose printed total disagrees with its cells", "",
-  "In these columns the 50 provinces, as printed and read twice, do not add up to the printed total for Spain; the cells are kept as printed.", "",
+  "In these columns the 50 provinces, as printed and read twice, do not add up to the printed total for Spain; the cells are kept as printed, except those set by the totals above and 1938 Córdoba, age 34, female, which both readings gave as 26 and is 20 on the image (its column then adds up). In 1946, age 22, female, the provinces from Álava to Jaén (rows 1-23) do not fit their row totals either (gaps from -50 to +20, -13 in all): that half of the column seems misprinted, and it is kept as printed.", "",
   if (nrow(bc <- rbindlist(badcols))) bc[order(year, age, sex), sprintf("- %d, age %d, %s: cells sum to %d, printed total %d", year, age, sex, sum50, printed)] else "- none")
 writeLines(nl, sub("\\.csv$", "_notes.md", f), useBytes = TRUE)
 cat("wrote", f, nrow(out), "lines\n")

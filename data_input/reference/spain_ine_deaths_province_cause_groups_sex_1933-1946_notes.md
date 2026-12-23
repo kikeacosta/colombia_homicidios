@@ -1,4 +1,4 @@
-# Spain: deaths by province, sex and cause group, 1933, 1934, 1935, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946
+# Spain: deaths by province, sex and cause group, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946
 
 Data: `spain_ine_deaths_province_cause_groups_sex_1933-1946.csv`, one line per province, sex and rubric (sum the rubrics of a group to get the group). Built by `code/92_spain_cause_groups.R`.
 
@@ -50,6 +50,8 @@ Source: INE, *Movimiento natural de la población de España*, yearly volumes, t
 | 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
 | 18 cancer and other malignant tumours | 45 Cancer de cavidad bucal y faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Cancer otros del tubo digestivo; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer de los demas organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer de organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer de otros organos o no especificados; 55a Tumores de caracter maligno no especificado: genitales mujer; 55b Tumores de caracter maligno no especificado: otros organos | loose: malignancy not specified |
 
+Corrected on the image after comparing with table XXIII (2026-12-23): 20 cells of rubrics 188, 187, 3, 165, 28, 93c, 106c, mostly read one row off.
+
 Columns adding up to the printed total for Spain: 224 of 226.
 
 ## 1934
@@ -74,6 +76,12 @@ Columns adding up to the printed total for Spain: 224 of 226.
 | 16 nutritional deficiencies and avitaminoses | 60a Escorbuto infantil (enfermedad de Barlow); 60b Escorbuto; 61 Beriberi; 62 Pelagra; 63 Raquitismo |  |
 | 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
 | 18 cancer and other malignant tumours | 45 Cancer de cavidad bucal y faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Cancer tubo digestivo otros; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer de otros organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer de organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer de otros organos o no especificados; 55a Tumores de caracter maligno no especificado: organos genitales mujer; 55b Tumores de caracter maligno no especificado: otros organos | tumours whose malignant character is not specified; loose fit |
+
+Rubric 120b (intestinal ulceration) was read later (2026-12-23) and is in group 15. Women, Albacete and Jaén: 119 + 120a + 120b is 50 below table XXIII in each, and the columns 119 and 120a are each 50 below their printed total; which cell of each province is misprinted cannot be told, so they stay as printed.
+
+Corrected on the image after comparing with table XXIII (2026-12-23): 16 cells of rubrics 185, 176, 194a, 32b, mostly read one row off.
+
+Set from the column total and from table XXIII, which both imply the value: rubric 2, Huesca women, printed 3, used 8; rubric 11b, Ávila women, printed 3, used 8.
 
 Columns adding up to the printed total for Spain: 217 of 222.
 
@@ -100,7 +108,90 @@ Columns adding up to the printed total for Spain: 217 of 222.
 | 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
 | 18 cancer and other malignant tumours | 45 Cancer de la cavidad bucal y de la faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Otros tumores malignos del tubo digestivo y peritoneo; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer de los demas organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer de los organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer de otros organos o no especificados |  |
 
+Corrected on the image after comparing with table XXIII (2026-12-23): 2 cells of rubrics 3, mostly read one row off.
+
 Columns adding up to the printed total for Spain: 222 of 222.
+
+## 1936
+
+| group | rubrics (as printed) | notes |
+|---|---|---|
+| 1 total of all causes | total TOTAL GENERAL (all causes) | only Var./Hem. columns; no third Total column |
+| 2 violent deaths (homicide, war, executions) | 173 Homicidio por arma de fuego (1 anio y mas); 174 Homicidio por instrumento cortante o punzante; 175 Otros homicidios (1 anio y mas); 196 Heridas de guerra; 197 Ejecucion en poblacion civil por los ejercitos beligerantes; 198 Ejecucion judicial | war wounds; executions by belligerent armies; judicial execution |
+| 3 suicide | 163 Suicidio por ingestion de venenos o corrosivos; 164 Suicidio por gases toxicos; 165 Suicidio por suspension o estrangulacion; 166 Suicidio por sumersion; 167 Suicidio por arma de fuego; 168 Suicidio por instrumento cortante o punzante; 169 Suicidio por arrojarse desde lugar elevado; 170 Suicidio por aplastamiento; 171 Otros suicidios |  |
+| 4 accidents and other violent or accidental deaths | 172a Infanticidio inmediatamente despues del nacimiento; 172b Infanticidio otros antes del anio; 176 Ataque de animales venenosos; 177 Envenenamiento por alimentos; 178 Absorcion casual de gases toxicos; 179 Otros envenenamientos casuales agudos; 180 Consecuencias de incendio; 181 Quemadura casual excepto incendio; 182 Sofocacion mecanica casual; 183 Sumersion casual; 184 Traumatismo casual por arma de fuego excepto heridas de guerra; 185 Traumatismo casual por instrumento cortante excepto guerra; 186 Traumatismo casual por caida aplastamiento desmoronamiento; 187 Cataclismo; 188 Violencias producidas por animales; 189 Hambre o sed; 190 Frio excesivo; 191 Calor excesivo; 192 Rayo; 193 Accidentes por corrientes electricas; 194a Otros accidentes: cuerpo extrano; 194b Otros accidentes: otros; 195 Muerte violenta de naturaleza desconocida | infanticide, children under 1 year; accidental firearm; deprivation; kept in accidents; violent death, unknown nature (accident, homicide or suicide) |
+| 5 sudden death | 199 Muerte repentina |  |
+| 6 ill-defined or unspecified causes | 200 Causas no especificadas o mal definidas |  |
+| 7 diseases of the heart | 90 Pericarditis; 91 Endocarditis aguda; 92 Endocarditis cronica y afecciones valvulares; 93a Miocarditis aguda; 93b Miocarditis cronica y degeneracion miocardica; 93c Enfermedades del miocardio no especificadas; 94 Arterias coronarias y angina de pecho; 95a Enfermedades funcionales del corazon; 95b Otras y no especificadas del corazon | loose: pericardium |
+| 8 other diseases of the circulatory system | 82a Hemorragia cerebral; 82b Embolia o trombosis cerebral; 82c Hemiplejia y otras paralisis sin causa especificada; 96 Aneurisma excepto del corazon; 97 Arterioesclerosis excepto coronarias; 98a Gangrena senil; 98b Gangrena otras; 99 Otras enfermedades de las arterias; 100 Enfermedades de las venas: varices hemorroides flebitis; 102 Anomalias idiopaticas de la presion sanguinea; 103 Otras enfermedades del aparato circulatorio | loose: apoplexy-type; loose; loose: hypertension |
+| 9 tuberculosis of the respiratory system | 23 Tuberculosis del aparato respiratorio |  |
+| 10 other tuberculosis | 24 Tuberculosis de meninges y sistema nervioso; 25 Tuberculosis de intestinos y peritoneo; 26 Tuberculosis de la columna vertebral; 27 Tuberculosis de huesos y articulaciones; 28 Tuberculosis de piel y tejido celular; 29 Tuberculosis del sistema linfatico; 30 Tuberculosis del aparato genito-urinario; 31 Tuberculosis de otros organos; 32a Tuberculosis diseminada aguda; 32b Tuberculosis diseminada cronica; 32c Tuberculosis diseminada no especificada |  |
+| 11 typhus (exanthematic) | 3 Tifus exantematico |  |
+| 12 typhoid and paratyphoid fever | 1 Fiebre tifoidea (tifus abdominal); 2 Fiebres paratifoideas |  |
+| 13 influenza | 11a Gripe con complicaciones respiratorias; 11b Gripe sin complicaciones respiratorias |  |
+| 14 pneumonia, bronchopneumonia and bronchitis | 106a Bronquitis aguda; 106b Bronquitis cronica; 106c Bronquitis no especificada; 107 Bronconeumonia (incl. bronquitis capilar); 108 Neumonia lobular; 109 Neumonia no especificada |  |
+| 15 diarrhoea and enteritis | 119 Diarrea y enteritis (menores de dos anios); 120a Diarrea enteritis (dos y mas anios); 120b Ulceracion intestinal (dos y mas anios) | loose: part of rubric 120 diarrhoea-enteritis-ulceration |
+| 16 nutritional deficiencies and avitaminoses | 60a Escorbuto infantil (Barlow); 60b Escorbuto; 61 Beriberi; 62 Pelagra; 63 Raquitismo; 64 Osteomalacia | loose: deficiency-related |
+| 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
+| 18 cancer and other malignant tumours | 45 Cancer cavidad bucal y faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Cancer digestivo otros; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer otros organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer otros organos o no especificados; 55a Tumores de caracter maligno no especificado: genitales mujer; 55b Tumores de caracter maligno no especificado: otros organos | loose: malignancy not specified |
+
+Corrected on the image after comparing with table XXIII (2026-12-23): 4 cells of rubrics 184, 32b, mostly read one row off.
+
+Set from the column total and from table XXIII, which both imply the value: rubric 82c, Navarra women, printed 7, used 17.
+
+Columns adding up to the printed total for Spain: 223 of 224.
+
+## 1937
+
+| group | rubrics (as printed) | notes |
+|---|---|---|
+| 1 total of all causes | total TOTAL GENERAL Varones/Hembras (all causes) | no third Total column |
+| 2 violent deaths (homicide, war, executions) | 173 Homicidio por arma de fuego (1 anio y mas); 174 Homicidio por instrumento cortante o punzante; 175 Otros homicidios (1 anio y mas); 196 Heridas de guerra; 197 Ejecucion en poblacion civil por los ejercitos beligerantes; 198 Ejecucion judicial | war wounds; executions by belligerent armies; judicial execution |
+| 3 suicide | 163 Suicidio por ingestion de venenos o corrosivos; 164 Suicidio por gases toxicos; 165 Suicidio por suspension o estrangulacion; 166 Suicidio por sumersion; 167 Suicidio por arma de fuego; 168 Suicidio por instrumento cortante o punzante; 169 Suicidio por arrojarse desde lugar elevado; 170 Suicidio por aplastamiento; 171 Otros suicidios |  |
+| 4 accidents and other violent or accidental deaths | 172a Infanticidio inmediatamente despues del nacimiento; 172b Infanticidio otros antes del anio; 176 Ataque de animales venenosos; 177 Envenenamiento por alimentos; 178 Absorcion casual de gases toxicos; 179 Otros envenenamientos casuales agudos; 180 Consecuencias de incendio; 181 Quemadura casual excepto incendio; 182 Sofocacion mecanica casual; 183 Sumersion casual; 184 Traumatismo casual por arma de fuego excepto guerra; 185 Traumatismo casual por instrumento cortante excepto guerra; 186 Traumatismo casual por caida aplastamiento desmoronamiento; 187 Cataclismo; 188 Violencias producidas por animales; 189 Hambre o sed; 190 Frio excesivo; 191 Calor excesivo; 192 Rayo; 193 Accidentes por corrientes electricas; 194a Otros accidentes: cuerpo extrano; 194b Otros accidentes: otros; 195 Muerte violenta de naturaleza desconocida | infanticide, children under 1 year; accidental firearm; deprivation; kept in accidents; violent death, unknown nature (accident, homicide or suicide) |
+| 5 sudden death | 199 Muerte repentina |  |
+| 6 ill-defined or unspecified causes | 200 Causas no especificadas o mal definidas |  |
+| 7 diseases of the heart | 90 Pericarditis; 91 Endocarditis aguda; 92 Endocarditis cronica y afecciones valvulares; 93a Miocarditis aguda; 93b Miocarditis cronica y degeneracion miocardica; 93c Enfermedades del miocardio no especificadas; 94 Arterias coronarias y angina de pecho; 95a Enfermedades funcionales del corazon; 95b Otras y no especificadas del corazon | loose: pericardium |
+| 8 other diseases of the circulatory system | 82a Hemorragia cerebral; 82b Embolia o trombosis cerebral; 82c Hemiplejia y otras paralisis sin causa especificada; 96 Aneurisma excepto del corazon; 97 Arterioesclerosis excepto coronarias; 98a Gangrena senil; 98b Gangrena otras; 99 Otras enfermedades de las arterias; 100 Enfermedades de las venas: varices hemorroides flebitis; 102 Anomalias idiopaticas de la presion sanguinea; 103 Otras enfermedades del aparato circulatorio | loose: apoplexy-type; loose; loose: hypertension |
+| 9 tuberculosis of the respiratory system | 23 Tuberculosis del aparato respiratorio |  |
+| 10 other tuberculosis | 24 Tuberculosis de meninges y sistema nervioso; 25 Tuberculosis de intestinos y peritoneo; 26 Tuberculosis de la columna vertebral; 27 Tuberculosis de huesos y articulaciones; 28 Tuberculosis de piel y tejido celular; 29 Tuberculosis del sistema linfatico; 30 Tuberculosis del aparato genito-urinario; 31 Tuberculosis de otros organos; 32a Tuberculosis diseminada aguda; 32b Tuberculosis diseminada cronica; 32c Tuberculosis diseminada no especificada |  |
+| 11 typhus (exanthematic) | 3 Tifus exantematico |  |
+| 12 typhoid and paratyphoid fever | 1 Fiebre tifoidea (tifus abdominal); 2 Fiebres paratifoideas |  |
+| 13 influenza | 11a Gripe con complicaciones respiratorias; 11b Gripe sin complicaciones respiratorias |  |
+| 14 pneumonia, bronchopneumonia and bronchitis | 106a Bronquitis aguda; 106b Bronquitis cronica; 106c Bronquitis no especificada; 107 Bronconeumonia (incl. bronquitis capilar); 108 Neumonia lobular; 109 Neumonia no especificada |  |
+| 15 diarrhoea and enteritis | 119 Diarrea y enteritis (menores de dos anios); 120a Diarrea enteritis (dos y mas anios); 120b Ulceracion intestinal (dos y mas anios) | loose: part of rubric 120 diarrhoea-enteritis-ulceration |
+| 16 nutritional deficiencies and avitaminoses | 60a Escorbuto infantil (Barlow); 60b Escorbuto; 61 Beriberi; 62 Pelagra; 63 Raquitismo; 64 Osteomalacia | loose: deficiency-related |
+| 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
+| 18 cancer and other malignant tumours | 45 Cancer cavidad bucal y faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Cancer digestivo otros; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer otros organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer otros organos o no especificados; 55a Tumores de caracter maligno no especificado: genitales mujer; 55b Tumores de caracter maligno no especificado: otros organos | loose: malignancy not specified |
+
+Corrected on the image after comparing with table XXIII (2026-12-23): 6 cells of rubrics 188, 31, 162a, mostly read one row off.
+
+Columns adding up to the printed total for Spain: 224 of 224.
+
+## 1938
+
+| group | rubrics (as printed) | notes |
+|---|---|---|
+| 1 total of all causes | total TOTAL GENERAL (all causes) | third column Total at col 17 |
+| 2 violent deaths (homicide, war, executions) | 173 Homicidio por arma de fuego (1 anio y mas); 174 Homicidio por instrumento cortante o punzante; 175 Otros homicidios (1 anio y mas); 196 Heridas de guerra; 197 Ejecucion en poblacion civil por los ejercitos beligerantes; 198 Ejecucion judicial | war wounds; executions by belligerent armies; judicial execution |
+| 3 suicide | 163 Suicidio por ingestion de venenos o corrosivos; 164 Suicidio por gases toxicos; 165 Suicidio por suspension o estrangulacion; 166 Suicidio por sumersion; 167 Suicidio por arma de fuego; 168 Suicidio por instrumento cortante o punzante; 169 Suicidio por arrojarse desde lugar elevado; 170 Suicidio por aplastamiento; 171 Otros suicidios |  |
+| 4 accidents and other violent or accidental deaths | 172a Infanticidio inmediatamente despues del nacimiento; 172b Infanticidio otros antes del anio; 176 Ataque de animales venenosos; 177 Envenenamiento por alimentos; 178 Absorcion casual de gases toxicos; 179 Otros envenenamientos casuales agudos; 180 Consecuencias de incendio; 181 Quemadura casual excepto incendio; 182 Sofocacion mecanica casual; 183 Sumersion casual; 184 Traumatismo casual por arma de fuego excepto guerra; 185 Traumatismo casual por instrumento cortante excepto guerra; 186 Traumatismo casual por caida aplastamiento desmoronamiento; 187 Cataclismo; 188 Violencias producidas por animales; 189 Hambre o sed; 190 Frio excesivo; 191 Calor excesivo; 192 Rayo; 193 Accidentes por corrientes electricas; 194a Otros accidentes: cuerpo extrano; 194b Otros accidentes: otros; 195 Muerte violenta de naturaleza desconocida | infanticide, children under 1 year; accidental firearm; deprivation; kept in accidents; violent death, unknown nature (accident, homicide or suicide) |
+| 5 sudden death | 199 Muerte repentina |  |
+| 6 ill-defined or unspecified causes | 200 Causas no especificadas o mal definidas |  |
+| 7 diseases of the heart | 90 Pericarditis; 91 Endocarditis aguda; 92 Endocarditis cronica y afecciones valvulares; 93a Miocarditis aguda; 93b Miocarditis cronica y degeneracion miocardica; 93c Enfermedades del miocardio no especificadas; 94 Arterias coronarias y angina de pecho; 95a Enfermedades funcionales del corazon; 95b Otras y no especificadas del corazon | loose: pericardium |
+| 8 other diseases of the circulatory system | 82a Hemorragia cerebral; 82b Embolia o trombosis cerebral; 82c Hemiplejia y otras paralisis sin causa especificada; 96 Aneurisma excepto del corazon; 97 Arterioesclerosis excepto coronarias; 98a Gangrena senil; 98b Gangrena otras; 99 Otras enfermedades de las arterias; 100 Enfermedades de las venas: varices hemorroides flebitis; 102 Anomalias idiopaticas de la presion sanguinea; 103 Otras enfermedades del aparato circulatorio | loose: apoplexy-type; loose; loose: hypertension |
+| 9 tuberculosis of the respiratory system | 23 Tuberculosis del aparato respiratorio |  |
+| 10 other tuberculosis | 24 Tuberculosis de meninges y sistema nervioso; 25 Tuberculosis de intestinos y peritoneo; 26 Tuberculosis de la columna vertebral; 27 Tuberculosis de huesos y articulaciones; 28 Tuberculosis de piel y tejido celular; 29 Tuberculosis del sistema linfatico; 30 Tuberculosis del aparato genito-urinario; 31 Tuberculosis de otros organos; 32a Tuberculosis diseminada aguda; 32b Tuberculosis diseminada cronica; 32c Tuberculosis diseminada no especificada |  |
+| 11 typhus (exanthematic) | 3 Tifus exantematico |  |
+| 12 typhoid and paratyphoid fever | 1 Fiebre tifoidea (tifus abdominal); 2 Fiebres paratifoideas |  |
+| 13 influenza | 11a Gripe con complicaciones respiratorias; 11b Gripe sin complicaciones respiratorias |  |
+| 14 pneumonia, bronchopneumonia and bronchitis | 106a Bronquitis aguda; 106b Bronquitis cronica; 106c Bronquitis no especificada; 107 Bronconeumonia (incl. bronquitis capilar); 108 Neumonia lobular; 109 Neumonia no especificada |  |
+| 15 diarrhoea and enteritis | 119 Diarrea y enteritis (menores de dos anios); 120a Diarrea enteritis (dos y mas anios); 120b Ulceracion intestinal (dos y mas anios) | loose: part of rubric 120 diarrhoea-enteritis-ulceration |
+| 16 nutritional deficiencies and avitaminoses | 60a Escorbuto infantil (Barlow); 60b Escorbuto; 61 Beriberi; 62 Pelagra; 63 Raquitismo; 64 Osteomalacia | loose: deficiency-related |
+| 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
+| 18 cancer and other malignant tumours | 45 Cancer cavidad bucal y faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Cancer digestivo otros; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer otros organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer otros organos o no especificados; 55a Tumores de caracter maligno no especificado: genitales mujer; 55b Tumores de caracter maligno no especificado: otros organos | loose: malignancy not specified |
+
+Columns adding up to the printed total for Spain: 224 of 224.
 
 ## 1939
 
@@ -124,6 +215,8 @@ Columns adding up to the printed total for Spain: 222 of 222.
 | 16 nutritional deficiencies and avitaminoses | 60a Escorbuto infantil (Barlow); 60b Escorbuto; 61 Beriberi; 62 Pelagra; 63 Raquitismo; 64 Osteomalacia | loose: deficiency-related |
 | 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
 | 18 cancer and other malignant tumours | 45 Cancer cavidad bucal y faringe; 46a Cancer del esofago; 46b Cancer del estomago y duodeno; 46c Cancer del recto; 46d Cancer del higado y vias biliares; 46e Cancer del pancreas; 46f Cancer del peritoneo; 46g Cancer digestivo otros; 47 Cancer del aparato respiratorio; 48 Cancer del utero; 49 Cancer otros organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer organos genito-urinarios del hombre; 52 Cancer de la piel; 53 Cancer otros organos o no especificados; 55a Tumores de caracter maligno no especificado: genitales mujer; 55b Tumores de caracter maligno no especificado: otros organos | loose: malignancy not specified |
+
+Corrected on the image after comparing with table XXIII (2026-12-23): 5 cells of rubrics 192, 106c, mostly read one row off.
 
 Columns adding up to the printed total for Spain: 223 of 224.
 
@@ -149,6 +242,10 @@ Columns adding up to the printed total for Spain: 223 of 224.
 | 16 nutritional deficiencies and avitaminoses | 60a Escorbuto infantil (Barlow); 60b Escorbuto; 61 Beriberi; 62 Pelagra; 63 Raquitismo; 64 Osteomalacia | loose fit: deficiency-related; analyst may drop |
 | 17 senility | 162a Senilidad con demencia senil; 162b Senilidad sin demencia senil |  |
 | 18 cancer and other malignant tumours | 45 Cancer cavidad bucal y faringe; 46a Cancer esofago; 46b Cancer estomago y duodeno; 46c Cancer recto; 46d Cancer higado y vias biliares; 46e Cancer pancreas; 46f Cancer peritoneo; 46g Cancer otros del tubo digestivo; 47 Cancer aparato respiratorio; 48 Cancer del utero; 49 Cancer otros organos genitales de la mujer; 50 Cancer de los senos; 51 Cancer organos genitourinarios del hombre; 52 Cancer de la piel; 53 Cancer otros organos o no especificados |  |
+
+Corrected on the image after comparing with table XXIII (2026-12-23): 18 cells of rubrics 188, 93a, 106c, 108, mostly read one row off.
+
+Set from the column total and from table XXIII, which both imply the value: rubric 82c, Santander women, printed 13, used 15.
 
 Columns adding up to the printed total for Spain: 221 of 222.
 

@@ -7131,8 +7131,8 @@ year,item,item_label,province,province_code,row,sex,deaths,pdf_page,note
 1940,173,Homicidio por arma de fuego,Sevilla,41,41,male,0,67,""
 1940,173,Homicidio por arma de fuego,Soria,42,42,male,0,67,""
 1940,173,Homicidio por arma de fuego,Tarragona,43,43,male,0,67,""
-1940,173,Homicidio por arma de fuego,Teruel,44,44,male,0,67,""
-1940,173,Homicidio por arma de fuego,Toledo,45,45,male,1,67,""
+1940,173,Homicidio por arma de fuego,Teruel,44,44,male,1,67,Teruel and Toledo men corrected 2026-12-19 on the image: the death is in Teruel
+1940,173,Homicidio por arma de fuego,Toledo,45,45,male,0,67,Teruel and Toledo men corrected 2026-12-19 on the image: the death is in Teruel
 1940,173,Homicidio por arma de fuego,Valencia,46,46,male,4,67,""
 1940,173,Homicidio por arma de fuego,Valladolid,47,47,male,1,67,""
 1940,173,Homicidio por arma de fuego,Vizcaya,48,48,male,1,67,""

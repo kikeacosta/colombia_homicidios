@@ -74,8 +74,9 @@ if (all_ages) {
   rc <- rows_check(x)
   oc <- colchk[col_ok == FALSE, .(pdf_page, side, col, col_gap = printed - sum_prov)]
   cand <- merge(x[row <= 50], oc, by = c("pdf_page", "side", "col"))
-  cand[, n_open := .N, by = .(row, sex)]
-  cand <- merge(cand[n_open == 1], rc[gap != 0, .(row, sex, gap)], by = c("row", "sex"))[col_gap == gap & deaths + gap >= 0]
+  cand <- merge(cand, rc[gap != 0, .(row, sex, gap)], by = c("row", "sex"))[col_gap == gap & deaths + gap >= 0]
+  cand[, n_match := .N, by = .(row, sex)] # one open column only may explain the gap of the row
+  cand <- cand[n_match == 1]
   cand <- cand[, if (.N == 1) .SD, by = .(pdf_page, side, col)]
   if (nrow(cand)) {
     cat("cross repairs (column and row miss by the same amount):", nrow(cand), "\n")
