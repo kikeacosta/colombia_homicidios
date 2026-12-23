@@ -6,7 +6,7 @@ Source: INE, *Movimiento natural de la población de España*, volume 1951-1953,
 
 Columns: `level` is the total (E800-E999), a printed group (such as E980-E985) or a single rubric; add up one level only. `group` is our own grouping, with the names of the 1941-1950 files. The printed group E980-E985 mixes homicide and judicial executions, so use the rubrics to separate them (E985 is executions; E984, injury by police intervention, is counted here as homicide). `age_group` "total" is the printed total by sex. A rubric missing in a year was not printed that year.
 
-Checks: every rubric adds up to its printed total by sex (648 columns); the rubrics add up to their group (1,968 cells by year, sex and age) and the groups to E800-E999 (144 cells).
+Checks: every rubric adds up to its printed total by sex (648 columns); the rubrics add up to their group (1,968 cells by year, sex and age) and the groups to E800-E999 (144 cells). Every cell also matches the WHO Mortality Database at the level of its abbreviated list (script 112).
 
 Corrections and misprints:
 
@@ -22,6 +22,6 @@ What the break of 1951 shows:
 - It coincides with the change to the sixth revision of the classification. The volume says that the causes of 1951 were coded again from the list of 200 causes to that of 999, and does not mention deferred registrations.
 - The war deaths of 1951 and 1952 do not appear under another violent cause. Violent deaths of men without war and executions were 6,726 in 1950, 6,746 in 1951, 6,425 in 1952 and 6,125 in 1953, while the total fell by 961 from 1950 to 1951. This is a comparison of totals, not a proof: a small transfer could be hidden by a fall in other causes.
 - War deaths come back in 1953: 388 men and 7 women, 334 of the men aged 15-49. The low figures of 1951-1952 are therefore not the end of the late registration. Whether those deaths were left out, coded outside the violent causes or not registered cannot be told from these tables.
-- The age is the one printed in the volume. It does not say whether it is the age at death or at registration, nor when these deaths occurred.
+- The series goes on in the WHO data (`spain_who_deaths_violent_causes_sex_age_national_1951-1979.csv`): 300 to 395 war deaths a year until 1958, 118 in 1959 and almost none from 1960. The ages do not grow over those years, so they look like ages at death, not at registration. The volume does not say when these deaths occurred.
 
 Limits: causes are not fully comparable with 1950 (for example, "hambre o sed" had 278 deaths in 1950; the nearest rubric, E933, has 3, 8 and 0). Do not join the two series by rubric without a correspondence table.
