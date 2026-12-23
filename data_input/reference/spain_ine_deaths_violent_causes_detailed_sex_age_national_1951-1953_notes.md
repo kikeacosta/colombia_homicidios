@@ -1,0 +1,27 @@
+# Spain: violent and accidental deaths by detailed cause, sex and age, whole country, 1951-1953
+
+Data: `spain_ine_deaths_violent_causes_detailed_sex_age_national_1951-1953.csv`. Built by `code/111_spain_violent_causes_age_1951_1953.R`, which holds the figures as printed.
+
+Source: INE, *Movimiento natural de la población de España*, volume 1951-1953, part II, "Defunciones por causas (Nomenclatura detallada), sexo y edades. Resumen de la Nación" (file `1951_1953_T2.pdf` of the INE; local copy `D:/data/spain_mortality/ine_historia_1951_1953_T2.pdf`). PDF pages 52-61 (1951), 161-170 (1952) and 268-276 (1953); `pdf_page` gives the page of each figure. Read once from page images on 2026-12-23. Only E800-E999 was transcribed; the other causes, and the tables by province, are in the same volume.
+
+Columns: `level` is the total (E800-E999), a printed group (such as E980-E985) or a single rubric; add up one level only. `group` is our own grouping, with the names of the 1941-1950 files. The printed group E980-E985 mixes homicide and judicial executions, so use the rubrics to separate them (E985 is executions; E984, injury by police intervention, is counted here as homicide). `age_group` "total" is the printed total by sex. A rubric missing in a year was not printed that year.
+
+Checks: every rubric adds up to its printed total by sex (648 columns); the rubrics add up to their group (1,968 cells by year, sex and age) and the groups to E800-E999 (144 cells). Every cell also matches the WHO Mortality Database at the level of its abbreviated list (script 112).
+
+Corrections and misprints:
+
+- 1952, E915, men aged 35-39: 2 in print, 1 here. The total of the rubric (10) and the group E910-E936 at that age (214) both imply 1.
+- Headings only, no effect on the figures: 1951, "Z 890" for E 890, and the order of men and women on PDF page 57 (the sums show that men come first, as elsewhere); 1952, "E 992" for E 922.
+- Aspirin and salicylates is E 872 in 1951 and E 874 in 1952. Both codes are kept as printed.
+- E971 reads "substancias sólidas y líquidas" in 1952 and "substancias analgésicas y soporíferas" in 1953. The file uses the 1952 wording.
+
+War deaths (E990-E999, all of them in E999, "ocurridas después de haber cesado las hostilidades"), both sexes: 13, 13 and 395. Executions (E985): 7, 6 and 6. In 1950 they were 955 and 57 (`spain_ine_deaths_violent_causes_detailed_national_1947-1950.csv`).
+
+What the break of 1951 shows:
+
+- It coincides with the change to the sixth revision of the classification. The volume says that the causes of 1951 were coded again from the list of 200 causes to that of 999, and does not mention deferred registrations.
+- The war deaths of 1951 and 1952 do not appear under another violent cause. Violent deaths of men without war and executions were 6,726 in 1950, 6,746 in 1951, 6,425 in 1952 and 6,125 in 1953, while the total fell by 961 from 1950 to 1951. This is a comparison of totals, not a proof: a small transfer could be hidden by a fall in other causes.
+- War deaths come back in 1953: 388 men and 7 women, 334 of the men aged 15-49. The low figures of 1951-1952 are therefore not the end of the late registration. Whether those deaths were left out, coded outside the violent causes or not registered cannot be told from these tables.
+- The series goes on in the WHO data (`spain_who_deaths_violent_causes_sex_age_national_1951-1979.csv`): 300 to 395 war deaths a year until 1958, 118 in 1959 and almost none from 1960. The ages do not grow over those years, so they look like ages at death, not at registration. The volume does not say when these deaths occurred.
+
+Limits: causes are not fully comparable with 1950 (for example, "hambre o sed" had 278 deaths in 1950; the nearest rubric, E933, has 3, 8 and 0). Do not join the two series by rubric without a correspondence table.

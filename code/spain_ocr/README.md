@@ -41,6 +41,10 @@ Years 1933-1946 are read for every age, in `work/spain_ages/run_all/y<year>` (co
 
 `strip.R` labels rows from the cells files; on several pages those grids lost the top rows, so the labels are off by 1 to 9 rows. The agents counted provinces from Álava.
 
+## Ages 1947-1950 (2026-12-23)
+
+`run_ages.sh` and `age_layout.csv` also cover 1947-1950. The reader fails on 1947 (too few cells labelled to train it) and reads 1948 badly (two styles of figures), so both years were read by eye. In 1949 and 1950 it closed about half of the columns, but on three pages it had moved columns one position. The figures are kept in `code/109_spain_province_age_1947_1950.R`, not in the working folder.
+
 ## Cause groups, after the agents (2026-12-19)
 
 `merge_causes_groups.sh <year>...` puts the agents' `manual_<year>.csv` in `spain_causes2/run/y<year>`, assembles, and runs `align_causes.R`. Causes have no row check (only some rubrics are read), and a column whose cells sit one row off still adds up. `align_causes.R` compares each rubric with its own pattern by province in the other years, as read and shifted one row, and the violent causes cell by cell with `spain_ine_deaths_province_cause_sex_1933-1942.csv`, which agents read apart. It also lists columns equal to a neighbour or far from the same rubric in the other years: the reader can take the dotted leaders for a column, and then its columns hold the neighbouring ones. Both errors appeared in 1937 and 1938. The columns left to the machine are then compared with the print (`verify_totals_causes.R`), and the wrong ones read again into `manual2_<year>.csv`, which replaces them. In 1936-1938 the comparison found 78 wrong columns of 166 left to the machine (37 of 57, 31 of 79, 10 of 30); all were read again and add up. The years already published, 1933-1935 and 1939-1946, show none.
