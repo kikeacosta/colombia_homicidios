@@ -48,12 +48,14 @@ rows <- tibble::tribble(
   "INE, por provincia", "Serie histórica INE (tabla 6553): total\n(= nuestro total + muertos < 24 h)", 1930, 1946, "csv",
   "INE, por provincia", "Muertos < 24 h por sexo (6559)\ny muertes por mes (6563)", 1941, 1946, "csv",
   "INE, por provincia", "Nacimientos por sexo\n(por mes desde 1941)", 1933, 1946, "branch",
+  "INE, por provincia", "Muertes en prisión\n(por sexo hasta 1940)", 1933, 1946, "branch",
   "INE, por provincia", "Profesión del fallecido", 1933, 1946, "skip",
   "INE, por provincia", "Matrimonios; nacimientos por edad\nde los padres (nacional y capitales)", 1933, 1946, "skip",
   "INE, nacional", "Causas × edad × sexo", 1926, 1932, "branch",
   "INE, nacional", "Causas × edad × sexo", 1933, 1933, "used",
   "INE, nacional", "Causas × edad × sexo", 1934, 1934, "branch",
   "INE, nacional", "Causas × edad × sexo", 1935, 1946, "used",
+  "INE, nacional", "Causas violentas detalladas por sexo\n(guerra, ejecuciones; inscripciones diferidas)", 1941, 1946, "branch",
   "INE, nacional", "Defunciones por mes y sexo", 1926, 1940, "branch",
   "Otras fuentes", "Human Mortality Database\n(nacional, sexo y edad; pide cuenta)", 1926, 1946, "todo",
   "Otras fuentes", "Censo de 1930, población por provincia,\nsexo y edad (50 provincias)", 1930, 1930, "branch",
@@ -112,4 +114,4 @@ fig <- ggplot(rows) +
         plot.caption = element_text(hjust = 0, colour = "#555555"))
 
 ggsave("figures/09_international/spain_data_availability.png", fig,
-       width = 12, height = 9.6, bg = "white", dpi = 160)
+       width = 12, height = 10.4, bg = "white", dpi = 160)
