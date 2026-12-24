@@ -16,7 +16,7 @@ War deaths (A150), both sexes:
 
 Then 0 to 2 a year, and 17 in 1979 (all men aged 40 or over).
 
-- Years are years of registration. The late registration of war deaths went on until 1959; 1951 and 1952 are the anomaly, and the reason is not known.
+- Years are years of registration. The late registration of war deaths went on until 1959; 1951 and 1952 are the anomaly, and the reason is not known. A search on 2026-12-24 found no explanation in the INE volumes or in the registration rules; the sources and the two conjectures are in the notes of script 111 (`spain_ine_deaths_violent_causes_detailed_sex_age_national_1951-1953_notes.md`).
 - The age looks like the age at death, not at registration: of the men with known age, 44-50 % are aged 20-34 in every year from 1953 to 1959, with no ageing. A man aged 25-29 in 1957 was at most 11 when the war ended.
 - With the 1947-1950 volumes (5,262) these add up to about 7,600 war deaths registered in 1947-1961.
 
