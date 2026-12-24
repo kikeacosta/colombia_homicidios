@@ -1,6 +1,6 @@
 # España 1936–1946: muertes violentas, hambre y exceso de mortalidad estimados con la razón de sexos de las defunciones
 
-*Versión integrada, 15 de diciembre de 2026; contrastada con la literatura el 16 de diciembre ([revisión de literatura](revision_literatura_demografia_historica_espana.html)); ajuste provisional por inscripción tardía (sección 4.4) el 18 de diciembre. Reúne todo el trabajo sobre España: scripts `code/79` a `99` (`intl_spain_*`) y la prueba ciega de `code/82`.*
+*Versión integrada, 15 de diciembre de 2026; contrastada con la literatura el 16 de diciembre ([revisión de literatura](revision_literatura_demografia_historica_espana.html)); ajuste provisional por inscripción tardía (sección 4.4) el 18 de diciembre; scripts 83, 87, 91, 93, 96, 97 y 99 corridos de nuevo el 24 de diciembre con los datos corregidos (sección 2). Reúne todo el trabajo sobre España: scripts `code/79` a `99` (`intl_spain_*`) y la prueba ciega de `code/82`.*
 
 ## Cómo leer este documento
 
@@ -47,13 +47,15 @@ Todos salen de los anuarios estadísticos del INE, transcritos en este proyecto.
 | Causas violentas por sexo (homicidio, guerra, ejecuciones) | 1933–1940 | Provincia | Las provincias suman el total impreso en las 120 columnas | Completo |
 | 18 grupos de causas por sexo | 1933–35 y 1939–46 | Provincia | ~1.090 de ~1.100 columnas cuadran; las demás son erratas de la fuente | Completo |
 | Causa (43–44 rubros), sexo y grupo de edad | 1933 y 1935–46 | Nacional | 46–48 de 48 columnas por año cuadran | Completo |
-| Edad simple 15–44 por sexo | 1933–1946 | Provincia | Leída dos veces a ciegas: las lecturas difieren en 19 de 42.000 celdas, y en las 19 la imagen dio la razón a la segunda | Completo |
+| Edad simple 15–44 por sexo | 1933–1946 | Provincia | Leída dos veces a ciegas: las lecturas difieren en 19 de 42.000 celdas, y en las 19 la imagen dio la razón a la segunda; otras 6 celdas se corrigieron después | Completo |
 
 ![Datos de España disponibles](../figures/09_international/spain_data_availability.png)
 
 **Dos detalles que importan:**
 - **Las defunciones son por año de registro, no de muerte.** Muchas muertes de la guerra se inscribieron tarde, en 1939–41 y otra vez en 1943–44. Una parte de la "posguerra" es guerra inscrita tarde.
 - **No hay causas para 1936–38 por provincia en grupos amplios,** solo las causas violentas. La tabla nacional por causa y edad sí cubre esos años.
+
+**Correcciones de diciembre de 2026.** Al cotejar los datos con otras tablas del INE se corrigieron 70 celdas de los grupos de causas, 6 de las edades 15–44 y 2 de las causas violentas de 1940, y se añadió una rúbrica que faltaba en 1934. Casi todas mueven unas pocas muertes; las mayores, 90 en Cáceres y 90 en Palencia en 1942, se compensan. Con los datos corregidos, los totales nacionales de violencia cambian en menos de 25 muertes por periodo, y ninguna cifra de este informe cambia al redondear.
 
 **Qué falta:** los grupos de causas de 1936–38 por provincia, las edades fuera de 15–44 por provincia y la tabla de provincia, sexo, edad y causa (tabla XXIII, unas 40 páginas por año, solo hasta 1940).
 
@@ -302,7 +304,7 @@ Cada año, el modelo mira tres cosas y combina lo que dicen, ponderando cada una
 
 **Dos decisiones técnicas:**
 1. **La velocidad de la razón de sexos no violenta se aprende solo en 1926–35.** Con todo libre, el modelo dejaba que esa razón se moviera rápido en la guerra y absorbiera el exceso de hombres. Fijarla en lo que se movía en paz es el mismo supuesto del estimador directo.
-2. **El filtro se relinealiza en cada paso** (filtro de Kalman extendido iterado). En Cádiz en 1941, con el tifus, la versión simple daba 8.900 violentas, más de lo que permite la identidad contable. La iterada da 2.600, como el directo.
+2. **El filtro se relinealiza en cada paso** (filtro de Kalman extendido iterado). En Cádiz en 1941, con el tifus, la versión simple daba 8.900 violentas, más de lo que permite la identidad contable. La iterada da 2.400, cerca de los 2.700 del directo.
 
 | Periodo | Estados ocultos | Intervalo 90 % | Directo | Registrada como violenta | Parte en el registro |
 |---|---|---|---|---|---|
