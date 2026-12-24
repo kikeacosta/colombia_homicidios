@@ -1,0 +1,5 @@
+"identity","year","unit","age","sex","value","expected","note"
+"units = TOTAL GENERAL",1958,"Total nacional","50-54","male",2654,2665,"impreso: las secciones suman otra cifra; si Nariño tuviera intercambiados 139 (50-54) y 128 (55-59) hombres, cuadraria"
+"units = TOTAL GENERAL",1958,"Total nacional","55-59","male",2921,2910,"impreso: las secciones suman otra cifra; si Nariño tuviera intercambiados 139 (50-54) y 128 (55-59) hombres, cuadraria"
+"units = TOTAL GENERAL",1958,"Total nacional","50-54","total",4680,4691,"impreso: las secciones suman otra cifra; si Nariño tuviera intercambiados 139 (50-54) y 128 (55-59) hombres, cuadraria"
+"units = TOTAL GENERAL",1958,"Total nacional","55-59","total",4925,4914,"impreso: las secciones suman otra cifra; si Nariño tuviera intercambiados 139 (50-54) y 128 (55-59) hombres, cuadraria"
