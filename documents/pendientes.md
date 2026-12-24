@@ -4,8 +4,7 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 ## Modelamiento e informes
 
-1. **Volver a correr los scripts 87, 91, 93, 97 y 99.** Sus datos de entrada tienen celdas corregidas en diciembre de 2026. Después, actualizar las cifras del informe de España que cambien. Las correcciones están en las notas de cada archivo de `data_input/reference/`.
-2. **Revisar la sección 4.4 del informe de España (inscripción tardía).** Supone entre 29.500 y 100.500 muertes de la guerra inscritas como violentas después de 1946. Los datos nuevos:
+1. **Revisar la sección 4.4 del informe de España (inscripción tardía).** Supone entre 29.500 y 100.500 muertes de la guerra inscritas como violentas después de 1946. Los datos nuevos:
 
    | Inscritas como guerra | Muertes | Fuente |
    |---|---|---|
@@ -18,8 +17,8 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - El mínimo de L(1940–46), que en el informe es de 7.700, sube a unas 35.000 solo con las de guerra.
    - La diferencia con las ~108.200 que se deducen de Salas queda sin explicar.
    - Desde 1953 la edad inscrita parece la edad al morir, lo que ayuda a separar por edad las muertes tardías.
-3. **Corregir la explicación de Lugo en la sección 5.1.** El informe dice que estamos por encima de Salas en Lugo probablemente por las ejecuciones de la zona republicana. Lugo estuvo en la zona nacional desde el comienzo de la guerra.
-4. **Actualizar lo que el informe de España da por no transcrito.** Las secciones 2 y 8 piden la tabla XXIII (provincia, sexo, edad y causa) y otras tablas que ya están en `data_input/reference/`: ver los scripts 100 a 112. Con la tabla XXIII se puede precisar R en 1939–40, el primer punto de la sección 8.
+2. **Corregir la explicación de Lugo en la sección 5.1.** El informe dice que estamos por encima de Salas en Lugo probablemente por las ejecuciones de la zona republicana. Lugo estuvo en la zona nacional desde el comienzo de la guerra.
+3. **Actualizar lo que el informe de España da por no transcrito.** Las secciones 2 y 8 piden la tabla XXIII (provincia, sexo, edad y causa) y otras tablas que ya están en `data_input/reference/`: ver los scripts 100 a 112. Con la tabla XXIII se puede precisar R en 1939–40, el primer punto de la sección 8.
 
 ## Datos
 

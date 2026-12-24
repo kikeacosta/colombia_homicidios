@@ -3,14 +3,14 @@ year,R,method,R_lo,R_hi
 1941,1.9892446246077018,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",1.0759823104485216,7.481854960355057
 1942,3.2257362923439086,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",-20.472493409900526,12.674674739197823
 1940-1942,2.084292617252558,"low violence: Lugo, Orense, Las Palmas, Tenerife, Soria",0.7302882386594183,7.634362107707981
-1940,2.7346262216703225,low violence: lowest fifth of registered violence 1936-1940,NA,NA
+1940,2.7369185088629933,low violence: lowest fifth of registered violence 1936-1940,NA,NA
 1941,2.2674270082457584,low violence: lowest fifth of registered violence 1936-1940,NA,NA
 1942,2.8228242042849865,low violence: lowest fifth of registered violence 1936-1940,NA,NA
-1940-1942,2.474445710253929,low violence: lowest fifth of registered violence 1936-1940,NA,NA
-1940,0.559576930083668,"all provinces: regression on women, controlling for violence 1936-1940",0.020498907435677605,0.9284913693171045
-1941,1.7239898186383085,"all provinces: regression on women, controlling for violence 1936-1940",1.0912124871735966,2.0999626308445536
-1942,0.9513589577082416,"all provinces: regression on women, controlling for violence 1936-1940",0.44679715632212913,1.0886083708140135
-1940-1942,1.2465117723378667,"all provinces: regression on women, controlling for violence 1936-1940",0.7803977214695776,1.352410699378781
+1940-1942,2.4747672738226862,low violence: lowest fifth of registered violence 1936-1940,NA,NA
+1940,0.5617395498720928,"all provinces: regression on women, controlling for violence 1936-1940",0.021093720329073973,0.929498502789095
+1941,1.7248074613726971,"all provinces: regression on women, controlling for violence 1936-1940",1.0922386266197794,2.100296725159941
+1942,0.9529956169649306,"all provinces: regression on women, controlling for violence 1936-1940",0.4513012876860542,1.0894913080763637
+1940-1942,1.2479632234817193,"all provinces: regression on women, controlling for violence 1936-1940",0.7832395228080501,1.353306362671701
 1936,0.01803599889152251,"97: national, joint 15-44 + 45-59",NA,NA
 1937,2.1411317860771626,"97: national, joint 15-44 + 45-59",NA,NA
 1938,1.0571724824123956,"97: national, joint 15-44 + 45-59",NA,NA
