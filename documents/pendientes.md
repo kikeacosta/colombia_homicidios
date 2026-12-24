@@ -20,6 +20,7 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 2. **Corregir la explicación de Lugo en la sección 5.1.** El informe dice que estamos por encima de Salas en Lugo probablemente por las ejecuciones de la zona republicana. Lugo estuvo en la zona nacional desde el comienzo de la guerra.
 3. **Actualizar lo que el informe de España da por no transcrito.** Las secciones 2 y 8 piden la tabla XXIII (provincia, sexo, edad y causa) y otras tablas que ya están en `data_input/reference/`: ver los scripts 100 a 112. Con la tabla XXIII se puede precisar R en 1939–40, el primer punto de la sección 8.
 4. **Regenerar el HTML del informe de España con la figura de disponibilidad nueva** (`94b`). Desde el 24 de diciembre llega a 1979, con las causas violentas de 1951–1979 y las series descargadas del INE y de la HMD. El informe la incrusta en la sección 2.
+5. **Volver a correr `code/60_build_mortality_database.R`.** El 24 de diciembre se corrigieron las muertes de Caquetá de 1961 (2.272 → 1.025) y 1962 (2.560 → 1.198) en la serie departamental `v06` y en su variante `_split`. Solo cambia `mortalidad_colombia_fuentes.csv.gz`, que todavía trae las cifras viejas como no elegidas. La base principal y los scripts 53 y 65 usan para esos años la fila de intendencias y comisarías, que no tenía el error.
 
 ## Datos
 
@@ -35,6 +36,4 @@ Estado al 24 de noviembre de 2026, sin volver a comprobar:
 
 Añadido el 24 de diciembre de 2026:
 
-4. **Corregir Caquetá 1961 y 1962 en la serie departamental `col_gap_analysis_1920_1985_department_deaths_clean_v06`.** Las cifras actuales (2.272 y 2.560 muertes) son el «gran total» de todas las intendencias y comisarías, impreso debajo de Caquetá en los boletines 134 y 146. Las de Caquetá son 1.025 (580 hombres y 445 mujeres) en 1961 y 1.198 (612 y 586) en 1962. El mismo error infla en 1.362 muertes el total nacional que imprime el boletín 146 para 1962.
-5. **Corregir el código de Sibundoy (Putumayo) en `col_gap_analysis_1920_1985_municipal_deaths_clean_v03`.** Lleva 86219, que es Colón; el suyo es 86749.
-6. **Defunciones municipales de 1965.** Están en el boletín 183 (`BOL_183_1966-71`), que no se ha podido descargar porque el servidor del DANE corta la conexión.
+4. **Defunciones municipales de 1965.** Están en el boletín 183 (`BOL_183_1966-71`), que no se ha podido descargar porque el servidor del DANE corta la conexión.

@@ -613,8 +613,8 @@ caqueta;1957;NA;NA;NA;0;0;;;;;
 caqueta;1958;810;468;342;1;1;;;1;Department total is made up by deaths reported from 3 municipalities (Belén de Andaquí, Florencia, San Vicente);municipal level death numbers from col_gap_analysis_1920_1985_municipal_deaths_clean_v03
 caqueta;1959;606;340;266;1;1;;;1;Department total is made up by deaths reported from 4 municipalities (Belén de Andaquí, Florencia, La Montañita, San Vicente);municipal level death numbers from col_gap_analysis_1920_1985_municipal_deaths_clean_v03
 caqueta;1960;696;396;300;1;1;;;1;Department total is made up by deaths reported from 5 municipalities (Belén de Andaquí, Florencia, La Montañita, Milán, San Vicente);municipal level death numbers from col_gap_analysis_1920_1985_municipal_deaths_clean_v03
-caqueta;1961;2272;1249;1023;1;1;;;;;BOL_134_1962-63.PDF
-caqueta;1962;2560;1349;1211;1;1;;;;;BOL_146_1963-65.PDF
+caqueta;1961;1025;580;445;1;1;;;1;Corrected 2026-12-24: 2272 (1249 men, 1023 women) was the GRAN TOTAL of all intendencias and comisarias printed below Caqueta (page 31);BOL_134_1962-63.PDF
+caqueta;1962;1198;612;586;1;1;;;1;Corrected 2026-12-24: 2560 (1349 men, 1211 women) was the GRAN TOTAL of all intendencias and comisarias printed below Caqueta (page 26);BOL_146_1963-65.PDF
 caqueta;1963;1106;621;485;1;1;;;;;BOL_158_1964-67.PDF
 caqueta;1964;1234;693;541;1;1;;;;;BOL_170_1965-69.PDF
 caqueta;1965;1278;672;606;1;1;;;;;BOL_190_1967-73.PDF
