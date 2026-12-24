@@ -1,0 +1,13 @@
+"identity","year","unit","municipio","column","value","expected"
+"under 1 <= all ages","1966","MAGDALENA","Curumaní","def_m",6,10
+"under 1 <= all ages","1966","CAQUETA","Morelia","def_m",7,8
+"under 1 <= all ages","1966","MAGDALENA","Curumaní","def_t",18,21
+"municipalities = department total","1961","BOLIVAR","TOTAL","def_m",2489,2486
+"municipalities = department total","1961","BOLIVAR","TOTAL","def_t",5085,5082
+"summary table = department total","1962","CAQUETA","RESUMEN","inf_h",406,214
+"summary table = department total","1962","CAQUETA","RESUMEN","inf_m",350,180
+"summary table = department total","1962","CAQUETA","RESUMEN","inf_t",756,394
+"summary table = department total","1962","CAQUETA","RESUMEN","def_h",1349,612
+"summary table = department total","1962","CAQUETA","RESUMEN","def_m",1211,586
+"summary table = department total","1962","CAQUETA","RESUMEN","def_t",2560,1198
+"summary table = department total","1963","CORDOBA","RESUMEN","def_t",2621,2261

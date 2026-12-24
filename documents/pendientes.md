@@ -32,3 +32,9 @@ Estado al 24 de noviembre de 2026, sin volver a comprobar:
 1. Faltan por catalogar 785 de los 945 PDF con índice extraído.
 2. El script de descargas terminó con error en la última corrida (23 de noviembre), aunque no quedó ninguna descarga fallida.
 3. La tarea nocturna de Claude `dane-descargas-inventario` está pausada. Decidir si se reactiva.
+
+Añadido el 24 de diciembre de 2026:
+
+4. **Corregir Caquetá 1961 y 1962 en la serie departamental `col_gap_analysis_1920_1985_department_deaths_clean_v06`.** Las cifras actuales (2.272 y 2.560 muertes) son el «gran total» de todas las intendencias y comisarías, impreso debajo de Caquetá en los boletines 134 y 146. Las de Caquetá son 1.025 (580 hombres y 445 mujeres) en 1961 y 1.198 (612 y 586) en 1962. El mismo error infla en 1.362 muertes el total nacional que imprime el boletín 146 para 1962.
+5. **Corregir el código de Sibundoy (Putumayo) en `col_gap_analysis_1920_1985_municipal_deaths_clean_v03`.** Lleva 86219, que es Colón; el suyo es 86749.
+6. **Defunciones municipales de 1965.** Están en el boletín 183 (`BOL_183_1966-71`), que no se ha podido descargar porque el servidor del DANE corta la conexión.
