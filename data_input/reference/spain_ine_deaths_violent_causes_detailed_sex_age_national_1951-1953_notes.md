@@ -41,7 +41,17 @@ What the figures add:
 
 Conjecture, not stated by any source:
 
-- Coding: with the new list, coders may have placed late-registered war deaths under other causes in 1951 and 1952, and used E999 regularly only from 1953. The change of list falls in the right year, but it does not explain why 1952 is also low, and no other violent cause rises enough to hold them (see above). Non-violent causes were not checked.
+- Coding: with the new list, coders may have placed late-registered war deaths under other causes in 1951 and 1952, and used E999 regularly only from 1953. The change of list falls in the right year, but it does not explain why 1952 is also low, and no other violent cause rises enough to hold them (see above). The non-violent causes do not support it either (next section).
 - Registration: fewer files may have been resolved in those two years. Nothing found supports or rules it out.
 
 It stays as a limit: read the 13 deaths of 1951 and of 1952 as a break in the series, not as the end of the late registration. Not consulted: Salas Larrazábal, *Pérdidas de la guerra* (1977), and the registry books.
+
+### Non-violent causes (2026-12-24)
+
+Test: the 137 non-violent causes of the abbreviated list A (A001-A137) in the WHO raw file `morticd07.zip` (`data_input/who_mdb/`), Spain, 1951-1960, men against women aged 15-49. From 1953 to 1957 there are 303-388 male war deaths a year, mostly aged 20-49. Had they gone to one other cause in 1951 and 1952, men of those ages should exceed what the women of that year and the 1953-1957 sex ratio of the cause imply. It was an exploratory calculation, not kept as a script.
+
+- **1951: no candidate.** The largest excesses are about 170 (A080) and 130 (A082) deaths, both heart disease; ill-defined causes (A137) have 73.
+- **1952: one odd cell, which does not look like war deaths.** A137 has an excess of about 430, but about 200 of it is a single age group: men aged 25-29, 429 deaths, against 210 at 20-24 and 190 at 30-34. It comes from rubric 782 (cardiovascular symptoms), printed as 301 against 98 and 90 (PDF page 160); the printed column adds up to its total, 5,689. War deaths spread over ages 20-49 in every other year. In 1953, with the war deaths back in E999, A137 still has an excess of about 280.
+- **1952 has other irregular figures.** A106 (gallstones and cholecystitis) rises from 267 to 533 deaths of men and falls to 130 in 1953, and at ages under 50 it also rises in women and children, so it is not war. It suggests that the coding or tabulation of 1952 was uneven.
+
+Conclusion: the war deaths of 1951 and 1952 were not moved in bulk to one other cause. Spread over many causes they could not be seen: about 350 deaths against 20,000-25,000 non-violent deaths of men aged 15-49, which fell by 22 % in 1952 and 12 % in 1953. The reason stays unknown.
