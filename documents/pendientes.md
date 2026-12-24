@@ -28,12 +28,6 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 ## DANE (repositorio `dane_biblioteca`)
 
-Estado al 24 de noviembre de 2026, sin volver a comprobar:
+Estado al 24 de diciembre de 2026. Los índices de todos los PDF descargados están catalogados.
 
-1. Faltan por catalogar 785 de los 945 PDF con índice extraído.
-2. El script de descargas terminó con error en la última corrida (23 de noviembre), aunque no quedó ninguna descarga fallida.
-3. La tarea nocturna de Claude `dane-descargas-inventario` está pausada. Decidir si se reactiva.
-
-Añadido el 24 de diciembre de 2026:
-
-4. **Defunciones municipales de 1965.** Están en el boletín 183 (`BOL_183_1966-71`), que no se ha podido descargar porque el servidor del DANE corta la conexión.
+1. **Descargar los PDF que faltan (unos 170).** El servidor de la biblioteca del DANE corta la conexión desde los scripts. El boletín 183 se pudo bajar a mano desde el navegador.
