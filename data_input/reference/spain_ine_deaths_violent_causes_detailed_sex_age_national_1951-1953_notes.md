@@ -25,3 +25,23 @@ What the break of 1951 shows:
 - The series goes on in the WHO data (`spain_who_deaths_violent_causes_sex_age_national_1951-1979.csv`): 300 to 395 war deaths a year until 1958, 118 in 1959 and almost none from 1960. The ages do not grow over those years, so they look like ages at death, not at registration. The volume does not say when these deaths occurred.
 
 Limits: causes are not fully comparable with 1950 (for example, "hambre o sed" had 278 deaths in 1950; the nearest rubric, E933, has 3, 8 and 0). Do not join the two series by rubric without a correspondence table.
+
+## Search for an explanation of 1951-1952 (2026-12-24): none found
+
+What the sources say:
+
+- INE, volume 1951-1953, part II, foreword (dated 20 October 1958) and prologue: the documents of the sixth revision reached the INE late, when the roughly 322,000 death forms of 1951 were almost all coded with the list of 200 causes, and they had to be coded again with the list of 999. The coders did not know the new list, and the INE waited for four years of results before publishing, because the figures could be of doubtful acceptance. It does not mention war deaths or deferred registrations.
+- INE, same volume, part I (1955; read on screen, not downloaded: https://www.ine.es/inebase_historia/1951_1953_T1.pdf), foreword and prologue, pages V-IX: the sixth revision applies from 1 January 1951. No mention of war deaths or deferred registrations was found. The tables were not reviewed.
+- INE, volumes 1947-1950: the two war rubrics of the old list (196, military, and 197, civilians) carry the printed note "Con inscripciones diferidas". The 1951-1953 tables have a single rubric, E999, for deaths after the end of hostilities.
+- Registration rules: the Decree of 8 November 1936 and the Order of 10 November 1936 regulated the registration of the dead and missing, and the Order of 17 May 1939 extended their deadlines to 31 December 1939 for the whole country (BOE no. 152, 1 June 1939, page 2989, https://www.boe.es/gazeta/dias/1939/06/01/pdfs/BOE-1939-152.pdf). The Civil Registry Act of 8 June 1957, in force from 1 January 1959, allows late registration through an administrative file (article 95; https://www.boe.es/buscar/act.php?id=BOE-A-1957-7537). No rule of 1950-1953 was found, but the BOE of those years was not searched issue by issue.
+
+What the figures add:
+
+- The deaths classified by cause in 1951 are 322,329, which agrees with the 322,000 forms of the prologue. So there is no sign that forms were left out of the cause tables.
+
+Conjecture, not stated by any source:
+
+- Coding: with the new list, coders may have placed late-registered war deaths under other causes in 1951 and 1952, and used E999 regularly only from 1953. The change of list falls in the right year, but it does not explain why 1952 is also low, and no other violent cause rises enough to hold them (see above). Non-violent causes were not checked.
+- Registration: fewer files may have been resolved in those two years. Nothing found supports or rules it out.
+
+It stays as a limit: read the 13 deaths of 1951 and of 1952 as a break in the series, not as the end of the late registration. Not consulted: Salas Larrazábal, *Pérdidas de la guerra* (1977), and the registry books.
