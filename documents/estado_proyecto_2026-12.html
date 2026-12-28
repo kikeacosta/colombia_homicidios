@@ -189,9 +189,10 @@ método en América y el análisis de España. Los homicidios de Colombia
 siguen en prototipo, y la reconstrucción demográfica necesita unificar
 criterios.</li>
 <li><strong>Hay más datos transcritos que datos usados.</strong> Las
-defunciones de Colombia por departamento, sexo y edad de 1958–1964, las
-municipales de 1961–1967 y buena parte de lo nuevo de España no entran
-todavía en ningún modelo.</li>
+defunciones de Colombia por departamento, sexo y edad de 1923–1931,
+1943–1944 y 1958–1964 y las municipales de 1961–1967 ya están en la base
+de mortalidad, pero no entran todavía en ningún modelo. Tampoco buena
+parte de lo nuevo de España.</li>
 <li><strong>La mejora más prometedora para Colombia ya se puede
 hacer:</strong> usar la razón de sexos de las muertes de 15–44 años en
 lugar de la de todas las edades. En una prueba rápida para 1958–1965, el
@@ -244,8 +245,7 @@ inscripción tardía</td>
 <tr class="odd">
 <td>5. Datos y biblioteca del DANE</td>
 <td>Muy avanzada</td>
-<td>Guardar en el repositorio lo extraído; unos 170 PDF por
-descargar</td>
+<td>Unos 170 PDF por descargar</td>
 </tr>
 </tbody>
 </table>
@@ -260,8 +260,10 @@ Componente 1: reconstrucción demográfica de Colombia</h1>
 <ul>
 <li><strong>Base de mortalidad</strong>
 (<code>output/mortalidad_colombia/</code>): defunciones por nivel, sexo,
-edad y causa, con las fuentes comparadas y un diccionario por
-archivo.</li>
+edad y causa, con las fuentes comparadas y un diccionario por archivo.
+El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y
+1958–1964, los homicidios de 1915–1930 y las muertes municipales de
+1961–1967.</li>
 <li><strong>Serie nacional ajustada 1950–2023</strong> por sexo, edad y
 componente (natural, otras externas, violenta, crisis). La esperanza de
 vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2;
@@ -286,16 +288,6 @@ allí faltaban muertes por registrar.</li>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Volver a correr el script 60</td>
-<td>Las cifras de Caquetá de 1961 y 1962 se corrigieron el 24 de
-diciembre. El efecto se limita al archivo de fuentes</td>
-</tr>
-<tr class="even">
-<td>Incorporar a la base las edades de 1940–1944 y 1958–1964, y las
-muertes municipales de 1961–1967</td>
-<td>Los scripts 60 y 61 no las leen</td>
-</tr>
-<tr class="odd">
 <td>Escoger un solo criterio para el subregistro de muertes
 violentas</td>
 <td>Los scripts 42 y 67 usan reglas distintas y difieren entre 3 % y 12
@@ -303,19 +295,19 @@ violentas</td>
 </tr>
 <tr class="even">
 <td>Revisar el script 53</td>
-<td>Está marcado como primera versión. Además, mezcla conceptos en
-1943–1945 (ver el recuadro)</td>
+<td>Está marcado como primera versión</td>
 </tr>
 </tbody>
 </table>
 <blockquote>
-<p><strong>Problema en 1943–1945.</strong> El script 53 toma como
-muertes violentas 4.577, 7.478 y 5.214 en esos años, frente a 1.277 en
-1940 y 1.184 en 1946. No es un pico de violencia: esos años el anuario
-suma homicidios, suicidios y accidentes. En 1944 incluye además 2.855
-menores de un mes que parecen mal clasificados. El modelo principal de
-homicidios (script 65) excluye esos tres años y no se ve afectado.
-Ningún otro script lee la salida del 53.</p>
+<p><strong>1943–1945, corregido.</strong> Esos años el anuario suma
+homicidios, suicidios y accidentes (4.577, 7.478 y 5.214), y el script
+53 los tomaba como muertes violentas. Desde el 28 de diciembre los
+estima con la razón de sexos (1.896, 1.983 y 2.085) y usa la cifra del
+anuario solo como tope. El pico falso también inflaba los demás años
+estimados: las muertes violentas de 1941 bajan de 1.900 a 1.405 y las de
+1942, de 2.087 a 1.567. Desde 1946 casi nada cambia. El modelo principal
+de homicidios (script 65) ya excluía esos años.</p>
 </blockquote>
 <h2 id="mejoras-posibles-con-los-datos-disponibles">Mejoras posibles con
 los datos disponibles</h2>
@@ -660,19 +652,14 @@ vitales, la serie es continua desde 1958.</li>
 </ul>
 <h2 id="qué-falta-3">Qué falta</h2>
 <ul>
-<li><strong>Guardar en git lo último extraído.</strong> Las tablas de
-1940–1944 están sin commit en la carpeta principal. Las de 1915–1931
-están solo en el disco <code>D:</code>. Sus dos scripts tampoco tienen
-commit en <code>dane_biblioteca</code>.</li>
-<li><strong>Incorporar 1915–1931 al proyecto.</strong> Lo nuevo es la
-edad por departamento. En homicidios añade poco: 1915 en cuatro
-departamentos y uno más en 1927.</li>
 <li><strong>Descargar unos 170 PDF</strong>, según la lista de
 pendientes. El servidor corta la conexión a los scripts, así que hay que
 bajarlos a mano.</li>
-<li><strong>Decidir qué se corrige</strong> en Atlántico y Nariño 1943,
-y Tolima y Valle 1944: el reparto por sexo no coincide entre
-cuadros.</li>
+<li><strong>Corregir el reparto por sexo de 1943 y 1944</strong> en la
+serie departamental antigua (Atlántico y Nariño 1943, Tolima y Valle
+1944) y en la nacional (1943). Los cuadros por causa suman exactamente
+el total nacional impreso; la serie antigua no. La base de mortalidad ya
+usa los cuadros.</li>
 </ul>
 <h2 id="tablas-identificadas-en-pdf-que-ya-tenemos-sin-transcribir">Tablas
 identificadas en PDF que ya tenemos, sin transcribir</h2>
@@ -866,9 +853,9 @@ Silvestre (2006) y Del Arco Blanco (2021, 2025).</p>
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Guardar en git los datos de 1915–1931 y 1940–1944 y sus scripts</td>
-<td>Bajo</td>
-<td>Riesgo de perder trabajo hecho</td>
+<td><del>Guardar en git los datos de 1915–1931 y 1940–1944</del></td>
+<td>Hecho</td>
+<td>Terminado el 28 de diciembre</td>
 </tr>
 <tr class="even">
 <td>2</td>
@@ -891,9 +878,10 @@ Silvestre (2006) y Del Arco Blanco (2021, 2025).</p>
 </tr>
 <tr class="odd">
 <td>5</td>
-<td>Actualizar la base de mortalidad (scripts 60, 61 y 53)</td>
-<td>Bajo</td>
-<td>Pone al día los datos de los demás componentes</td>
+<td><del>Actualizar la base de mortalidad (scripts 60, 61 y
+53)</del></td>
+<td>Hecho</td>
+<td>Terminado el 28 de diciembre</td>
 </tr>
 <tr class="even">
 <td>6</td>

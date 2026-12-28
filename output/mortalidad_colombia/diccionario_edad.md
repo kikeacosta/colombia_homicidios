@@ -1,4 +1,4 @@
-# Mortalidad registrada en Colombia por edad, 1926-2023 (fase 2)
+# Mortalidad registrada en Colombia por edad, 1915-2023 (fase 2)
 
 Defunciones **registradas** (no ajustadas, no imputadas, sin repartir los grupos de edad gruesos) por causa (todas, homicidio), sexo (total, hombres, mujeres), grupo de edad y nivel geográfico (nacional, departamental, municipal). Extiende la fase 1 (`diccionario.md`) con edad; mismas convenciones de `cod`, unidades, `calidad`, `cobertura`, causas y orden de prioridad de fuentes. Generado por `code/61_build_mortality_database_age.R` a partir de los archivos ya extraídos del proyecto. No duplica la fase 1: solo contiene filas de edad (la fila de edad `total` está en `mortalidad_colombia.csv.gz`).
 
@@ -6,8 +6,8 @@ Defunciones **registradas** (no ajustadas, no imputadas, sin repartir los grupos
 
 | archivo | contenido | filas | tamaño |
 |---|---|---|---|
-| `mortalidad_colombia_edad.csv.gz` | una fuente por (nivel, cod, año, causa), la mejor según la regla de abajo (nacional, departamental y municipal) | 5 700 504 | 26.88 MB |
-| `mortalidad_colombia_edad_fuentes.csv.gz` | todas las fuentes sin armonizar entre sí, mismas columnas más `elegida` (TRUE = la fila pasó a la tabla de edad) | 5 705 664 | 26.97 MB |
+| `mortalidad_colombia_edad.csv.gz` | una fuente por (nivel, cod, año, causa), la mejor según la regla de abajo (nacional, departamental y municipal) | 5 719 527 | 27.01 MB |
+| `mortalidad_colombia_edad_fuentes.csv.gz` | todas las fuentes sin armonizar entre sí, mismas columnas más `elegida` (TRUE = la fila pasó a la tabla de edad) | 5 725 494 | 27.11 MB |
 | `verification_edad.csv` | controles (check, n, n_failing, note); detalle en `verification_edad_detalle.csv`, `verification_edad_cobertura.csv`, `verification_edad_cobertura_inventario.csv`, `verification_edad_filas_por_decada.csv` | | |
 
 ## Columnas
@@ -22,7 +22,7 @@ Las de la fase 1 (`nivel`, `cod`, `unidad`, `anio`, `causa`, `sexo`, `def_regist
 
 ## Convenciones de edad
 
-- Grupos estándar (19): `0`, `1-4`, `5-9`, `10-14`, ..., `80-84`, `85+`. Es el detalle de las EEVV 1979-2023, el Registro 1970-1978, los anuarios 1965-1969 y la OMS 1953-1977.
+- Grupos estándar (19): `0`, `1-4`, `5-9`, `10-14`, ..., `80-84`, `85+`. Es el detalle de las EEVV 1979-2023, el Registro 1970-1978, los anuarios 1958-1969 y la OMS 1953-1977.
 - **El grupo `0` es de menores de 1 año.** Las fuentes con detalle de la infancia (menores de 1 día, 1-6 días, 7-29 días, 1-5 meses, 6-11 meses) se suman en `0`; `12-23 meses` + `2-4 años` se suman en `1-4` (Registro 1970-1978 y anuarios 1968-1969). El anuario 1965-1967 publica `menores de 1 año` y `1-4`. La OMS formato 02 publica `0` y `1-4`; el formato 01 (1967, 1968) publica 1, 2, 3 y 4 años por separado y se suman en `1-4`. Cada fila lo documenta en `nota`.
 - Las EEVV agrupan 85 y más en `85+` (los microdatos desde 2008 traen 85-89, 90-94, 95-99 y 100+ y se unen en `85+`). LAMBdA publica 85, 90 y 95+ en los años recientes; se unen en `85+`.
 - **No se divide ningún grupo grueso.** LAMBdA usa grupos más gruesos en algunos años (ver abajo); se conservan tal como se publican, con su `edad_inicio`/`edad_fin`.
@@ -34,24 +34,31 @@ Las de la fase 1 (`nivel`, `cod`, `unidad`, `anio`, `causa`, `sexo`, `def_regist
 Por (nivel, cod, año, causa) se elige **una** fuente para todos los sexos y todas las edades (nunca se mezclan fuentes dentro de un grupo). Orden:
 1. el año corto EEVV 1979 se degrada por debajo de cualquier otra fuente con edad, como en la fase 1 (en la práctica no hay otra fuente con edad en 1979, de modo que se usa y queda `cobertura = parcial`);
 2. mayor detalle de edad (número de grupos de edad tras armonizar: 5 años sobre grueso);
-3. prioridad de la fase 1: EEVV > Registro de defunciones 1970-1978 (cuadro 11, luego cuadro 3, luego cuadro 6) > anuarios 1965-1969 > OMS > LAMBdA.
+3. prioridad de la fase 1: EEVV > Registro de defunciones 1970-1978 (cuadro 11, luego cuadro 3, luego cuadro 6) > anuarios 1958-1969 > anuarios 1940-1944 > anuarios 1915-1931 > OMS > LAMBdA.
 
-Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen EEVV (1979-2023), Registro (1970-1978), anuarios (1965-1969). Las intendencias y comisarías se conservan agrupadas (`TN`) cuando la fuente las publica así (anuarios 1965-1967 y Registro 1970-1978), como en la fase 1; en 1968-1969 los anuarios las publican por separado.
+Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen EEVV (1979-2023), Registro (1970-1978) y anuarios (1923-1931, 1943-1944, 1958-1969). Las intendencias y comisarías se conservan agrupadas (`TN`) cuando la fuente las publica así (anuarios 1965-1967 y Registro 1970-1978), como en la fase 1; en 1968-1969 los anuarios las publican por separado.
 
 ## Cobertura (años y detalle de edad por nivel, causa y fuente elegida)
 
 | nivel | causa | fuente | años | n años | filas | grupos de edad (mín-máx) |
 |---|---|---|---|---|---|---|
+| nacional | homicidio | Anuarios 1915-1930, homicidio (`dane_anuarios`) | 1915, 1923-1924, 1927-1930 |  7 | 399 | 18 |
 | nacional | homicidio | OMS, homicidio (`who_mdb`) | 1953-1969, 1972 | 18 | 1 080 | 19 |
 | nacional | homicidio | Registro 1970-1978, cuadro 6 (causa 148) | 1973-1978 |  6 | 360 | 19 |
 | nacional | homicidio | EEVV microdatos (`dane_eevv`) | 1979-2023 | 45 | 2 694 | 19 |
-| nacional | todas | LAMBdA (`lambda`) | 1926-1928, 1936-1952 | 20 | 957 | 13-19 |
-| nacional | todas | OMS, todas las causas (`who_mdb`) | 1953-1964 | 12 | 720 | 19 |
+| nacional | todas | Anuarios 1915-1931, nacional (`dane_anuarios`) | 1915-1931 | 17 | 699 | 17-18 |
+| nacional | todas | LAMBdA (`lambda`) | 1936-1940, 1945-1952 | 13 | 618 | 13-19 |
+| nacional | todas | Anuario de 1944, nacional 1940-1944 (`dane_anuarios`) | 1941-1944 |  4 | 192 | 15 |
+| nacional | todas | OMS, todas las causas (`who_mdb`) | 1953-1957 |  5 | 300 | 19 |
+| nacional | todas | Boletines y anuarios DANE 1958-1964 (`dane_anuarios`) | 1958-1964 |  7 | 420 | 19 |
 | nacional | todas | Anuarios DANE 1965-1967 (`dane_anuarios`) | 1965-1967 |  3 | 180 | 19 |
 | nacional | todas | Anuarios DANE 1968-1969 (`dane_anuarios`) | 1968-1969 |  2 | 120 | 19 |
 | nacional | todas | Registro 1970-1978, cuadro 11 (`dane_registro_def_1970_1978`) | 1970-1978 |  9 | 540 | 19 |
 | nacional | todas | EEVV microdatos (`dane_eevv`) | 1979-2023 | 45 | 2 700 | 19 |
 | departamental | homicidio | EEVV microdatos (`dane_eevv`) | 1979-2023 | 45 | 87 216 | 19 |
+| departamental | todas | Anuarios 1923-1931, departamentos (`dane_anuarios`) | 1923-1931 |  9 | 8 892 | 18 |
+| departamental | todas | Anuarios 1943 y 1944, secciones (`dane_anuarios`) | 1943-1944 |  2 | 1 440 | 15 |
+| departamental | todas | Boletines y anuarios DANE 1958-1964 (`dane_anuarios`) | 1958-1964 |  7 | 7 740 | 19 |
 | departamental | todas | Anuarios DANE 1965-1967 (`dane_anuarios`) | 1965-1967 |  3 | 3 780 | 19 |
 | departamental | todas | Anuarios DANE 1968-1969 (`dane_anuarios`) | 1968-1969 |  2 | 3 720 | 19 |
 | departamental | todas | Registro 1970-1978, cuadro 11 (`dane_registro_def_1970_1978`) | 1970-1978 |  9 | 12 960 | 19 |
@@ -59,7 +66,7 @@ Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen 
 | municipal | homicidio | EEVV microdatos (`dane_eevv`) | 1979-2023 | 45 | 2 735 835 | 19 |
 | municipal | todas | EEVV microdatos (`dane_eevv`) | 1979-2023 | 45 | 2 759 736 | 19 |
 
-Detalle de edad de LAMBdA (única fuente nacional de todas las causas antes de 1953): `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 65-69 70-74 75-79 80+` en 1926-1928; `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-49 50-59 60-69 70+` en 1936-1946; `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-59 60-69 70-79 80+` en 1947-1949; `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 65-69 70-74 75-79 80-84 85+` en 1950-1971, 1973-1975, 1982-2015. LAMBdA no tiene datos en 1929-1935, 1972 ni 1976-1981; en 1950-1971, 1973-1975 y 1982-2015 existe pero no se elige porque hay OMS, Registro o EEVV (solo se elige en 1926-1928 y 1936-1952).
+Detalle de edad de LAMBdA (todas las causas): `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 65-69 70-74 75-79 80+` en 1926-1928; `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-49 50-59 60-69 70+` en 1936-1946; `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-59 60-69 70-79 80+` en 1947-1949; `0 1-4 5-9 10-14 15-19 20-24 25-29 30-34 35-39 40-44 45-49 50-54 55-59 60-64 65-69 70-74 75-79 80-84 85+` en 1950-1971, 1973-1975, 1982-2015. LAMBdA no tiene datos en 1929-1935, 1972 ni 1976-1981; en 1950-1971, 1973-1975 y 1982-2015 existe pero no se elige porque hay OMS, Registro o EEVV (se elige en 1936-1940, 1945-1952; en 1926-1928 y 1941-1944 se prefieren los anuarios, con igual o mayor detalle; en 1940 el anuario da 136 453 muertes y LAMBdA el total revisado, 137 786).
 
 Años con edad en el inventario (`output/tables/data_availability_information.csv`, detalle 'Edad y sexo'): todos los años listados tienen filas en la tabla (`verification_edad.csv`, control 6). La tabla tiene dos años que el inventario no lista como 'Edad y sexo': homicidio nacional 1973 y 1978 (Registro cuadro 6).
 
@@ -67,9 +74,13 @@ Años con edad en el inventario (`output/tables/data_availability_information.cs
 
 | variante | fuente | años | filas | filas elegidas |
 |---|---|---|---|---|
-| lambda | LAMBdA (`lambda`) | 1926-1928, 1936-1971, 1973-1975, 1982-2015 | 4 317 | 957 |
+| ane_h15n | Anuarios 1915-1930, homicidio (`dane_anuarios`) | 1915, 1923-1924, 1927-1930 | 399 | 399 |
+| ane_n15 | Anuarios 1915-1931, nacional (`dane_anuarios`) | 1915-1931 | 699 | 699 |
+| lambda | LAMBdA (`lambda`) | 1926-1928, 1936-1971, 1973-1975, 1982-2015 | 4 317 | 618 |
+| ane_n40 | Anuario de 1944, nacional 1940-1944 (`dane_anuarios`) | 1940-1944 | 240 | 192 |
 | who_hom | OMS, homicidio (`who_mdb`) | 1953-1969, 1972, 1974-1977 | 1 320 | 1 080 |
-| who_todas | OMS, todas las causas (`who_mdb`) | 1953-1970, 1972, 1974-1977 | 1 380 | 720 |
+| who_todas | OMS, todas las causas (`who_mdb`) | 1953-1970, 1972, 1974-1977 | 1 380 | 300 |
+| ane_5864 | Boletines y anuarios DANE 1958-1964 (`dane_anuarios`) | 1958-1964 | 8 160 | 8 160 |
 | ane_6567 | Anuarios DANE 1965-1967 (`dane_anuarios`) | 1965-1967 | 3 960 | 3 960 |
 | ane_6869 | Anuarios DANE 1968-1969 (`dane_anuarios`) | 1968-1969 | 3 840 | 3 840 |
 | reg_c11 | Registro 1970-1978, cuadro 11 (`dane_registro_def_1970_1978`) | 1970-1978 | 13 500 | 13 500 |
@@ -77,6 +88,8 @@ Años con edad en el inventario (`output/tables/data_availability_information.cs
 | reg_c6 | Registro 1970-1978, cuadro 6 (causa 148) | 1973-1978 | 360 | 360 |
 | reg_c6t | Registro 1970-1978, cuadro 6 (fila TOTAL) | 1973-1978 | 360 | 0 |
 | eevv | EEVV microdatos (`dane_eevv`) | 1979-2023 | 5 676 087 | 5 676 087 |
+| ane_d23 | Anuarios 1923-1931, departamentos (`dane_anuarios`) | 1923-1931 | 8 892 | 8 892 |
+| ane_d43 | Anuarios 1943 y 1944, secciones (`dane_anuarios`) | 1943-1944 | 1 440 | 1 440 |
 
 ## Definición de homicidio por fuente
 
@@ -89,8 +102,8 @@ Años con edad en el inventario (`output/tables/data_availability_information.cs
 
 ## Vacíos conocidos y decisiones
 
-- **Homicidio por edad**: nacional 1953-1969, 1972-1978 y 1979-2023 (faltan 1970 y 1971); departamental y municipal solo 1979-2023. No hay homicidio por edad departamental antes de 1979.
-- **Todas las causas por edad**: nacional 1926-1928, 1936-2023 (faltan 1929-1935; LAMBdA, con grupos de edad gruesos en 1926-1949); departamental 1965-2023 (anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1958-1960 hay municipios y departamentos (fase 1) pero **sin edad**.
+- **Homicidio por edad**: nacional 1915, 1923, 1924 y 1927-1930 (anuarios, parcial), 1953-1969, 1972-1978 y 1979-2023 (faltan 1970 y 1971); departamental y municipal solo 1979-2023. No hay homicidio por edad departamental antes de 1979.
+- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2023 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1958-2023 (anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.
 - **1979**: año corto de las EEVV. La fase 1 usa para el total 1979 la cifra del Registro (cuadro 1/2); el único origen con edad es la EEVV, de modo que la suma de edades 1979 es la de las EEVV (110 400 defunciones) y no coincide con el total 1979 de la fase 1. Las filas llevan `cobertura = parcial`. En 1980-2023 la suma de edades sí es el total de la fase 1.
 - **1978**: no existe en las EEVV; el Registro 1978 trae edad nacional y por sección, con los mismos totales que el cuadro 2 de la fase 1 (el total nacional de 1978, 124 613, es menor que el de 1977).
 - Registro por sección (cuadro 11): `cobertura` y `nota` heredan las marcas de subregistro (`*`, `**`) del cuadro 2 de la misma unidad-año.
@@ -105,13 +118,17 @@ Años con edad en el inventario (`output/tables/data_availability_information.cs
 
 | check | n | n_failing |
 |---|---|---|
-| 1 clave única (nivel,cod,unidad,anio,causa,sexo,edad,edad_inicio,edad_fin) | 5 700 504 | 0 |
-| 1b clave única (nivel,cod,anio,causa,sexo,edad) | 5 700 504 | 0 |
-| 2 suma de edades = total fase 1 (misma fuente elegida en fase 1) | 98 686 | 0 |
+| 1 clave única (nivel,cod,unidad,anio,causa,sexo,edad,edad_inicio,edad_fin) | 5 719 527 | 0 |
+| 1b clave única (nivel,cod,anio,causa,sexo,edad) | 5 719 527 | 0 |
+| 2 suma de edades = total fase 1 (misma fuente elegida en fase 1) | 98 730 | 0 |
 | 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), eevv | 30 | 0 |
+| 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_5864 | 135 | 0 |
+| 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_n15 | 13 | 0 |
+| 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_n40 | 1 | 0 |
+| 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_d23 | 156 | 0 |
 | 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), who_todas | 22 | 0 |
-| 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), lambda | 72 | 0 |
-| 2 celdas con edad sin contraparte alguna en fase 1 (nivel,cod,año,causa) | 98 817 | 0 |
+| 2 suma de edades vs total fase 1 (fuente no elegida en fase 1), lambda | 74 | 0 |
+| 2 celdas con edad sin contraparte alguna en fase 1 (nivel,cod,año,causa) | 99 168 | 0 |
 | 2 celdas EEVV con defunciones en fase 1 y sin filas de edad | 87 682 | 0 |
 | 2b suma de edades = fila 'all' publicada por la misma fuente, reg_c11 | 675 | 0 |
 | 2b suma de edades = fila 'all' publicada por la misma fuente, reg_c3 | 27 | 0 |
@@ -119,11 +136,17 @@ Años con edad en el inventario (`output/tables/data_availability_information.cs
 | 2b suma de edades = fila 'all' publicada por la misma fuente, reg_c6t | 18 | 0 |
 | 2b suma de edades = fila 'all' publicada por la misma fuente, ane_6567 | 198 | 0 |
 | 2b suma de edades = fila 'all' publicada por la misma fuente, ane_6869 | 192 | 6 |
+| 2b suma de edades = fila 'all' publicada por la misma fuente, ane_5864 | 408 | 0 |
+| 2b suma de edades = fila 'all' publicada por la misma fuente, ane_n15 | 37 | 0 |
+| 2b suma de edades = fila 'all' publicada por la misma fuente, ane_n40 | 15 | 0 |
+| 2b suma de edades = fila 'all' publicada por la misma fuente, ane_d23 | 468 | 0 |
+| 2b suma de edades = fila 'all' publicada por la misma fuente, ane_d43 | 90 | 0 |
+| 2b suma de edades = fila 'all' publicada por la misma fuente, ane_h15n | 21 | 0 |
 | 2c cuadro 11 (0 y 1-4) = cuadro 10 (menores de 5) | 450 | 2 |
 | 2d cuadro 3 = cuadro 11 (nacional, por edad y sexo) | 540 | 0 |
 | 2e cuadro 6 (fila TOTAL) = cuadro 11 (nacional, por edad y sexo) | 360 | 0 |
-| 3 total = hombres + mujeres (por celda de edad; sexo ausente = 0 en municipal) | 1 900 168 | 2 732 |
-| 4 homicidio <= todas por grupo de edad | 2 827 185 | 0 |
+| 3 total = hombres + mujeres (por celda de edad; sexo ausente = 0 en municipal) | 1 906 466 | 2 732 |
+| 4 homicidio <= todas por grupo de edad | 2 827 584 | 0 |
 | 5 OMS vs EEVV, años en común | 0 | 0 |
 | 5 OMS vs Registro 1970-1977, todas, por grupo amplio | 90 | 0 |
 | 5 OMS vs Registro cuadro 6, homicidio, por grupo amplio | 60 | 0 |
@@ -131,13 +154,14 @@ Años con edad en el inventario (`output/tables/data_availability_information.cs
 | 5 LAMBdA vs OMS 1953-1977, todas, por grupo amplio | 300 | 15 |
 | 5 LAMBdA vs Registro 1970-1978, todas, por grupo amplio | 75 | 15 |
 | 5 OMS vs anuarios 1965-1967, todas, por grupo amplio | 45 | 0 |
+| 5 OMS vs anuarios 1958-1964, todas, por grupo amplio | 105 | 0 |
 | 5 OMS vs anuarios 1968-1969, todas, por grupo amplio | 30 | 0 |
 | 5 Registro 1973-1978 vs EEVV, homicidio (sin años comunes) | 0 | 0 |
-| 5b nacional = suma de departamentos, por edad (sexo total) | 1 976 | 0 |
+| 5b nacional = suma de departamentos, por edad (sexo total) | 2 301 | 55 |
 | 6 inventario 'Edad y sexo' sin filas de edad en la tabla | 352 | 0 |
-| 6 filas de edad en la tabla que el inventario no lista como 'Edad y sexo' | 354 | 2 |
-| 7 filas por nivel y causa (por década: verification_edad_filas_por_decada.csv) | 5 700 504 | 0 |
-| 7b filas en fuentes (todas las fuentes) | 5 705 664 | 0 |
+| 6 filas de edad en la tabla que el inventario no lista como 'Edad y sexo' | 393 | 41 |
+| 7 filas por nivel y causa (por década: verification_edad_filas_por_decada.csv) | 5 719 527 | 0 |
+| 7b filas en fuentes (todas las fuentes) | 5 725 494 | 0 |
 
 ## Cómo reconstruir
 

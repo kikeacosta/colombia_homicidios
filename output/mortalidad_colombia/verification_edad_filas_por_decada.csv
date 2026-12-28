@@ -1,4 +1,7 @@
 nivel,causa,decada,n
+nacional,homicidio,1910s,57
+nacional,homicidio,1920s,285
+nacional,homicidio,1930s,57
 nacional,homicidio,1950s,420
 nacional,homicidio,1960s,600
 nacional,homicidio,1970s,477
@@ -7,9 +10,10 @@ nacional,homicidio,1990s,600
 nacional,homicidio,2000s,600
 nacional,homicidio,2010s,600
 nacional,homicidio,2020s,237
-nacional,todas,1920s,171
-nacional,todas,1930s,168
-nacional,todas,1940s,438
+nacional,todas,1910s,129
+nacional,todas,1920s,456
+nacional,todas,1930s,282
+nacional,todas,1940s,462
 nacional,todas,1950s,600
 nacional,todas,1960s,600
 nacional,todas,1970s,600
@@ -24,7 +28,11 @@ departamental,homicidio,1990s,19551
 departamental,homicidio,2000s,19665
 departamental,homicidio,2010s,19311
 departamental,homicidio,2020s,7557
-departamental,todas,1960s,7500
+departamental,todas,1920s,6954
+departamental,todas,1930s,1938
+departamental,todas,1940s,1440
+departamental,todas,1950s,2040
+departamental,todas,1960s,13200
 departamental,todas,1970s,14640
 departamental,todas,1980s,19635
 departamental,todas,1990s,19635
