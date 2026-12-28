@@ -1,0 +1,469 @@
+"year","period","unit","cod_dpto","age","male","female","total"
+1957,"January-September","Total nacional","00","all",67457,61341,128798
+1957,"January-September","Total nacional","00","under 1 day",2887,2107,4994
+1957,"January-September","Total nacional","00","1-6 days",2716,1962,4678
+1957,"January-September","Total nacional","00","7-29 days",3421,2715,6136
+1957,"January-September","Total nacional","00","1-5 months",7812,6678,14490
+1957,"January-September","Total nacional","00","6-11 months",6073,5764,11837
+1957,"January-September","Total nacional","00","1",6870,6909,13779
+1957,"January-September","Total nacional","00","2-4",5972,5982,11954
+1957,"January-September","Total nacional","00","5-9",2477,2134,4611
+1957,"January-September","Total nacional","00","10-14",1058,765,1823
+1957,"January-September","Total nacional","00","15-19",1324,1037,2361
+1957,"January-September","Total nacional","00","20-24",1965,1275,3240
+1957,"January-September","Total nacional","00","25-29",1900,1378,3278
+1957,"January-September","Total nacional","00","30-34",1447,1339,2786
+1957,"January-September","Total nacional","00","35-39",1658,1602,3260
+1957,"January-September","Total nacional","00","40-44",1611,1310,2921
+1957,"January-September","Total nacional","00","45-49",1716,1400,3116
+1957,"January-September","Total nacional","00","50-54",1999,1523,3522
+1957,"January-September","Total nacional","00","55-59",2117,1490,3607
+1957,"January-September","Total nacional","00","60-64",2560,2287,4847
+1957,"January-September","Total nacional","00","65-69",2112,1894,4006
+1957,"January-September","Total nacional","00","70-74",2365,2474,4839
+1957,"January-September","Total nacional","00","75-79",1778,1862,3640
+1957,"January-September","Total nacional","00","80-84",1486,2082,3568
+1957,"January-September","Total nacional","00","85+",1854,3182,5036
+1957,"January-September","Total nacional","00","not stated",279,190,469
+1957,"January-September","Antioquia","05","all",9324,8481,17805
+1957,"January-September","Antioquia","05","under 1 day",536,355,891
+1957,"January-September","Antioquia","05","1-6 days",442,335,777
+1957,"January-September","Antioquia","05","7-29 days",493,362,855
+1957,"January-September","Antioquia","05","1-5 months",1205,986,2191
+1957,"January-September","Antioquia","05","6-11 months",841,773,1614
+1957,"January-September","Antioquia","05","1",1043,1025,2068
+1957,"January-September","Antioquia","05","2-4",888,844,1732
+1957,"January-September","Antioquia","05","5-9",318,280,598
+1957,"January-September","Antioquia","05","10-14",116,82,198
+1957,"January-September","Antioquia","05","15-19",144,109,253
+1957,"January-September","Antioquia","05","20-24",188,122,310
+1957,"January-September","Antioquia","05","25-29",198,153,351
+1957,"January-September","Antioquia","05","30-34",145,148,293
+1957,"January-September","Antioquia","05","35-39",167,172,339
+1957,"January-September","Antioquia","05","40-44",147,153,300
+1957,"January-September","Antioquia","05","45-49",181,175,356
+1957,"January-September","Antioquia","05","50-54",253,232,485
+1957,"January-September","Antioquia","05","55-59",271,202,473
+1957,"January-September","Antioquia","05","60-64",311,304,615
+1957,"January-September","Antioquia","05","65-69",298,277,575
+1957,"January-September","Antioquia","05","70-74",322,327,649
+1957,"January-September","Antioquia","05","75-79",280,267,547
+1957,"January-September","Antioquia","05","80-84",232,295,527
+1957,"January-September","Antioquia","05","85+",272,484,756
+1957,"January-September","Antioquia","05","not stated",33,19,52
+1957,"January-September","Atlántico","08","all",2073,2006,4079
+1957,"January-September","Atlántico","08","under 1 day",49,49,98
+1957,"January-September","Atlántico","08","1-6 days",64,49,113
+1957,"January-September","Atlántico","08","7-29 days",58,32,90
+1957,"January-September","Atlántico","08","1-5 months",222,188,410
+1957,"January-September","Atlántico","08","6-11 months",214,199,413
+1957,"January-September","Atlántico","08","1",246,256,502
+1957,"January-September","Atlántico","08","2-4",269,266,535
+1957,"January-September","Atlántico","08","5-9",72,63,135
+1957,"January-September","Atlántico","08","10-14",12,20,32
+1957,"January-September","Atlántico","08","15-19",33,30,63
+1957,"January-September","Atlántico","08","20-24",41,36,77
+1957,"January-September","Atlántico","08","25-29",55,44,99
+1957,"January-September","Atlántico","08","30-34",32,46,78
+1957,"January-September","Atlántico","08","35-39",41,53,94
+1957,"January-September","Atlántico","08","40-44",41,33,74
+1957,"January-September","Atlántico","08","45-49",52,28,80
+1957,"January-September","Atlántico","08","50-54",66,45,111
+1957,"January-September","Atlántico","08","55-59",52,50,102
+1957,"January-September","Atlántico","08","60-64",78,65,143
+1957,"January-September","Atlántico","08","65-69",79,67,146
+1957,"January-September","Atlántico","08","70-74",64,88,152
+1957,"January-September","Atlántico","08","75-79",66,80,146
+1957,"January-September","Atlántico","08","80-84",56,64,120
+1957,"January-September","Atlántico","08","85+",94,151,245
+1957,"January-September","Atlántico","08","not stated",17,4,21
+1957,"January-September","Bolívar","13","all",2263,2120,4383
+1957,"January-September","Bolívar","13","under 1 day",25,23,48
+1957,"January-September","Bolívar","13","1-6 days",87,34,121
+1957,"January-September","Bolívar","13","7-29 days",98,63,161
+1957,"January-September","Bolívar","13","1-5 months",183,146,329
+1957,"January-September","Bolívar","13","6-11 months",228,213,441
+1957,"January-September","Bolívar","13","1",314,319,633
+1957,"January-September","Bolívar","13","2-4",254,255,509
+1957,"January-September","Bolívar","13","5-9",91,72,163
+1957,"January-September","Bolívar","13","10-14",29,22,51
+1957,"January-September","Bolívar","13","15-19",49,40,89
+1957,"January-September","Bolívar","13","20-24",53,48,101
+1957,"January-September","Bolívar","13","25-29",55,49,104
+1957,"January-September","Bolívar","13","30-34",38,51,89
+1957,"January-September","Bolívar","13","35-39",49,53,102
+1957,"January-September","Bolívar","13","40-44",59,33,92
+1957,"January-September","Bolívar","13","45-49",47,51,98
+1957,"January-September","Bolívar","13","50-54",57,48,105
+1957,"January-September","Bolívar","13","55-59",53,52,105
+1957,"January-September","Bolívar","13","60-64",80,58,138
+1957,"January-September","Bolívar","13","65-69",51,59,110
+1957,"January-September","Bolívar","13","70-74",97,100,197
+1957,"January-September","Bolívar","13","75-79",73,62,135
+1957,"January-September","Bolívar","13","80-84",65,81,146
+1957,"January-September","Bolívar","13","85+",115,180,295
+1957,"January-September","Bolívar","13","not stated",13,8,21
+1957,"January-September","Boyacá","15","all",4373,4629,9002
+1957,"January-September","Boyacá","15","under 1 day",234,156,390
+1957,"January-September","Boyacá","15","1-6 days",177,125,302
+1957,"January-September","Boyacá","15","7-29 days",245,210,455
+1957,"January-September","Boyacá","15","1-5 months",471,442,913
+1957,"January-September","Boyacá","15","6-11 months",322,336,658
+1957,"January-September","Boyacá","15","1",419,460,879
+1957,"January-September","Boyacá","15","2-4",335,409,744
+1957,"January-September","Boyacá","15","5-9",142,111,253
+1957,"January-September","Boyacá","15","10-14",73,46,119
+1957,"January-September","Boyacá","15","15-19",81,69,150
+1957,"January-September","Boyacá","15","20-24",100,72,172
+1957,"January-September","Boyacá","15","25-29",75,93,168
+1957,"January-September","Boyacá","15","30-34",58,92,150
+1957,"January-September","Boyacá","15","35-39",83,120,203
+1957,"January-September","Boyacá","15","40-44",96,103,199
+1957,"January-September","Boyacá","15","45-49",114,100,214
+1957,"January-September","Boyacá","15","50-54",137,129,266
+1957,"January-September","Boyacá","15","55-59",159,159,318
+1957,"January-September","Boyacá","15","60-64",199,245,444
+1957,"January-September","Boyacá","15","65-69",189,187,376
+1957,"January-September","Boyacá","15","70-74",203,271,474
+1957,"January-September","Boyacá","15","75-79",167,188,355
+1957,"January-September","Boyacá","15","80-84",133,233,366
+1957,"January-September","Boyacá","15","85+",136,248,384
+1957,"January-September","Boyacá","15","not stated",25,25,50
+1957,"January-September","Caldas","17","all",7534,6393,13927
+1957,"January-September","Caldas","17","under 1 day",401,284,685
+1957,"January-September","Caldas","17","1-6 days",300,218,518
+1957,"January-September","Caldas","17","7-29 days",330,236,566
+1957,"January-September","Caldas","17","1-5 months",978,907,1885
+1957,"January-September","Caldas","17","6-11 months",772,789,1561
+1957,"January-September","Caldas","17","1",787,839,1626
+1957,"January-September","Caldas","17","2-4",764,703,1467
+1957,"January-September","Caldas","17","5-9",281,202,483
+1957,"January-September","Caldas","17","10-14",108,68,176
+1957,"January-September","Caldas","17","15-19",155,84,239
+1957,"January-September","Caldas","17","20-24",264,119,383
+1957,"January-September","Caldas","17","25-29",263,116,379
+1957,"January-September","Caldas","17","30-34",203,133,336
+1957,"January-September","Caldas","17","35-39",184,153,337
+1957,"January-September","Caldas","17","40-44",177,144,321
+1957,"January-September","Caldas","17","45-49",159,119,278
+1957,"January-September","Caldas","17","50-54",164,129,293
+1957,"January-September","Caldas","17","55-59",195,120,315
+1957,"January-September","Caldas","17","60-64",225,181,406
+1957,"January-September","Caldas","17","65-69",188,149,337
+1957,"January-September","Caldas","17","70-74",209,161,370
+1957,"January-September","Caldas","17","75-79",133,132,265
+1957,"January-September","Caldas","17","80-84",105,144,249
+1957,"January-September","Caldas","17","85+",145,251,396
+1957,"January-September","Caldas","17","not stated",44,12,56
+1957,"January-September","Cauca","19","all",2974,2942,5916
+1957,"January-September","Cauca","19","under 1 day",146,120,266
+1957,"January-September","Cauca","19","1-6 days",116,86,202
+1957,"January-September","Cauca","19","7-29 days",168,152,320
+1957,"January-September","Cauca","19","1-5 months",332,262,594
+1957,"January-September","Cauca","19","6-11 months",187,195,382
+1957,"January-September","Cauca","19","1",301,291,592
+1957,"January-September","Cauca","19","2-4",309,362,671
+1957,"January-September","Cauca","19","5-9",127,169,296
+1957,"January-September","Cauca","19","10-14",66,72,138
+1957,"January-September","Cauca","19","15-19",66,82,148
+1957,"January-September","Cauca","19","20-24",91,128,219
+1957,"January-September","Cauca","19","25-29",100,95,195
+1957,"January-September","Cauca","19","30-34",82,75,157
+1957,"January-September","Cauca","19","35-39",79,84,163
+1957,"January-September","Cauca","19","40-44",68,73,141
+1957,"January-September","Cauca","19","45-49",73,81,154
+1957,"January-September","Cauca","19","50-54",93,67,160
+1957,"January-September","Cauca","19","55-59",89,59,148
+1957,"January-September","Cauca","19","60-64",108,80,188
+1957,"January-September","Cauca","19","65-69",68,50,118
+1957,"January-September","Cauca","19","70-74",95,78,173
+1957,"January-September","Cauca","19","75-79",57,58,115
+1957,"January-September","Cauca","19","80-84",54,83,137
+1957,"January-September","Cauca","19","85+",94,133,227
+1957,"January-September","Cauca","19","not stated",5,7,12
+1957,"January-September","Córdoba","23","all",762,729,1491
+1957,"January-September","Córdoba","23","under 1 day",3,3,6
+1957,"January-September","Córdoba","23","1-6 days",25,14,39
+1957,"January-September","Córdoba","23","7-29 days",30,20,50
+1957,"January-September","Córdoba","23","1-5 months",67,56,123
+1957,"January-September","Córdoba","23","6-11 months",71,65,136
+1957,"January-September","Córdoba","23","1",75,57,132
+1957,"January-September","Córdoba","23","2-4",78,72,150
+1957,"January-September","Córdoba","23","5-9",42,42,84
+1957,"January-September","Córdoba","23","10-14",15,15,30
+1957,"January-September","Córdoba","23","15-19",23,21,44
+1957,"January-September","Córdoba","23","20-24",24,22,46
+1957,"January-September","Córdoba","23","25-29",25,26,51
+1957,"January-September","Córdoba","23","30-34",18,20,38
+1957,"January-September","Córdoba","23","35-39",27,25,52
+1957,"January-September","Córdoba","23","40-44",15,25,40
+1957,"January-September","Córdoba","23","45-49",15,14,29
+1957,"January-September","Córdoba","23","50-54",30,17,47
+1957,"January-September","Córdoba","23","55-59",23,20,43
+1957,"January-September","Córdoba","23","60-64",19,19,38
+1957,"January-September","Córdoba","23","65-69",20,23,43
+1957,"January-September","Córdoba","23","70-74",26,32,58
+1957,"January-September","Córdoba","23","75-79",25,30,55
+1957,"January-September","Córdoba","23","80-84",32,31,63
+1957,"January-September","Córdoba","23","85+",29,55,84
+1957,"January-September","Córdoba","23","not stated",5,5,10
+1957,"January-September","Cundinamarca","25","all",9415,8835,18250
+1957,"January-September","Cundinamarca","25","under 1 day",469,355,824
+1957,"January-September","Cundinamarca","25","1-6 days",408,327,735
+1957,"January-September","Cundinamarca","25","7-29 days",561,415,976
+1957,"January-September","Cundinamarca","25","1-5 months",1067,871,1938
+1957,"January-September","Cundinamarca","25","6-11 months",685,624,1309
+1957,"January-September","Cundinamarca","25","1",747,757,1504
+1957,"January-September","Cundinamarca","25","2-4",619,572,1191
+1957,"January-September","Cundinamarca","25","5-9",261,238,499
+1957,"January-September","Cundinamarca","25","10-14",123,97,220
+1957,"January-September","Cundinamarca","25","15-19",157,120,277
+1957,"January-September","Cundinamarca","25","20-24",258,175,433
+1957,"January-September","Cundinamarca","25","25-29",257,207,464
+1957,"January-September","Cundinamarca","25","30-34",212,176,388
+1957,"January-September","Cundinamarca","25","35-39",243,222,465
+1957,"January-September","Cundinamarca","25","40-44",250,192,442
+1957,"January-September","Cundinamarca","25","45-49",298,277,575
+1957,"January-September","Cundinamarca","25","50-54",336,278,614
+1957,"January-September","Cundinamarca","25","55-59",409,324,733
+1957,"January-September","Cundinamarca","25","60-64",459,453,912
+1957,"January-September","Cundinamarca","25","65-69",410,431,841
+1957,"January-September","Cundinamarca","25","70-74",398,491,889
+1957,"January-September","Cundinamarca","25","75-79",329,404,733
+1957,"January-September","Cundinamarca","25","80-84",215,343,558
+1957,"January-September","Cundinamarca","25","85+",204,453,657
+1957,"January-September","Cundinamarca","25","not stated",40,33,73
+1957,"January-September","Chocó","27","all",547,444,991
+1957,"January-September","Chocó","27","under 1 day",15,6,21
+1957,"January-September","Chocó","27","1-6 days",31,18,49
+1957,"January-September","Chocó","27","7-29 days",31,28,59
+1957,"January-September","Chocó","27","1-5 months",35,29,64
+1957,"January-September","Chocó","27","6-11 months",50,36,86
+1957,"January-September","Chocó","27","1",69,61,130
+1957,"January-September","Chocó","27","2-4",80,53,133
+1957,"January-September","Chocó","27","5-9",27,26,53
+1957,"January-September","Chocó","27","10-14",10,8,18
+1957,"January-September","Chocó","27","15-19",15,11,26
+1957,"January-September","Chocó","27","20-24",21,8,29
+1957,"January-September","Chocó","27","25-29",11,18,29
+1957,"January-September","Chocó","27","30-34",15,9,24
+1957,"January-September","Chocó","27","35-39",8,18,26
+1957,"January-September","Chocó","27","40-44",18,7,25
+1957,"January-September","Chocó","27","45-49",12,6,18
+1957,"January-September","Chocó","27","50-54",18,17,35
+1957,"January-September","Chocó","27","55-59",11,10,21
+1957,"January-September","Chocó","27","60-64",21,22,43
+1957,"January-September","Chocó","27","65-69",12,9,21
+1957,"January-September","Chocó","27","70-74",11,18,29
+1957,"January-September","Chocó","27","75-79",5,4,9
+1957,"January-September","Chocó","27","80-84",8,12,20
+1957,"January-September","Chocó","27","85+",12,9,21
+1957,"January-September","Chocó","27","not stated",1,1,2
+1957,"January-September","Huila","41","all",1674,1563,3237
+1957,"January-September","Huila","41","under 1 day",34,25,59
+1957,"January-September","Huila","41","1-6 days",52,45,97
+1957,"January-September","Huila","41","7-29 days",79,69,148
+1957,"January-September","Huila","41","1-5 months",196,164,360
+1957,"January-September","Huila","41","6-11 months",208,182,390
+1957,"January-September","Huila","41","1",183,177,360
+1957,"January-September","Huila","41","2-4",175,136,311
+1957,"January-September","Huila","41","5-9",70,64,134
+1957,"January-September","Huila","41","10-14",26,33,59
+1957,"January-September","Huila","41","15-19",33,27,60
+1957,"January-September","Huila","41","20-24",45,37,82
+1957,"January-September","Huila","41","25-29",40,39,79
+1957,"January-September","Huila","41","30-34",29,41,70
+1957,"January-September","Huila","41","35-39",38,42,80
+1957,"January-September","Huila","41","40-44",42,28,70
+1957,"January-September","Huila","41","45-49",51,25,76
+1957,"January-September","Huila","41","50-54",35,36,71
+1957,"January-September","Huila","41","55-59",41,28,69
+1957,"January-September","Huila","41","60-64",60,71,131
+1957,"January-September","Huila","41","65-69",44,37,81
+1957,"January-September","Huila","41","70-74",57,70,127
+1957,"January-September","Huila","41","75-79",48,50,98
+1957,"January-September","Huila","41","80-84",34,59,93
+1957,"January-September","Huila","41","85+",49,74,123
+1957,"January-September","Huila","41","not stated",5,4,9
+1957,"January-September","Magdalena","47","all",1686,1487,3173
+1957,"January-September","Magdalena","47","under 1 day",21,14,35
+1957,"January-September","Magdalena","47","1-6 days",60,31,91
+1957,"January-September","Magdalena","47","7-29 days",64,53,117
+1957,"January-September","Magdalena","47","1-5 months",194,156,350
+1957,"January-September","Magdalena","47","6-11 months",181,186,367
+1957,"January-September","Magdalena","47","1",206,218,424
+1957,"January-September","Magdalena","47","2-4",188,182,370
+1957,"January-September","Magdalena","47","5-9",76,52,128
+1957,"January-September","Magdalena","47","10-14",24,16,40
+1957,"January-September","Magdalena","47","15-19",32,33,65
+1957,"January-September","Magdalena","47","20-24",61,39,100
+1957,"January-September","Magdalena","47","25-29",33,31,64
+1957,"January-September","Magdalena","47","30-34",40,35,75
+1957,"January-September","Magdalena","47","35-39",34,35,69
+1957,"January-September","Magdalena","47","40-44",38,21,59
+1957,"January-September","Magdalena","47","45-49",43,27,70
+1957,"January-September","Magdalena","47","50-54",41,29,70
+1957,"January-September","Magdalena","47","55-59",57,34,91
+1957,"January-September","Magdalena","47","60-64",53,44,97
+1957,"January-September","Magdalena","47","65-69",56,39,95
+1957,"January-September","Magdalena","47","70-74",47,40,87
+1957,"January-September","Magdalena","47","75-79",35,40,75
+1957,"January-September","Magdalena","47","80-84",31,38,69
+1957,"January-September","Magdalena","47","85+",64,83,147
+1957,"January-September","Magdalena","47","not stated",7,11,18
+1957,"January-September","Nariño","52","all",3883,3616,7499
+1957,"January-September","Nariño","52","under 1 day",188,147,335
+1957,"January-September","Nariño","52","1-6 days",174,129,303
+1957,"January-September","Nariño","52","7-29 days",298,226,524
+1957,"January-September","Nariño","52","1-5 months",467,379,846
+1957,"January-September","Nariño","52","6-11 months",280,252,532
+1957,"January-September","Nariño","52","1",376,323,699
+1957,"January-September","Nariño","52","2-4",388,348,736
+1957,"January-September","Nariño","52","5-9",201,161,362
+1957,"January-September","Nariño","52","10-14",83,69,152
+1957,"January-September","Nariño","52","15-19",71,82,153
+1957,"January-September","Nariño","52","20-24",80,83,163
+1957,"January-September","Nariño","52","25-29",85,105,190
+1957,"January-September","Nariño","52","30-34",57,104,161
+1957,"January-September","Nariño","52","35-39",76,98,174
+1957,"January-September","Nariño","52","40-44",86,114,200
+1957,"January-September","Nariño","52","45-49",77,78,155
+1957,"January-September","Nariño","52","50-54",99,88,187
+1957,"January-September","Nariño","52","55-59",88,81,169
+1957,"January-September","Nariño","52","60-64",147,140,287
+1957,"January-September","Nariño","52","65-69",88,74,162
+1957,"January-September","Nariño","52","70-74",141,112,253
+1957,"January-September","Nariño","52","75-79",88,65,153
+1957,"January-September","Nariño","52","80-84",121,142,263
+1957,"January-September","Nariño","52","85+",114,210,324
+1957,"January-September","Nariño","52","not stated",10,6,16
+1957,"January-September","Norte de Santander","54","all",2807,2590,5397
+1957,"January-September","Norte de Santander","54","under 1 day",119,84,203
+1957,"January-September","Norte de Santander","54","1-6 days",110,83,193
+1957,"January-September","Norte de Santander","54","7-29 days",166,138,304
+1957,"January-September","Norte de Santander","54","1-5 months",286,302,588
+1957,"January-September","Norte de Santander","54","6-11 months",240,240,480
+1957,"January-September","Norte de Santander","54","1",319,327,646
+1957,"January-September","Norte de Santander","54","2-4",259,316,575
+1957,"January-September","Norte de Santander","54","5-9",134,100,234
+1957,"January-September","Norte de Santander","54","10-14",43,32,75
+1957,"January-September","Norte de Santander","54","15-19",62,44,106
+1957,"January-September","Norte de Santander","54","20-24",78,49,127
+1957,"January-September","Norte de Santander","54","25-29",82,62,144
+1957,"January-September","Norte de Santander","54","30-34",61,52,113
+1957,"January-September","Norte de Santander","54","35-39",58,63,121
+1957,"January-September","Norte de Santander","54","40-44",76,54,130
+1957,"January-September","Norte de Santander","54","45-49",63,57,120
+1957,"January-September","Norte de Santander","54","50-54",84,56,140
+1957,"January-September","Norte de Santander","54","55-59",98,48,146
+1957,"January-September","Norte de Santander","54","60-64",117,89,206
+1957,"January-September","Norte de Santander","54","65-69",68,58,126
+1957,"January-September","Norte de Santander","54","70-74",78,78,156
+1957,"January-September","Norte de Santander","54","75-79",62,41,103
+1957,"January-September","Norte de Santander","54","80-84",64,80,144
+1957,"January-September","Norte de Santander","54","85+",67,131,198
+1957,"January-September","Norte de Santander","54","not stated",13,6,19
+1957,"January-September","Santander","68","all",4749,4410,9159
+1957,"January-September","Santander","68","under 1 day",184,133,317
+1957,"January-September","Santander","68","1-6 days",169,120,289
+1957,"January-September","Santander","68","7-29 days",243,226,469
+1957,"January-September","Santander","68","1-5 months",504,429,933
+1957,"January-September","Santander","68","6-11 months",354,373,727
+1957,"January-September","Santander","68","1",482,492,974
+1957,"January-September","Santander","68","2-4",373,411,784
+1957,"January-September","Santander","68","5-9",184,149,333
+1957,"January-September","Santander","68","10-14",101,53,154
+1957,"January-September","Santander","68","15-19",71,75,146
+1957,"January-September","Santander","68","20-24",128,70,198
+1957,"January-September","Santander","68","25-29",135,95,230
+1957,"January-September","Santander","68","30-34",107,87,194
+1957,"January-September","Santander","68","35-39",138,134,272
+1957,"January-September","Santander","68","40-44",141,99,240
+1957,"January-September","Santander","68","45-49",156,98,254
+1957,"January-September","Santander","68","50-54",174,126,300
+1957,"January-September","Santander","68","55-59",148,102,250
+1957,"January-September","Santander","68","60-64",222,189,411
+1957,"January-September","Santander","68","65-69",154,140,294
+1957,"January-September","Santander","68","70-74",191,236,427
+1957,"January-September","Santander","68","75-79",132,171,303
+1957,"January-September","Santander","68","80-84",132,178,310
+1957,"January-September","Santander","68","85+",112,211,323
+1957,"January-September","Santander","68","not stated",14,13,27
+1957,"January-September","Tolima","73","all",4760,3922,8682
+1957,"January-September","Tolima","73","under 1 day",106,69,175
+1957,"January-September","Tolima","73","1-6 days",154,96,250
+1957,"January-September","Tolima","73","7-29 days",178,156,334
+1957,"January-September","Tolima","73","1-5 months",508,441,949
+1957,"January-September","Tolima","73","6-11 months",499,472,971
+1957,"January-September","Tolima","73","1",482,458,940
+1957,"January-September","Tolima","73","2-4",372,418,790
+1957,"January-September","Tolima","73","5-9",183,163,346
+1957,"January-September","Tolima","73","10-14",103,49,152
+1957,"January-September","Tolima","73","15-19",138,83,221
+1957,"January-September","Tolima","73","20-24",208,77,285
+1957,"January-September","Tolima","73","25-29",153,76,229
+1957,"January-September","Tolima","73","30-34",112,85,197
+1957,"January-September","Tolima","73","35-39",163,112,275
+1957,"January-September","Tolima","73","40-44",151,83,234
+1957,"January-September","Tolima","73","45-49",144,75,219
+1957,"January-September","Tolima","73","50-54",133,84,217
+1957,"January-September","Tolima","73","55-59",157,62,219
+1957,"January-September","Tolima","73","60-64",168,142,310
+1957,"January-September","Tolima","73","65-69",142,119,261
+1957,"January-September","Tolima","73","70-74",181,178,359
+1957,"January-September","Tolima","73","75-79",102,112,214
+1957,"January-September","Tolima","73","80-84",92,123,215
+1957,"January-September","Tolima","73","85+",119,171,290
+1957,"January-September","Tolima","73","not stated",12,18,30
+1957,"January-September","Valle del Cauca","76","all",7528,6245,13773
+1957,"January-September","Valle del Cauca","76","under 1 day",322,256,578
+1957,"January-September","Valle del Cauca","76","1-6 days",322,231,553
+1957,"January-September","Valle del Cauca","76","7-29 days",333,297,630
+1957,"January-September","Valle del Cauca","76","1-5 months",989,813,1802
+1957,"January-September","Valle del Cauca","76","6-11 months",814,720,1534
+1957,"January-September","Valle del Cauca","76","1",711,723,1434
+1957,"January-September","Valle del Cauca","76","2-4",513,529,1042
+1957,"January-September","Valle del Cauca","76","5-9",196,180,376
+1957,"January-September","Valle del Cauca","76","10-14",111,73,184
+1957,"January-September","Valle del Cauca","76","15-19",168,115,283
+1957,"January-September","Valle del Cauca","76","20-24",288,165,453
+1957,"January-September","Valle del Cauca","76","25-29",301,153,454
+1957,"January-September","Valle del Cauca","76","30-34",208,163,371
+1957,"January-September","Valle del Cauca","76","35-39",236,182,418
+1957,"January-September","Valle del Cauca","76","40-44",181,123,304
+1957,"January-September","Valle del Cauca","76","45-49",202,173,375
+1957,"January-September","Valle del Cauca","76","50-54",241,128,369
+1957,"January-September","Valle del Cauca","76","55-59",225,130,355
+1957,"January-September","Valle del Cauca","76","60-64",251,168,419
+1957,"January-September","Valle del Cauca","76","65-69",223,153,376
+1957,"January-September","Valle del Cauca","76","70-74",217,160,377
+1957,"January-September","Valle del Cauca","76","75-79",154,146,300
+1957,"January-September","Valle del Cauca","76","80-84",97,150,247
+1957,"January-September","Valle del Cauca","76","85+",201,302,503
+1957,"January-September","Valle del Cauca","76","not stated",24,12,36
+1957,"January-September","Intendencias y Comisarias","","all",1105,929,2034
+1957,"January-September","Intendencias y Comisarias","","under 1 day",35,28,63
+1957,"January-September","Intendencias y Comisarias","","1-6 days",25,21,46
+1957,"January-September","Intendencias y Comisarias","","7-29 days",46,32,78
+1957,"January-September","Intendencias y Comisarias","","1-5 months",108,107,215
+1957,"January-September","Intendencias y Comisarias","","6-11 months",127,109,236
+1957,"January-September","Intendencias y Comisarias","","1",110,126,236
+1957,"January-September","Intendencias y Comisarias","","2-4",108,106,214
+1957,"January-September","Intendencias y Comisarias","","5-9",72,62,134
+1957,"January-September","Intendencias y Comisarias","","10-14",15,10,25
+1957,"January-September","Intendencias y Comisarias","","15-19",26,12,38
+1957,"January-September","Intendencias y Comisarias","","20-24",37,25,62
+1957,"January-September","Intendencias y Comisarias","","25-29",32,16,48
+1957,"January-September","Intendencias y Comisarias","","30-34",30,22,52
+1957,"January-September","Intendencias y Comisarias","","35-39",34,36,70
+1957,"January-September","Intendencias y Comisarias","","40-44",25,25,50
+1957,"January-September","Intendencias y Comisarias","","45-49",29,16,45
+1957,"January-September","Intendencias y Comisarias","","50-54",38,14,52
+1957,"January-September","Intendencias y Comisarias","","55-59",41,9,50
+1957,"January-September","Intendencias y Comisarias","","60-64",42,17,59
+1957,"January-September","Intendencias y Comisarias","","65-69",22,22,44
+1957,"January-September","Intendencias y Comisarias","","70-74",28,34,62
+1957,"January-September","Intendencias y Comisarias","","75-79",22,12,34
+1957,"January-September","Intendencias y Comisarias","","80-84",15,26,41
+1957,"January-September","Intendencias y Comisarias","","85+",27,36,63
+1957,"January-September","Intendencias y Comisarias","","not stated",11,6,17
