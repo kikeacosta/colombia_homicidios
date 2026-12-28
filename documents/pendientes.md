@@ -19,6 +19,12 @@ Estado al 28 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - **Para la sesión de Colombia:** hay defunciones registradas (148 + 149) de Bogotá 1966-1971, Santander y Norte de Santander 1974-1975, Risaralda 1972 y Valle 1977 (solo 148). Se pueden contrastar con la Policía en el script 65. No están en la base de mortalidad: la sesión de modelamiento tiene que añadirlas a los scripts 60 y 53. Los rótulos de las figuras de los scripts 65 y 68 que dan a la Policía como única fuente departamental de 1966-1978 hay que ajustarlos.
    - **Para la sesión de Colombia:** el anuario de Justicia da además el reparto departamental de 1970-1975 (personas o delitos, no muertes). No usar 1971 sin leer sus notas: cambian la unidad y la encuesta (se inició el 1 de abril de 1971).
    - No se sumó la columna de todas las causas en Bogotá, Santander, Norte de Santander ni Risaralda; las filas 148 y 149 sí se comprobaron en horizontal.
+3. **Unir a la base y a los modelos los homicidios de 1925-1961 transcritos el 28 de diciembre** (script 121; leer antes las notas de los dos archivos en `data_input/historical/`).
+   - **Para la sesión de Colombia, corregir Valle del Cauca 1959:** son 995 homicidios (915 hombres y 80 mujeres), no 52. El impreso tiene la columna corrida una fila. El 52 está en `department_homicides_clean_v02` y lo leen los scripts 53, 60 y 65 (este lo trata como error grueso).
+   - **Añadir Tolima 1961** (420, deducido: 377 hombres y 43 mujeres) y el **total nacional de 1950** (3.227). La OMS empieza en 1953 y no se solapa.
+   - **Añadir Bogotá 1934-1961**, que da 1934, 1935, 1937, 1941-1945 y 1950, años sin homicidios de ningún departamento. No usar 1926-1933. En 1940-1961 hay que restarla de Cundinamarca, no sumarla.
+   - Esperar a que se fusionen los cambios en curso de los scripts 53, 60 y 61.
+   - Falta el cuadro por departamento de 1950: `LD_70104_1950_EJ_2` trae cuadros de 1938 y 1939. Buscar el anuario de 1950 en la biblioteca del DANE, y otro ejemplar del de 1961 (falta la p. 109, homicidios del Tolima).
 
 ## DANE (repositorio `dane_biblioteca`)
 
