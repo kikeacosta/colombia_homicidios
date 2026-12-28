@@ -1,0 +1,4 @@
+nivel,unidad,anio,hombres,mujeres,total,impreso_en_la_serie_v02,metodo,archivo,pagina_pdf
+nacional,Colombia,1950,,,3227,,impreso,LD_70104_1951_1952_EJ_2,67
+departamental,Valle del Cauca,1959,915,80,995,52,deducido: total impreso de la columna menos sus causas = nacional menos los demas departamentos,LD_70104_1959_EJ_2,105; 107; 109; 85
+departamental,Tolima,1961,377,43,420,,deducido: nacional (OMS) menos los demas departamentos,LD_70104_1961_EJ_3,falta la p. 109 impresa (entre pp. 125 y 126 del PDF)
