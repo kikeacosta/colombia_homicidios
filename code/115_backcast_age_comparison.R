@@ -5,6 +5,8 @@
 #   S   sex ratio of all ages (the present model)
 #   Y   15-44 where there are ages, all ages elsewhere
 #   SY  both
+#   SYC both, with intervals that count the deaths that the two ratios share
+#       and the victims of each unit
 # in the hidden blocks (by block, by unit, with and without the cells read as
 # gross errors, Valle 1959 among them) and in 1966-1978 (Policia, WHO total
 # and the vital statistics of Santander and Norte de Santander, 1974-1975).
@@ -26,6 +28,9 @@ lab <- rd("homicide_backcast_dept_1915-2019.csv") |> distinct(unit, unit_label)
 
 score <- function(z) z |> summarise(n = n(), error = 100 * median(ape), rmse_log = sqrt(mean(err_log^2)), bias_log = mean(err_log),
                                     # width of the 90 % interval: upper limit over lower limit
+                                    total_bias = 100 * (sum(hom_pred) / sum(hom_obs) - 1),
+                                    # log density of the error (0.03: error of the observation): high if exact and with the right width
+                                    log_score = mean(dnorm(err_log, 0, sqrt(sd_log_share^2 + 0.03^2), log = TRUE)),
                                     coverage = 100 * mean(covered90), width = median(hom_pred_hi90 / hom_pred_lo90), .groups = "drop")
 
 # 1. by block ====
@@ -43,11 +48,18 @@ by_block <- bind_rows(
 # change of the median error from S to Y and SY, units resampled
 set.seed(115)
 boot <- function(z, m, B = 1000) {
-  w <- z |> select(unit, year, model, ape) |> pivot_wider(names_from = model, values_from = ape)
-  x <- w[[m]]; y <- w$S
+  w <- z |> select(unit, year, model, ape, covered90) |> pivot_wider(names_from = model, values_from = c(ape, covered90))
+  x <- w[[paste0("ape_", m)]]; y <- w$ape_S
+  cx <- w[[paste0("covered90_", m)]]; cy <- w$covered90_SY # the coverage is compared with SY
   g <- split(seq_along(x), w$unit)
-  d <- replicate(B, { i <- unlist(g[sample.int(length(g), replace = TRUE)], use.names = FALSE); median(x[i]) - median(y[i]) })
+  r <- replicate(B, { i <- unlist(g[sample.int(length(g), replace = TRUE)], use.names = FALSE)
+    c(median(x[i]) - median(y[i]), mean(cx[i]), mean(cx[i]) - mean(cy[i]), median(x[i]) - median(w$ape_SY[i])) })
+  d <- r[1, ]
+  q <- function(k, p) 100 * unname(quantile(r[k, ], p))
   tibble(model = m, change = 100 * (median(x) - median(y)), change_lo90 = 100 * quantile(d, 0.05), change_hi90 = 100 * quantile(d, 0.95),
+         coverage_lo90 = q(2, 0.05), coverage_hi90 = q(2, 0.95),
+         coverage_vs_SY = 100 * (mean(cx) - mean(cy)), coverage_vs_SY_lo90 = q(3, 0.05), coverage_vs_SY_hi90 = q(3, 0.95),
+         error_vs_SY = 100 * (median(x) - median(w$ape_SY)), error_vs_SY_lo90 = q(4, 0.05), error_vs_SY_hi90 = q(4, 0.95),
          units_better = sum(sapply(g, function(i) median(x[i]) < median(y[i]))), units = length(g))
 }
 # (the block 1946-1965 repeats the next two, and where every unit-year of a
@@ -55,7 +67,7 @@ boot <- function(z, m, B = 1000) {
 key <- sets |> filter(!gross_error, inputs != "N", block != "1946-1965", set == "all unit-years" | (set == "with ages 15-44" & block == "1954-1965")) |> distinct(block, set, national, inputs)
 chg <- pmap_dfr(key, function(block, set, national, inputs) {
   z <- sets[sets$block == block & sets$set == set & sets$national == national & sets$inputs == inputs & !sets$gross_error, ]
-  bind_rows(boot(z, "Y"), boot(z, "SY")) |> mutate(block = block, set = set, national = national, inputs = inputs, gross_errors = "left out")
+  bind_rows(boot(z, "Y"), boot(z, "SY"), boot(z, "SYC")) |> mutate(block = block, set = set, national = national, inputs = inputs, gross_errors = "left out")
 })
 by_block <- by_block |> left_join(chg, by = c("block", "set", "national", "inputs", "model", "gross_errors"))
 write_csv(by_block |> mutate(across(where(is.double), ~ signif(.x, 5))), "output/tables/backcast_age_scores_block.csv")
@@ -64,6 +76,7 @@ wide <- function(z, x) z |> mutate(m = paste(inputs, model, sep = ".")) |> selec
 lo <- by_block |> filter(gross_errors == "left out", set == "all unit-years" | block == "1954-1965")
 show(wide(lo, "error")); cat("\n== coverage of the 90 % interval ==\n"); show(wide(lo, "coverage")); cat("\n== rmse, log ==\n"); show(wide(lo, "rmse_log"), 2)
 cat("\n== width of the interval, upper over lower ==\n"); show(wide(lo, "width"), 2)
+cat("\n== log score ==\n"); show(wide(lo, "log_score"), 2); cat("\n== bias of the total (%) ==\n"); show(wide(lo, "total_bias"))
 cat("\n== change in the median error against S, 90 % interval over units ==\n"); show(chg |> relocate(block, set, national, inputs))
 
 # 2. by unit ====
@@ -162,7 +175,7 @@ base <- theme_minimal(base_size = 10) +
   theme(panel.grid.minor = element_blank(), panel.grid.major = element_line(colour = "grey92", linewidth = 0.3), legend.position = "top",
         legend.title = element_blank(), strip.text = element_text(face = "bold", hjust = 0), plot.title = element_text(face = "bold"),
         plot.title.position = "plot", plot.caption = element_text(colour = "grey40", hjust = 0))
-mod_lab <- c(S = "Todas las edades (modelo actual)", SY = "Todas las edades + 15-44 años")
+mod_lab <- c(S = "Todas las edades (modelo actual)", SYC = "Todas las edades + 15-44 años")
 mod_col <- c("Todas las edades (modelo actual)" = "#2a78d6", "Todas las edades + 15-44 años" = "#eb6834")
 per_lab <- c("1958-1965 (with ages)" = "1958-1965 (años con edad)", "1979-1984" = "1979-1984", "1985-2010 (with ages)" = "1985-2010")
 f1 <- by_unit |> filter(inputs == "S", national == "known", model %in% names(mod_lab), period %in% names(per_lab)) |>
@@ -179,8 +192,8 @@ p1 <- ggplot(f1 |> mutate(unit_label = factor(unit_label, ord)), aes(error, unit
        caption = "Predicción con la razón de sexos de las defunciones, sin homicidios ni Policía en el bloque. Sin las celdas de los anuarios leídas como error (Valle 1959).") + base
 ggsave("figures/08_backcast/backcast_age_error_by_unit.png", p1, w = 11, h = 5.6, bg = "white", dpi = 160)
 
-lin <- c(S = "Todas las edades, con Policía (modelo actual)", SY = "Todas las edades + 15-44, con Policía", SYw = "Todas las edades + 15-44, sin Policía")
-g2 <- g |> filter((model %in% c("S", "SY") & inputs == "SPW") | (model == "SY" & inputs == "SW")) |>
+lin <- c(S = "Todas las edades, con Policía (modelo actual)", SYC = "Todas las edades + 15-44, con Policía", SYw = "Todas las edades + 15-44, sin Policía")
+g2 <- g |> filter((model %in% c("S", "SYC") & inputs == "SPW") | (model == "SYC" & inputs == "SW")) |>
   mutate(linea = factor(lin[ifelse(inputs == "SW", "SYw", model)], lin))
 two <- c(santander = "Santander", norte_de_santander = "Norte de Santander")
 f2 <- bind_rows(g2 |> summarise(hom_pred = sum(hom_pred), .by = c(linea, year)) |> mutate(panel = "Colombia"),
@@ -191,7 +204,7 @@ pt <- bind_rows(who |> filter(year %in% 1966:1978) |> transmute(year, panel = "C
   pivot_longer(-c(year, panel), names_to = "fuente", values_to = "n") |> filter(!is.na(n))
 lev <- c("Colombia", unname(two))
 p2 <- ggplot(f2 |> mutate(panel = factor(panel, lev)), aes(year)) +
-  geom_ribbon(data = \(d) d |> filter(linea == lin[["SY"]], !is.na(hom_pred_lo90)), aes(ymin = hom_pred_lo90, ymax = hom_pred_hi90), fill = "#eb6834", alpha = 0.15) +
+  geom_ribbon(data = \(d) d |> filter(linea == lin[["SYC"]], !is.na(hom_pred_lo90)), aes(ymin = hom_pred_lo90, ymax = hom_pred_hi90), fill = "#eb6834", alpha = 0.15) +
   geom_line(aes(y = hom_pred, colour = linea, linetype = linea), linewidth = 0.7) +
   geom_point(data = pt |> mutate(panel = factor(panel, lev)), aes(y = n, shape = fuente), size = 1.9, colour = "grey15") +
   scale_colour_manual(values = c("#2a78d6", "#eb6834", "#eb6834")) + scale_linetype_manual(values = c("solid", "solid", "22")) +
