@@ -191,7 +191,7 @@ criterios.</li>
 <li><strong>Hay más datos transcritos que datos usados.</strong> Las
 defunciones de Colombia por departamento, sexo y edad de 1923–1931,
 1943–1944 y 1958–1964 y las municipales de 1961–1967 ya están en la base
-de mortalidad, pero no entran todavía en ningún modelo. Tampoco la mayor
+de mortalidad, pero no entran todavía en ningún modelo. Tampoco buena
 parte de lo nuevo de España.</li>
 <li><strong>La mejora más prometedora para Colombia ya se puede
 hacer:</strong> usar la razón de sexos de las muertes de 15–44 años en
@@ -239,8 +239,8 @@ subregistro</td>
 <tr class="even">
 <td>4. España, 1926–1950</td>
 <td>Informe completo, corregido el 28 de diciembre</td>
-<td>Medir mejor el efecto del hambre; explicar la diferencia con
-Salas</td>
+<td>Explicar la diferencia con Salas; repartir por provincia la
+inscripción tardía</td>
 </tr>
 <tr class="odd">
 <td>5. Datos y biblioteca del DANE</td>
@@ -542,8 +542,12 @@ puntos son los que más probablemente pediría un revisor.</p>
 <h1 id="componente-4-españa">5. Componente 4: España</h1>
 <h2 id="qué-está-hecho-3">Qué está hecho</h2>
 <p>El informe está completo. El 28 de diciembre se rehízo el ajuste por
-inscripción tardía con las causas detalladas de 1940–1961. Las demás
-cifras no cambiaron.</p>
+inscripción tardía con las causas detalladas de 1940–1961. El mismo día
+se midió aparte cuánto más mató el hambre a los hombres que a las
+mujeres, y se cruzaron las muertes en prisión por provincia. La
+violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en
+parte por coincidencia: dos correcciones se compensan (sección 6.8 del
+informe). Las cifras de 1936–1939 y 1943–1946 no cambiaron.</p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -563,8 +567,8 @@ registrado como tal</td>
 </tr>
 <tr class="even">
 <td>1940–1942</td>
-<td>61.000 violentas (57.000–66.000; hasta 77.000 con otros supuestos) y
-unos 44.000 hombres de más por hambre</td>
+<td>65.000 violentas (60.000–69.000; de 52.000 a 79.000 con otros
+supuestos) y unos 40.000 hombres de más por hambre</td>
 </tr>
 <tr class="odd">
 <td>1943–1946</td>
@@ -573,7 +577,7 @@ todo es violencia política</td>
 </tr>
 <tr class="even">
 <td>Con la inscripción tardía (provisional)</td>
-<td>Guerra, 235.000–265.000; posguerra (1940–1946), 23.000–53.000</td>
+<td>Guerra, 235.000–265.000; posguerra (1940–1946), 27.000–56.000</td>
 </tr>
 </tbody>
 </table>
@@ -584,8 +588,10 @@ violencia en la posguerra, y la prueba ciega del método.</p>
 <li><strong>Explicar la diferencia con Salas.</strong> De sus tablas se
 deducen unas 108.200 muertes de la guerra inscritas después de 1939. En
 el registro hay entre 42.600 y 72.400.</li>
-<li><strong>Medir mejor cuánto más mató el hambre a los hombres
-jóvenes</strong> que a las mujeres, con la tabla de 1933–1940.</li>
+<li><strong>Acotar más cuánto más mató el hambre a los hombres
+jóvenes</strong> que a las mujeres. Medido en 1939–1940, subió su
+mortalidad 1,8 veces más (1,5–2,2). Para 1941–1942 hay que suponer que
+no cambió, y es lo que más mueve la cifra de 1940–1942.</li>
 <li><strong>Repartir por provincia la inscripción tardía.</strong> La
 lista detallada de causas solo existe para el país entero.</li>
 <li><strong>Explicar el exceso de hombres de 1943–1946 que no está en
@@ -594,8 +600,9 @@ causas violentas</strong> (13.000–18.000).</li>
 <h2 id="mejoras-posibles-con-los-datos-disponibles-2">Mejoras posibles
 con los datos disponibles</h2>
 <p>Todos estos archivos están en <code>data_input/reference/</code>. El
-informe usa de ellos solo totales nacionales (guerra, ejecuciones y
-prisiones) y el detalle de cuatro provincias.</p>
+informe ya usa las muertes en prisión por provincia y la tabla de
+provincia, sexo, edad y causa de 1933–1940. De los demás usa poco o
+nada.</p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -608,16 +615,6 @@ prisiones) y el detalle de cuatro provincias.</p>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td>Provincia, sexo, edad y causa, 1933–1940</td>
-<td>Medir cuánto más mató el hambre a los hombres que a las mujeres en
-1939–1940. Es lo que más mueve la cifra de 1940–1942</td>
-</tr>
-<tr class="even">
-<td>Muertes en prisión por provincia, 1933–1950</td>
-<td>Separar las muertes bajo custodia, hoy mezcladas en la
-violencia</td>
-</tr>
 <tr class="odd">
 <td>Censos de 1930 y 1940 por provincia, sexo y edad</td>
 <td>Pasar de razones a tasas y detectar provincias infladas por
@@ -888,10 +885,11 @@ Silvestre (2006) y Del Arco Blanco (2021, 2025).</p>
 </tr>
 <tr class="even">
 <td>6</td>
-<td>Estimar el efecto del hambre en España con la tabla de
-1933–1940</td>
-<td>Medio</td>
-<td>Reduce la mayor incertidumbre de 1940–1942</td>
+<td><del>Estimar el efecto del hambre en España con la tabla de
+1933–1940</del></td>
+<td>Hecho</td>
+<td>Terminado el 28 de diciembre; la incertidumbre de 1940–1942 sigue
+dependiendo de ese efecto</td>
 </tr>
 <tr class="odd">
 <td>7</td>

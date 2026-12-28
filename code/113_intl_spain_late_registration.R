@@ -17,7 +17,7 @@
 #
 # 3. Bounds. Registered as violent in 1940-1946 = V (the figure of the report:
 #    97 for 1940-1942, 87 for 1943-1946); hidden = violence of 1940-1942 under
-#    disease (97).
+#    disease (118; the figure of 97 until 28 Dec 2026).
 #      L low   = deaths registered as war after 1939
 #      L high  = V - judicial executions of 1940-1946 + war after 1946
 #      ceiling = V + war after 1946 (no violence at all after the war)
@@ -66,6 +66,7 @@ print(as.data.frame(chk)); cat("1941-46:", round(sum(chk$war + chk$execution)), 
 
 # 3. bounds --------------------------------------------------------------------
 ss <- tab("intl_spain_state_space_national.csv"); hv <- tab("intl_spain_hunger_violence_1940_1942.csv") |> filter(ages == "joint 15-44 + 45-59")
+hv$hidden <- tab("intl_spain_violence_1940_1942_ratio.csv") |> filter(R_from == "1939-1940", set == "C", provinces == "Todas", factor == "common") |> pull(hidden)   # R of 118, not that of 97
 H <- ss$H_direct[ss$period == "1936-1939"]
 V <- hv$V_reg + ss$registered[ss$period == "1943-1946"]
 s <- function(g, y) sum(late[[g]][late$year %in% y], na.rm = TRUE)
