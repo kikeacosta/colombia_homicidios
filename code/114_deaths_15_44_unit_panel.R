@@ -17,6 +17,7 @@
 # male share among them (pi), from the national tables of homicides by age.
 #
 # outputs  output/tables/deaths_15_44_unit_year_1923-2019.csv
+#          output/tables/homicide_victims_unit_1979-2019.csv
 #          output/tables/deaths_15_44_checks.csv
 #          output/tables/homicide_share_15_44_national.csv
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -139,6 +140,15 @@ write_csv(vic |> transmute(year, source, hom_male_15_44 = vm, hom_female_15_44 =
           "output/tables/homicide_share_15_44_national.csv")
 cat("\n== victims 15-44: share of all homicides (a) and male share (pi) ==\n")
 print(as.data.frame(vic |> mutate(across(c(a_15_44, pi_15_44), ~ round(.x, 3)))), row.names = FALSE)
+
+# victims by unit, 1979-2019: how much their age and sex differ from the
+# national ones (65 uses it for the intervals of the variant SYC)
+vic_u <- micro |>
+  summarise(hom = sum(dx_v), hom_male = sum(dx_v[sex == "male"]), hom_15_44 = sum(dx_v[y15]),
+            hom_male_15_44 = sum(dx_v[y15 & sex == "male"]), .by = c(unit, year)) |>
+  arrange(unit, year)
+stopifnot(all(summarise(vic_u, v = sum(hom), .by = year) |> arrange(year) |> pull(v) == vic$v[vic$source == "EEVV"]))
+write_csv(vic_u, "output/tables/homicide_victims_unit_1979-2019.csv")
 
 # national deaths 15-44 of the panel against the WHO file
 who_d <- read_csv("data_input/reference/who_deaths_age_colombia_1953-1977.csv", show_col_types = FALSE)

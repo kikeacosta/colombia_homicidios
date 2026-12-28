@@ -6,9 +6,8 @@ Estado al 28 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 1. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
 2. **Aplicar los intervalos corregidos al modelo de Colombia** (`code/65`), con `intl_widen()` de `code/70` (escala logit, total nacional conocido: b = 0,104). Afecta a los años sin homicidios antes de la serie (1915–22). Calibración y límites en la sección 6.10 del [informe de validación](reporte_validacion_internacional.md); lo que falta para el artículo, en su sección 8.
-3. **Activar la razón de sexos de 15–44 años en el modelo de Colombia** (`code/65`). La variante SY baja el error de 21 % a 16 % en 1954–1965 y de 20 % a 14 % en 1979–1984; resultados y recomendación en la sección 5.4 del [documento del modelo](modelo_homicidios_departamental.md). Falta:
+3. **Activar la razón de sexos de 15–44 años en el modelo de Colombia** (`code/65`). La versión recomendada es SYC, que ya tiene los intervalos corregidos: en 1985–1997 los de 90 % cubren 87 % fuera de muestra (SY, 75 %). Baja el error de 21 % a 18 % en 1954–1965 y de 20 % a 16 % en 1979–1984; resultados en la sección 5.4 del [documento del modelo](modelo_homicidios_departamental.md). Falta:
    - Decidir si pasa a ser la principal. Obliga a volver a correr los scripts 66 a 69 y a actualizar las cifras de los informes que las citan.
-   - Corregir antes los intervalos: en 1985–1997 los de 90 % cubren 79 %, porque las dos razones comparten muertes y el modelo trata sus errores como independientes.
    - Probar si ayuda 1957, cuya edad por departamento es en parte estimada.
    - Corregir a la vez un denominador en `code/65`: con anuarios incompletos (1923–1931, 1938 y 1939), la proporción nacional de homicidios se divide por las muertes de todo el país y no por las de las unidades con dato. Mueve la razón nacional no violenta en 0,014 o menos (0,018 en 1979, por otra suma del mismo bloque).
 
