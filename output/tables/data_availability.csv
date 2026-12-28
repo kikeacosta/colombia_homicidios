@@ -376,6 +376,29 @@ Nacional,Defunciones,"DANE Registro de defunciones 1970-1978, cuadros 3 y 6: eda
 Nacional,Defunciones,"DANE Registro de defunciones 1970-1978, cuadros 3 y 6: edad y sexo",1976,Edad y sexo,FALSE,NA,disponible,"historical/dane_defunciones_1970_1978_cuadro03_*.csv, cuadro06_*.csv"
 Nacional,Defunciones,"DANE Registro de defunciones 1970-1978, cuadros 3 y 6: edad y sexo",1977,Edad y sexo,FALSE,NA,disponible,"historical/dane_defunciones_1970_1978_cuadro03_*.csv, cuadro06_*.csv"
 Nacional,Defunciones,"DANE Registro de defunciones 1970-1978, cuadros 3 y 6: edad y sexo",1978,Edad y sexo,FALSE,NA,disponible,"historical/dane_defunciones_1970_1978_cuadro03_*.csv, cuadro06_*.csv"
+Nacional,Defunciones,DANE anuario de 1944: edad y sexo 1940-1944,1940,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1940_1944_nacional_sexo_edad.csv
+Nacional,Defunciones,DANE anuario de 1944: edad y sexo 1940-1944,1941,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1940_1944_nacional_sexo_edad.csv
+Nacional,Defunciones,DANE anuario de 1944: edad y sexo 1940-1944,1942,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1940_1944_nacional_sexo_edad.csv
+Nacional,Defunciones,DANE anuario de 1944: edad y sexo 1940-1944,1943,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1940_1944_nacional_sexo_edad.csv
+Nacional,Defunciones,DANE anuario de 1944: edad y sexo 1940-1944,1944,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1940_1944_nacional_sexo_edad.csv
+Nacional,Defunciones,DANE anuario de 1957: edad y sexo por zona,1957,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1957_nacional_zona_sexo_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1915,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1916,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1917,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1918,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1919,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1920,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1921,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1922,Solo total,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1923,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1924,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1925,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1926,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1927,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1928,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1929,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1930,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
+Nacional,Defunciones,"DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)",1931,Edad y sexo,FALSE,NA,disponible,data_input/historical/dane_defunciones_1915_1931_nacional_edad.csv
 Nacional,Defunciones,EEVV microdatos DANE,1979,Edad y sexo,TRUE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Nacional,Defunciones,EEVV microdatos DANE,1980,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Nacional,Defunciones,EEVV microdatos DANE,1981,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
@@ -629,6 +652,19 @@ Nacional,Homicidios y violencia,"Anuarios DANE, suma de departamentos",1962,Por 
 Nacional,Homicidios y violencia,"Anuarios DANE, suma de departamentos",1963,Por sexo,FALSE,0.7037037037037037,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
 Nacional,Homicidios y violencia,"Anuarios DANE, suma de departamentos",1964,Por sexo,FALSE,0.7407407407407407,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
 Nacional,Homicidios y violencia,"Anuarios DANE, suma de departamentos",1965,Por sexo,FALSE,0.7407407407407407,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
+Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1973,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1974,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1975,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1976,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1977,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1978,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1915,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1923,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1924,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1927,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1928,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1929,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
+Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1930,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
 Nacional,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
 Nacional,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
 Nacional,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
@@ -1192,6 +1228,7 @@ Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1981,Por sex
 Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1982,Por sexo,FALSE,1,disponible,data_input/historical/col_gap_analysis_1920_1985_department_deaths_clean_v06_territories_aggregated.csv
 Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1983,Por sexo,FALSE,1,disponible,data_input/historical/col_gap_analysis_1920_1985_department_deaths_clean_v06_territories_aggregated.csv
 Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1984,Por sexo,FALSE,1,disponible,data_input/historical/col_gap_analysis_1920_1985_department_deaths_clean_v06_territories_aggregated.csv
+Departamental,Defunciones,"DANE 1957, por sección: edad y sexo (edad estimada en el 13 % de las muertes)",1957,Edad y sexo,TRUE,NA,disponible,historical/dane_defunciones_1957_estimacion_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE Anuario de estadísticas vitales 1968-1969, por sección: edad y sexo",1968,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1968_1969_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE Anuario de estadísticas vitales 1968-1969, por sección: edad y sexo",1969,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1968_1969_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1958,Por sexo,FALSE,0.9903381642512077,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv (suma por departamento); dane_vitales_1958_1960_departamental.csv
@@ -1212,9 +1249,27 @@ Departamental,Defunciones,"DANE Registro de defunciones 1970-1978, por sección:
 Departamental,Defunciones,"DANE Registro de defunciones 1970-1978, por sección: sexo 1970-1984, edad 1970-1978",1982,Por sexo,FALSE,NA,disponible,"historical/dane_defunciones_1970_1978_cuadro02_*.csv, cuadro10_*.csv, cuadro11_*.csv"
 Departamental,Defunciones,"DANE Registro de defunciones 1970-1978, por sección: sexo 1970-1984, edad 1970-1978",1983,Por sexo,FALSE,NA,disponible,"historical/dane_defunciones_1970_1978_cuadro02_*.csv, cuadro10_*.csv, cuadro11_*.csv"
 Departamental,Defunciones,"DANE Registro de defunciones 1970-1978, por sección: sexo 1970-1984, edad 1970-1978",1984,Por sexo,FALSE,NA,disponible,"historical/dane_defunciones_1970_1978_cuadro02_*.csv, cuadro10_*.csv, cuadro11_*.csv"
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1923,Edad y sexo,FALSE,0.9444444444444444,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1924,Edad y sexo,FALSE,1,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1925,Edad y sexo,FALSE,0.9473684210526315,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1926,Edad y sexo,FALSE,0.8947368421052632,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1927,Edad y sexo,FALSE,0.8421052631578947,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1928,Edad y sexo,FALSE,0.9473684210526315,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1929,Edad y sexo,FALSE,0.8947368421052632,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1930,Edad y sexo,FALSE,0.9,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1923-1931, por sección: edad y sexo",1931,Edad y sexo,FALSE,0.8,disponible,data_input/historical/dane_defunciones_1923_1931_departamento_sexo_edad.csv
+Departamental,Defunciones,"DANE anuarios 1943-1944, por sección: edad, sexo y causa",1943,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1943_1944_secciones_sexo_edad_capitulo.csv
+Departamental,Defunciones,"DANE anuarios 1943-1944, por sección: edad, sexo y causa",1944,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1943_1944_secciones_sexo_edad_capitulo.csv
 Departamental,Defunciones,"DANE anuarios generales 1965-1967, por sección: edad y sexo",1965,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1965_1967_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE anuarios generales 1965-1967, por sección: edad y sexo",1966,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1965_1967_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE anuarios generales 1965-1967, por sección: edad y sexo",1967,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1965_1967_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1958,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1959,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1960,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1961,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1962,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1963,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
+Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1964,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
 Departamental,Defunciones,EEVV (suma municipal),1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
 Departamental,Defunciones,EEVV (suma municipal),1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
 Departamental,Defunciones,EEVV (suma municipal),1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
@@ -1299,6 +1354,22 @@ Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1962,Por sexo
 Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1963,Por sexo,TRUE,0.7037037037037037,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
 Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1964,Por sexo,TRUE,0.7407407407407407,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
 Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1965,Por sexo,TRUE,0.7407407407407407,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1966,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1967,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1968,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1969,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1970,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1971,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1972,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1974,Por sexo,TRUE,0.08695652173913043,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1975,Por sexo,TRUE,0.08695652173913043,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1977,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
+Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1915,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
+Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1924,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
+Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1927,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
+Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1928,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
+Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1929,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
+Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1930,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
 Departamental,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
 Departamental,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
 Departamental,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
@@ -1500,6 +1571,16 @@ Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2023,Edad y sexo,FAL
 Municipal,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1958,Por sexo,FALSE,0.9903381642512077,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv
 Municipal,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1959,Por sexo,FALSE,0.986810551558753,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv
 Municipal,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1960,Por sexo,FALSE,0.9759174311926605,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv
+Municipal,Defunciones,"DANE boletines 1951-1953, solo total, 9 a 14 departamentos",1951,Solo total,TRUE,0.5162011173184358,disponible,data_input/historical/dane_defunciones_municipales_1951_1953.csv
+Municipal,Defunciones,"DANE boletines 1951-1953, solo total, 9 a 14 departamentos",1952,Solo total,TRUE,0.5229050279329609,disponible,data_input/historical/dane_defunciones_municipales_1951_1953.csv
+Municipal,Defunciones,"DANE boletines 1951-1953, solo total, 9 a 14 departamentos",1953,Solo total,TRUE,0.7240223463687151,disponible,data_input/historical/dane_defunciones_municipales_1951_1953.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1961,Por sexo,FALSE,0.982122905027933,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1962,Por sexo,FALSE,0.9800221975582686,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1963,Por sexo,FALSE,0.9954853273137697,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1964,Por sexo,FALSE,0.9866071428571429,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1965,Por sexo,FALSE,0.9823788546255506,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1966,Por sexo,FALSE,0.9934282584884995,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
+Municipal,Defunciones,"DANE boletines 1961-1967, total y sexo",1967,Por sexo,FALSE,0.9849785407725322,disponible,data_input/historical/dane_defunciones_municipales_1961_1967.csv
 Municipal,Defunciones,EEVV microdatos DANE,1979,Edad y sexo,TRUE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Municipal,Defunciones,EEVV microdatos DANE,1980,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Municipal,Defunciones,EEVV microdatos DANE,1981,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"

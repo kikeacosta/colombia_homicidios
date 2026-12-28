@@ -4,7 +4,8 @@
 # Same database as phase 1 (code/60_build_mortality_database.R) with age:
 # registered deaths (all causes, homicide) by sex (total, men, women) x age
 # group, national / departmental / municipal. Nothing is adjusted, imputed or
-# split: coarse age groups are kept as published. Same cod / unit / quality /
+# split, with one exception: the departmental ages of 1957 are partly estimated
+# (calidad = "estimada_en_parte"). Coarse age groups are kept as published. Same cod / unit / quality /
 # coverage conventions as phase 1 (output/mortalidad_colombia/).
 #
 # Run from the project root:  Rscript code/61_build_mortality_database_age.R
@@ -12,6 +13,7 @@
 # input : data_inter/deaths_munic_age_1979-2023.rds                    (EEVV)
 #         data_input/historical/dane_defunciones_1970_1978_cuadro{02,03,06,10,11}_*.csv
 #         data_input/historical/dane_defunciones_{1958_1964,1965_1967,1968_1969}_secciones_sexo_edad.csv
+#         data_input/historical/dane_defunciones_1957_estimacion_secciones_sexo_edad.csv
 #         data_input/historical/dane_defunciones_{1915_1931,1923_1931,1940_1944,1943_1944}_*.csv
 #         data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
 #         data_input/reference/who_deaths_age_colombia_1953-1977.csv     (OMS, all causes)
@@ -29,7 +31,7 @@
 # Selection: per (nivel, cod, anio, causa) ONE source for all sexes and ages:
 # (1) the 1979 EEVV short year is demoted as in phase 1, (2) finest age detail
 # (number of age groups after harmonisation), (3) priority EEVV > Registro de
-# defunciones 1970-1978 > anuarios 1958-1969 > anuarios 1940-1944 >
+# defunciones 1970-1978 > anuarios 1958-1969 > 1957 (partly estimated) > anuarios 1940-1944 >
 # anuarios 1915-1931 > OMS > LAMBdA.
 # Age convention: edad_inicio = first completed year of the group, edad_fin =
 # last completed year INCLUDED (NA = open group). Infant detail (<1 day ... 11
@@ -247,6 +249,21 @@ for (ff in list(c(f_b, "ane_6567", age_note_1965), c(f_a, "ane_6869", age_note_d
                            if_else(cod %in% c("15", "17", "73") & anio == 1960, "mujeres de 85 y más: cifra dudosa de la fuente", NA)))
 }
 
+# 1957 by section: whole-year totals, under 1 and 1-4 are published; from 5 years on, January-September is published
+# and the ages of the other deaths are estimated. Marked cell by cell in finish(). The national ages are the OMS ones
+f_57 <- paste0(H, "dane_defunciones_1957_estimacion_secciones_sexo_edad.csv")
+d57 <- read_csv(f_57, show_col_types = FALSE, col_types = cols(.default = "c")) |> num3() |> filter(!cod_dpto %in% "00") |>
+  mutate(cod = coalesce(cod_dpto, "TN"), nivel = "departamental", src = "ane_57", causa = "todas")
+stopifnot(!anyNA(dep_name(d57$cod)), all(d57$status %in% c("estimated", "published")))
+CORE$ane_57 <- age_long(d57); ALLP$ane_57 <- all_pub(d57)
+META$ane_57 <- d57 |> distinct(src, nivel, cod, anio, causa) |>
+  mutate(unidad = dep_name(cod), calidad = "observada", cobertura = "completa",
+         nota = cat_note(if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA), hist_nota(cod, anio), age_note_1965))
+EST57 <- d57 |> filter(status == "estimated") |> inner_join(age_map |> select(age = raw, edad), by = "age") |>
+  transmute(src, nivel, cod, anio, causa, edad, total = as.numeric(total_estimated), hombres = as.numeric(male_estimated), mujeres = as.numeric(female_estimated)) |>
+  pivot_longer(c(total, hombres, mujeres), names_to = "sexo", values_to = "def_est")
+stopifnot(!anyNA(EST57$def_est), !any(EST57$edad %in% c("0", "1-4")))
+
 # ---------------------------------------------------------------------------
 # 3b. Anuarios 1915-1931 and 1940-1944 ====
 # ---------------------------------------------------------------------------
@@ -400,6 +417,7 @@ SRC <- tribble(
   "ane_6567", 3.1, "dane_anuarios", f_b,
   "ane_6869", 3.2, "dane_anuarios", f_a,
   "ane_5864", 3.3, "dane_anuarios", f_c,
+  "ane_57", 3.35, "dane_anuarios", f_57,
   "ane_d43", 3.8, "dane_anuarios", f_d43,
   "ane_n40", 3.9, "dane_anuarios", f_n40,
   "ane_n15", 4.1, "dane_anuarios", f_n15,
@@ -436,8 +454,10 @@ cols <- c("nivel", "cod", "unidad", "anio", "causa", "sexo", "edad", "edad_inici
           "calidad", "cobertura", "nota")
 finish <- function(d) {
   d |> left_join(META, by = K) |> left_join(SRC |> select(src, fuente_id, archivo), by = "src") |>
-    left_join(sexdif, by = K) |>
-    mutate(sx = sexo %in% c("hombres", "mujeres") & !is.na(dif),
+    left_join(sexdif, by = K) |> left_join(EST57, by = c(K, "sexo", "edad")) |>
+    mutate(calidad = if_else(is.na(def_est), calidad, "estimada_en_parte"),
+           nota = if_else(is.na(def_est), nota, cat_note(paste0("edad estimada en ", def_est, " de estas ", def, " muertes; las demás son las publicadas de enero a septiembre"), nota)),
+           sx = sexo %in% c("hombres", "mujeres") & !is.na(dif),
            cobertura = if_else(sx, "parcial", cobertura),
            nota = if_else(sx, cat_note(nota, paste0("hombres + mujeres difiere del total en ", dif, " (total publicado conservado)")), nota)) |>
     rename(def_registradas = def) |> select(all_of(cols), elegida, src)
@@ -582,6 +602,12 @@ DET$nac_vs_dep <- nd_y
 addv("5b nacional = suma de departamentos, por edad (sexo total)", nrow(nd), sum(abs(nd$rel) > 0.01 & nd$nacional >= 100),
      paste0("n_failing = celdas (año, causa, edad) con |dif| > 1% y >= 100 def.; años con |dif| > 0,5% en el total de edades: ",
             rngs(nd_y$anio[abs(nd_y$rel_total) > 0.005]), "; máx |dif| ", round(max(abs(nd_y$rel_total)), 4)))
+# (5c) 1957, partly estimated: the sections must add up to the national ages of the OMS
+s57 <- T1 |> filter(anio == 1957, causa == "todas", nivel != "municipal") |> summarise(v = sum(def_registradas), .by = c(nivel, sexo, edad)) |>
+  pivot_wider(names_from = nivel, values_from = v, values_fill = 0) |> mutate(dif = departamental - nacional)
+addv("5c 1957 (edad en parte estimada): suma de secciones = OMS nacional, por edad y sexo", nrow(s57), sum(s57$dif != 0),
+     paste0("muertes con la edad estimada: ", sum(EST57$def_est[EST57$sexo == "total"]), " de ", sum(s57$departamental[s57$sexo == "total"]),
+            if (any(s57$dif != 0)) paste0("; difieren: ", paste(head(paste(s57$sexo, s57$edad, s57$dif)[s57$dif != 0], 8), collapse = "; "))))
 # (6) coverage by nivel x causa; compare with the inventory
 cy <- T1 |> summarise(filas = n(), grupos = n_distinct(edad[sexo == "total" & edad != "desconocida"]), .by = c(nivel, causa, anio, src))
 cov <- cy |> summarise(anios = rngs(anio), n_anios = n(), filas = sum(filas), grupos_min = min(grupos), grupos_max = max(grupos), .by = c(nivel, causa, src)) |>
@@ -617,7 +643,7 @@ cat("dictionary...\n")
 src_lab <- c(eevv = "EEVV microdatos (`dane_eevv`)", reg_c11 = "Registro 1970-1978, cuadro 11 (`dane_registro_def_1970_1978`)",
              reg_c3 = "Registro 1970-1978, cuadro 3", reg_c6 = "Registro 1970-1978, cuadro 6 (causa 148)", reg_c6t = "Registro 1970-1978, cuadro 6 (fila TOTAL)",
              ane_6567 = "Anuarios DANE 1965-1967 (`dane_anuarios`)", ane_6869 = "Anuarios DANE 1968-1969 (`dane_anuarios`)",
-             ane_5864 = "Boletines y anuarios DANE 1958-1964 (`dane_anuarios`)", ane_n15 = "Anuarios 1915-1931, nacional (`dane_anuarios`)", ane_d23 = "Anuarios 1923-1931, departamentos (`dane_anuarios`)",
+             ane_5864 = "Boletines y anuarios DANE 1958-1964 (`dane_anuarios`)", ane_57 = "Boletín 82 y anuario de 1957, edad en parte estimada (`dane_anuarios`)", ane_n15 = "Anuarios 1915-1931, nacional (`dane_anuarios`)", ane_d23 = "Anuarios 1923-1931, departamentos (`dane_anuarios`)",
              ane_n40 = "Anuario de 1944, nacional 1940-1944 (`dane_anuarios`)", ane_d43 = "Anuarios 1943 y 1944, secciones (`dane_anuarios`)",
              ane_h15n = "Anuarios 1915-1930, homicidio (`dane_anuarios`)",
              who_todas = "OMS, todas las causas (`who_mdb`)", who_hom = "OMS, homicidio (`who_mdb`)", lambda = "LAMBdA (`lambda`)")
@@ -635,7 +661,7 @@ fmt_mb <- \(x) paste0(x, " MB")
 md <- c(
   "# Mortalidad registrada en Colombia por edad, 1915-2023 (fase 2)",
   "",
-  paste0("Defunciones **registradas** (no ajustadas, no imputadas, sin repartir los grupos de edad gruesos) por causa (todas, homicidio), sexo (total, ",
+  paste0("Defunciones **registradas** (no ajustadas, no imputadas, sin repartir los grupos de edad gruesos; única excepción, la edad por departamento de 1957, estimada en parte) por causa (todas, homicidio), sexo (total, ",
          "hombres, mujeres), grupo de edad y nivel geográfico (nacional, departamental, municipal). Extiende la fase 1 (`diccionario.md`) con edad; ",
          "mismas convenciones de `cod`, unidades, `calidad`, `cobertura`, causas y orden de prioridad de fuentes. Generado por ",
          "`code/61_build_mortality_database_age.R` a partir de los archivos ya extraídos del proyecto. No duplica la fase 1: solo contiene filas de edad ",
@@ -664,6 +690,8 @@ md <- c(
   "| edad_inicio | primera edad cumplida del grupo (0 = menores de 1 año). NA solo en `desconocida` |",
   "| edad_fin | **última edad cumplida incluida** en el grupo (`5-9` -> 5 y 9; `1-4` -> 1 y 4; `0` -> 0 y 0). NA para el grupo abierto (`85+`, `80+`, `70+`) y para `desconocida` |",
   "",
+  "En esta fase `calidad` tiene un valor más: `estimada_en_parte`, solo en 1957 por departamento, de los 5 años en adelante y en edad desconocida. Para usar solo datos publicados, filtrar `calidad == \"observada\"`.",
+  "",
   "## Convenciones de edad",
   "",
   "- Grupos estándar (19): `0`, `1-4`, `5-9`, `10-14`, ..., `80-84`, `85+`. Es el detalle de las EEVV 1979-2023, el Registro 1970-1978, los anuarios 1958-1969 y la OMS 1953-1977.",
@@ -679,9 +707,9 @@ md <- c(
   "Por (nivel, cod, año, causa) se elige **una** fuente para todos los sexos y todas las edades (nunca se mezclan fuentes dentro de un grupo). Orden:",
   "1. el año corto EEVV 1979 se degrada por debajo de cualquier otra fuente con edad, como en la fase 1 (en la práctica no hay otra fuente con edad en 1979, de modo que se usa y queda `cobertura = parcial`);",
   "2. mayor detalle de edad (número de grupos de edad tras armonizar: 5 años sobre grueso);",
-  "3. prioridad de la fase 1: EEVV > Registro de defunciones 1970-1978 (cuadro 11, luego cuadro 3, luego cuadro 6) > anuarios 1958-1969 > anuarios 1940-1944 > anuarios 1915-1931 > OMS > LAMBdA.",
+  "3. prioridad de la fase 1: EEVV > Registro de defunciones 1970-1978 (cuadro 11, luego cuadro 3, luego cuadro 6) > anuarios 1958-1969 > 1957 en parte estimado > anuarios 1940-1944 > anuarios 1915-1931 > OMS > LAMBdA.",
   "",
-  "Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen EEVV (1979-2023), Registro (1970-1978) y anuarios (1923-1931, 1943-1944, 1958-1969). Las intendencias y comisarías se conservan agrupadas (`TN`) cuando la fuente las publica así (anuarios 1965-1967 y Registro 1970-1978), como en la fase 1; en 1968-1969 los anuarios las publican por separado.",
+  "Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen EEVV (1979-2023), Registro (1970-1978) y anuarios (1923-1931, 1943-1944, 1957-1969; 1957, en parte estimado). Las intendencias y comisarías se conservan agrupadas (`TN`) cuando la fuente las publica así (anuarios 1965-1967 y Registro 1970-1978), como en la fase 1; en 1968-1969 los anuarios las publican por separado.",
   "",
   "## Cobertura (años y detalle de edad por nivel, causa y fuente elegida)",
   "",
@@ -691,7 +719,7 @@ md <- c(
          paste(paste0("`", lam_scheme$grupos, "` en ", lam_scheme$anios), collapse = "; "),
          ". LAMBdA no tiene datos en 1929-1935, 1972 ni 1976-1981; en 1950-1971, 1973-1975 y 1982-2015 existe pero no se elige porque hay OMS, Registro o EEVV (se elige en ", rngs(T1$anio[T1$src == "lambda"]), "; en 1926-1928 y 1941-1944 se prefieren los anuarios, con igual o mayor detalle; en 1940 el anuario da 136 453 muertes y LAMBdA el total revisado, 137 786)."),
   "",
-  "Años con edad en el inventario (`output/tables/data_availability_information.csv`, detalle 'Edad y sexo'): todos los años listados tienen filas en la tabla (`verification_edad.csv`, control 6). La tabla tiene dos años que el inventario no lista como 'Edad y sexo': homicidio nacional 1973 y 1978 (Registro cuadro 6).",
+  "Años con edad en el inventario (`output/tables/data_availability_information.csv`, detalle 'Edad y sexo'): todos los años listados tienen filas en la tabla (`verification_edad.csv`, control 6).",
   "",
   "## Fuentes cargadas (`_fuentes`)",
   "",
@@ -709,7 +737,9 @@ md <- c(
   "## Vacíos conocidos y decisiones",
   "",
   "- **Homicidio por edad**: nacional 1915, 1923, 1924 y 1927-1930 (anuarios, parcial), 1953-1969, 1972-1978 y 1979-2023 (faltan 1970 y 1971); departamental y municipal solo 1979-2023. No hay homicidio por edad departamental antes de 1979.",
-  "- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2023 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1958-2023 (anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.",
+  "- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2023 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1957-2023 (1957 en parte estimado, anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.",
+  paste0("- **1957 por departamento**: los totales por sexo, los menores de 1 año y el grupo 1-4 son los publicados del año completo. De los 5 años en adelante solo se publicó la edad de enero a septiembre; la de las demás muertes (",
+         f1(sum(EST57$def_est[EST57$sexo == "total"])), ", el ", round(100 * sum(EST57$def_est[EST57$sexo == "total"]) / sum(s57$departamental[s57$sexo == "total"])), " % del año) se estimó suponiendo que el patrón de edad de cada departamento no cambió en el último trimestre, ajustado a los totales de cada departamento y a las edades nacionales. Cada fila dice en `nota` cuántas muertes son estimadas. Método y prueba: `data_input/historical/dane_defunciones_1957_estimacion_support/LEEME.md`. El nacional de 1957 es de la OMS, sin estimar."),
   "- **1979**: año corto de las EEVV. La fase 1 usa para el total 1979 la cifra del Registro (cuadro 1/2); el único origen con edad es la EEVV, de modo que la suma de edades 1979 es la de las EEVV (110 400 defunciones) y no coincide con el total 1979 de la fase 1. Las filas llevan `cobertura = parcial`. En 1980-2023 la suma de edades sí es el total de la fase 1.",
   "- **1978**: no existe en las EEVV; el Registro 1978 trae edad nacional y por sección, con los mismos totales que el cuadro 2 de la fase 1 (el total nacional de 1978, 124 613, es menor que el de 1977).",
   "- Registro por sección (cuadro 11): `cobertura` y `nota` heredan las marcas de subregistro (`*`, `**`) del cuadro 2 de la misma unidad-año.",
