@@ -13,7 +13,7 @@ header-includes: |
 # 1. En breve
 
 - **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y la reconstrucción demográfica necesita unificar criterios.
-- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1958–1964 y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad, pero no entran todavía en ningún modelo. Tampoco buena parte de lo nuevo de España.
+- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad, pero no entran todavía en ningún modelo. Tampoco buena parte de lo nuevo de España.
 - **La mejora más prometedora para Colombia ya se puede hacer:** usar la razón de sexos de las muertes de 15–44 años en lugar de la de todas las edades. En una prueba rápida para 1958–1965, el error mediano bajó de 37 % a 24 % (sección 3.2).
 - **En España, la cifra de la guerra bajó al corregir la inscripción tardía:** de 280.000–300.000 a 235.000–265.000 muertes violentas. Queda sin explicar la diferencia con Salas (sección 5).
 - **Lo más valioso por buscar:** homicidios por departamento de 1966–1978, los años de anuarios que faltan antes de 1951, y los microdatos censales de 1973 a 2005.
@@ -32,7 +32,7 @@ header-includes: |
 
 ## Qué está hecho
 
-- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1958–1964, los homicidios de 1915–1930, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
+- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1957–1964 (1957 por departamento, en parte estimado), los homicidios de 1915–1930, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
 - **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2; Naciones Unidas (WPP 2024) da 62,4.
 - **Serie ajustada por departamento 1985–2023**, en 29 unidades.
 - **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
@@ -48,7 +48,7 @@ header-includes: |
 
 ## Mejoras posibles con los datos disponibles
 
-1. **Llevar el ajuste departamental hacia atrás, de 1985 a 1951–1964.** Ya hay población por edad y departamento de los censos de 1951, 1964 y 1973 (este último, de la muestra de avance), y defunciones por edad de 1958 a 1978. Es la pieza que falta justo donde más se necesita. Límite: no hay muertes por edad y departamento de 1951–1957, y la migración interna afecta el método. Para la migración ya hay cuadros de 1951, 1964 y 1973.
+1. **Llevar el ajuste departamental hacia atrás, de 1985 a 1951–1964.** Ya hay población por edad y departamento de los censos de 1951, 1964 y 1973 (este último, de la muestra de avance), y defunciones por edad de 1957 (en parte estimado) a 1978. Es la pieza que falta justo donde más se necesita. Límite: no hay muertes por edad y departamento de 1951–1956, y la migración interna afecta el método. Para la migración ya hay cuadros de 1951, 1964 y 1973.
 2. **Usar la población reconstruida como denominador de las tasas de homicidio.** Los censos omiten entre 4 % y 12 % de la población y hoy no se corrige.
 3. **Usar la mortalidad por causa de LAMBdA (1953–2009)** como contraste en los años sin datos de la OMS.
 
@@ -183,13 +183,13 @@ Todos estos archivos están en `data_input/reference/`. El informe ya usa las mu
 ## Qué está hecho
 
 - **947 PDF en disco** e inventario de **29.722 tablas**, 3.101 de mortalidad. Es el recuento del 24 de diciembre.
-- **Defunciones por departamento, sexo y edad** ya extraídas para 1923–1931, 1943–1944 y 1958–1978. Con las estadísticas vitales, la serie es continua desde 1958.
+- **Defunciones por departamento, sexo y edad** ya extraídas para 1923–1931, 1943–1944 y 1957–1978. Con las estadísticas vitales, la serie es continua desde 1957. En 1957 se estimó la edad del 13 % de las muertes.
 - **Defunciones municipales por sexo** completas para 1958–1967, y sin sexo para parte de los departamentos en 1951–1953.
 
 ## Qué falta
 
 - **Descargar unos 170 PDF**, según la lista de pendientes. El servidor corta la conexión a los scripts, así que hay que bajarlos a mano.
-- **Corregir el reparto por sexo de 1943 y 1944** en la serie departamental antigua (Atlántico y Nariño 1943, Tolima y Valle 1944) y en la nacional (1943). Los cuadros por causa suman exactamente el total nacional impreso; la serie antigua no. La base de mortalidad ya usa los cuadros.
+- **Rehacer el modelo 65** con los sexos de 1943 y 1944 ya corregidos en la serie departamental antigua. El cambio esperado es pequeño.
 
 ## Tablas identificadas en PDF que ya tenemos, sin transcribir
 

@@ -77,6 +77,30 @@ serie_vitales <- function(nivel) {
          year = s$year, detalle = "Por sexo", parcial = s$share < 0.8, archivo = archivo, share = s$share)
 }
 
+# DANE tables transcribed from the PDF library in December 2026 (dane_biblioteca) ----
+hist_csv <- \(f) read_csv(paste0(hist, f), show_col_types = FALSE, col_types = cols(.default = "c")) |> mutate(across(any_of(c("year", "anio")), as.numeric))
+serie_dane <- function(nivel, dominio, serie, file, s) {
+  tibble(nivel = nivel, dominio = dominio, serie = serie, year = s$year, detalle = s$detalle, parcial = s$parcial,
+         archivo = paste0(hist, file), share = s$share)
+}
+f_31n <- "dane_defunciones_1915_1931_nacional_edad.csv"
+s_31n <- hist_csv(f_31n) |> summarise(detalle = if_else(any(!is.na(male)), "Edad y sexo", "Solo total"), parcial = FALSE, share = NA_real_, .by = year)
+f_31d <- "dane_defunciones_1923_1931_departamento_sexo_edad.csv"   # partial: units without ages, repeated from another year or with a short year
+s_31d <- hist_csv(f_31d) |> filter(!is.na(cod_dpto) | unit != "Total nacional", !cod_dpto %in% "00") |>
+  summarise(ok = all(is.na(data_flag)), .by = c(year, unit)) |> summarise(share = mean(ok), .by = year) |>
+  mutate(detalle = "Edad y sexo", parcial = share < 0.8)
+f_5153 <- "dane_defunciones_municipales_1951_1953.csv"; f_6167 <- "dane_defunciones_municipales_1961_1967.csv"
+m6167 <- hist_csv(f_6167)
+s_6167 <- m6167 |> summarise(share = mean(!is.na(deaths_t)), .by = year) |> mutate(detalle = "Por sexo", parcial = share < 0.8)
+s_5153 <- hist_csv(f_5153) |> summarise(share = sum(!is.na(deaths_t)) / sum(m6167$year == 1961), .by = year) |>   # share of the 1961 municipalities
+  mutate(detalle = "Solo total", parcial = share < 0.8)
+f_v15n <- "dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv"; f_v15d <- "dane_muertes_violentas_1915_1930_departamento_sexo.csv"
+hom_years <- \(f) hist_csv(f) |> filter(group == "homicide", !is.na(total)) |> pull(year) |> unique() |> sort()
+f_h66 <- "dane_anuarios_dept_homicidios_1966_1977.csv"
+s_h66 <- hist_csv(f_h66) |> filter(causa == "148") |>
+  summarise(share = n_distinct(unidad) / 23, detalle = if_else(any(!is.na(hombres)), "Por sexo", "Solo total"), .by = anio) |>
+  rename(year = anio) |> mutate(parcial = TRUE)
+
 # years in the LAMBdA text extracts
 lambda_years <- \(f) unique(read_table(paste0(hist, f), show_col_types = FALSE)[[grep("year", names(read_table(paste0(hist, f), show_col_types = FALSE, n_max = 1)), ignore.case = TRUE)[1]]])
 
@@ -119,13 +143,23 @@ nat <- bind_rows(
         "Edad y sexo", "historical/dane_defunciones_1970_1978_cuadro03_*.csv, cuadro06_*.csv"),
   serie("Nacional", "Defunciones", "EEVV microdatos DANE", 1979:2023, "Edad, sexo y causa",
         "micro/Defun*.txt, nofetal*.csv", parcial = 1979),
+  serie_dane("Nacional", "Defunciones", "DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)", f_31n, s_31n),
+  serie("Nacional", "Defunciones", "DANE anuario de 1944: edad y sexo 1940-1944", 1940:1944, "Edad y sexo",
+        "historical/dane_defunciones_1940_1944_nacional_sexo_edad.csv"),
+  serie("Nacional", "Defunciones", "DANE anuario de 1957: edad y sexo por zona", 1957, "Edad y sexo",
+        "historical/dane_defunciones_1957_nacional_zona_sexo_edad.csv"),
   serie("Nacional", "Defunciones", "WPP 2024, mx y componentes de crisis (hasta 2023)", 1950:2023, "Edad y sexo",
         "reference/wpp2024_colombia_mx_pop_single_age_1950_2100.rds; wpp2024_crises_colombia_*.csv"),
   # homicides and violent deaths
   serie_csv("Nacional", "Homicidios y violencia", "Anuarios DANE, suma de departamentos",
             "department_homicides_clean_v02.csv", min_share = 0, extra_parcial = 1943:1945),
+  # few homicides told apart: many violent deaths of unknown cause, and not every department reports
+  serie("Nacional", "Homicidios y violencia", "DANE anuarios 1915-1930: homicidios por edad y sexo", hom_years(f_v15n), "Edad y sexo",
+        paste0(hist, f_v15n), parcial = hom_years(f_v15n)),
   serie("Nacional", "Homicidios y violencia", "OMS, homicidio e intención no determinada por edad", who_cause_years,
         "Edad y sexo", "reference/who_violent_age_colombia_1953-1977.csv"),
+  serie("Nacional", "Homicidios y violencia", "DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo", 1973:1978,
+        "Edad y sexo", "historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv"),
   serie("Nacional", "Homicidios y violencia", "OMS, totales de homicidio (extracto)", who_hom_years, "Por sexo",
         "reference/who/who_homicide_colombia.csv"),
   serie("Nacional", "Homicidios y violencia", "Policía Nacional, suma de jurisdicciones", 1962:2002, "Solo total",
@@ -178,6 +212,17 @@ dep <- bind_rows(
         "Edad y sexo", "historical/dane_defunciones_1968_1969_secciones_sexo_edad.csv"),
   serie("Departamental", "Defunciones", "DANE anuarios generales 1965-1967, por sección: edad y sexo", 1965:1967,
         "Edad y sexo", "historical/dane_defunciones_1965_1967_secciones_sexo_edad.csv"),
+  serie_dane("Departamental", "Defunciones", "DANE anuarios 1923-1931, por sección: edad y sexo", f_31d, s_31d),
+  serie("Departamental", "Defunciones", "DANE anuarios 1943-1944, por sección: edad, sexo y causa", 1943:1944, "Edad y sexo",
+        "historical/dane_defunciones_1943_1944_secciones_sexo_edad_capitulo.csv"),
+  serie("Departamental", "Defunciones", "DANE 1957, por sección: edad y sexo (edad estimada en el 13 % de las muertes)", 1957, "Edad y sexo",
+        "historical/dane_defunciones_1957_estimacion_secciones_sexo_edad.csv", parcial = 1957),
+  serie("Departamental", "Defunciones", "DANE boletines y anuarios 1958-1964, por sección: edad y sexo", 1958:1964, "Edad y sexo",
+        "historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv"),
+  serie("Departamental", "Homicidios y violencia", "DANE anuarios 1915-1930, por sección: homicidios por sexo", hom_years(f_v15d), "Por sexo",
+        paste0(hist, f_v15d), parcial = hom_years(f_v15d)),
+  # one or two departments a year: drawn among the sources, left out of the figure of the information available
+  serie_dane("Departamental", "Homicidios y violencia", "Anuarios departamentales 1966-1977, uno o dos departamentos por año", f_h66, s_h66),
   serie_csv("Departamental", "Homicidios y violencia", "Anuarios DANE, total y sexo",
             "department_homicides_clean_v02.csv", extra_parcial = 1943:1945),
   serie("Departamental", "Homicidios y violencia", "Anuarios DANE, causas violentas por sección (relectura 1951-1957)",
@@ -203,6 +248,8 @@ mun <- bind_rows(
   serie_csv("Municipal", "Defunciones", "Estadística vital y anuarios DANE, total y sexo",
             "municipal_deaths_clean_v03.csv", unit = "municipality"),
   serie_vitales("Municipal"),
+  serie_dane("Municipal", "Defunciones", "DANE boletines 1951-1953, solo total, 9 a 14 departamentos", f_5153, s_5153),
+  serie_dane("Municipal", "Defunciones", "DANE boletines 1961-1967, total y sexo", f_6167, s_6167),
   serie("Municipal", "Defunciones", "EEVV microdatos DANE", 1979:2023, "Edad, sexo y causa",
         "micro/Defun*.txt, nofetal*.csv", parcial = 1979),
   serie("Municipal", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2023, "Edad y sexo",
@@ -240,7 +287,17 @@ baseline2 <- as.Date("2026-11-12")
 nuevas_12 <- c("DANE Anuario de estadísticas vitales 1968-1969, por sección: edad y sexo",
                "DANE anuarios generales 1965-1967, por sección: edad y sexo",
                "Censo 1973, muestra de avance: edad simple y sexo por sección (OCR)",
-               "Anuarios DANE, causas violentas por sección (relectura 1951-1957)")
+               "Anuarios DANE, causas violentas por sección (relectura 1951-1957)",
+               # transcribed in December 2026
+               "DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)", "DANE anuario de 1944: edad y sexo 1940-1944",
+               "DANE anuario de 1957: edad y sexo por zona", "DANE anuarios 1915-1930: homicidios por edad y sexo",
+               "DANE anuarios 1923-1931, por sección: edad y sexo", "DANE anuarios 1943-1944, por sección: edad, sexo y causa",
+               "DANE 1957, por sección: edad y sexo (edad estimada en el 13 % de las muertes)",
+               "DANE boletines y anuarios 1958-1964, por sección: edad y sexo", "DANE anuarios 1915-1930, por sección: homicidios por sexo",
+               "Anuarios departamentales 1966-1977, uno o dos departamentos por año",
+               "DANE boletines 1951-1953, solo total, 9 a 14 departamentos", "DANE boletines 1961-1967, total y sexo")
+stopifnot(nuevas_12 %in% avail$serie)
+solo_fuentes <- "Anuarios departamentales 1966-1977, uno o dos departamentos por año"
 avail <- avail |> mutate(antes_12 = !serie %in% nuevas_12)
 
 # ---------------------------------------------------------------------------
@@ -255,6 +312,7 @@ avail <- avail |> mutate(antes_12 = !serie %in% nuevas_12)
 # still being extracted from their PDF do not count; where they would raise the
 # level a hollow outline is drawn. Years after 2023 are not drawn.
 compute_info <- function(av) {
+  av <- filter(av, !serie %in% solo_fuentes)
   contrib <- map_dfr(seq_along(niveles), \(i) {
     av |> filter(as.integer(nivel) >= i, year <= 2023,
                  as.integer(nivel) == i | dominio != "Tablas de vida") |>
@@ -328,7 +386,7 @@ facet_nivel <- list(
 # figure 1: one row per level and domain; empty rows stay visible as grey
 lab_agregable <- "Franja inferior: el mismo detalle existe a un nivel geográfico más fino y se puede agregar"
 lab_extraccion <- "Contorno: mejora posible, documento ya en el proyecto y en extracción"
-lab_parcial <- "Punto: cobertura parcial del año (menos del 80 % de las unidades, año corto o concepto distinto)"
+lab_parcial <- "Punto: cobertura parcial del año (menos del 80 % de las unidades, año corto, concepto distinto o edad estimada en parte)"
 # a dot on the tiles of the years with partial coverage; white with a black rim so that it reads on every blue
 dot_parcial <- \(d) geom_point(data = filter(d, parcial), aes(shape = lab_parcial), fill = "white", colour = "black",
                                size = 0.9, stroke = 0.3)
@@ -415,7 +473,7 @@ p_new <- ggplot(info_p, aes(x = year, y = dominio_f)) +
        title = paste0("Qué información es nueva desde el lunes ", format(baseline, "%Y-%m-%d"), " y desde el ", format(baseline2, "%Y-%m-%d")),
        subtitle = "Gris: ya se tenía antes del 9. Azul: nueva entre el 9 y el 12. Naranja: nueva desde el 12. Nuevo = ese año no había nada a ese nivel o ahora hay más desagregación; el tono marca la desagregación",
        caption = paste0("Antes del 9: microdatos EEVV 1979-2023, proyecciones DANE, UCDP, tablas de vida DANE, OMS, WPP 2024, anuarios transcritos (total y sexo) y serie policial (total).\n",
-                        "Desde el 12: defunciones por sección, edad y sexo 1965-1969 (anuarios DANE) y población por sección, edad y sexo 1973 (censo, muestra de avance).\n",
+                        "Desde el 12: defunciones por sección, edad y sexo 1923-1931, 1943-1944 y 1957-1969, municipales 1951-1953 y 1961-1967, homicidios 1915-1930 (anuarios y boletines DANE) y población por sección, edad y sexo 1973 (censo, muestra de avance).\n",
                         "Los datos municipales se agregan a departamento y nación, y los departamentales a nación; las tablas de vida no se agregan. Hasta 2023. Script: code/32_data_availability.R")) +
   theme_avail + facet_nivel
 ggsave("figures/inventory/data_availability_information_new.png", p_new, width = 14, height = 9.4, dpi = 200, bg = "white")

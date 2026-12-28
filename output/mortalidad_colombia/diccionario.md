@@ -39,7 +39,7 @@ Por (nivel, unidad, año, causa) se elige **una** fuente para todo el grupo tota
 1. EEVV microdatos 1979-2023 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial).
 2. Registro de defunciones 1970-1978: cuadro 2 (por sección y sexo, 1970-1984) y cuadro 1 (total nacional 1915-1984).
 3. Estadística vital 1958-1960 (cuadros departamental y municipal) y anuarios 1965-1967 y 1968-1969 (fila `all` = todas las edades).
-4. Boletines 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965.
+4. Boletines 1951-1953 y 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965 y, en algunos departamentos, 1966-1977 (anuarios departamentales).
 5. OMS (totales nacionales por sexo, 1953-2023). 6. LAMBdA (suma de edades, 1926-2015, solo todas las causas). 7. Policía Nacional (homicidios, 1962-2002). 8. Suma nacional de los homicidios departamentales de col_gap (parcial; solo cuando no hay nada mejor).
 
 Reglas: (a) una celda tiene una sola fuente: nunca se combinan fuentes dentro de un grupo; (b) si la ganadora solo trae total y una fuente inferior trae sexos con **exactamente el mismo total**, se usa esa (es la misma cifra publicada; la nota lo dice); (c) si los sexos de una fuente no suman su total se conserva el total y las filas de sexo quedan `parcial` con nota; (d) en años con unidades agrupadas, ver convención territorial.
@@ -53,7 +53,7 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 
 - `todas`: todas las defunciones no fetales registradas por la fuente.
 - `homicidio` en las EEVV: código 101 de la Lista 105 Colombia de DANE (agresiones; CIE-9 E960-E969 hasta 1997, CIE-10 X85-Y09 desde 1998), igual que `dx_h` en `code/02_summarise_deaths.R` y `dx_homicide` en `code/11_shared_dataset.R`. No incluye intención indeterminada (102) ni intervención legal (103).
-- Homicidio en otras fuentes: el que publica cada una (OMS: agresiones; col_gap 1923-1965: homicidios de los anuarios, con las excepciones de 1943-1945, años en que la fuente es `muertes violentas accidentales`, marcados parcial; Policía: homicidios registrados por la Policía, no del registro civil).
+- Homicidio en otras fuentes: el que publica cada una (OMS: agresiones; col_gap 1923-1965: homicidios de los anuarios, con las excepciones de 1943-1945, años en que la fuente es `muertes violentas accidentales`, marcados parcial; anuarios departamentales 1966-1977: causa 148, homicidio e intervención legal; las muertes de la causa 149, en las que se ignora la intención, no se suman y van en la nota; Policía: homicidios registrados por la Policía, no del registro civil).
 - Las EEVV son por **lugar de ocurrencia** de la defunción; el Registro y los anuarios, por la sección donde se registró; no es residencia.
 - Las EEVV incluyen defunciones de sexo no registrado en el total (nota); el subregistro del Caribe antes de 1998 no se corrige.
 
@@ -63,15 +63,16 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 |---|---|---|---|---|---|
 | nacional | homicidio | 1915-2023 | 89 | 255 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933, 1934, 1935, 1937, 1941, 1942, 1943, 1944, 1945, 1950 |
 | nacional | todas | 1915-2023 | 109 | 301 | ninguno |
-| departamental | homicidio | 1915-2023 | 89 | 6338 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933, 1934, 1935, 1937, 1941, 1942, 1943, 1944, 1945, 1950 |
+| departamental | homicidio | 1915-2023 | 89 | 6362 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933, 1934, 1935, 1937, 1941, 1942, 1943, 1944, 1945, 1950 |
 | departamental | todas | 1915-2023 | 109 | 7927 | ninguno |
 | municipal | homicidio | 1979-2023 | 45 | 142908 | ninguno |
-| municipal | todas | 1924-2023 | 66 | 194649 | 1933, 1934, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978 |
+| municipal | todas | 1924-2023 | 69 | 196227 | 1933, 1934, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1954, 1955, 1956, 1957, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978 |
 
 ## Fuentes cargadas (tabla `_fuentes`)
 
 | variante | fuente_id | años | filas | filas elegidas |
 |---|---|---|---|---|
+| ane_57 | dane_anuarios | 1957-1957 | 51 | 0 |
 | ane_5864 | dane_anuarios | 1958-1964 | 408 | 3 |
 | ane_6567 | dane_anuarios | 1965-1967 | 198 | 198 |
 | ane_6869 | dane_anuarios | 1968-1969 | 192 | 192 |
@@ -79,9 +80,12 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 | ane_d43 | dane_anuarios | 1943-1944 | 90 | 90 |
 | ane_h15 | dane_anuarios | 1915-1930 | 285 | 81 |
 | ane_h15n | dane_anuarios | 1915-1930 | 21 | 21 |
+| ane_h66 | dane_anuarios | 1966-1977 | 30 | 30 |
 | ane_n15 | dane_anuarios | 1915-1931 | 37 | 10 |
 | ane_n40 | dane_anuarios | 1940-1944 | 15 | 12 |
+| ane_t66 | dane_anuarios | 1966-1975 | 11 | 0 |
 | bol_mun | dane_boletines | 1961-1967 | 18735 | 18735 |
+| bol_mun51 | dane_boletines | 1951-1953 | 1578 | 1578 |
 | eevv | dane_eevv | 1979-2023 | 294960 | 294870 |
 | gap_dep | dane_anuarios | 1915-1984 | 4252 | 2266 |
 | gap_hom | dane_anuarios | 1923-1965 | 1476 | 1337 |
@@ -89,7 +93,7 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 | gap_mun | dane_anuarios | 1924-1960 | 32949 | 25524 |
 | gap_nat | dane_anuarios | 1923-1984 | 180 | 84 |
 | lambda | lambda | 1926-2015 | 228 | 6 |
-| policia | policia_homicidios | 1962-2002 | 1314 | 486 |
+| policia | policia_homicidios | 1962-2002 | 1314 | 480 |
 | reg_c1 | dane_registro_def_1970_1978 | 1915-1984 | 70 | 12 |
 | reg_c2 | dane_registro_def_1970_1978 | 1970-1984 | 1134 | 750 |
 | vit_dep | dane_vitales_1958_1960 | 1958-1960 | 55 | 0 |
@@ -104,9 +108,10 @@ Columnas: nivel, cod, unidad, anio, sexo (`total`, `hombres`, `mujeres`), poblac
 
 ## Vacíos conocidos
 
-- Antes de 1979 no hay datos municipales salvo 1924-1936 (col_gap, con vacíos), 1958-1960 y 1961-1967 (boletines, provisionales).
+- Antes de 1979 no hay datos municipales salvo 1924-1936 (col_gap, con vacíos), 1951-1953 (boletines, provisionales, sin sexo y solo 10, 9 y 14 departamentos), 1958-1960 y 1961-1967 (boletines, provisionales).
 - 1978 no existe en las EEVV; 1979 es un año corto.
-- Homicidio departamental 1966-1978 solo en la Policía (jurisdicciones, no departamentos; Antioquia, Cundinamarca y Valle sin su área metropolitana).
+- Homicidio departamental 1966-1978: registro civil solo en Bogotá 1966-1971, Risaralda 1972, Santander y Norte de Santander 1974-1975 y Valle 1977; en lo demás, la Policía (jurisdicciones, no departamentos; Antioquia, Cundinamarca y Valle sin su área metropolitana). Las dos fuentes no son comparables: el paso de una a otra en una misma unidad no es un cambio real.
+- Las jurisdicciones de Policía sin cod (Metropolitana Bogotá, Magdalena Medio, etc.) son filas aparte: sumarlas con los departamentos del registro civil duplica muertes (por ejemplo, Bogotá 1962-1971).
 - Homicidio nacional antes de 1953: total de los anuarios en 1915, 1923, 1924 y 1927-1930, y suma de los departamentos de col_gap en los demás años; siempre parcial.
 - Homicidio 1943-1945: no hay. Los anuarios juntan homicidios, suicidios y accidentes; esas cifras están solo en `_fuentes`, sin elegir.
 - Total nacional de 1920 y 1930: se usa el del anuario, que es la suma de las edades (83 099 y 94 125); el Registro 1970-1978 da 83 999 y 94 025.

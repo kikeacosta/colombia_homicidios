@@ -325,8 +325,7 @@ bad_coll <- "copied|estimate|Estimate|No genuine"
 f_nd <- G("national_deaths_clean_v03.csv")
 nd <- read_delim(f_nd, delim = ";", show_col_types = FALSE, name_repair = "minimal")[, 1:7] |> filter(data_available == 1)
 S$gap_nat <- as_long(nd |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres = male, mujeres = female),
-                     "todas", "gap_nat", 4, "dane_anuarios", f_nd,
-                     demote = \(a) a == 1943)   # men 68,437 in the transcription, 85,465 in the yearbook
+                     "todas", "gap_nat", 4, "dane_anuarios", f_nd)
 # departmental deaths: split file where the unit appears separately, aggregated file for pooled years
 f_ag <- G("department_deaths_clean_v06_territories_aggregated.csv")
 f_sp <- G("department_deaths_clean_v06_territories_split.csv")
@@ -373,6 +372,17 @@ S$ane_d43 <- as_long(d43 |> transmute(nivel = "departamental", cod, unidad = dep
                                       nota = cat_note(if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA),
                                                       if_else(bloqueada, "no seleccionado: las unidades se publican por separado este año (archivo split)", NA), hist_nota(cod, year))),
                      "todas", "ane_d43", 3.9, "dane_anuarios", f_d43)
+# 1957 by section: only the published all-age totals of the file that estimates the ages (script 61); low rank, to compare
+f_57 <- paste0(H, "dane_defunciones_1957_estimacion_secciones_sexo_edad.csv")
+d57 <- rd(f_57) |> filter(age == "all", !cod_dpto %in% "00") |> mutate(cod = coalesce(cod_dpto, "TN")) |>
+  left_join(split_decomposes |> select(year = anio, use_split), by = "year")
+stopifnot(all(d57$status == "published"))
+S$ane_57 <- as_long(d57 |> transmute(nivel = "departamental", cod, unidad = dep_name(cod), anio = year, total, hombres = male, mujeres = female, nombre_fuente = unit,
+                                     bloqueada = cod == "TN" & use_split %in% TRUE,
+                                     nota = cat_note(if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA),
+                                                     if_else(bloqueada, "no seleccionado: las unidades se publican por separado este año (archivo split)", NA), hist_nota(cod, year),
+                                                     "total publicado del año completo (el archivo solo estima la edad)")),
+                    "todas", "ane_57", 4.15, "dane_anuarios", f_57)
 # municipal deaths
 f_md <- G("municipal_deaths_clean_v03.csv")
 md <- read_csv(f_md, show_col_types = FALSE, col_types = cols(dane_code = "d", year = "d", total = "d", male = "d", female = "d",
