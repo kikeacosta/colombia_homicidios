@@ -12,7 +12,9 @@
 # input : the replicates on the Drive (1.5 GB), read once and cached in
 #         data_input/conflict/verdata_homicidios_conflicto_municipio_1985-2018.csv.gz
 # output: appends the cause to output/mortalidad_colombia/mortalidad_colombia{,_fuentes,_edad,_edad_fuentes}.csv.gz
-#         (rows of this cause are replaced, so the script can be run again), and verification_conflicto.csv
+#         (rows of this cause are replaced, so the script can be run again), and verification_conflicto.csv.
+#         Each table is read, checked against the number of lines of the file, written to a temporary file and
+#         checked again before it replaces the original: read_csv once lost a block of ~2,200 rows without an error.
 # Run from the project root, AFTER code/60 and code/61, which rewrite those files.
 
 suppressPackageStartupMessages({ library(dplyr); library(tidyr); library(readr); library(data.table) })
@@ -75,14 +77,38 @@ sexo_rows <- levels3 |> summarise(def_registradas = sum(victimas), .by = c(nivel
 sexo_rows <- bind_rows(sexo_rows, sexo_rows |> summarise(def_registradas = sum(def_registradas), .by = c(nivel, cod, anio)) |> mutate(sexo = "total")) |>
   mutate(edad = "total") |> stamp() |> arrange(nivel, cod, anio, sexo)
 
+# lines of a compressed file, counted without the csv reader (no field of these tables has a line break)
+count_lines <- function(path) {
+  con <- gzfile(path, "rb"); on.exit(close(con)); n <- 0
+  while (length(b <- readBin(con, "raw", 2^24)) > 0) n <- n + sum(b == as.raw(10L))
+  n
+}
+# stops if the table read does not have every row of the file, or has broken rows
+check_read <- function(d, path) {
+  esperadas <- count_lines(path) - 1
+  valor <- d$def_registradas[!is.na(d$def_registradas)]
+  rotas <- sum(!d$nivel %in% c("nacional", "departamental", "municipal")) + sum(is.na(suppressWarnings(as.numeric(valor))))
+  if (nrow(d) != esperadas || nrow(problems(d)) > 0 || rotas > 0)
+    stop(basename(path), ": se leyeron ", nrow(d), " filas de ", esperadas, ", con ", rotas,
+         " valores rotos. El archivo no se ha cambiado: volver a correr el script y, si se repite, regenerar la tabla con code/60 o code/61.", call. = FALSE)
+}
 append_to <- function(file, rows) {
   path <- file.path(od, file)
   if (!file.exists(path)) return(invisible(NULL))
-  old <- read_csv(path, col_types = cols(.default = "c"), na = "") |> filter(causa != "homicidio_conflicto")
+  old <- read_csv(path, col_types = cols(.default = "c"), na = "")
+  check_read(old, path)
+  old <- old |> filter(causa != "homicidio_conflicto")
   new <- rows |> mutate(across(everything(), as.character))
   if ("elegida" %in% names(old)) new$elegida <- "TRUE"
   falta <- setdiff(names(old), names(new)); new[falta] <- NA_character_
-  write_csv(bind_rows(old, new[names(old)]), gzfile(path), na = "")
+  tmp <- paste0(path, ".tmp")
+  write_csv(bind_rows(old, new[names(old)]), gzfile(tmp), na = "")
+  escritas <- count_lines(tmp) - 1
+  if (escritas != nrow(old) + nrow(new)) {
+    file.remove(tmp)
+    stop(file, ": se escribieron ", escritas, " filas de ", nrow(old) + nrow(new), ". El archivo no se ha cambiado.", call. = FALSE)
+  }
+  if (!file.rename(tmp, path)) stop(file, ": no se pudo reemplazar; la tabla nueva está en ", tmp, call. = FALSE)
   cat(file, ": ", nrow(old), " filas previas + ", nrow(new), " de homicidio_conflicto\n", sep = "")
 }
 append_to("mortalidad_colombia.csv.gz", sexo_rows)
