@@ -72,6 +72,7 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 
 | variante | fuente_id | años | filas | filas elegidas |
 |---|---|---|---|---|
+| ane_57 | dane_anuarios | 1957-1957 | 51 | 0 |
 | ane_5864 | dane_anuarios | 1958-1964 | 408 | 3 |
 | ane_6567 | dane_anuarios | 1965-1967 | 198 | 198 |
 | ane_6869 | dane_anuarios | 1968-1969 | 192 | 192 |

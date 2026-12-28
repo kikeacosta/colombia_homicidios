@@ -240,7 +240,7 @@ atlantico;1939;4772;NA;NA;1;0;;;;;;
 atlantico;1940;4442;2198;2244;1;1;;;;;;
 atlantico;1941;3851;1957;1894;1;1;;;;;;
 atlantico;1942;4290;2171;2119;1;1;;;;;;
-atlantico;1943;5335;2745;2590;1;1;;;;;LD_70104_1943_EJ_2.PDF;
+atlantico;1943;5335;2707;2628;1;1;;;1;Corrected 2026-12-28: the sexes (2745 men, 2590 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1943_EJ_2.PDF;
 atlantico;1944;4621;2362;2259;1;1;;;;;LD_70104_1944_EJ_2.PDF;
 atlantico;1945;4334;2191;2143;1;1;;;;;;
 atlantico;1946;4318;2202;2116;1;1;;;;;;
@@ -383,7 +383,7 @@ bolivar;1940;7005;3557;3448;1;1;;;;;;
 bolivar;1941;6457;3322;3135;1;1;;;;;;
 bolivar;1942;6444;3315;3129;1;1;;;;;;
 bolivar;1943;8374;4305;4069;1;1;;;;;LD_70104_1943_EJ_2.PDF;
-bolivar;1944;8671;4508;4163;1;1;;;;;LD_70104_1944_EJ_2.PDF;
+bolivar;1944;8671;4510;4161;1;1;;;1;Corrected 2026-12-28: the sexes (4508 men, 4163 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1944_EJ_2.PDF;
 bolivar;1945;7048;3612;3436;1;1;;;;;;
 bolivar;1946;6464;3416;3048;1;1;;;;;;
 bolivar;1947;4414;2354;2060;1;1;;;;;;
@@ -897,7 +897,7 @@ cundinamarca;1939;21922;NA;NA;1;0;;;;;;
 cundinamarca;1940;19380;9715;9665;1;1;;;;;;
 cundinamarca;1941;20676;10370;10306;1;1;;;;;;
 cundinamarca;1942;21351;10693;10658;1;1;;;;;;
-cundinamarca;1943;22669;11485;11184;1;1;;;;;LD_70104_1943_EJ_2.PDF;
+cundinamarca;1943;22669;11484;11185;1;1;;;1;Corrected 2026-12-28: the sexes (11485 men, 11184 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1943_EJ_2.PDF;
 cundinamarca;1944;23051;11655;11396;1;1;;;;;LD_70104_1944_EJ_2.PDF;
 cundinamarca;1945;23220;11720;11500;1;1;;;;;;
 cundinamarca;1946;23071;11564;11507;1;1;;;;;;
@@ -1071,7 +1071,7 @@ intendencias_y_comisarias;1939;2443;NA;NA;1;0;;;;;;amazonas, arauca, caqueta, ch
 intendencias_y_comisarias;1940;1964;1038;926;1;1;;;;;;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
 intendencias_y_comisarias;1941;3046;1665;1381;1;1;;;1;Year-to-year change is exceptionally high (55.1% vs. previous year).;;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
 intendencias_y_comisarias;1942;3273;1746;1527;1;1;;;;;;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
-intendencias_y_comisarias;1943;3283;1756;1527;1;1;;;;;LD_70104_1943_EJ_2.PDF;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
+intendencias_y_comisarias;1943;3283;1754;1529;1;1;;;1;Corrected 2026-12-28: the sexes (1756 men, 1527 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1943_EJ_2.PDF;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
 intendencias_y_comisarias;1944;3573;1908;1665;1;1;;;;;LD_70104_1944_EJ_2.PDF;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
 intendencias_y_comisarias;1945;3109;1680;1429;1;1;;;;;;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
 intendencias_y_comisarias;1946;3129;1728;1401;1;1;;;;;;amazonas, arauca, caqueta, choco, la_guajira, meta, putumayo, san_andres_y_providencia, vaupes, vichada
@@ -1355,7 +1355,7 @@ narino;1939;10092;NA;NA;1;0;;;;;;
 narino;1940;8616;4433;4183;1;1;;;;;;
 narino;1941;9036;4670;4366;1;1;;;;;;
 narino;1942;9000;4643;4357;1;1;;;;;;
-narino;1943;8475;4387;4088;1;1;;;;;LD_70104_1943_EJ_2.PDF;
+narino;1943;8475;4397;4078;1;1;;;1;Corrected 2026-12-28: the sexes (4387 men, 4088 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1943_EJ_2.PDF;
 narino;1944;7655;3946;3709;1;1;;;;;LD_70104_1944_EJ_2.PDF;
 narino;1945;6731;3491;3240;1;1;;;;;;
 narino;1946;8220;4223;3997;1;1;;;;;;
@@ -1770,7 +1770,7 @@ tolima;1940;8548;4418;4130;1;1;;;;;;
 tolima;1941;9213;4790;4423;1;1;;;;;;
 tolima;1942;9378;4772;4606;1;1;;;;;;
 tolima;1943;10564;5574;4990;1;1;;;;;LD_70104_1943_EJ_2.PDF;
-tolima;1944;10545;5516;5029;1;1;;;;;LD_70104_1944_EJ_2.PDF;
+tolima;1944;10545;5506;5039;1;1;;;1;Corrected 2026-12-28: the sexes (5516 men, 5029 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1944_EJ_2.PDF;
 tolima;1945;10079;5187;4892;1;1;;;;;;
 tolima;1946;11231;5749;5482;1;1;;;;;;
 tolima;1947;10369;5350;5019;1;1;;;;;;
@@ -1841,7 +1841,7 @@ valle_del_cauca;1940;11722;6195;5527;1;1;;;;;;
 valle_del_cauca;1941;12610;6620;5990;1;1;;;;;;
 valle_del_cauca;1942;13170;6779;6391;1;1;;;;;;
 valle_del_cauca;1943;14614;7721;6893;1;1;;;;;LD_70104_1943_EJ_2.PDF;
-valle_del_cauca;1944;14482;7737;6745;1;1;;;;;LD_70104_1944_EJ_2.PDF;
+valle_del_cauca;1944;14482;7747;6735;1;1;;;1;Corrected 2026-12-28: the sexes (7737 men, 6745 women) did not add up to the 18 cause chapters of the yearbook, whose sum gives the printed national total by sex;LD_70104_1944_EJ_2.PDF;
 valle_del_cauca;1945;15023;7987;7036;1;1;;;;;;
 valle_del_cauca;1946;16270;8695;7575;1;1;;;;;;
 valle_del_cauca;1947;14219;7546;6673;1;1;;;;;;
