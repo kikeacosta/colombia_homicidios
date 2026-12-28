@@ -1,0 +1,40 @@
+code,cause,sex,ANTIOQUIA,ATLANTICO,BOLIVAR,BOYACA,CALDAS,CAUCA,CUNDINAMARCA,HUILA,MAGDALENA,NARINO,NORTE_DE_SANTANDER,SANTANDER,TOLIMA,VALLE,CHOCO,META,SAN_ANDRES,ARAUCA,CAQUETA,PUTUMAYO,TOTAL
+165,Suicidio por ingerir venenos sólidos o líquidos,H,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+165,Suicidio por ingerir venenos sólidos o líquidos,M,0,0,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,3
+165,Suicidio por ingerir venenos sólidos o líquidos,T,0,0,0,0,1,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,4
+166,Absorción voluntaria de sustancias corrosivas,H,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3
+166,Absorción voluntaria de sustancias corrosivas,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+166,Absorción voluntaria de sustancias corrosivas,T,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,3
+168,Suicidio por ahorcamiento o estrangulación,H,2,0,0,0,1,0,0,0,0,1,0,0,2,1,0,0,0,0,0,0,7
+168,Suicidio por ahorcamiento o estrangulación,M,2,0,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,0,0,0,5
+168,Suicidio por ahorcamiento o estrangulación,T,4,0,0,0,1,0,0,0,0,2,0,0,2,3,0,0,0,0,0,0,12
+170,Suicidio por arma de fuego,H,4,1,0,0,1,0,10,0,0,0,3,0,0,22,0,0,0,0,0,0,41
+170,Suicidio por arma de fuego,M,2,1,0,0,0,0,3,0,0,0,0,0,0,1,0,0,0,0,0,0,7
+170,Suicidio por arma de fuego,T,6,2,0,0,1,0,13,0,0,0,3,0,0,23,0,0,0,0,0,0,48
+171,Suicidio por instrumento trinchante o punzante,H,2,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,6
+171,Suicidio por instrumento trinchante o punzante,M,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+171,Suicidio por instrumento trinchante o punzante,T,3,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,7
+174,Otros suicidios,H,8,3,0,40,5,4,0,3,0,0,0,4,7,1,0,0,0,0,0,0,75
+174,Otros suicidios,M,2,0,0,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40
+174,Otros suicidios,T,10,3,0,78,5,4,0,3,0,0,0,4,7,1,0,0,0,0,0,0,115
+197,Homicidio por armas de fuego,H,29,0,4,0,7,3,0,0,0,11,27,15,5,35,0,3,1,0,0,0,140
+197,Homicidio por armas de fuego,M,6,1,1,0,0,2,0,0,0,0,2,4,0,4,0,1,0,0,0,0,21
+197,Homicidio por armas de fuego,T,35,1,5,0,7,5,0,0,0,11,29,19,5,39,0,4,1,0,0,0,161
+198,Homicidio por instrumento trinchante o punzante,H,5,0,0,0,6,7,0,0,0,11,3,18,4,27,0,3,0,0,0,0,84
+198,Homicidio por instrumento trinchante o punzante,M,10,0,0,0,0,0,0,0,0,1,1,0,0,4,0,0,0,0,0,0,16
+198,Homicidio por instrumento trinchante o punzante,T,15,0,0,0,6,7,0,0,0,12,4,18,4,31,0,3,0,0,0,0,100
+199,Homicidio por otros medios,H,13,0,0,0,16,2,46,2,0,3,0,0,2,13,0,0,0,0,2,0,99
+199,Homicidio por otros medios,M,5,0,0,0,0,0,3,1,0,0,0,0,0,2,0,0,0,0,0,0,11
+199,Homicidio por otros medios,T,18,0,0,0,16,2,49,3,0,3,0,0,2,15,0,0,0,0,2,0,110
+200,Infanticidio,H,0,0,0,0,0,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,3
+200,Infanticidio,M,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+200,Infanticidio,T,0,0,0,0,0,0,5,0,0,0,0,0,0,1,0,0,0,0,0,0,6
+202,Otras violencias exteriores,H,0,0,0,0,3,8,1,0,0,2,0,0,0,2,0,0,0,0,0,0,16
+202,Otras violencias exteriores,M,0,1,0,0,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,7
+202,Otras violencias exteriores,T,0,1,0,0,6,10,2,0,0,2,0,0,0,2,0,0,0,0,0,0,23
+203,Muertes violentas por causas desconocidas,H,56,0,0,0,5,0,136,0,0,3,8,60,0,6,0,2,0,0,0,0,276
+203,Muertes violentas por causas desconocidas,M,16,0,0,0,0,1,43,0,0,2,5,6,0,4,0,1,0,0,0,1,79
+203,Muertes violentas por causas desconocidas,T,72,0,0,0,5,1,179,0,0,5,13,66,0,10,0,3,0,0,0,1,355
+,TOTAL CAPITULO,H,262,27,4,93,83,46,387,45,0,91,47,97,42,218,6,25,2,0,8,11,1494
+,TOTAL CAPITULO,M,137,13,1,68,20,18,121,16,0,40,9,24,10,55,1,4,1,0,3,3,544
+,TOTAL CAPITULO,T,399,40,5,161,103,64,508,61,0,131,56,121,52,273,7,29,3,0,11,14,2038

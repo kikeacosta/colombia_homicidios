@@ -1,0 +1,261 @@
+---
+title: "Estado del proyecto: qué está hecho, qué falta y qué se puede mejorar"
+date: 2026-12-28
+lang: es
+maxwidth: 68em
+header-includes: |
+  <style>
+  table { font-size: 0.92em; margin: 1em 0; }
+  th, td { padding: 0.3em 0.7em; vertical-align: top; }
+  </style>
+---
+
+# 1. En breve
+
+- **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y la reconstrucción demográfica necesita unificar criterios.
+- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1958–1964, las municipales de 1961–1967 y la mayor parte de lo nuevo de España no entran todavía en ningún modelo.
+- **La mejora más prometedora para Colombia ya se puede hacer:** usar la razón de sexos de las muertes de 15–44 años en lugar de la de todas las edades. En una prueba rápida para 1958–1965, el error mediano bajó de 37 % a 24 % (sección 3.2).
+- **En España, la cifra de la guerra bajó al corregir la inscripción tardía:** de 280.000–300.000 a 235.000–265.000 muertes violentas. Queda sin explicar la diferencia con Salas (sección 5).
+- **Lo más valioso por buscar:** homicidios por departamento de 1966–1978, los años de anuarios que faltan antes de 1951, y los microdatos censales de 1973 a 2005.
+
+| Componente | Estado | Lo que más falta |
+|---|---|---|
+| 1. Reconstrucción demográfica de Colombia | Completa a nivel nacional (1950–2023); por departamento solo desde 1985 | Ajuste departamental antes de 1985; un solo criterio de subregistro |
+| 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo | Usar la edad; calibrar intervalos; resolver 1966–1978 |
+| 3. Validación en América | Terminada en lo esencial | Intervalos hacia atrás; prueba totalmente fuera de muestra |
+| 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Medir mejor el efecto del hambre; explicar la diferencia con Salas |
+| 5. Datos y biblioteca del DANE | Muy avanzada | Guardar en el repositorio lo extraído; unos 170 PDF por descargar |
+
+**Cómo leer este documento.** Los errores, coberturas y totales vienen de los informes del proyecto. Lo que comprobé hoy en los archivos es qué datos lee cada script, la cobertura de los anuarios, la prueba de 15–44 años y el estado de la biblioteca del DANE. No volví a correr los modelos.
+
+# 2. Componente 1: reconstrucción demográfica de Colombia
+
+## Qué está hecho
+
+- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo.
+- **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2; Naciones Unidas (WPP 2024) da 62,4.
+- **Serie ajustada por departamento 1985–2023**, en 29 unidades.
+- **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
+
+## Qué falta
+
+| Pendiente | Por qué importa |
+|---|---|
+| Volver a correr el script 60 | Las cifras de Caquetá de 1961 y 1962 se corrigieron el 24 de diciembre. El efecto se limita al archivo de fuentes |
+| Incorporar a la base las edades de 1940–1944 y 1958–1964, y las muertes municipales de 1961–1967 | Los scripts 60 y 61 no las leen |
+| Escoger un solo criterio para el subregistro de muertes violentas | Los scripts 42 y 67 usan reglas distintas y difieren entre 3 % y 12 % |
+| Revisar el script 53 | Está marcado como primera versión. Además, mezcla conceptos en 1943–1945 (ver el recuadro) |
+
+> **Problema en 1943–1945.** El script 53 toma como muertes violentas 4.577, 7.478 y 5.214 en esos años, frente a 1.277 en 1940 y 1.184 en 1946. No es un pico de violencia: esos años el anuario suma homicidios, suicidios y accidentes. En 1944 incluye además 2.855 menores de un mes que parecen mal clasificados. El modelo principal de homicidios (script 65) excluye esos tres años y no se ve afectado. Ningún otro script lee la salida del 53.
+
+## Mejoras posibles con los datos disponibles
+
+1. **Llevar el ajuste departamental hacia atrás, de 1985 a 1951–1964.** Ya hay población por edad y departamento de los censos de 1951, 1964 y 1973 (este último, de la muestra de avance), y defunciones por edad de 1958 a 1978. Es la pieza que falta justo donde más se necesita. Límite: no hay muertes por edad y departamento de 1951–1957, y la migración interna afecta el método. Para la migración ya hay cuadros de 1951, 1964 y 1973.
+2. **Usar la población reconstruida como denominador de las tasas de homicidio.** Los censos omiten entre 4 % y 12 % de la población y hoy no se corrige.
+3. **Usar la mortalidad por causa de LAMBdA (1953–2009)** como contraste en los años sin datos de la OMS.
+
+# 3. Componente 2: homicidios de Colombia
+
+## Qué está hecho
+
+- **Modelo departamental 1915–2019** (script 65), en 15 unidades. Combina anuarios, Policía, estadísticas vitales y la razón de sexos de las defunciones.
+- **Homicidios registrados estimados:** 22.500 en 1915–1945, 81.400 en 1946–1965, 73.800 en 1966–1978, 373.900 en 1979–1997 y 475.500 en 1998–2019.
+- **Paso de registrados a totales** desde 1950 (script 67), reparto municipal de 1958–1960 (script 66) y comparación con un modelo más simple.
+
+Error mediano al ocultarle al modelo los homicidios de cada periodo:
+
+| Periodo oculto | Sin razón de sexos | Con razón de sexos |
+|---|---|---|
+| 1946–1953 | 41 % | 40 % |
+| 1954–1965 | 23 % | 21 % |
+| 1979–1984 | 19 % | 20 % |
+| 1985–1997 | 20 % | 9 % |
+| 1998–2010 | 16 % | 7 % |
+
+**Lectura:** desde 1985 funciona bien. Antes, la razón de sexos casi no aporta y el resultado depende de los anuarios.
+
+## Qué tan cubierto está el periodo de los anuarios
+
+Combinaciones de unidad y año con homicidios publicados, de las 15 unidades del modelo:
+
+| Años | Con dato | Sin dato |
+|---|---|---|
+| 1923–1935 | 75 | 120 |
+| 1936–1942 | 58 | 47 |
+| 1943–1945 | 0 | 45 |
+| 1946–1950 | 60 | 15 (todo 1950) |
+| 1951–1957 | 105 | 0 |
+| 1958–1965 | 119 | 1 |
+
+## Qué falta
+
+- **1966–1978 no se puede validar.** No hay homicidios por departamento en las estadísticas vitales. El modelo depende de la Policía, cuya serie tiene un salto en 1969.
+- **Los intervalos son demasiado estrechos hacia atrás.** Los del 90 % cubren cerca del 65 %.
+- **Los picos de La Violencia salen aplanados** entre 12 % y 16 %, y 1949 se lee como error en Santander y Valle porque no hay dato de 1950.
+- **1915–1922 no debe usarse.**
+- **Desde 1950, los totales no incluyen** las muertes del conflicto sin registrar ni las desapariciones.
+- **El README describe solo el modelo municipal antiguo.**
+
+## Mejoras posibles con los datos disponibles
+
+### 3.1 Limitación de fondo
+
+Antes de 1978 los homicidios eran entre 2 % y 5 % de todas las muertes, y la señal se pierde. Entre los 15 y los 44 años eran entre 10 % y 23 %, según los datos nacionales de la OMS. A esas edades la señal es entre cuatro y seis veces mayor.
+
+### 3.2 Prueba rápida: razón de sexos a los 15–44 años
+
+Con los datos nuevos por edad predije los homicidios de cada departamento en 1958–1965 a partir de los demás departamentos, con una regresión sencilla. Son 14 unidades y 110 observaciones; excluí Valle 1959 por atípico.
+
+| Prueba | Todas las edades | 15–44 años |
+|---|---|---|
+| Dejar fuera un departamento | 37 % | 24 % |
+| Dejar fuera un año | 35 % | 21 % |
+
+Con Valle 1959 incluido, la mejora se mantiene (36 % y 24 % en la primera prueba).
+
+**Cautelas:**
+
+- No mejora en todas partes. Gana en 12 de 14 unidades, sobre todo en Nariño, Atlántico, Bolívar y Boyacá. Empeora en Caldas (de 10 % a 20 %) y en Cundinamarca con Bogotá (de 11 % a 57 %).
+- El error no se compara con el 21 % del modelo 65, que además aprovecha los años vecinos. Falta ver cuánto gana ese modelo al añadir la edad.
+- Es una exploración. El código no está en el repositorio.
+
+### 3.3 Lista de mejoras
+
+1. **Añadir la razón de sexos de 15–44 años al modelo 65**, donde hay datos: 1923–1931, 1943–1944, 1958–1978 y desde 1979. El beneficio mayor sería en 1966–1978, porque daría una señal independiente de la Policía y permitiría comprobar el salto de 1969.
+2. **Calibrar los intervalos hacia atrás** con lo aprendido en la validación internacional.
+3. **Recuperar 1943–1945** como tope: homicidios, suicidios y accidentes, sin los menores de un mes (4.623 en 1944 y 4.564 en 1943).
+4. **Extender el reparto municipal a 1961–1967.** Los datos ya están, pero la ganancia esperada es pequeña: en 1958–1960 el error solo bajó de 20,5 % a 18,6 %.
+
+# 4. Componente 3: validación en América
+
+## Qué está hecho
+
+Validación por estado o departamento en Brasil (1979–2020), México (1990–2024), Estados Unidos (1968–2019), Ecuador (1990–2024) y Colombia (1979–2019).
+
+- En Colombia, la razón de sexos baja el error de 18 % a 8 % en años intermedios y de 35 % a 18 % hacia atrás.
+- Ayuda cuando la violencia supera más o menos entre 5 % y 10 % de las muertes. Por debajo aporta poco.
+- Si no se conoce el total nacional, el modelo principal gana o empata casi siempre.
+
+## Qué falta
+
+- **Calibrar los intervalos hacia atrás:** los del 90 % cubren entre 64 % y 88 %.
+- **Hacer la prueba totalmente fuera de muestra:** hoy los parámetros se estiman con todos los datos, incluidos los ocultos.
+- **Evaluar los cambios de un año a otro**, además del nivel.
+- **Permitir que cambie la razón de sexos no violenta** con la estructura por edad.
+- **Probar el método en Colombia en 2020 y 2021**, con violencia y COVID a la vez. Las defunciones ya están en la base.
+- **Comparar con los métodos publicados más cercanos** (Kobak y otros; Salomon y Murray; GBD) y hacer una búsqueda bibliográfica sistemática.
+
+Todo esto se puede hacer con los datos disponibles. Los dos primeros puntos son los que más probablemente pediría un revisor.
+
+# 5. Componente 4: España
+
+## Qué está hecho
+
+El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. Las demás cifras no cambiaron.
+
+| Periodo | Resultado |
+|---|---|
+| 1936–1939 | 193.000 muertes violentas (160.000–240.000); el 82 % estaba registrado como tal |
+| 1940–1942 | 61.000 violentas (57.000–66.000; hasta 77.000 con otros supuestos) y unos 44.000 hombres de más por hambre |
+| 1943–1946 | 40.000–45.000 hombres de más en causas violentas o accidentales; no todo es violencia política |
+| Con la inscripción tardía (provisional) | Guerra, 235.000–265.000; posguerra (1940–1946), 23.000–53.000 |
+
+Los resultados más novedosos son la separación entre hambre y violencia en la posguerra, y la prueba ciega del método.
+
+## Qué falta en el informe
+
+1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400.
+2. **Medir mejor cuánto más mató el hambre a los hombres jóvenes** que a las mujeres, con la tabla de 1933–1940.
+3. **Repartir por provincia la inscripción tardía.** La lista detallada de causas solo existe para el país entero.
+4. **Explicar el exceso de hombres de 1943–1946 que no está en causas violentas** (13.000–18.000).
+
+## Mejoras posibles con los datos disponibles
+
+Todos estos archivos están en `data_input/reference/`. El informe usa de ellos solo totales nacionales (guerra, ejecuciones y prisiones) y el detalle de cuatro provincias.
+
+| Datos ya transcritos | Para qué sirven |
+|---|---|
+| Provincia, sexo, edad y causa, 1933–1940 | Medir cuánto más mató el hambre a los hombres que a las mujeres en 1939–1940. Es lo que más mueve la cifra de 1940–1942 |
+| Muertes en prisión por provincia, 1933–1950 | Separar las muertes bajo custodia, hoy mezcladas en la violencia |
+| Censos de 1930 y 1940 por provincia, sexo y edad | Pasar de razones a tasas y detectar provincias infladas por refugiados |
+| Provincia, sexo y edad, 1947–1950, y 44 causas por provincia, 1941–1950 | Extender la serie hasta 1950 y ver dónde y cuándo se inscribieron muertes atrasadas |
+| Causas violentas por edad, 1951–1979 | Fijar un nivel normal posterior. La inscripción tardía hasta 1961 ya está usada |
+| Muertes por mes, 1926–1940 | Fechar el inicio del exceso nacional en 1936 y 1939 |
+
+# 6. Componente 5: datos y biblioteca del DANE
+
+## Qué está hecho
+
+- **947 PDF en disco** e inventario de **29.722 tablas**, 3.101 de mortalidad. Es el recuento del 24 de diciembre.
+- **Defunciones por departamento, sexo y edad** ya extraídas para 1923–1931, 1943–1944 y 1958–1978. Con las estadísticas vitales, la serie es continua desde 1958.
+- **Defunciones municipales por sexo** completas para 1958–1967.
+
+## Qué falta
+
+- **Guardar en git lo último extraído.** Las tablas de 1940–1944 están sin commit en la carpeta principal. Las de 1915–1931 están solo en el disco `D:`. Sus dos scripts tampoco tienen commit en `dane_biblioteca`.
+- **Incorporar 1915–1931 al proyecto.** Lo nuevo es la edad por departamento. En homicidios añade poco: 1915 en cuatro departamentos y uno más en 1927.
+- **Descargar unos 170 PDF**, según la lista de pendientes. El servidor corta la conexión a los scripts, así que hay que bajarlos a mano.
+- **Decidir qué se corrige** en Atlántico y Nariño 1943, y Tolima y Valle 1944: el reparto por sexo no coincide entre cuadros.
+
+## Tablas identificadas en PDF que ya tenemos, sin transcribir
+
+| Tabla | Utilidad |
+|---|---|
+| Omisión del censo de 1973 por edad y sexo, y por departamento (boletines 308 y 355) | Corregir denominadores |
+| Nacimientos 1973–1984 por departamento y municipio, con retraso del registro | Mortalidad infantil y subregistro |
+| Nacimientos 1915–1931 por departamento | Reconstruir la población antes de 1950 |
+| Defunciones registradas y estimadas por departamento, 1970–1975 (boletín 314) | Contraste directo de la completitud |
+| Causas por edad 1987–1988, con estimación del subregistro (boletín 447) | Calibrar los años ochenta |
+
+# 7. Datos adicionales que convendría buscar
+
+La disponibilidad de estas fuentes viene de los inventarios del proyecto. No la verifiqué en línea.
+
+## Colombia
+
+| Prioridad | Qué buscar | Dónde | Qué resolvería |
+|---|---|---|---|
+| Alta | Homicidios por departamento, 1966–1978 | Archivo del DANE, *Revista Criminalidad*, Medicina Legal. Ningún PDF revisado los tiene | El único periodo que no se puede validar |
+| Alta | Homicidios por departamento en 1925–1926, 1932–1935, 1937, 1941–1942 y 1950, y separados de accidentes en 1943–1945 | Entre los 170 PDF pendientes; archivos departamentales | El comienzo de La Violencia; 1950 es el más importante |
+| Alta | Microdatos censales de 1964 a 2005 | IPUMS International | Población por edad y departamento, migración y mortalidad infantil |
+| Media | Definición y origen de la serie de la Policía 1962–2002 | Policía Nacional o quien entregó el archivo | Entender el salto de 1969 y poder citarla |
+| Media | Homicidios por municipio desde 2003 | Medicina Legal (*Forensis*) y Policía (datos abiertos) | Medir el subregistro con tres fuentes |
+| Media | Víctimas del conflicto por municipio | Observatorio de Memoria y Conflicto; Registro Único de Víctimas; JEP-CEV-HRDAG | Incluir las muertes no registradas |
+| Media | Omisión censal por edad, 1985–2018 | Conciliaciones censales del DANE | Corregir denominadores recientes |
+| Baja | Recuentos regionales de La Violencia | Guzmán, Fals Borda y Umaña; Oquist; archivos judiciales | Contraste externo para 1948–1953 |
+
+## España
+
+| Prioridad | Qué buscar | Qué resolvería |
+|---|---|---|
+| Alta | Salas Larrazábal (1977), en original | Las ~108.200 inscripciones tardías que no aparecen en el registro |
+| Alta | Una muestra de libros del Registro Civil con fecha de muerte y de inscripción | Medir directamente la inscripción tardía |
+| Media | Memorias de la Dirección General de Prisiones | Contrastar las muertes en prisión |
+| Media | BOE de 1950–1953 | La caída sin explicar de 1951–1952 |
+| Media | Desplazados, refugiados y exilio por provincia | Provincias infladas del sureste |
+| Baja | *España en llamas* (2003) y el camino de Málaga a Almería | Víctimas de bombardeos |
+
+También hay que leer en original a Díez Nicolás (1985), Ortega y Silvestre (2006) y Del Arco Blanco (2021, 2025).
+
+
+# 8. Orden recomendado
+
+| Orden | Tarea | Esfuerzo | Por qué ahora |
+|---|---|---|---|
+| 1 | Guardar en git los datos de 1915–1931 y 1940–1944 y sus scripts | Bajo | Riesgo de perder trabajo hecho |
+| 2 | ~~Corregir el informe de España: sección 4.4, Lugo, secciones 2 y 8, HTML~~ | Hecho | Terminado el 28 de diciembre |
+| 3 | Añadir la razón de sexos de 15–44 años al modelo de Colombia | Medio | La mejora con mayor ganancia esperada |
+| 4 | Calibrar los intervalos y hacer la validación fuera de muestra | Medio | Necesario para publicar; sirve a Colombia y a América |
+| 5 | Actualizar la base de mortalidad (scripts 60, 61 y 53) | Bajo | Pone al día los datos de los demás componentes |
+| 6 | Estimar el efecto del hambre en España con la tabla de 1933–1940 | Medio | Reduce la mayor incertidumbre de 1940–1942 |
+| 7 | Extender el ajuste departamental antes de 1985 | Alto | Permite pasar de homicidios registrados a totales |
+| 8 | Buscar homicidios de 1950 y 1966–1978 | Incierto | Resultado no garantizado, pero sin sustituto |
+
+**Primera publicación.** Recomiendo empezar por el artículo de método y validación en América. Es el componente que menos depende de datos por buscar, y da respaldo a los de España y Colombia. España sería el segundo, después de cotejar las cifras con el libro de Salas.
+
+# 9. Mantenimiento del repositorio
+
+- El README enlaza dos documentos que ya no existen: `report_missing_deaths_caribbean_09_2026.html` y `plan_cleanup_and_underregistration.md`.
+- Los scripts 21 en adelante no están en `run_all.R`.
+- Dos archivos de la OMS en `data_inter/` no tienen un script que los genere.
+- El inventario general y el inventario de mortalidad son de noviembre y dan como huecos datos que ya están.
