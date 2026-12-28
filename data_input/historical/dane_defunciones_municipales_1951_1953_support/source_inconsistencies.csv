@@ -1,0 +1,4 @@
+"identity","year","unit","municipio","value","expected"
+"municipalities = department total",1952,"Nariño","TOTAL",8667,8767
+"municipalities = department total",1952,"Antioquia","TOTAL",24370,24350
+"municipalities = department total",1952,"Boyacá","TOTAL",10997,10995
