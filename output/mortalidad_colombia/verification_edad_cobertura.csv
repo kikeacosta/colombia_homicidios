@@ -1,14 +1,21 @@
 nivel,causa,src,anios,n_anios,filas,grupos_min,grupos_max
+nacional,homicidio,ane_h15n,"1915, 1923-1924, 1927-1930",7,399,18,18
 nacional,homicidio,who_hom,"1953-1969, 1972",18,1080,19,19
 nacional,homicidio,reg_c6,1973-1978,6,360,19,19
 nacional,homicidio,eevv,1979-2023,45,2694,19,19
-nacional,todas,lambda,"1926-1928, 1936-1952",20,957,13,19
-nacional,todas,who_todas,1953-1964,12,720,19,19
+nacional,todas,ane_n15,1915-1931,17,699,17,18
+nacional,todas,lambda,"1936-1940, 1945-1952",13,618,13,19
+nacional,todas,ane_n40,1941-1944,4,192,15,15
+nacional,todas,who_todas,1953-1957,5,300,19,19
+nacional,todas,ane_5864,1958-1964,7,420,19,19
 nacional,todas,ane_6567,1965-1967,3,180,19,19
 nacional,todas,ane_6869,1968-1969,2,120,19,19
 nacional,todas,reg_c11,1970-1978,9,540,19,19
 nacional,todas,eevv,1979-2023,45,2700,19,19
 departamental,homicidio,eevv,1979-2023,45,87216,19,19
+departamental,todas,ane_d23,1923-1931,9,8892,18,18
+departamental,todas,ane_d43,1943-1944,2,1440,15,15
+departamental,todas,ane_5864,1958-1964,7,7740,19,19
 departamental,todas,ane_6567,1965-1967,3,3780,19,19
 departamental,todas,ane_6869,1968-1969,2,3720,19,19
 departamental,todas,reg_c11,1970-1978,9,12960,19,19

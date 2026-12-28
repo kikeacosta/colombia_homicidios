@@ -13,7 +13,7 @@ header-includes: |
 # 1. En breve
 
 - **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y la reconstrucción demográfica necesita unificar criterios.
-- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1958–1964, las municipales de 1961–1967 y la mayor parte de lo nuevo de España no entran todavía en ningún modelo.
+- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1958–1964 y las municipales de 1961–1967 ya están en la base de mortalidad, pero no entran todavía en ningún modelo. Tampoco la mayor parte de lo nuevo de España.
 - **La mejora más prometedora para Colombia ya se puede hacer:** usar la razón de sexos de las muertes de 15–44 años en lugar de la de todas las edades. En una prueba rápida para 1958–1965, el error mediano bajó de 37 % a 24 % (sección 3.2).
 - **En España, la cifra de la guerra bajó al corregir la inscripción tardía:** de 280.000–300.000 a 235.000–265.000 muertes violentas. Queda sin explicar la diferencia con Salas (sección 5).
 - **Lo más valioso por buscar:** homicidios por departamento de 1966–1978, los años de anuarios que faltan antes de 1951, y los microdatos censales de 1973 a 2005.
@@ -24,7 +24,7 @@ header-includes: |
 | 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo | Usar la edad; calibrar intervalos; resolver 1966–1978 |
 | 3. Validación en América | Terminada en lo esencial | Intervalos hacia atrás; prueba totalmente fuera de muestra |
 | 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Medir mejor el efecto del hambre; explicar la diferencia con Salas |
-| 5. Datos y biblioteca del DANE | Muy avanzada | Guardar en el repositorio lo extraído; unos 170 PDF por descargar |
+| 5. Datos y biblioteca del DANE | Muy avanzada | Unos 170 PDF por descargar |
 
 **Cómo leer este documento.** Los errores, coberturas y totales vienen de los informes del proyecto. Lo que comprobé hoy en los archivos es qué datos lee cada script, la cobertura de los anuarios, la prueba de 15–44 años y el estado de la biblioteca del DANE. No volví a correr los modelos.
 
@@ -32,7 +32,7 @@ header-includes: |
 
 ## Qué está hecho
 
-- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo.
+- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1958–1964, los homicidios de 1915–1930 y las muertes municipales de 1961–1967.
 - **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2; Naciones Unidas (WPP 2024) da 62,4.
 - **Serie ajustada por departamento 1985–2023**, en 29 unidades.
 - **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
@@ -41,12 +41,10 @@ header-includes: |
 
 | Pendiente | Por qué importa |
 |---|---|
-| Volver a correr el script 60 | Las cifras de Caquetá de 1961 y 1962 se corrigieron el 24 de diciembre. El efecto se limita al archivo de fuentes |
-| Incorporar a la base las edades de 1940–1944 y 1958–1964, y las muertes municipales de 1961–1967 | Los scripts 60 y 61 no las leen |
 | Escoger un solo criterio para el subregistro de muertes violentas | Los scripts 42 y 67 usan reglas distintas y difieren entre 3 % y 12 % |
-| Revisar el script 53 | Está marcado como primera versión. Además, mezcla conceptos en 1943–1945 (ver el recuadro) |
+| Revisar el script 53 | Está marcado como primera versión |
 
-> **Problema en 1943–1945.** El script 53 toma como muertes violentas 4.577, 7.478 y 5.214 en esos años, frente a 1.277 en 1940 y 1.184 en 1946. No es un pico de violencia: esos años el anuario suma homicidios, suicidios y accidentes. En 1944 incluye además 2.855 menores de un mes que parecen mal clasificados. El modelo principal de homicidios (script 65) excluye esos tres años y no se ve afectado. Ningún otro script lee la salida del 53.
+> **1943–1945, corregido.** Esos años el anuario suma homicidios, suicidios y accidentes (4.577, 7.478 y 5.214), y el script 53 los tomaba como muertes violentas. Desde el 28 de diciembre los estima con la razón de sexos (1.896, 1.983 y 2.085) y usa la cifra del anuario solo como tope. El pico falso también inflaba los demás años estimados: las muertes violentas de 1941 bajan de 1.900 a 1.405 y las de 1942, de 2.087 a 1.567. Desde 1946 casi nada cambia. El modelo principal de homicidios (script 65) ya excluía esos años.
 
 ## Mejoras posibles con los datos disponibles
 
@@ -192,10 +190,8 @@ Todos estos archivos están en `data_input/reference/`. El informe usa de ellos 
 
 ## Qué falta
 
-- **Guardar en git lo último extraído.** Las tablas de 1940–1944 están sin commit en la carpeta principal. Las de 1915–1931 están solo en el disco `D:`. Sus dos scripts tampoco tienen commit en `dane_biblioteca`.
-- **Incorporar 1915–1931 al proyecto.** Lo nuevo es la edad por departamento. En homicidios añade poco: 1915 en cuatro departamentos y uno más en 1927.
 - **Descargar unos 170 PDF**, según la lista de pendientes. El servidor corta la conexión a los scripts, así que hay que bajarlos a mano.
-- **Decidir qué se corrige** en Atlántico y Nariño 1943, y Tolima y Valle 1944: el reparto por sexo no coincide entre cuadros.
+- **Corregir el reparto por sexo de 1943 y 1944** en la serie departamental antigua (Atlántico y Nariño 1943, Tolima y Valle 1944) y en la nacional (1943). Los cuadros por causa suman exactamente el total nacional impreso; la serie antigua no. La base de mortalidad ya usa los cuadros.
 
 ## Tablas identificadas en PDF que ya tenemos, sin transcribir
 
@@ -243,11 +239,11 @@ También hay que leer en original a Díez Nicolás (1985), Ortega y Silvestre (2
 
 | Orden | Tarea | Esfuerzo | Por qué ahora |
 |---|---|---|---|
-| 1 | Guardar en git los datos de 1915–1931 y 1940–1944 y sus scripts | Bajo | Riesgo de perder trabajo hecho |
+| 1 | ~~Guardar en git los datos de 1915–1931 y 1940–1944~~ | Hecho | Terminado el 28 de diciembre |
 | 2 | ~~Corregir el informe de España: sección 4.4, Lugo, secciones 2 y 8, HTML~~ | Hecho | Terminado el 28 de diciembre |
 | 3 | Añadir la razón de sexos de 15–44 años al modelo de Colombia | Medio | La mejora con mayor ganancia esperada |
 | 4 | Calibrar los intervalos y hacer la validación fuera de muestra | Medio | Necesario para publicar; sirve a Colombia y a América |
-| 5 | Actualizar la base de mortalidad (scripts 60, 61 y 53) | Bajo | Pone al día los datos de los demás componentes |
+| 5 | ~~Actualizar la base de mortalidad (scripts 60, 61 y 53)~~ | Hecho | Terminado el 28 de diciembre |
 | 6 | Estimar el efecto del hambre en España con la tabla de 1933–1940 | Medio | Reduce la mayor incertidumbre de 1940–1942 |
 | 7 | Extender el ajuste departamental antes de 1985 | Alto | Permite pasar de homicidios registrados a totales |
 | 8 | Buscar homicidios de 1950 y 1966–1978 | Incierto | Resultado no garantizado, pero sin sustituto |
