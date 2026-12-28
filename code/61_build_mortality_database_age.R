@@ -281,7 +281,7 @@ old_age <- function(lab, year, note = NA_character_) {
   rg <- str_match(l, "^([0-9]+)-([0-9]+)$")
   ini <- as.numeric(rg[, 2]); fin <- as.numeric(rg[, 3])
   infant <- l %in% c("<1", "under 1 month", "1-11 months"); child <- year != 1915 & l %in% c("1", "1-2", "2-4", "3-4")
-  open <- !infant & (l %in% c("80+", "100+") | ini %in% c(80, 81, 91)); open_ini <- if_else(year == 1915, 81, 80)
+  open <- !infant & (l %in% c("65+", "80+", "100+") | ini %in% c(80, 81, 91)); open_ini <- case_when(year == 1915 ~ 81, l == "65+" ~ 65, TRUE ~ 80)
   ini <- case_when(infant ~ 0, child ~ 1, open ~ open_ini, TRUE ~ ini)
   fin <- case_when(infant ~ 0, child ~ 4, open ~ NA_real_, TRUE ~ fin)
   stopifnot(all(!is.na(ini) | lab == "not stated"))
@@ -326,6 +326,14 @@ add_old(old_read(f_d43, "ane_d43", "todas") |> filter(chapter == "0", !cod_dpto 
 add_old(old_read(f_h15n, "ane_h15n", "homicidio") |> filter(group == "homicide") |> mutate(nivel = "nacional", cod = "00"),
         \(m) m |> mutate(cobertura = "parcial", nota = cat_note("homicidios (arma de fuego, instrumento cortante y otros medios), sin infanticidio; cada año faltan departamentos sin datos por causa",
                                                                 if_else(anio == 1915, "grupos de 1915 tal como son: 1-2, 3-5, 6-10, ..., 71-80, 81+", age_note_old))))
+# homicides by age in the departmental yearbooks: Bogotá 1966-1967 (by sex) and Risaralda 1972 (no sexes); cause 148 only, as in phase 1
+f_h66e <- paste0(H, "dane_anuarios_dept_homicidios_edad_1966_1972.csv"); f_h66 <- paste0(H, "dane_anuarios_dept_homicidios_1966_1977.csv")
+h66e <- read_csv(f_h66e, show_col_types = FALSE) |> filter(causa == 148) |>
+  transmute(unidad, anio = as.integer(anio), age = grupo_edad, male = hombres, female = mujeres, total = coalesce(hombres + mujeres, urbana + rural))
+h66a <- read_csv(f_h66, show_col_types = FALSE) |> filter(causa == "148") |> semi_join(h66e, by = c("unidad", "anio")) |>
+  transmute(unidad, anio = as.integer(anio), age = "all", male = hombres, female = mujeres, total)
+add_old(bind_rows(h66e, h66a) |> mutate(src = "ane_h66", nivel = "departamental", cod = dep_cod(unidad), causa = "homicidio", note = NA_character_, data_flag = NA_character_),
+        \(m) m |> mutate(nota = cat_note("anuario departamental, causa 148 (homicidio e intervención legal)", if_else(anio == 1972, "sin sexo; seis grupos de edad", "edad: 1-4 = 1 + 2-4 años"))))
 
 
 # ---------------------------------------------------------------------------
@@ -423,6 +431,7 @@ SRC <- tribble(
   "ane_n15", 4.1, "dane_anuarios", f_n15,
   "ane_d23", 4.1, "dane_anuarios", f_d23,
   "ane_h15n", 4.1, "dane_anuarios", f_h15n,
+  "ane_h66", 4.1, "dane_anuarios", f_h66,   # the file with the totals, which is the one of phase 1
   "who_todas", 5, "who_mdb", f_wd,
   "who_hom", 5, "who_mdb", f_wv,
   "lambda", 6, "lambda", paste0(H, "lambda_Col_Deaths{m,f}.txt"))
@@ -646,6 +655,7 @@ src_lab <- c(eevv = "EEVV microdatos (`dane_eevv`)", reg_c11 = "Registro 1970-19
              ane_5864 = "Boletines y anuarios DANE 1958-1964 (`dane_anuarios`)", ane_57 = "Boletín 82 y anuario de 1957, edad en parte estimada (`dane_anuarios`)", ane_n15 = "Anuarios 1915-1931, nacional (`dane_anuarios`)", ane_d23 = "Anuarios 1923-1931, departamentos (`dane_anuarios`)",
              ane_n40 = "Anuario de 1944, nacional 1940-1944 (`dane_anuarios`)", ane_d43 = "Anuarios 1943 y 1944, secciones (`dane_anuarios`)",
              ane_h15n = "Anuarios 1915-1930, homicidio (`dane_anuarios`)",
+             ane_h66 = "Anuarios departamentales 1966-1972, homicidio (`dane_anuarios`)",
              who_todas = "OMS, todas las causas (`who_mdb`)", who_hom = "OMS, homicidio (`who_mdb`)", lambda = "LAMBdA (`lambda`)")
 mdt <- function(d) c(paste0("| ", paste(names(d), collapse = " | "), " |"), paste0("|", paste(rep("---", ncol(d)), collapse = "|"), "|"),
                      apply(d, 1, \(r) paste0("| ", paste(replace_na(as.character(r), ""), collapse = " | "), " |")))
@@ -736,8 +746,8 @@ md <- c(
   "",
   "## Vacíos conocidos y decisiones",
   "",
-  "- **Homicidio por edad**: nacional 1915, 1923, 1924 y 1927-1930 (anuarios, parcial), 1953-1969, 1972-1978 y 1979-2023 (faltan 1970 y 1971); departamental y municipal solo 1979-2023. No hay homicidio por edad departamental antes de 1979.",
-  "- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2023 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1957-2023 (1957 en parte estimado, anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.",
+  "- **Homicidio por edad**: nacional 1915, 1923, 1924 y 1927-1930 (anuarios, parcial), 1953-1969, 1972-1978 y 1979-2023 (faltan 1970 y 1971); departamental 1979-2023 y, antes, solo Bogotá 1966-1967 y Risaralda 1972 (sin sexo); municipal solo 1979-2023.",
+  "- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2023 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1957-2023 (1957 en parte estimado, anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1951-1953, 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.",
   paste0("- **1957 por departamento**: los totales por sexo, los menores de 1 año y el grupo 1-4 son los publicados del año completo. De los 5 años en adelante solo se publicó la edad de enero a septiembre; la de las demás muertes (",
          f1(sum(EST57$def_est[EST57$sexo == "total"])), ", el ", round(100 * sum(EST57$def_est[EST57$sexo == "total"]) / sum(s57$departamental[s57$sexo == "total"])), " % del año) se estimó suponiendo que el patrón de edad de cada departamento no cambió en el último trimestre, ajustado a los totales de cada departamento y a las edades nacionales. Cada fila dice en `nota` cuántas muertes son estimadas. Método y prueba: `data_input/historical/dane_defunciones_1957_estimacion_support/LEEME.md`. El nacional de 1957 es de la OMS, sin estimar."),
   "- **1979**: año corto de las EEVV. La fase 1 usa para el total 1979 la cifra del Registro (cuadro 1/2); el único origen con edad es la EEVV, de modo que la suma de edades 1979 es la de las EEVV (110 400 defunciones) y no coincide con el total 1979 de la fase 1. Las filas llevan `cobertura = parcial`. En 1980-2023 la suma de edades sí es el total de la fase 1.",

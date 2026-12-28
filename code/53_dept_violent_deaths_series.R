@@ -21,11 +21,16 @@
 # registered violent deaths (EEVV concept: homicide, undetermined intent,
 # legal intervention; the anuarios' "homicidios" before 1979)
 #   1923-1965   anuarios DANE by department (col_gap_analysis, 33 years,
-#               10-20 departments with data)
+#               10-20 departments with data). Valle 1959 and Tolima 1961
+#               come from script 121, Bogotá 1934-1961 from the yearbooks of
+#               the city (inside Cundinamarca until 1955) and 1950 is tied to
+#               its printed national total
 #   1943-1945   one line for homicides, suicides and accidents: not used as
 #               violent deaths; imputed, with that line as a ceiling
-#   1966-1978   no departmental cause table on disk: imputed, and the
-#               imputations rescaled to the national registered violent
+#   1966-1978   registered (148 + 149) only where a departmental yearbook was
+#               found: Bogotá 1966-1971, Risaralda 1972, Santander and Norte
+#               de Santander 1974-1975; the rest imputed, and the imputations
+#               rescaled to what is left of the national registered violent
 #               deaths of the year (27)
 #   1979-2023   EEVV microdata (deaths_munic_age_1979-2023.rds), the
 #               territories folded into TN until 1984; 1979 lacks
@@ -116,8 +121,11 @@ bog_cund_years <- an_d |> filter(cod == "11", year < 1962) |> pull(year)
 bog_d <- an_d |> filter(cod == "11", year %in% bog_cund_years) |> select(year, d11 = d)
 an_d <- an_d |> left_join(bog_d, by = "year") |>
   mutate(k = if_else(cod == "25" & !is.na(d11), (d - d11) / d, 1), d = d * k, d_m = d_m * k, d_f = d_f * k) |> select(-d11, -k)
+hom_new <- read_csv("data_input/historical/dane_homicidios_1950_1961_nuevos.csv", show_col_types = FALSE)   # script 121: Valle 1959 (995, not the misprinted 52), Tolima 1961, national 1950
 an_h <- read_csv("data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv", show_col_types = FALSE) |>
   filter(!is.na(total)) |>
+  rows_upsert(hom_new |> filter(nivel == "departamental") |> transmute(department = c("Valle del Cauca" = "VALLE DEL CAUCA", "Tolima" = "TOLIMA")[unidad], year = anio, total, male = hombres, female = mujeres),
+              by = c("department", "year")) |>
   transmute(cod = unname(code_of[norm_name(department)]), year, v = total, v_m = male, v_f = female, dept_raw = department, src_v = "anuario")
 stopifnot(!anyNA(an_h$cod))
 # Cundinamarca: when "CUNDINAMARCA" (with Bogotá) and BOGOTA both appear, keep the split pair;
@@ -134,6 +142,14 @@ new_h <- read_csv("data_input/historical/dane_muertes_violentas_1915_1930_depart
   filter(v > 0) |> anti_join(an_h, by = c("cod", "year")) |> mutate(src_v = "anuario")
 cat("homicides added from the 1915-1930 transcription:", paste(unit_names[new_h$cod], new_h$year, new_h$v, collapse = "; "), "\n")
 an_h <- bind_rows(an_h, new_h)
+# 1966-1975: registered violent deaths of a few departments in their own yearbooks (148 homicide + 149 undetermined intent,
+# as in the EEVV; 149 does not exist before 1968). Valle 1977 prints only 148 and is not used
+dep_h <- read_csv("data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv", show_col_types = FALSE) |>
+  filter(causa != "total") |> mutate(cod = unname(code_of[norm_name(iconv(unidad, "UTF-8", "ASCII//TRANSLIT"))])) |>
+  summarise(v = sum(total), v_m = sum(hombres), v_f = sum(mujeres), has149 = "149" %in% causa, .by = c(cod, anio)) |> rename(year = anio) |>
+  filter(has149 | year < 1968) |> select(-has149) |> mutate(src_v = "anuario departamental")
+stopifnot(!anyNA(dep_h$cod), nrow(dep_h) == 11, nrow(semi_join(dep_h, an_h, by = c("cod", "year"))) == 0)
+an_h <- bind_rows(an_h, dep_h)
 # 1943-1945: the anuarios print one line for homicides, suicides and accidents. It is not a homicide count: it leaves
 # the series (those years are imputed) and stays as a ceiling, without the deaths under 1 month where the age is
 # published (1943, 1944: 2,855 in 1944, probably misclassified)
@@ -145,17 +161,22 @@ ceil_h <- ceil_h |> left_join(under1m, by = c("cod", "year"))
 stopifnot(all(ceil_h$external_registered == ceil_h$ext_all, na.rm = TRUE), !anyNA(ceil_h$ext_all[ceil_h$year < 1945]))
 ceil_h <- ceil_h |> mutate(external_ceiling = external_registered - coalesce(ext_u1m, 0)) |> select(cod, year, external_registered, external_ceiling)
 an_h <- an_h |> filter(!year %in% 1943:1945)
-# 1956-1961: Cundinamarca's homicides include Bogotá's. Split with the deaths of each and the ratio of
-# their violent shares in 1962-1965 (Bogotá's share per death relative to Cundinamarca's)
-r_bog <- an_h |> filter(year %in% 1962:1965, cod %in% c("11", "25")) |> inner_join(an_d |> select(cod, year, d), by = c("cod", "year")) |>
-  mutate(s = v / d) |> summarise(r = s[cod == "11"] / s[cod == "25"], .by = year) |> pull(r) |> mean()
-split_bog <- an_h |> filter(cod == "25", year %in% bog_cund_years) |>
-  inner_join(an_d |> filter(cod %in% c("11", "25"), year %in% bog_cund_years) |> select(cod, year, d) |> pivot_wider(names_from = cod, values_from = d, names_prefix = "d"), by = "year") |>
-  mutate(w11 = r_bog * d11 / (r_bog * d11 + d25)) |>
-  reframe(cod = c("11", "25"), v = v * c(w11, 1 - w11), v_m = v_m * c(w11, 1 - w11), v_f = v_f * c(w11, 1 - w11), src_v = "anuario, Bogotá separada de Cundinamarca", .by = year)
+# homicides of Bogotá from the yearbooks of the city (1925-1933 not usable: counted as accidents)
+bog_h <- read_csv("data_input/historical/dane_bogota_homicidios_1925_1961.csv", show_col_types = FALSE) |> filter(anio >= 1934) |>
+  transmute(year = anio, b = homicidios, b_m = hombres, b_f = mujeres)
+# 1956-1961: Cundinamarca's homicides include Bogotá's and the deaths are separate: take Bogotá's out
+split_bog <- an_h |> filter(cod == "25", year %in% bog_cund_years) |> inner_join(bog_h, by = "year")
+stopifnot(nrow(split_bog) == 6, split_bog$v > split_bog$b)
+# two different counts: in 1956 the city gives 22 women and Cundinamarca, with the city, 20. The totals are used; the sexes are left empty there
+bad_sex <- split_bog$v_m < split_bog$b_m | split_bog$v_f < split_bog$b_f
+cat("Cundinamarca without Bogotá, years left without sexes:", split_bog$year[bad_sex], "\n")
+split_bog <- split_bog |> mutate(across(c(v_m, v_f), ~ if_else(bad_sex, NA, .x)))
+split_bog <- bind_rows(split_bog |> transmute(cod = "11", year, v = b, v_m = b_m, v_f = b_f, src_v = "anuario"),
+                       split_bog |> transmute(cod = "25", year, v = v - b, v_m = v_m - b_m, v_f = v_f - b_f, src_v = "anuario, sin Bogotá"))
+# until 1955 the unit is Cundinamarca with Bogotá: share of Bogotá in the joint homicides of the years with both
+bog_share <- an_h |> filter(cod == "25", year %in% 1934:1955) |> inner_join(bog_h, by = "year") |> transmute(year, s = b / v)
 an_h <- bind_rows(an_h |> anti_join(split_bog, by = c("cod", "year")), split_bog)
-cat(sprintf("Bogotá's violent share per death relative to Cundinamarca's, 1962-1965: %.2f; Bogotá's share of the joint homicides 1956-1961: %s\n",
-            r_bog, paste(round(split_bog$v[split_bog$cod == "11"] / (split_bog$v[split_bog$cod == "11"] + split_bog$v[split_bog$cod == "25"]), 2), collapse = " ")))
+cat("Bogotá's share of the joint homicides:", paste(bog_share$year, round(bog_share$s, 2), collapse = "; "), "\n")
 # EEVV 1979-2023
 ee <- read_rds("data_inter/deaths_munic_age_1979-2023.rds") |>
   mutate(cod = sprintf("%02d", cod_dpto),
@@ -199,13 +220,16 @@ write_csv(as_tibble(co, rownames = "term") |> transmute(term, estimate = Estimat
 # impute where deaths by sex exist but violent deaths do not
 imp <- panel |> filter(is.na(v), !is.na(d_m), !is.na(d_f), d_m > 0, d_f > 0) |> mutate(lsr = log(d_m / d_f)) |>
   mutate(v_imp = predict(m_cg, newdata = pick(everything()), type = "response", allow.new.levels = TRUE) * d) |> select(cod, year, v_imp)
-# 1966-1978: every unit is imputed and the model, interpolating between the anuario and EEVV eras, runs
-# 10-30 % above the national registered violent deaths (27): rescale the imputations of those years to it
+# 1966-1978: every unit but the few with a departmental yearbook is imputed and the model, interpolating between the
+# anuario and EEVV eras, runs above the national registered violent deaths (27): rescale the imputations of those years
+# to what the registered units leave of it
 nat_reg_v <- read_csv("output/tables/deaths_components_registered_1950-2023.csv", show_col_types = FALSE) |> summarise(nat_v = sum(violent), .by = year)
-all_imp_years <- panel |> summarise(all_imp = all(is.na(v)), .by = year) |> filter(all_imp) |> pull(year)
+all_imp_years <- panel |> summarise(all_imp = all(is.na(v) | src_v == "anuario departamental"), .by = year) |> filter(all_imp) |> pull(year)
+nat_reg_v <- nat_reg_v |> left_join(panel |> filter(src_v == "anuario departamental") |> summarise(reg_v = sum(v), .by = year), by = "year") |>
+  mutate(nat_v = nat_v - replace_na(reg_v, 0))
 imp <- imp |> left_join(nat_reg_v, by = "year") |>
   mutate(k = if_else(year %in% all_imp_years & !is.na(nat_v), nat_v / sum(v_imp), 1), .by = year)
-cat("\nyears with every unit imputed, rescaling factor to the national registered violent deaths:\n")
+cat("\nyears with (almost) every unit imputed, rescaling factor to the national registered violent deaths not in a departmental yearbook:\n")
 print(imp |> filter(year %in% all_imp_years, !is.na(nat_v)) |> summarise(sum_model = round(sum(v_imp)), national = round(first(nat_v)), k = round(first(k), 2), .by = year) |> as.data.frame())
 imp <- imp |> mutate(v_imp = v_imp * k, rescaled = k != 1) |> left_join(ceil_h, by = c("cod", "year")) |>
   mutate(capped = !is.na(external_ceiling) & v_imp > external_ceiling, v_imp = if_else(capped, external_ceiling, v_imp))
@@ -222,6 +246,21 @@ panel <- panel |> arrange(cod, year) |>
   mutate(v_imp = if_else(is.na(v_use) & !is.na(d) & !is.na(share_int), share_int * d, v_imp),
          method_v = if_else(is.na(v_use) & !is.na(d) & !is.na(share_int), "imputada (proporción violenta interpolada)", method_v),
          v_use = coalesce(v_use, v_imp)) |> select(-share_int, -rescaled)
+# Cundinamarca (with Bogotá) in the years with homicides of Bogotá only (1934, 1935, 1937, 1941-1945, 1950): the registered
+# figure of Bogotá plus the imputation for the rest, with Bogotá's share interpolated between the years with both
+part <- panel |> filter(cod == "25", year < 1956, is.na(v), !is.na(v_imp)) |> inner_join(bog_h, by = "year") |>
+  mutate(s = approx(bog_share$year, bog_share$s, xout = year, rule = 2)$y, v_new = b + (1 - s) * v_imp)
+cat("\nCundinamarca with Bogotá, imputed before and after using the registered homicides of Bogotá:\n")
+print(part |> transmute(year, bogota = b, share = round(s, 2), before = round(v_imp), after = round(v_new)) |> as.data.frame())
+panel <- panel |> left_join(part |> select(cod, year, v_new), by = c("cod", "year")) |>
+  mutate(v_imp = coalesce(v_new, v_imp), v_use = if_else(is.na(v_new), v_use, v_new),
+         method_v = if_else(is.na(v_new), method_v, "imputada (Bogotá registrada, resto imputado)")) |> select(-v_new)
+# 1950: every unit is imputed; the national total is printed. Bogotá's registered part is kept and the rest rescaled
+n50 <- hom_new$total[hom_new$nivel == "nacional" & hom_new$anio == 1950]; b50 <- bog_h$b[bog_h$year == 1950]
+k50 <- (n50 - b50) / (sum(panel$v_use[panel$year == 1950]) - b50)
+stopifnot(length(n50) == 1, all(is.na(panel$v[panel$year == 1950])), !anyNA(panel$v_use[panel$year == 1950]))
+cat(sprintf("\n1950: imputed %.0f, printed national total %d, factor for the imputed part %.2f\n", sum(panel$v_use[panel$year == 1950]), as.integer(n50), k50))
+panel <- panel |> mutate(v_imp = case_when(year != 1950 ~ v_imp, cod == "25" ~ b50 + k50 * (v_imp - b50), TRUE ~ k50 * v_imp), v_use = if_else(year == 1950, v_imp, v_use))
 cat(sprintf("\nviolent deaths: %d unit-years registered, %d imputed with the sex ratio (%d of them rescaled), %d by interpolation of the share, %d left empty\n",
             sum(!is.na(panel$v)), sum(grepl("cociente", panel$method_v)), sum(grepl("reescalada", panel$method_v)), sum(grepl("interpolada", panel$method_v)), sum(is.na(panel$v_use))))
 
@@ -273,7 +312,7 @@ write_csv(series, "output/tables/dept_violent_deaths_series_1923-2023.csv")
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # figures ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-lab_m <- function(m) case_when(grepl("piso Policía", m) ~ "Piso Policía", grepl("MSE", m) ~ "EEVV + MSE", grepl("interpolada", m) ~ "Imputada (proporción interpolada)", grepl("imputada", m) ~ "Imputada (cociente de sexo)",
+lab_m <- function(m) case_when(grepl("piso Policía", m) ~ "Piso Policía", grepl("resto imputado", m) ~ "Imputada (cociente de sexo)", grepl("MSE", m) ~ "EEVV + MSE", grepl("interpolada", m) ~ "Imputada (proporción interpolada)", grepl("imputada", m) ~ "Imputada (cociente de sexo)",
                                grepl("EEVV", m) ~ "EEVV", grepl("anuario", m) ~ "Anuario", TRUE ~ "Sin dato")
 ord <- series |> filter(year == 2000) |> arrange(-level) |> pull(unit)
 p <- series |> filter(!is.na(level)) |> mutate(unit = factor(unit, c(ord, setdiff(unique(series$unit), ord))), src = lab_m(method)) |>
