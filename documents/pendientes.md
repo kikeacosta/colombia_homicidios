@@ -18,7 +18,6 @@ Estado al 28 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 2. **Homicidios departamentales de 1966-1978: lo que queda** (la transcripción está en `data_input/historical/`, script 120; leer las notas antes de usarla).
    - **Para la sesión de Colombia:** hay defunciones registradas (148 + 149) de Bogotá 1966-1971, Santander y Norte de Santander 1974-1975, Risaralda 1972 y Valle 1977 (solo 148). Se pueden contrastar con la Policía en el script 65. No están en la base de mortalidad: la sesión de modelamiento tiene que añadirlas a los scripts 60 y 53. Los rótulos de las figuras de los scripts 65 y 68 que dan a la Policía como única fuente departamental de 1966-1978 hay que ajustarlos.
    - **Para la sesión de Colombia:** el anuario de Justicia da además el reparto departamental de 1970-1975 (personas o delitos, no muertes). No usar 1971 sin leer sus notas: cambian la unidad y la encuesta (se inició el 1 de abril de 1971).
-   - No se sumó la columna de todas las causas en Bogotá, Santander, Norte de Santander ni Risaralda; las filas 148 y 149 sí se comprobaron en horizontal.
 
 ## DANE (repositorio `dane_biblioteca`)
 
