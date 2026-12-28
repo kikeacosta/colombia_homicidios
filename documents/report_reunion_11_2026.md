@@ -116,8 +116,10 @@ bloque.
   entre 7 % y 23 % de las defunciones.
 - **Antes de 1966 la razón de sexos casi no aporta.** Los homicidios eran 2 % a 3 % de las defunciones y la
   señal se pierde en el ruido. Solo ayuda donde la violencia fue alta: Tolima, Valle y Caldas.
-- **1966-1978 no se puede validar.** No hay homicidios en las estadísticas vitales; el modelo depende de la
-  Policía, cuya serie tiene un quiebre en 1969.
+- **1966-1978 solo se puede validar en parte.** Las estadísticas vitales dan homicidios a nivel nacional en
+  casi todos los años, pero no un cuadro para todos los departamentos. En Santander y Norte de Santander
+  (1974-1975), el modelo queda entre 18 % por debajo y 4 % por encima. El reparto entre los demás depende sobre
+  todo de la Policía, cuya serie cae 37 % en 1969 sin que lo hagan las estadísticas vitales.
 - **El arranque de La Violencia no es predecible** desde los años anteriores: el modelo lo sigue solo donde
   hay dato de los anuarios.
 

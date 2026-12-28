@@ -25,6 +25,20 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 ## Datos
 
 1. **España 1951 y 1952 (límite, sin explicación).** Las muertes de guerra casi desaparecen en esos dos años. La búsqueda del 24 de diciembre en los volúmenes del INE y en las normas del Registro Civil no encontró la causa; está en las notas del script 111. Tampoco pasaron en bloque a una causa no violenta. Queda por mirar: el BOE de 1950–53 y Salas (1977).
+2. **Transcribir los homicidios de los anuarios departamentales de Colombia, 1966–1978.** Son defunciones registradas por causa, el único contraste departamental para el modelo de homicidios en esos años. Los PDF están en `D:/data/colombia/dane_pdfs/anuarios/departamentales`. Sumar las causas 148 (homicidio e intervención legal) y 149 (intención ignorada), como hace el modelo:
+
+   | Unidad | Años | 148 + 149 | Archivo y página del PDF |
+   |---|---|---|---|
+   | Bogotá | 1966–1971 | 327, 334, 402, 484, 595, 663 (la 149 solo existe desde 1968) | `LR_70123_1970_1971_EJ_2`, p. 41 |
+   | Santander | 1974, 1975 | 482, 463 | `LD_70110_1974_1975_EJ_3`, pp. 50 y 53 |
+   | Norte de Santander | 1974, 1975 | 301, 241 | `LD_70117_1974_1975_EJ_3`, pp. 32 y 35 |
+   | Risaralda | 1972 | 149 | `LD_70119_1972`, p. 35 |
+   | Valle | 1977 | 551, solo la 148 | `LD_70129_1979_EJ_3`, p. 43 |
+
+   - Las cifras se leyeron en la imagen de la página, pero falta comprobar las filas y columnas contra los totales impresos.
+   - En el modelo, Bogotá está dentro de Cundinamarca y Risaralda dentro de Caldas: no se comparan directamente.
+   - Caldas 1973 solo da el grupo «accidentes, violencias e intoxicaciones», que no separa los homicidios.
+   - Al terminar, ajustar `inventario_datos_mortalidad.md`, que todavía da a la Policía como única fuente departamental de 1966–1978, y los rótulos de las figuras de los scripts 65 y 68.
 
 ## DANE (repositorio `dane_biblioteca`)
 
