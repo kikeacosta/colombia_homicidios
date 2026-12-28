@@ -1,12 +1,4 @@
 "identity","year","chapter","unit","age","sex","printed","sum"
-"chapters = department total (v06)",1943,0,"Atlántico","all","male",2745,2707
-"chapters = department total (v06)",1943,0,"Cundinamarca","all","male",11485,11484
-"chapters = department total (v06)",1943,0,"Intendencias y Comisarias","all","male",1756,1754
-"chapters = department total (v06)",1943,0,"Nariño","all","male",4387,4397
-"chapters = department total (v06)",1943,0,"Atlántico","all","female",2590,2628
-"chapters = department total (v06)",1943,0,"Cundinamarca","all","female",11184,11185
-"chapters = department total (v06)",1943,0,"Intendencias y Comisarias","all","female",1527,1529
-"chapters = department total (v06)",1943,0,"Nariño","all","female",4088,4078
 "chapters = national table (cuadro 32)",1943,0,"Total nacional","1-11 months","male",17459,17460
 "chapters = national table (cuadro 32)",1943,0,"Total nacional","40-44","male",2604,2603
 "chapters = national table (cuadro 32)",1943,0,"Total nacional","40-44","female",2393,2392
@@ -36,12 +28,6 @@
 "ages = printed total",1943,13,"Cundinamarca","all","male",7,6
 "ages = printed total",1943,14,"Total nacional","all","male",169,170
 "sections = printed general total",1943,14,"Total nacional","under 1 month","male",126,125
-"chapters = department total (v06)",1944,0,"Bolívar","all","male",4508,4510
-"chapters = department total (v06)",1944,0,"Tolima","all","male",5516,5506
-"chapters = department total (v06)",1944,0,"Valle del Cauca","all","male",7737,7747
-"chapters = department total (v06)",1944,0,"Bolívar","all","female",4163,4161
-"chapters = department total (v06)",1944,0,"Tolima","all","female",5029,5039
-"chapters = department total (v06)",1944,0,"Valle del Cauca","all","female",6745,6735
 "chapters = national table (cuadro 32)",1944,0,"Total nacional","35-39","male",2656,2356
 "chapters = national table (cuadro 32)",1944,0,"Total nacional","40-44","male",2473,2478
 "chapters = national table (cuadro 32)",1944,0,"Total nacional","60-69","male",5079,5374
