@@ -186,11 +186,11 @@ por inscripción tardía rehecho el 28 de diciembre con las causas
 detalladas de 1940–1961 (sección 4.4): baja la cifra de la guerra; el
 mismo día, R medido con las causas de 1939–40 (sección 6.8) y muertes en
 prisión por provincia (sección 6.9): la violencia de 1940–42 pasa de
-61.000 a 65.000, dentro del intervalo anterior</strong>. Reúne todo el
-trabajo sobre España: scripts <code>code/79</code> a <code>99</code>,
-<code>113</code>, <code>118</code> y <code>119</code>
-(<code>intl_spain_*</code>) y la prueba ciega de
-<code>code/82</code>.</em></p>
+61.000 a 65.000, un cambio pequeño porque dos correcciones se
+compensan</strong>. Reúne todo el trabajo sobre España: scripts
+<code>code/79</code> a <code>99</code>, <code>113</code>,
+<code>118</code> y <code>119</code> (<code>intl_spain_*</code>) y la
+prueba ciega de <code>code/82</code>.</em></p>
 <h2 id="cómo-leer-este-documento">Cómo leer este documento</h2>
 <table>
 <colgroup>
@@ -282,8 +282,10 @@ un piso donde hubo desapariciones masivas.</li>
 <li><strong>En los años de registro 1940–1942 hubo unas 65.000 muertes
 violentas</strong> (intervalo del 90 %: 60.000–69.000; de 52.000 a
 79.000 con otros supuestos sobre el hambre). La versión anterior daba
-61.000 (57.000–66.000): la cifra se confirma con una medida más directa.
-Una parte son muertes de la guerra inscritas tarde (sección 4.4). Unas
+61.000 (57.000–66.000). El total apenas cambia, pero en parte por
+coincidencia: tenía un defecto, y al corregirlo su método da 53.000;
+medir aparte el efecto del hambre lo sube a 65.000 (sección 6.8). Una
+parte son muertes de la guerra inscritas tarde (sección 4.4). Unas
 52.000 figuran en el registro en causas violentas, y unas 13.000 están
 ocultas en enfermedades. Hubo además unas 40.000 muertes de hombres de
 más por hambre, la mayoría en 1941. El hambre tiene una huella por edad
@@ -298,8 +300,10 @@ provincias; faltan algunas, como Málaga. No se suman a la violencia: ya
 están en las defunciones.</li>
 <li><strong>El suroeste es distinto.</strong> En Cádiz, Sevilla, Málaga,
 Badajoz, Huelva y Córdoba la violencia es solo el 48 % del exceso de
-hombres de 1940–42, frente al 84 % en el resto del país. Ahí pesó más el
-hambre: también murieron de más las mujeres jóvenes.</li>
+hombres de 1940–42, frente al 84 % en el resto del país. Los dos
+porcentajes sirven para comparar regiones, no para la cifra nacional
+(sección 6.8). Ahí pesó más el hambre: también murieron de más las
+mujeres jóvenes.</li>
 <li><strong>Los bombardeos casi no cambian el total nacional</strong>
 (+1,7 %), pero sí algunas provincias: Oviedo +15 %, Barcelona +9 %,
 Madrid +5 %.</li>
@@ -2057,10 +2061,11 @@ de la misma provincia y el R del script 97.</p>
 1940-42, con las edades de cada provincia</figcaption>
 </figure>
 <ul>
-<li><strong>Las provincias ahora suman lo mismo que el país:</strong>
-9.000 de violencia oculta en 1940–42, frente a 9.200 en el cálculo
-nacional. Con la forma nacional por edad (script 97) sumaban 67.500 de
-violencia total, no 61.100.</li>
+<li><strong>En la violencia oculta, las provincias suman casi lo mismo
+que el país:</strong> 9.000 en 1940–42, frente a 9.200 en el cálculo
+nacional. En la violencia total no: suman 67.300, y no 61.100, porque lo
+registrado por provincia no está estandarizado por edad (58.400 frente a
+51.900).</li>
 <li><strong>El contraste del suroeste se agranda: 40 % de violencia,
 frente al 78 % en el resto</strong> (44 % y 69 % con la forma nacional).
 En Sevilla, Huelva, Cáceres y Granada las mujeres de 15–44 también
@@ -2384,12 +2389,56 @@ valores la violencia sube a 79.000 y 72.000.</li>
 </table>
 <p><strong>La cifra nueva es de unas 65.000 (60.000–69.000).</strong>
 Sube 3.500 respecto a la anterior y cae dentro de su intervalo
-(57.000–66.000), así que la confirma. Con otros supuestos sobre R va de
-52.000, el piso registrado, a 79.000.</p>
+(57.000–66.000), pero eso no es una confirmación independiente: el
+método anterior, ya sin el defecto, da 53.000, fuera de ese intervalo.
+La cifra nueva se apoya en la medida directa de R. Con otros supuestos
+sobre R va de 52.000, el piso registrado, a 79.000.</p>
 <p><strong>Por provincia,</strong> con el R nuevo y las edades de cada
 provincia, la violencia es el 48 % del exceso de hombres en el suroeste
-y el 84 % en el resto (antes, 40 % y 78 %). El contraste se mantiene.
-Las provincias suman lo mismo que el país: 12.700 ocultas.</p>
+y el 84 % en el resto (antes, 40 % y 78 %). El contraste se mantiene. Lo
+oculto suma lo mismo que en el país, 12.700, pero los totales no
+coinciden, porque las cifras por provincia no están estandarizadas por
+edad:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>1940–42</th>
+<th>Registrada</th>
+<th>Oculta</th>
+<th>Violencia total</th>
+<th>Exceso de hombres</th>
+<th>Violencia / exceso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cálculo nacional</td>
+<td>51.900</td>
+<td>12.700</td>
+<td><strong>64.600</strong></td>
+<td>105.000</td>
+<td>62 %</td>
+</tr>
+<tr class="even">
+<td>Suma de las provincias</td>
+<td>58.400</td>
+<td>12.700</td>
+<td>71.000</td>
+<td>95.000</td>
+<td>75 %</td>
+</tr>
+</tbody>
+</table>
+<p>Por eso el 48 % y el 84 % solo sirven para comparar unas regiones con
+otras. Para el país vale el cálculo nacional.</p>
 <p><strong>Un detalle dentro de lo registrado.</strong> La rúbrica
 “hambre o sed” (1.276 hombres y 659 mujeres en 1941–42) está dentro de
 “otras muertes violentas”. Son como mucho unas 700 de las 51.900
@@ -2562,18 +2611,20 @@ hospitales. 2. <strong>Está muy concentrada.</strong> Diez provincias
 suman el 62 % de las muertes en prisión de 1939–42. En Burgos,
 Pontevedra y León, con grandes penales y poca violencia registrada,
 equivalen a más de la mitad del exceso de hombres. 3. <strong>En 1941–42
-casi todas parecen inscritas como enfermedad.</strong> Entre provincias,
-cada muerte en prisión va con 0,4 hombres de más a los 15–44 años
-(0,2–0,8) y 0,3 a los 45–59 (0,0–0,7) en causas no violentas. 4.
-<strong>Eso equivale a cerca de la mitad de la violencia oculta de esos
-dos años a los 15–44:</strong> unas 3.100 de 6.700 muertes, con un
-margen que va de una cuarta parte a casi todas. Es una comparación entre
-provincias, no un recuento de presos. 5. <strong>En 1939–40 la columna
-parece incluir ejecutados en algunas provincias.</strong> En Córdoba hay
-unas 1.300 muertes en prisión y solo 365 hombres de más a los 15–59
-fuera de las causas violentas: el resto tuvo que inscribirse como
-violento, o la columna cuenta otra cosa. Para el país el cálculo de esos
-años no es concluyente.</p>
+la mayoría parecen inscritas como enfermedad, con mucho margen.</strong>
+Entre provincias, cada muerte en prisión va con 0,4 hombres de más a los
+15–44 años (0,2–0,8) y 0,3 a los 45–59 (0,0–0,7) en causas no violentas.
+Sumadas las dos edades, unas siete de cada diez, pero los datos también
+admiten que fueran menos de la mitad. 4. <strong>Eso equivale a cerca de
+la mitad de la violencia oculta de esos dos años a los 15–44:</strong>
+unas 3.100 de 6.700 muertes, con un margen que va de una cuarta parte a
+casi todas. Es una comparación entre provincias, no un recuento de
+presos. 5. <strong>En 1939–40 la columna parece incluir ejecutados en
+algunas provincias.</strong> En Córdoba hay unas 1.300 muertes en
+prisión y solo 365 hombres de más a los 15–59 fuera de las causas
+violentas: el resto tuvo que inscribirse como violento, o la columna
+cuenta otra cosa. Para el país el cálculo de esos años no es
+concluyente.</p>
 <p><strong>Qué implica para la violencia oculta.</strong> Las 12.700
 muertes ocultas de 1940–42 no son 12.700 ejecuciones disfrazadas. Son
 hombres jóvenes que murieron por encima de lo que explica el hambre de
@@ -2926,7 +2977,8 @@ hambrunas de Spears, Conley y Mazurana (2021) y con Grecia
 1941–42.]</li>
 <li><strong>El suroeste tuvo otra posguerra.</strong> En Cádiz, Sevilla,
 Málaga, Badajoz, Huelva y Córdoba la violencia es el 48 % del exceso de
-hombres de 1940–42, frente al 84 % en el resto del país: ahí pesó más el
+hombres de 1940–42, frente al 84 % en el resto del país (porcentajes
+para comparar regiones, no con el total nacional): ahí pesó más el
 hambre, aunque la violencia registrada no fuera menor. [Confirma el arco
 sur de la literatura; la proporción es nueva. Matiz: ahí la represión no
 inscrita fue mayor.]</li>
