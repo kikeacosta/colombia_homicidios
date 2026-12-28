@@ -401,19 +401,42 @@ f_hm <- G("department_homicides_clean_v02.csv")
 hm <- read_csv(f_hm, show_col_types = FALSE) |> filter(data_available == 1) |>
   mutate(cod = dep_cod(department)) |> mutate(cod = if_else(is.na(cod) & norm(department) == "cundinamarca sin bogota", "25", cod))
 stopifnot(!any(is.na(hm$cod)))
+# homicides found later (script 121): the national total printed for 1950, and Valle 1959 and Tolima 1961, deduced by difference.
+# Valle 1959 replaces the 52 of the series, a misprint of the source (the column is shifted one row)
+f_h50 <- paste0(H, "dane_homicidios_1950_1961_nuevos.csv")
+h50 <- read_csv(f_h50, show_col_types = FALSE) |> mutate(cod = if_else(nivel == "nacional", "00", dep_cod(unidad)))
+stopifnot(!anyNA(h50$cod), nrow(h50) == 3, hm$total[hm$cod == "76" & hm$year == 1959] == 52, !any(hm$cod == "73" & hm$year == 1961))
+S$ane_h50 <- as_long(h50 |> transmute(nivel, cod, unidad = if_else(cod == "00", "Colombia", dep_name(cod)), anio, total, hombres, mujeres,
+                                      calidad = if_else(str_detect(metodo, "deducido"), "deducida", "observada"),
+                                      nota = case_when(cod == "76" ~ "deducido: total impreso de la columna menos sus causas (= nacional menos los demás departamentos); el anuario imprime 52 por error",
+                                                       cod == "73" ~ "deducido: nacional de la OMS menos los demás departamentos; falta la página del anuario",
+                                                       TRUE ~ "total impreso en el anuario de 1951-1952, sin sexo; no se encontró el cuadro por departamento")),
+                     "homicidio", "ane_h50", 4.1, "dane_anuarios", f_h50)
+# Bogotá, from the yearbooks of the city. 1925-1933 are not selectable (homicides counted as accidents at least since 1926)
+f_hbog <- paste0(H, "dane_bogota_homicidios_1925_1961.csv")
+S$ane_hbog <- as_long(read_csv(f_hbog, show_col_types = FALSE) |>
+                        transmute(nivel = "departamental", cod = "11", unidad = dep_name("11"), anio, total = homicidios, hombres, mujeres, nombre_fuente = "Bogotá",
+                                  bloqueada = anio <= 1933, cobertura = if_else(anio <= 1933 | anio == 1948, "parcial", "completa"),
+                                  nota = cat_note("anuario municipal de Bogotá", if_else(anio <= 1933, "no seleccionado: es probable que los homicidios se contaran como accidentes", NA),
+                                                  if_else(anio == 1948, "aparte, 343 muertes por accidente con arma de fuego (25 en 1947): probables víctimas del 9 de abril", NA),
+                                                  if_else(anio >= 1940, "incluida en Cundinamarca: no sumar las dos", NA))),
+                      "homicidio", "ane_hbog", 4.2, "dane_anuarios", f_hbog)
 hm_l <- hm |> transmute(nivel = "departamental", cod, unidad = dep_name(cod), anio = year, total, hombres = male, mujeres = female,
                         nombre_fuente = department,
-                        bloqueada = year %in% 1943:1945,
+                        bloqueada = year %in% 1943:1945 | (cod == "76" & year == 1959),
                         cobertura = if_else(str_detect(replace_na(known_data_problem, ""), "NOT_pure|did not send|missing"), "parcial", "completa"),
                         nota = cat_note(known_data_problem,
                                         if_else(norm(department) == "cundinamarca sin bogota", "Cundinamarca sin Bogotá (Bogotá aparece aparte)", NA),
                                         if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA),
                                         if_else(cod %in% c("TN_I", "TN_C"), "intendencias o comisarías publicadas por separado ese año; no se suman", NA),
-                                        hist_nota(cod, year), if_else(year %in% 1943:1945, "no seleccionado: homicidios, suicidios y accidentes juntos (muertes violentas accidentales)", NA)))
+                                        hist_nota(cod, year), if_else(year %in% 1943:1945, "no seleccionado: homicidios, suicidios y accidentes juntos (muertes violentas accidentales)", NA),
+                                        if_else(cod == "76" & year == 1959, "no seleccionado: errata del anuario (son los suicidios); ver la cifra deducida", NA)))
 S$gap_hom <- as_long(hm_l, "homicidio", "gap_hom", 4, "dane_anuarios", f_hm)
 # national sum of the departmental homicides: extra source row, partial unless every unit with deaths data is present
 units_d <- ag |> filter(data_available == 1) |> mutate(c2 = cod) |> select(anio = year, c2) |> distinct()
-hm_nat <- hm |> mutate(c2 = if_else(cod %in% c("TN_I", "TN_C"), "TN", cod), c2 = if_else(cod == "11", "25", c2)) |>
+hm_c <- bind_rows(hm |> filter(!(cod == "76" & year == 1959)),
+                  h50 |> filter(cod != "00") |> transmute(cod, year = anio, total, male = hombres, female = mujeres, known_data_problem = NA_character_))
+hm_nat <- hm_c |> mutate(c2 = if_else(cod %in% c("TN_I", "TN_C"), "TN", cod), c2 = if_else(cod == "11", "25", c2)) |>
   summarise(total = if (any(is.na(total))) NA_real_ else sum(total),
             hombres = if (any(is.na(male))) NA_real_ else sum(male),
             mujeres = if (any(is.na(female))) NA_real_ else sum(female),
@@ -650,7 +673,8 @@ for (cz in c("todas", "homicidio")) {
 # (5)
 dd <- bind_rows(lapply(c("todas", "homicidio"), \(cz) {
   n <- T1k |> filter(nivel == "nacional", causa == cz, sexo == "total") |> select(anio, nacional = def_registradas, fuente_nac = fuente_id)
-  d <- T1k |> filter(nivel == "departamental", causa == cz, sexo == "total", !is.na(cod)) |>
+  d <- T1k |> filter(nivel == "departamental", causa == cz, sexo == "total", !is.na(cod),
+                      !(causa == "homicidio" & cod == "11" & anio %in% 1940:1961)) |>   # inside Cundinamarca
     summarise(suma_deptos = sum(def_registradas), n_unidades = n(), n_parcial = sum(cobertura == "parcial"), .by = anio)
   full_join(n, d, by = "anio") |> mutate(causa = cz, rel = (suma_deptos - nacional) / nacional) |> arrange(anio)
 })) |> filter(anio >= 1915, anio <= 2023)
@@ -728,7 +752,7 @@ dic <- c(
 "| def_registradas | defunciones registradas tal como las publica la fuente |",
 "| fuente_id | clave en `documents/inventory/fuentes.csv` |",
 "| archivo | archivo de origen, relativo a la raíz del proyecto |",
-"| calidad | `observada`; `imputada_por_la_fuente` (la transcripción marca cifras copiadas del año anterior, estimadas o completadas por la fuente); `corregida` no se usa en esta fase |",
+"| calidad | `observada`; `imputada_por_la_fuente` (la transcripción marca cifras copiadas del año anterior, estimadas o completadas por la fuente); `deducida` (homicidios de Valle 1959 y Tolima 1961: la cifra no está impresa, sale de una resta); `corregida` no se usa en esta fase |",
 "| cobertura | `completa` o `parcial`: la fuente marca subregistro (cuadro 2 del Registro 1970-1978: `*`, `**`; notas DANE de col_gap), cubre solo parte de las unidades, el año es corto (EEVV 1979), el concepto difiere, o la fila de sexo no suma el total de su fuente |",
 "| nota | avisos: marcas de la fuente, límites territoriales históricos, sexo no registrado, etc. |",
 "| elegida | (solo en `_fuentes`) TRUE si la fila está en la tabla 1 |",
@@ -739,7 +763,7 @@ dic <- c(
 "1. EEVV microdatos 1979-2023 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial).",
 "2. Registro de defunciones 1970-1978: cuadro 2 (por sección y sexo, 1970-1984) y cuadro 1 (total nacional 1915-1984).",
 "3. Estadística vital 1958-1960 (cuadros departamental y municipal) y anuarios 1965-1967 y 1968-1969 (fila `all` = todas las edades).",
-"4. Boletines 1951-1953 y 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965 y, en algunos departamentos, 1966-1977 (anuarios departamentales).",
+"4. Boletines 1951-1953 y 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965 (los de Bogotá 1934-1961, de los anuarios de la ciudad) y, en algunos departamentos, 1966-1977 (anuarios departamentales).",
 "5. OMS (totales nacionales por sexo, 1953-2023). 6. LAMBdA (suma de edades, 1926-2015, solo todas las causas). 7. Policía Nacional (homicidios, 1962-2002). 8. Suma nacional de los homicidios departamentales de col_gap (parcial; solo cuando no hay nada mejor).",
 "",
 "Reglas: (a) una celda tiene una sola fuente: nunca se combinan fuentes dentro de un grupo; (b) si la ganadora solo trae total y una fuente inferior trae sexos con **exactamente el mismo total**, se usa esa (es la misma cifra publicada; la nota lo dice); (c) si los sexos de una fuente no suman su total se conserva el total y las filas de sexo quedan `parcial` con nota; (d) en años con unidades agrupadas, ver convención territorial.",
@@ -779,7 +803,8 @@ paste0("| ", srcs$fuente_src, " | ", srcs$fuente_id, " | ", srcs$anios, " | ", s
 "- 1978 no existe en las EEVV; 1979 es un año corto.",
 "- Homicidio departamental 1966-1978: registro civil solo en Bogotá 1966-1971, Risaralda 1972, Santander y Norte de Santander 1974-1975 y Valle 1977; en lo demás, la Policía (jurisdicciones, no departamentos; Antioquia, Cundinamarca y Valle sin su área metropolitana). Las dos fuentes no son comparables: el paso de una a otra en una misma unidad no es un cambio real.",
 "- Las jurisdicciones de Policía sin cod (Metropolitana Bogotá, Magdalena Medio, etc.) son filas aparte: sumarlas con los departamentos del registro civil duplica muertes (por ejemplo, Bogotá 1962-1971).",
-"- Homicidio nacional antes de 1953: total de los anuarios en 1915, 1923, 1924 y 1927-1930, y suma de los departamentos de col_gap en los demás años; siempre parcial.",
+"- Homicidio nacional antes de 1953: total de los anuarios en 1915, 1923, 1924 y 1927-1930, total impreso en 1950, y suma de los departamentos de col_gap en los demás años; siempre parcial, salvo 1950.",
+"- Homicidio en Bogotá 1940-1961: está incluido en Cundinamarca. No sumar las dos filas; para Cundinamarca sin Bogotá, restar. En 1936, 1938 y 1939 están separadas. En 1934, 1935, 1937, 1941-1945 y 1950 solo hay dato de Bogotá.",
 "- Homicidio 1943-1945: no hay. Los anuarios juntan homicidios, suicidios y accidentes; esas cifras están solo en `_fuentes`, sin elegir.",
 "- Total nacional de 1920 y 1930: se usa el del anuario, que es la suma de las edades (83 099 y 94 125); el Registro 1970-1978 da 83 999 y 94 025.",
 "- LAMBdA y OMS se incluyen para comparar; no se verificó si LAMBdA corrige subregistro.",

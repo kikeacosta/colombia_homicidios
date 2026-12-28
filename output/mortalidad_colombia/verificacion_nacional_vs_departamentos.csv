@@ -116,7 +116,10 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 1929,351,dane_anuarios,351,15,0,homicidio,0
 1930,371,dane_anuarios,371,17,0,homicidio,0
 1931,316,dane_anuarios,316,11,0,homicidio,0
+1934,,,90,1,0,homicidio,
+1935,,,84,1,0,homicidio,
 1936,830,dane_anuarios,830,16,0,homicidio,0
+1937,,,55,1,0,homicidio,
 1938,1264,dane_anuarios,1264,16,0,homicidio,0
 1939,1277,dane_anuarios,1277,17,0,homicidio,0
 1940,1277,dane_anuarios,1277,15,0,homicidio,0
@@ -124,6 +127,7 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 1947,1334,dane_anuarios,1334,15,0,homicidio,0
 1948,1715,dane_anuarios,1715,16,0,homicidio,0
 1949,3285,dane_anuarios,3285,16,0,homicidio,0
+1950,3227,dane_anuarios,,,,homicidio,
 1951,3608,dane_anuarios,3608,16,0,homicidio,0
 1952,4670,dane_anuarios,4670,17,0,homicidio,0
 1953,3772,who_mdb,3772,17,0,homicidio,0
@@ -132,9 +136,9 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 1956,5187,who_mdb,5187,17,0,homicidio,0
 1957,5471,who_mdb,5471,17,0,homicidio,0
 1958,6966,who_mdb,6966,17,0,homicidio,0
-1959,5513,who_mdb,4570,17,0,homicidio,-0.17105024487574824
+1959,5513,who_mdb,5513,17,0,homicidio,0
 1960,4799,who_mdb,4799,18,0,homicidio,0
-1961,5261,who_mdb,4841,17,0,homicidio,-0.07983273141988215
+1961,5261,who_mdb,5261,18,0,homicidio,0
 1962,5393,who_mdb,5392,19,0,homicidio,-1.8542555164101615e-4
 1963,5051,who_mdb,5051,19,0,homicidio,0
 1964,4459,who_mdb,4459,20,0,homicidio,0

@@ -32,7 +32,7 @@ header-includes: |
 
 ## Qué está hecho
 
-- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1957–1964 (1957 por departamento, en parte estimado), los homicidios de 1915–1930, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
+- **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1957–1964 (1957 por departamento, en parte estimado), los homicidios de 1915–1930, los de Bogotá de 1934–1961, el total nacional de 1950, los de Valle 1959 y Tolima 1961, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
 - **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2; Naciones Unidas (WPP 2024) da 62,4.
 - **Serie ajustada por departamento 1985–2023**, en 29 unidades.
 - **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
@@ -42,9 +42,9 @@ header-includes: |
 | Pendiente | Por qué importa |
 |---|---|
 | Escoger un solo criterio para el subregistro de muertes violentas | Los scripts 42 y 67 usan reglas distintas y difieren entre 3 % y 12 % |
-| Revisar el script 53 | Está marcado como primera versión. En los 11 casos de 1966–1975 (departamento y año) en que ya hay muertes violentas registradas, lo que estimaba con la razón de sexos quedaba un 21 % por debajo en conjunto (3.523 frente a 4.441). Desde el 28 de diciembre usa las registradas |
+| Revisar el script 53 | Está marcado como primera versión. En los 11 casos de 1966–1975 (departamento y año) en que ya hay muertes violentas registradas, lo que estimaba con la razón de sexos quedaba un 21 % por debajo en conjunto (3.523 frente a 4.441). Desde el 28 de diciembre usa las registradas. También corrige Valle 1959, que tenía 52 homicidios por una errata del anuario y son 995 |
 
-> **1943–1945, corregido.** Esos años el anuario suma homicidios, suicidios y accidentes (4.577, 7.478 y 5.214), y el script 53 los tomaba como muertes violentas. Desde el 28 de diciembre los estima con la razón de sexos (1.896, 1.983 y 2.085) y usa la cifra del anuario solo como tope. El pico falso también inflaba los demás años estimados: las muertes violentas de 1941 bajan de 1.900 a 1.405 y las de 1942, de 2.087 a 1.567. Desde 1946 casi nada cambia. El modelo principal de homicidios (script 65) ya excluía esos años.
+> **1943–1945, corregido.** Esos años el anuario suma homicidios, suicidios y accidentes (4.577, 7.478 y 5.214), y el script 53 los tomaba como muertes violentas. Desde el 28 de diciembre los estima con la razón de sexos (hoy 1.891, 2.000 y 2.074) y usa la cifra del anuario solo como tope. El pico falso también inflaba los demás años estimados: las muertes violentas de 1941 bajan de 1.900 a 1.418 y las de 1942, de 2.087 a 1.593. Aun así parecen altas: en 1946 se registraron 1.184, y en Bogotá los homicidios registrados no suben entre 1941 y 1945. Desde 1946 casi nada cambia. El modelo principal de homicidios (script 65) ya excluía esos años.
 
 ## Mejoras posibles con los datos disponibles
 

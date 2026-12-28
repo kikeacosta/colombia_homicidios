@@ -2,6 +2,10 @@ sentido,nivel,causa,anio,agregado,agregable
 "en inventario, falta en tabla 1",nacional,homicidio,1943,FALSE,TRUE
 "en inventario, falta en tabla 1",nacional,homicidio,1944,FALSE,TRUE
 "en inventario, falta en tabla 1",nacional,homicidio,1945,FALSE,TRUE
-"en inventario, falta en tabla 1",departamental,homicidio,1943,FALSE,FALSE
-"en inventario, falta en tabla 1",departamental,homicidio,1944,FALSE,FALSE
-"en inventario, falta en tabla 1",departamental,homicidio,1945,FALSE,FALSE
+"en tabla 1, no en inventario",nacional,homicidio,1950,,
+"en tabla 1, no en inventario",departamental,homicidio,1934,,
+"en tabla 1, no en inventario",departamental,homicidio,1935,,
+"en tabla 1, no en inventario",departamental,homicidio,1937,,
+"en tabla 1, no en inventario",departamental,homicidio,1941,,
+"en tabla 1, no en inventario",departamental,homicidio,1942,,
+"en tabla 1, no en inventario",departamental,homicidio,1950,,
