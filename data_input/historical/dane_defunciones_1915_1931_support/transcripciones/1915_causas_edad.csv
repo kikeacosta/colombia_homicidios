@@ -1,0 +1,81 @@
+code,cause,sex,TOTAL,<1,1-2,3-5,6-10,11-15,16-20,21-25,26-30,31-35,36-40,41-45,46-50,51-55,56-60,61-65,66-70,71-80,81-90,91-100,100+,NE
+,Totales,H,52377,5679,3892,2979,2069,1169,1176,1394,1601,1199,1372,1279,1276,1030,1246,1082,911,1024,475,134,40,21350
+,Totales,M,48900,5160,3863,2475,1810,946,1114,1396,1340,1124,1286,1087,1252,825,1277,1085,802,882,388,184,68,20536
+I,Enfermedades generales,H,16220,2077,2222,1872,1468,686,707,810,864,528,679,601,659,534,676,555,478,542,205,46,11,0
+I,Enfermedades generales,M,14518,1922,2139,1607,1188,647,648,717,672,471,591,511,645,403,697,539,373,468,176,85,19,0
+II,Enfermedades del sistema nervioso,H,1442,511,145,94,66,15,24,19,118,116,58,118,17,18,19,10,25,23,39,4,3,0
+II,Enfermedades del sistema nervioso,M,1445,603,136,78,70,20,40,29,54,87,53,72,35,24,39,23,26,27,22,6,1,0
+III,Enfermedades del aparato circulatorio,H,696,51,46,13,16,9,13,18,77,38,34,29,38,55,61,104,52,30,9,3,0,0
+III,Enfermedades del aparato circulatorio,M,698,41,32,5,6,14,24,49,97,41,37,27,54,63,51,49,49,46,10,2,1,0
+IV,Enfermedades del aparato respiratorio,H,3659,780,396,227,146,150,168,208,186,134,184,143,167,159,175,138,99,141,40,12,6,0
+IV,Enfermedades del aparato respiratorio,M,3012,704,347,163,145,111,110,171,158,109,154,83,102,88,178,182,99,62,27,16,3,0
+V,Enfermedades del aparato digestivo,H,3338,783,655,432,185,90,54,86,90,109,105,89,122,80,127,114,80,81,46,10,0,0
+V,Enfermedades del aparato digestivo,M,3028,705,736,307,218,60,72,93,106,62,78,78,68,82,112,76,60,89,13,10,3,0
+VI,Enfermedades del aparato genitourinario,H,341,28,10,5,8,3,3,9,15,11,19,36,24,21,44,31,30,28,11,5,0,0
+VI,Enfermedades del aparato genitourinario,M,191,8,9,8,6,1,4,35,3,18,7,12,29,6,14,8,8,7,6,2,0,0
+VII,Enfermedades puerperales y albuminuria,H,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+VII,Enfermedades puerperales y albuminuria,M,670,0,0,0,0,1,115,144,123,112,77,53,16,4,15,5,0,4,1,0,0,0
+VIII,Enfermedades de la piel y tejido celular,H,23,3,4,0,4,1,0,1,1,1,2,2,2,1,0,0,1,0,0,0,0,0
+VIII,Enfermedades de la piel y tejido celular,M,24,4,3,0,1,0,2,1,0,0,0,5,1,2,2,0,0,3,0,0,0,0
+IX,Enfermedades del organo de locomocion,H,18,8,2,2,0,0,0,0,0,1,1,0,0,0,3,0,0,1,0,0,0,0
+IX,Enfermedades del organo de locomocion,M,17,6,2,2,0,0,0,0,0,0,1,0,2,2,1,0,1,0,0,0,0,0
+X,Enfermedades de vicios de conformacion,H,9,6,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X,Enfermedades de vicios de conformacion,M,11,9,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+XI,Enfermedades de la primera edad,H,1047,733,165,63,27,4,0,0,0,0,13,6,2,0,12,6,7,7,0,2,0,0
+XI,Enfermedades de la primera edad,M,1001,612,191,52,13,1,2,13,17,3,18,9,15,10,11,12,6,10,4,1,1,0
+XII,Enfermedades de la vejez,H,268,0,0,0,0,0,0,0,0,0,0,1,0,3,10,19,40,73,61,44,17,0
+XII,Enfermedades de la vejez,M,418,0,0,0,0,0,0,0,0,0,2,2,3,19,19,30,66,96,91,52,38,0
+XIII,Enfermedades de causas externas,H,432,90,14,20,19,18,29,37,39,32,27,19,31,19,18,11,1,1,6,1,0,0
+XIII,Enfermedades de causas externas,M,217,58,18,12,11,4,5,16,11,14,14,11,5,4,7,8,14,5,0,0,0,0
+XIV,Enfermedades mal definidas,H,3533,609,230,251,130,193,178,205,211,229,250,235,214,140,101,94,98,97,58,7,3,0
+XIV,Enfermedades mal definidas,M,3114,488,249,241,151,87,92,128,99,207,254,224,277,118,131,153,100,65,38,10,2,0
+,No especificadas,H,21350,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21350
+,No especificadas,M,20536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20536
+,TOTAL CAPITULO,H,432,90,14,20,19,18,29,37,39,32,27,19,31,19,18,11,1,1,6,1,0,0
+,TOTAL CAPITULO,M,217,58,18,12,11,4,5,16,11,14,14,11,5,4,7,8,14,5,0,0,0,0
+155,Suicidio por envenenamiento,H,27,0,0,0,0,0,2,4,4,3,2,2,4,2,1,3,0,0,0,0,0,0
+155,Suicidio por envenenamiento,M,15,0,0,0,0,0,0,1,1,2,2,1,1,0,2,2,1,2,0,0,0,0
+156,Suicidio por asfixia,H,102,67,1,3,3,5,5,6,3,1,1,2,3,1,1,0,0,0,0,0,0,0
+156,Suicidio por asfixia,M,60,42,1,3,3,2,3,0,1,1,2,0,1,1,0,0,0,0,0,0,0,0
+157,Suicidio por estrangulacion,H,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+157,Suicidio por estrangulacion,M,4,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+158,Suicidio por sumersion,H,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+158,Suicidio por sumersion,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+159,Suicidio por arma de fuego,H,25,0,0,0,0,1,2,5,2,3,3,2,3,1,2,1,0,0,0,0,0,0
+159,Suicidio por arma de fuego,M,7,0,0,0,0,0,0,0,0,1,2,1,1,0,1,1,0,0,0,0,0,0
+160,Suicidio por instrumento cortante,H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+160,Suicidio por instrumento cortante,M,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+161,Suicidio por precipitacion de una altura,H,5,0,0,1,0,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0,0
+161,Suicidio por precipitacion de una altura,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+162,Suicidio por aplastamiento,H,3,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+162,Suicidio por aplastamiento,M,3,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+163,Otros suicidios,H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+163,Otros suicidios,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+164,Fracturas,H,9,0,0,2,2,0,0,1,0,0,0,1,0,0,1,0,0,1,1,0,0,0
+164,Fracturas,M,4,0,0,0,2,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+165,Luxaciones,H,2,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+165,Luxaciones,M,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+166,Otros traumatismos accidentales,H,25,3,1,2,0,1,2,2,2,0,1,2,4,2,0,2,0,0,1,0,0,0
+166,Otros traumatismos accidentales,M,13,1,2,0,0,0,0,2,2,1,0,0,0,2,0,0,2,1,0,0,0,0
+167,Quemaduras por el fuego,H,24,3,3,8,3,0,1,0,1,0,2,1,1,0,1,0,0,0,0,0,0,0
+167,Quemaduras por el fuego,M,27,4,7,6,3,0,0,1,2,1,1,1,0,1,0,0,0,0,0,0,0,0
+168,Quemaduras por sustancias corrosivas,H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+168,Quemaduras por sustancias corrosivas,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+169,Insolacion,H,3,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+169,Insolacion,M,2,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+170,Congelacion,H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+170,Congelacion,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+171,Conmocion electrica (por rayo),H,6,0,0,1,1,2,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+171,Conmocion electrica (por rayo),M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+172,Sumersion accidental,H,21,2,4,1,3,2,4,1,2,0,0,0,1,0,1,0,0,0,0,0,0,0
+172,Sumersion accidental,M,8,1,3,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+173,Inanicion,H,11,6,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0
+173,Inanicion,M,13,5,3,0,2,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0
+174,Absorcion de gases deletereos (menos suicidios),H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+174,Absorcion de gases deletereos (menos suicidios),M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+175,Otros envenenamientos agudos,H,23,0,0,0,1,1,3,2,5,4,1,2,1,3,0,0,0,0,0,0,0,0
+175,Otros envenenamientos agudos,M,13,1,1,0,0,1,0,6,0,0,2,1,0,0,0,0,1,0,0,0,0,0
+176,Otras violencias exteriores,H,114,7,2,2,3,5,5,14,15,8,13,5,11,8,8,5,1,0,2,0,0,0
+176,Otras violencias exteriores,M,42,2,0,0,0,0,1,3,2,5,5,4,2,0,3,4,9,2,0,0,0,0
+176bis,Homicidios,H,30,0,1,0,1,1,2,2,4,10,4,1,2,2,0,0,0,0,0,0,0,0
+176bis,Homicidios,M,4,0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0

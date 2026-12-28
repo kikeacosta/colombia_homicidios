@@ -1,0 +1,49 @@
+code,cause,sex,ANTIOQUIA,ATLANTICO,BOLIVAR,BOYACA,CALDAS,CAUCA,CUNDINAMARCA,HUILA,MAGDALENA,NARINO,NORTE_DE_SANTANDER,SANTANDER,TOLIMA,VALLE,CHOCO,META,SAN_ANDRES,ARAUCA,CAQUETA,PUTUMAYO,TOTAL
+165,Suicidio por ingerir venenos sólidos o líquidos,H,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,2
+165,Suicidio por ingerir venenos sólidos o líquidos,M,0,0,0,0,0,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,3
+165,Suicidio por ingerir venenos sólidos o líquidos,T,0,0,0,0,0,0,2,0,0,0,0,0,0,3,0,0,0,0,0,0,5
+167,Suicidio por ingestión de gases venenosos,H,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+167,Suicidio por ingestión de gases venenosos,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+167,Suicidio por ingestión de gases venenosos,T,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+168,Suicidio por ahorcamiento o estrangulación,H,3,0,0,14,0,0,1,0,0,2,0,0,0,0,0,1,0,0,0,0,21
+168,Suicidio por ahorcamiento o estrangulación,M,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19
+168,Suicidio por ahorcamiento o estrangulación,T,3,0,0,33,0,0,1,0,0,2,0,0,0,0,0,1,0,0,0,0,40
+169,Suicidio por sumersión,H,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+169,Suicidio por sumersión,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+169,Suicidio por sumersión,T,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+170,Suicidio por armas de fuego,H,0,0,9,0,0,0,3,0,1,0,0,0,0,11,0,0,0,0,0,0,24
+170,Suicidio por armas de fuego,M,0,0,4,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,6
+170,Suicidio por armas de fuego,T,0,0,13,0,0,0,3,0,1,0,0,0,0,13,0,0,0,0,0,0,30
+171,Suicidio por instrumento trinchante o punzante,H,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2
+171,Suicidio por instrumento trinchante o punzante,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+171,Suicidio por instrumento trinchante o punzante,T,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2
+172,Suicidio por precipitación de un lugar elevado,H,0,0,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,7
+172,Suicidio por precipitación de un lugar elevado,M,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2
+172,Suicidio por precipitación de un lugar elevado,T,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,0,0,0,0,9
+173,Suicidio por aplastamiento,H,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+173,Suicidio por aplastamiento,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+173,Suicidio por aplastamiento,T,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+174,Otros suicidios,H,10,0,0,6,5,4,1,3,3,0,0,5,0,2,0,0,0,0,0,0,39
+174,Otros suicidios,M,1,0,0,1,2,0,2,0,3,0,0,0,0,0,0,0,0,0,0,0,9
+174,Otros suicidios,T,11,0,0,7,7,4,3,3,6,0,0,5,0,2,0,0,0,0,0,0,48
+197,Homicidio por armas de fuego,H,37,7,4,0,9,0,3,0,2,0,0,53,0,25,0,0,0,0,0,1,141
+197,Homicidio por armas de fuego,M,8,0,1,0,0,0,1,0,0,0,0,3,0,2,0,0,0,0,0,0,15
+197,Homicidio por armas de fuego,T,45,7,5,0,9,0,4,0,2,0,0,56,0,27,0,0,0,0,0,1,156
+198,Homicidio por instrumento trinchante o punzante,H,25,0,0,0,0,1,0,0,0,9,0,14,0,31,0,0,0,0,0,0,80
+198,Homicidio por instrumento trinchante o punzante,M,25,0,0,0,0,0,0,0,0,0,0,4,0,2,0,0,0,0,0,0,31
+198,Homicidio por instrumento trinchante o punzante,T,50,0,0,0,0,1,0,0,0,9,0,18,0,33,0,0,0,0,0,0,111
+199,Homicidio por otros medios,H,16,0,0,0,34,3,5,3,0,1,0,0,0,9,0,0,0,0,0,0,71
+199,Homicidio por otros medios,M,9,0,0,0,1,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,13
+199,Homicidio por otros medios,T,25,0,0,0,35,4,5,3,0,1,0,0,0,11,0,0,0,0,0,0,84
+200,Infanticidio,H,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+200,Infanticidio,M,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+200,Infanticidio,T,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,4
+202,Otras violencias exteriores,H,0,0,0,0,11,0,14,0,0,12,0,0,0,5,0,0,0,0,0,2,44
+202,Otras violencias exteriores,M,0,0,0,0,8,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,10
+202,Otras violencias exteriores,T,0,0,0,0,19,0,16,0,0,12,0,0,0,5,0,0,0,0,0,2,54
+203,Muertes violentas por causas desconocidas,H,76,0,0,94,0,1,30,0,3,0,69,74,0,6,3,0,0,0,0,0,356
+203,Muertes violentas por causas desconocidas,M,22,0,0,93,0,0,10,0,0,0,12,41,0,2,0,0,0,0,0,0,180
+203,Muertes violentas por causas desconocidas,T,98,0,0,187,0,1,40,0,3,0,81,115,0,8,3,0,0,0,0,0,536
+,TOTAL CAPITULO,H,296,13,22,227,63,39,344,54,24,109,69,146,0,222,19,5,0,0,0,4,1656
+,TOTAL CAPITULO,M,135,3,10,189,13,22,127,19,6,28,12,53,0,52,4,1,0,0,0,1,675
+,TOTAL CAPITULO,T,431,16,32,416,76,61,471,73,30,137,81,199,0,274,23,6,0,0,0,5,2331

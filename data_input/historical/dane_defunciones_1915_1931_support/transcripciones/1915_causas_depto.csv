@@ -1,0 +1,23 @@
+code,cause,sex,TOTAL,ANTIOQUIA,ATLANTICO,BOLIVAR,BOYACA,CALDAS,CAUCA,CUNDINAMARCA,HUILA,MAGDALENA,NARINO,SANTANDER,NORTE_DE_SANTANDER,TOLIMA,VALLE,CHOCO,META
+,TOTAL CAPITULO,H,432,62,18,40,0,0,32,72,20,0,83,0,92,7,0,0,6
+,TOTAL CAPITULO,M,217,28,14,13,0,0,20,46,8,0,27,0,55,0,0,0,6
+155,Suicidio por envenenamiento,H,27,0,0,0,0,0,6,15,0,0,2,0,0,4,0,0,0
+155,Suicidio por envenenamiento,M,15,0,0,1,0,0,4,8,0,0,2,0,0,0,0,0,0
+156,Suicidio por asfixia,H,102,0,0,0,0,0,7,0,9,0,12,0,73,0,0,0,1
+156,Suicidio por asfixia,M,60,0,0,0,0,0,5,0,1,0,8,0,44,0,0,0,2
+157,Suicidio por estrangulacion,H,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+157,Suicidio por estrangulacion,M,4,0,0,2,0,0,0,0,0,0,2,0,0,0,0,0,0
+158,Suicidio por sumersion,H,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+158,Suicidio por sumersion,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+159,Suicidio por arma de fuego,H,25,0,1,4,0,0,0,14,0,0,5,0,1,0,0,0,0
+159,Suicidio por arma de fuego,M,7,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0
+160,Suicidio por instrumento cortante,H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+160,Suicidio por instrumento cortante,M,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+161,Suicidio por precipitacion de una altura,H,5,0,0,1,0,0,0,0,0,0,4,0,0,0,0,0,0
+161,Suicidio por precipitacion de una altura,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+162,Suicidio por aplastamiento,H,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0
+162,Suicidio por aplastamiento,M,3,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0
+176,Otras violencias exteriores,H,114,37,2,0,0,0,0,43,0,0,32,0,0,0,0,0,0
+176,Otras violencias exteriores,M,42,5,0,0,0,0,0,31,0,0,6,0,0,0,0,0,0
+176bis,Homicidios,H,30,0,0,0,0,0,5,0,0,0,8,0,14,3,0,0,0
+176bis,Homicidios,M,4,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0
