@@ -26,6 +26,21 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - En el modelo, Bogotá está dentro de Cundinamarca y Risaralda dentro de Caldas: no se comparan directamente.
    - Caldas 1973 solo da el grupo «accidentes, violencias e intoxicaciones», que no separa los homicidios.
    - Al terminar, ajustar `inventario_datos_mortalidad.md`, que todavía da a la Policía como única fuente departamental de 1966–1978, y los rótulos de las figuras de los scripts 65 y 68.
+3. **Transcribir los homicidios de los anuarios de Justicia, 1970–1975.** Dan homicidios para todos los departamentos en años en que el modelo depende de la Policía. **No son muertes:** cuentan sumarios o delitos, y el cuadro de 1970 incluye tentativas («homicidio imperfecto»). Pueden servir para comparar el reparto entre departamentos con el de la Policía, no el nivel. Los PDF están en `D:/data/colombia/dane_pdfs/anuarios/justicia`:
+
+   | Año | Homicidios, total nacional | Policía | Archivo y página del PDF |
+   |---|---|---|---|
+   | 1970 | 14.527 | 4.520 | `LD_70184_1969_1970_EJ_4`, p. 39 |
+   | 1971 | 9.777 (4.112 rurales + 5.665 urbanos) | 4.952 | `LD_70184_1971_EJ_4`, pp. 15–16 |
+   | 1972 | 11.906 (7.323 de día + 4.583 de noche) | 5.182 | `LD_70184_1972_EJ_4`, p. 15 |
+   | 1973 | 11.110 | 5.241 | `LD_70184_1973_EJ_4`, p. 58 |
+   | 1974 | 11.820 | 5.636 | `LD_70184_1974_EJ_4`, p. 36 |
+   | 1975 | 11.750 (7.084 de día + 4.666 de noche) | 5.846 | `LD_70184_1975_EJ_4`, p. 51 |
+
+   - Los totales se leyeron en la imagen de la página; falta comprobar las filas contra ellos.
+   - Antes de comparar años, averiguar qué cuenta cada cuadro: la caída de 1970 a 1971 puede ser un cambio de definición.
+   - El cuadro 17 del anuario de 1968 (p. 55) no sirve: da personas según su estado alcohólico, solo 1.523 en total.
+   - Por comprobar: 1969 en `LD_70184_1969_1970_EJ_4` y 1976–1980 en `BOL_380_1983-207` («Criminalidad y justicia 1971–1980»).
 
 ## DANE (repositorio `dane_biblioteca`)
 
