@@ -1,0 +1,21 @@
+country,year,model,units,error,national,coverage90,m,error_published,national_published
+us,1991,N: nothing in the block,48,20.83,-26.79,0.6042,N,20.75,-26.78
+us,1991,S: sex ratio,48,21.4,-25.88,0.6042,S,21.1,-25.36
+us,1991,"SN: sex ratio, national level known",48,21.14,-25.54,0.6042,SN,NA,NA
+us,1991,ST: sex ratio + national total,48,12.42,-1.11e-14,NA,ST,NA,NA
+mexico,2011,N: nothing in the block,32,22.89,-33.76,0.75,N,22.68,-33.8
+mexico,2011,S: sex ratio,32,24.33,-23.98,0.7812,S,18.74,-13.74
+mexico,2011,"SN: sex ratio, national level known",32,17.94,-15.16,0.8438,SN,NA,NA
+mexico,2011,ST: sex ratio + national total,32,21.22,0,NA,ST,NA,NA
+brazil,2014,N: nothing in the block,26,21.18,-15.7,1,N,21.22,-15.7
+brazil,2014,S: sex ratio,26,14.33,-13.51,0.8846,S,12.5,-9.316
+brazil,2014,"SN: sex ratio, national level known",26,12.29,-9.549,0.9615,SN,NA,NA
+brazil,2014,ST: sex ratio + national total,26,5.832,0,NA,ST,NA,NA
+ecuador,2023,N: nothing in the block,21,52.11,-79.61,0.7143,N,53.83,-79.68
+ecuador,2023,S: sex ratio,21,58.66,-77.39,0.619,S,38.31,-36.54
+ecuador,2023,"SN: sex ratio, national level known",21,53.38,-59.83,0.7143,SN,NA,NA
+ecuador,2023,ST: sex ratio + national total,21,38.84,0,NA,ST,NA,NA
+colombia,1991,N: nothing in the block,15,23.9,-32.72,0.6667,N,23.89,-32.77
+colombia,1991,S: sex ratio,15,10.6,-1.603,1,S,11.01,-3.583
+colombia,1991,"SN: sex ratio, national level known",15,11.15,-3.257,0.8667,SN,NA,NA
+colombia,1991,ST: sex ratio + national total,15,8.568,0,NA,ST,NA,NA
