@@ -1,0 +1,43 @@
+code,cause,sex,ANTIOQUIA,ATLANTICO,BOLIVAR,BOYACA,CALDAS,CAUCA,CUNDINAMARCA,HUILA,MAGDALENA,NARINO,NORTE_DE_SANTANDER,SANTANDER,TOLIMA,VALLE,CHOCO,META,CAQUETA,PUTUMAYO,TOTAL
+155,Por veneno,H,0,4,3,0,0,2,2,3,0,2,0,3,0,2,0,0,0,0,21
+155,Por veneno,M,0,3,0,0,0,1,1,1,0,2,0,1,0,3,0,0,0,0,12
+155,Por veneno,T,0,7,3,0,0,3,3,4,0,4,0,4,0,5,0,0,0,0,33
+156,Por asfixia,H,27,0,0,0,30,3,39,1,0,11,112,20,6,9,0,0,0,0,258
+156,Por asfixia,M,19,2,0,0,16,1,17,0,0,9,85,9,2,14,0,0,0,0,174
+156,Por asfixia,T,46,2,0,0,46,4,56,1,0,20,197,29,8,23,0,0,0,0,432
+157,Por suspensión o extrangulación,H,0,0,0,0,0,1,2,1,0,0,0,2,0,0,0,0,0,0,6
+157,Por suspensión o extrangulación,M,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,3
+157,Por suspensión o extrangulación,T,0,1,0,0,0,1,3,1,0,0,0,3,0,0,0,0,0,0,9
+158,Por sumersión,H,14,7,1,9,0,6,40,1,4,11,0,9,20,13,0,5,3,5,148
+158,Por sumersión,M,0,1,0,8,1,6,38,3,0,4,0,4,20,8,0,0,0,0,93
+158,Por sumersión,T,14,8,1,17,1,12,78,4,4,15,0,13,40,21,0,5,3,5,241
+159,Por armas de fuego,H,12,7,0,2,0,2,6,2,18,4,0,17,8,26,0,0,0,0,104
+159,Por armas de fuego,M,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+159,Por armas de fuego,T,12,7,0,2,0,2,6,2,18,4,0,17,9,26,0,0,0,0,105
+160,Por instrumentos trinchantes,H,0,0,0,1,0,0,6,0,0,2,0,1,0,6,0,0,0,0,16
+160,Por instrumentos trinchantes,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+160,Por instrumentos trinchantes,T,0,0,0,1,0,0,6,0,0,2,0,1,0,6,0,0,0,0,16
+161,Por precipitación de una altura,H,0,0,0,1,0,5,9,2,5,8,0,0,0,0,0,0,0,0,30
+161,Por precipitación de una altura,M,0,0,0,0,0,0,1,0,2,2,0,0,0,0,0,0,0,0,5
+161,Por precipitación de una altura,T,0,0,0,1,0,5,10,2,7,10,0,0,0,0,0,0,0,0,35
+162,Por aplastamiento,H,0,0,0,0,0,5,3,3,2,4,0,1,0,3,0,0,0,0,21
+162,Por aplastamiento,M,0,0,0,0,0,0,1,1,5,4,0,1,0,0,0,0,0,0,12
+162,Por aplastamiento,T,0,0,0,0,0,5,4,4,7,8,0,2,0,3,0,0,0,0,33
+163,Otros suicidios,H,3,0,0,2,3,2,1,0,0,0,1,0,6,3,0,0,0,0,21
+163,Otros suicidios,M,0,0,0,1,0,0,9,0,0,0,0,0,0,1,0,0,0,0,11
+163,Otros suicidios,T,3,0,0,3,3,2,10,0,0,0,1,0,6,4,0,0,0,0,32
+182,Homicidio por arma de fuego,H,33,0,4,1,0,1,16,1,5,0,10,21,0,0,0,1,0,0,93
+182,Homicidio por arma de fuego,M,0,0,0,0,0,1,2,0,0,0,0,4,0,0,0,0,0,0,7
+182,Homicidio por arma de fuego,T,33,0,4,1,0,2,18,1,5,0,10,25,0,0,0,1,0,0,100
+183,Homicidio por instrumento trinchante,H,19,0,2,0,0,2,8,1,0,1,0,23,0,5,0,0,0,0,61
+183,Homicidio por instrumento trinchante,M,0,0,0,0,0,0,3,0,0,0,0,0,0,1,0,0,1,0,5
+183,Homicidio por instrumento trinchante,T,19,0,2,0,0,2,11,1,0,1,0,23,0,6,0,0,1,0,66
+184,Otros homicidios,H,0,0,0,0,9,7,21,2,0,1,0,0,50,15,0,0,0,0,105
+184,Otros homicidios,M,0,0,0,0,0,1,2,1,0,0,0,0,4,0,0,0,0,0,8
+184,Otros homicidios,T,0,0,0,0,9,8,23,3,0,1,0,0,54,15,0,0,0,0,113
+186,Otras violencias exteriores,H,20,0,0,30,0,6,23,5,9,0,0,0,0,0,0,0,0,0,93
+186,Otras violencias exteriores,M,11,0,0,5,0,0,8,4,3,1,0,0,0,0,0,0,0,0,32
+186,Otras violencias exteriores,T,31,0,0,35,0,6,31,9,12,1,0,0,0,0,0,0,0,0,125
+,TOTAL CAPITULO,H,206,36,80,59,43,58,340,39,62,70,139,146,115,106,0,10,7,6,1522
+,TOTAL CAPITULO,M,67,11,16,19,19,23,146,27,15,28,85,51,34,34,0,4,1,0,580
+,TOTAL CAPITULO,T,273,47,96,78,62,81,486,66,77,98,224,197,149,140,0,14,8,6,2102
