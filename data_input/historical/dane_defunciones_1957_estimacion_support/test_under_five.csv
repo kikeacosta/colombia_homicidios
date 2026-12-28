@@ -1,0 +1,239 @@
+"sex","unit","age","true","estimated","year","error","pct_of_year"
+"male","Antioquia","under 1 day",180,196.1,716,16.1,2.2
+"male","Atlántico","under 1 day",13,19.1,62,6.1,9.8
+"male","Bolívar","under 1 day",8,8,33,0,0
+"male","Boyacá","under 1 day",67,43.2,301,-23.8,-7.9
+"male","Caldas","under 1 day",143,160.2,544,17.2,3.2
+"male","Cauca","under 1 day",64,55.8,210,-8.2,-3.9
+"male","Córdoba","under 1 day",1,1.2,4,0.2,5
+"male","Cundinamarca","under 1 day",156,159.5,625,3.5,0.6
+"male","Chocó","under 1 day",1,6.3,16,5.3,33.1
+"male","Huila","under 1 day",17,16.1,51,-0.899999999999999,-1.8
+"male","Magdalena","under 1 day",15,7.2,36,-7.8,-21.7
+"male","Nariño","under 1 day",58,57.8,246,-0.200000000000003,-0.1
+"male","Norte de Santander","under 1 day",32,41.1,151,9.1,6
+"male","Santander","under 1 day",71,60.1,255,-10.9,-4.3
+"male","Tolima","under 1 day",37,37.9,143,0.899999999999999,0.6
+"male","Valle del Cauca","under 1 day",126,118.6,448,-7.40000000000001,-1.7
+"male","Intendencias y Comisarias","under 1 day",12,12.7,47,0.699999999999999,1.5
+"male","Antioquia","1-6 days",196,171.2,638,-24.8,-3.9
+"male","Atlántico","1-6 days",21,26.4,85,5.4,6.4
+"male","Bolívar","1-6 days",32,29.6,119,-2.4,-2
+"male","Boyacá","1-6 days",32,34.6,209,2.6,1.2
+"male","Caldas","1-6 days",144,126.9,444,-17.1,-3.9
+"male","Cauca","1-6 days",42,47,158,5,3.2
+"male","Córdoba","1-6 days",9,10.2,34,1.2,3.5
+"male","Cundinamarca","1-6 days",182,146.8,590,-35.2,-6
+"male","Chocó","1-6 days",8,13.7,39,5.7,14.6
+"male","Huila","1-6 days",33,26,85,-7,-8.2
+"male","Magdalena","1-6 days",14,21.8,74,7.8,10.5
+"male","Nariño","1-6 days",54,56.7,228,2.7,1.2
+"male","Norte de Santander","1-6 days",36,40.3,146,4.3,2.9
+"male","Santander","1-6 days",51,58.4,220,7.4,3.4
+"male","Tolima","1-6 days",45,58.4,199,13.4,6.7
+"male","Valle del Cauca","1-6 days",98,125.6,420,27.6,6.6
+"male","Intendencias y Comisarias","1-6 days",6,9.6,31,3.6,11.6
+"male","Antioquia","7-29 days",177,164.5,670,-12.5,-1.9
+"male","Atlántico","7-29 days",19,20.6,77,1.6,2.1
+"male","Bolívar","7-29 days",44,28.7,142,-15.3,-10.8
+"male","Boyacá","7-29 days",40,41.3,285,1.3,0.5
+"male","Caldas","7-29 days",113,120.3,443,7.3,1.6
+"male","Cauca","7-29 days",41,58.6,209,17.6,8.4
+"male","Córdoba","7-29 days",11,10.5,41,-0.5,-1.2
+"male","Cundinamarca","7-29 days",146,174,707,28,4
+"male","Chocó","7-29 days",18,11.8,49,-6.2,-12.7
+"male","Huila","7-29 days",23,34.1,102,11.1,10.9
+"male","Magdalena","7-29 days",28,20,92,-8,-8.7
+"male","Nariño","7-29 days",78,83.6,376,5.59999999999999,1.5
+"male","Norte de Santander","7-29 days",54,52.3,220,-1.7,-0.8
+"male","Santander","7-29 days",84,72.4,327,-11.6,-3.5
+"male","Tolima","7-29 days",55,58.1,233,3.1,1.3
+"male","Valle del Cauca","7-29 days",137,111.9,470,-25.1,-5.3
+"male","Intendencias y Comisarias","7-29 days",10,15.2,56,5.2,9.3
+"male","Antioquia","1-5 months",445,433.3,1650,-11.7,-0.7
+"male","Atlántico","1-5 months",81,85,303,4,1.3
+"male","Bolívar","1-5 months",64,57.8,247,-6.2,-2.5
+"male","Boyacá","1-5 months",94,85.5,565,-8.5,-1.5
+"male","Caldas","1-5 months",352,384.1,1330,32.1,2.4
+"male","Cauca","1-5 months",127,124.8,459,-2.2,-0.5
+"male","Córdoba","1-5 months",23,25.3,90,2.3,2.6
+"male","Cundinamarca","1-5 months",349,356.6,1416,7.60000000000002,0.5
+"male","Chocó","1-5 months",15,14.4,50,-0.6,-1.2
+"male","Huila","1-5 months",119,91.1,315,-27.9,-8.9
+"male","Magdalena","1-5 months",56,65.3,250,9.3,3.7
+"male","Nariño","1-5 months",141,141.2,608,0.199999999999989,0
+"male","Norte de Santander","1-5 months",117,97.2,403,-19.8,-4.9
+"male","Santander","1-5 months",169,161.8,673,-7.19999999999999,-1.1
+"male","Tolima","1-5 months",165,178.8,673,13.8,2.1
+"male","Valle del Cauca","1-5 months",341,358.1,1330,17.1,1.3
+"male","Intendencias y Comisarias","1-5 months",41,38.6,149,-2.4,-1.6
+"male","Antioquia","6-11 months",298,299,1139,1,0.1
+"male","Atlántico","6-11 months",86,81,300,-5,-1.7
+"male","Bolívar","6-11 months",70,71.2,298,1.2,0.4
+"male","Boyacá","6-11 months",59,57.8,381,-1.2,-0.3
+"male","Caldas","6-11 months",288,299.8,1060,11.8,1.1
+"male","Cauca","6-11 months",88,69.5,275,-18.5,-6.7
+"male","Córdoba","6-11 months",28,26.5,99,-1.5,-1.5
+"male","Cundinamarca","6-11 months",220,226.4,905,6.40000000000001,0.7
+"male","Chocó","6-11 months",21,20.3,71,-0.699999999999999,-1
+"male","Huila","6-11 months",98,95.6,306,-2.40000000000001,-0.8
+"male","Magdalena","6-11 months",70,60.2,251,-9.8,-3.9
+"male","Nariño","6-11 months",96,83.7,376,-12.3,-3.3
+"male","Norte de Santander","6-11 months",93,80.6,333,-12.4,-3.7
+"male","Santander","6-11 months",124,112.4,478,-11.6,-2.4
+"male","Tolima","6-11 months",179,173.6,678,-5.40000000000001,-0.8
+"male","Valle del Cauca","6-11 months",244,291.4,1058,47.4,4.5
+"male","Intendencias y Comisarias","6-11 months",32,44.8,159,12.8,8.1
+"male","Antioquia","1",321,353.7,1364,32.7,2.4
+"male","Atlántico","1",96,88.8,342,-7.2,-2.1
+"male","Bolívar","1",72,93.6,386,21.6,5.6
+"male","Boyacá","1",54,71.8,473,17.8,3.8
+"male","Caldas","1",343,291.5,1130,-51.5,-4.6
+"male","Cauca","1",107,106.7,408,-0.299999999999997,-0.1
+"male","Córdoba","1",24,26.7,99,2.7,2.7
+"male","Cundinamarca","1",233,235.5,980,2.5,0.3
+"male","Chocó","1",25,26.8,94,1.8,1.9
+"male","Huila","1",72,80.2,255,8.2,3.2
+"male","Magdalena","1",59,65.4,265,6.40000000000001,2.4
+"male","Nariño","1",118,107.3,494,-10.7,-2.2
+"male","Norte de Santander","1",91,102.2,410,11.2,2.7
+"male","Santander","1",121,146,603,25,4.1
+"male","Tolima","1",176,160,658,-16,-2.4
+"male","Valle del Cauca","1",266,242.8,977,-23.2,-2.4
+"male","Intendencias y Comisarias","1",58,37,168,-21,-12.5
+"male","Antioquia","2-4",299,298.2,1187,-0.800000000000011,-0.1
+"male","Atlántico","2-4",101,96.2,370,-4.8,-1.3
+"male","Bolívar","2-4",74,75,328,1,0.3
+"male","Boyacá","2-4",45,56.8,380,11.8,3.1
+"male","Caldas","2-4",280,280.3,1044,0.300000000000011,0
+"male","Cauca","2-4",102,108.5,411,6.5,1.6
+"male","Córdoba","2-4",32,27.5,110,-4.5,-4.1
+"male","Cundinamarca","2-4",206,193.2,825,-12.8,-1.6
+"male","Chocó","2-4",36,30.7,116,-5.3,-4.6
+"male","Huila","2-4",57,76,232,19,8.2
+"male","Magdalena","2-4",57,59.1,245,2.1,0.9
+"male","Nariño","2-4",95,109.6,483,14.6,3
+"male","Norte de Santander","2-4",73,82.2,332,9.2,2.8
+"male","Santander","2-4",103,111.9,476,8.90000000000001,1.9
+"male","Tolima","2-4",132,122.3,504,-9.7,-1.9
+"male","Valle del Cauca","2-4",210,173.5,723,-36.5,-5
+"male","Intendencias y Comisarias","2-4",35,36,143,1,0.7
+"female","Antioquia","under 1 day",142,134.8,497,-7.19999999999999,-1.4
+"female","Atlántico","under 1 day",8,18.7,57,10.7,18.8
+"female","Bolívar","under 1 day",6,7,29,1,3.4
+"female","Boyacá","under 1 day",52,29,208,-23,-11.1
+"female","Caldas","under 1 day",105,113.4,389,8.40000000000001,2.2
+"female","Cauca","under 1 day",35,43.9,155,8.9,5.7
+"female","Córdoba","under 1 day",0,1.2,3,1.2,40
+"female","Cundinamarca","under 1 day",121,124.8,476,3.8,0.8
+"female","Chocó","under 1 day",11,3.5,17,-7.5,-44.1
+"female","Huila","under 1 day",18,13.7,43,-4.3,-10
+"female","Magdalena","under 1 day",10,4.3,24,-5.7,-23.8
+"female","Nariño","under 1 day",44,50.9,191,6.9,3.6
+"female","Norte de Santander","under 1 day",31,27.3,115,-3.7,-3.2
+"female","Santander","under 1 day",41,42.8,174,1.8,1
+"female","Tolima","under 1 day",28,24.1,97,-3.9,-4
+"female","Valle del Cauca","under 1 day",88,96.9,344,8.90000000000001,2.6
+"female","Intendencias y Comisarias","under 1 day",8,11.7,36,3.7,10.3
+"female","Antioquia","1-6 days",128,118.3,463,-9.7,-2.1
+"female","Atlántico","1-6 days",12,17.4,61,5.4,8.9
+"female","Bolívar","1-6 days",16,9.6,50,-6.4,-12.8
+"female","Boyacá","1-6 days",22,21.6,147,-0.399999999999999,-0.3
+"female","Caldas","1-6 days",82,81,300,-1,-0.3
+"female","Cauca","1-6 days",37,29.3,123,-7.7,-6.3
+"female","Córdoba","1-6 days",6,5.2,20,-0.8,-4
+"female","Cundinamarca","1-6 days",96,106.9,423,10.9,2.6
+"female","Chocó","1-6 days",10,9.7,28,-0.300000000000001,-1.1
+"female","Huila","1-6 days",15,22.9,60,7.9,13.2
+"female","Magdalena","1-6 days",11,8.8,42,-2.2,-5.2
+"female","Nariño","1-6 days",38,41.5,167,3.5,2.1
+"female","Norte de Santander","1-6 days",29,25,112,-4,-3.6
+"female","Santander","1-6 days",36,35.9,156,-0.100000000000001,-0.1
+"female","Tolima","1-6 days",32,31.1,128,-0.899999999999999,-0.7
+"female","Valle del Cauca","1-6 days",77,81.3,308,4.3,1.4
+"female","Intendencias y Comisarias","1-6 days",7,8.2,28,1.2,4.3
+"female","Antioquia","7-29 days",147,133.3,509,-13.7,-2.7
+"female","Atlántico","7-29 days",13,11.9,45,-1.1,-2.4
+"female","Bolívar","7-29 days",20,18.6,83,-1.4,-1.7
+"female","Boyacá","7-29 days",30,37.9,240,7.9,3.3
+"female","Caldas","7-29 days",106,91.4,342,-14.6,-4.3
+"female","Cauca","7-29 days",45,54,197,9,4.6
+"female","Córdoba","7-29 days",9,7.7,29,-1.3,-4.5
+"female","Cundinamarca","7-29 days",141,141.5,556,0.5,0.1
+"female","Chocó","7-29 days",14,15.8,42,1.8,4.3
+"female","Huila","7-29 days",28,36.6,97,8.6,8.9
+"female","Magdalena","7-29 days",19,15.8,72,-3.2,-4.4
+"female","Nariño","7-29 days",81,75.9,307,-5.09999999999999,-1.7
+"female","Norte de Santander","7-29 days",43,43.4,181,0.399999999999999,0.2
+"female","Santander","7-29 days",70,70.5,296,0.5,0.2
+"female","Tolima","7-29 days",53,52.8,209,-0.200000000000003,-0.1
+"female","Valle del Cauca","7-29 days",101,109,398,8,2
+"female","Intendencias y Comisarias","7-29 days",9,13,41,4,9.8
+"female","Antioquia","1-5 months",367,364.5,1353,-2.5,-0.2
+"female","Atlántico","1-5 months",63,70,251,7,2.8
+"female","Bolívar","1-5 months",63,43.2,209,-19.8,-9.5
+"female","Boyacá","1-5 months",83,80.1,525,-2.90000000000001,-0.6
+"female","Caldas","1-5 months",335,352.5,1242,17.5,1.4
+"female","Cauca","1-5 months",94,93.4,356,-0.599999999999994,-0.2
+"female","Córdoba","1-5 months",12,21.7,68,9.7,14.3
+"female","Cundinamarca","1-5 months",300,298.1,1171,-1.89999999999998,-0.2
+"female","Chocó","1-5 months",20,16.4,49,-3.6,-7.3
+"female","Huila","1-5 months",101,87.3,265,-13.7,-5.2
+"female","Magdalena","1-5 months",47,46.5,203,-0.5,-0.2
+"female","Nariño","1-5 months",135,127.7,514,-7.3,-1.4
+"female","Norte de Santander","1-5 months",99,95.4,401,-3.59999999999999,-0.9
+"female","Santander","1-5 months",132,134.2,561,2.19999999999999,0.4
+"female","Tolima","1-5 months",136,149.7,577,13.7,2.4
+"female","Valle del Cauca","1-5 months",291,299.6,1104,8.60000000000002,0.8
+"female","Intendencias y Comisarias","1-5 months",46,43.7,153,-2.3,-1.5
+"female","Antioquia","6-11 months",259,267.4,1032,8.39999999999998,0.8
+"female","Atlántico","6-11 months",67,69.3,266,2.3,0.9
+"female","Bolívar","6-11 months",58,58.9,271,0.899999999999999,0.3
+"female","Boyacá","6-11 months",34,57,370,23,6.2
+"female","Caldas","6-11 months",281,286.9,1070,5.89999999999998,0.6
+"female","Cauca","6-11 months",79,65,274,-14,-5.1
+"female","Córdoba","6-11 months",20,23.5,85,3.5,4.1
+"female","Cundinamarca","6-11 months",201,199.8,825,-1.19999999999999,-0.1
+"female","Chocó","6-11 months",23,19.1,59,-3.9,-6.6
+"female","Huila","6-11 months",103,90.6,285,-12.4,-4.4
+"female","Magdalena","6-11 months",48,51.9,234,3.9,1.7
+"female","Nariño","6-11 months",69,79.5,321,10.5,3.3
+"female","Norte de Santander","6-11 months",81,70.9,321,-10.1,-3.1
+"female","Santander","6-11 months",116,109.2,489,-6.8,-1.4
+"female","Tolima","6-11 months",160,150,632,-10,-1.6
+"female","Valle del Cauca","6-11 months",248,248.2,968,0.199999999999989,0
+"female","Intendencias y Comisarias","6-11 months",42,41.7,151,-0.299999999999997,-0.2
+"female","Antioquia","1",344,356.6,1369,12.6,0.9
+"female","Atlántico","1",98,89.7,354,-8.3,-2.3
+"female","Bolívar","1",65,88.7,384,23.7,6.2
+"female","Boyacá","1",83,78.4,543,-4.59999999999999,-0.8
+"female","Caldas","1",311,306.9,1150,-4.10000000000002,-0.4
+"female","Cauca","1",110,97.6,401,-12.4,-3.1
+"female","Córdoba","1",30,20.8,87,-9.2,-10.6
+"female","Cundinamarca","1",241,243.8,998,2.80000000000001,0.3
+"female","Chocó","1",19,32.5,80,13.5,16.9
+"female","Huila","1",91,88.7,268,-2.3,-0.9
+"female","Magdalena","1",53,61.2,271,8.2,3
+"female","Nariño","1",116,102.5,439,-13.5,-3.1
+"female","Norte de Santander","1",88,97.2,415,9.2,2.2
+"female","Santander","1",140,144.9,632,4.90000000000001,0.8
+"female","Tolima","1",160,146.4,618,-13.6,-2.2
+"female","Valle del Cauca","1",250,250.7,973,0.699999999999989,0.1
+"female","Intendencias y Comisarias","1",56,48.4,182,-7.6,-4.2
+"female","Antioquia","2-4",278,290,1122,12,1.1
+"female","Atlántico","2-4",108,92,374,-16,-4.3
+"female","Bolívar","2-4",68,70.1,323,2.09999999999999,0.7
+"female","Boyacá","2-4",69,68.9,478,-0.0999999999999943,0
+"female","Caldas","2-4",266,254,969,-12,-1.2
+"female","Cauca","2-4",103,119.9,465,16.9,3.6
+"female","Córdoba","2-4",29,25.9,101,-3.1,-3.1
+"female","Cundinamarca","2-4",197,182,769,-15,-2
+"female","Chocó","2-4",28,27.9,81,-0.100000000000001,-0.1
+"female","Huila","2-4",51,67.3,187,16.3,8.7
+"female","Magdalena","2-4",51,50.5,233,-0.5,-0.2
+"female","Nariño","2-4",104,109,452,5,1.1
+"female","Norte de Santander","2-4",81,92.8,397,11.8,3
+"female","Santander","2-4",122,119.5,533,-2.5,-0.5
+"female","Tolima","2-4",117,131.9,535,14.9,2.8
+"female","Valle del Cauca","2-4",212,181.2,741,-30.8,-4.2
+"female","Intendencias y Comisarias","2-4",39,40.2,145,1.2,0.8

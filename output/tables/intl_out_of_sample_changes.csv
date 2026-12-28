@@ -1,0 +1,81 @@
+country,ages,test,model,n,correlation,slope,sd_ratio,n_real,direction,error,error0,coverage90
+brazil,15-44,backcast,N: nothing in the block,364,0.0929,28.89,0.003215,142,0.4789,9.202,9.133,0.8462
+brazil,15-44,backcast,S: sex ratio,364,0.1138,0.4558,0.2496,142,0.6197,9.085,9.133,0.8379
+brazil,15-44,backcast,"SN: sex ratio, national level known",364,0.1316,0.5289,0.2487,142,0.6197,8.955,9.133,0.8352
+brazil,15-44,backcast,ST: sex ratio + national total,364,0.1492,0.5205,0.2867,142,0.6479,8.538,9.133,NA
+brazil,all,backcast,N: nothing in the block,364,0.1152,16.95,0.006795,186,0.5054,10.79,10.9,0.8269
+brazil,all,backcast,S: sex ratio,364,0.1498,0.5381,0.2784,186,0.6667,11.48,10.9,0.8187
+brazil,all,backcast,"SN: sex ratio, national level known",364,0.1647,0.6914,0.2383,186,0.6882,10.59,10.9,0.8187
+brazil,all,backcast,ST: sex ratio + national total,364,0.194,0.6779,0.2862,186,0.7151,10.15,10.9,NA
+colombia,all,backcast,N: nothing in the block,204,0.089,7.75,0.01148,121,0.6116,12.17,12.16,0.8725
+colombia,all,backcast,S: sex ratio,204,0.4919,0.9364,0.5253,121,0.8017,9.548,12.16,0.848
+colombia,all,backcast,"SN: sex ratio, national level known",204,0.5057,1.089,0.4643,121,0.7934,8.596,12.16,0.8431
+colombia,all,backcast,ST: sex ratio + national total,204,0.5864,0.9231,0.6353,121,0.8678,8.515,12.16,NA
+ecuador,15-44,backcast,N: nothing in the block,274,-0.008917,-0.5476,0.01628,58,0.4655,20.53,20.81,0.9416
+ecuador,15-44,backcast,S: sex ratio,274,-0.01382,-0.08286,0.1668,58,0.5172,22.07,20.81,0.927
+ecuador,15-44,backcast,"SN: sex ratio, national level known",274,2.737e-4,0.001521,0.18,58,0.5345,22.51,20.81,0.9307
+ecuador,15-44,backcast,ST: sex ratio + national total,274,0.08232,0.3553,0.2317,58,0.6207,21.01,20.81,NA
+ecuador,all,backcast,N: nothing in the block,282,0.0103,0.2924,0.03524,66,0.5455,20.71,20.71,0.9716
+ecuador,all,backcast,S: sex ratio,282,0.1017,0.3459,0.294,66,0.6061,23.08,20.71,0.9397
+ecuador,all,backcast,"SN: sex ratio, national level known",282,0.1032,0.36,0.2867,66,0.6667,21.47,20.71,0.9504
+ecuador,all,backcast,ST: sex ratio + national total,282,0.2037,0.5495,0.3707,66,0.7879,20.55,20.71,NA
+mexico,15-44,backcast,N: nothing in the block,448,0.04301,1.319,0.03259,106,0.5849,8.788,9.256,0.9754
+mexico,15-44,backcast,S: sex ratio,448,0.1713,0.4739,0.3616,106,0.6981,9.743,9.256,0.9688
+mexico,15-44,backcast,"SN: sex ratio, national level known",448,0.2381,0.4642,0.513,106,0.7642,9.669,9.256,0.9598
+mexico,15-44,backcast,ST: sex ratio + national total,448,0.2951,0.5363,0.5502,106,0.783,9.081,9.256,NA
+mexico,all,backcast,N: nothing in the block,448,0.04006,0.8467,0.04731,155,0.6,9.303,9.761,0.9821
+mexico,all,backcast,S: sex ratio,448,0.1486,0.2637,0.5634,155,0.6581,10.2,9.761,0.9643
+mexico,all,backcast,"SN: sex ratio, national level known",448,0.1692,0.3049,0.5548,155,0.671,10.19,9.761,0.971
+mexico,all,backcast,ST: sex ratio + national total,448,0.2698,0.4406,0.6123,155,0.729,9.796,9.761,NA
+us,15-44,backcast,N: nothing in the block,616,0.007742,3.1,0.002497,130,0.5462,9.394,9.411,0.9091
+us,15-44,backcast,S: sex ratio,616,0.04473,0.4202,0.1065,130,0.5308,9.742,9.411,0.9075
+us,15-44,backcast,"SN: sex ratio, national level known",616,0.05622,0.4059,0.1385,130,0.5923,9.819,9.411,0.914
+us,15-44,backcast,ST: sex ratio + national total,616,0.2531,0.8016,0.3158,130,0.8,7.841,9.411,NA
+us,all,backcast,N: nothing in the block,672,0.003278,0.6949,0.004718,191,0.5497,9.329,9.397,0.8899
+us,all,backcast,S: sex ratio,672,0.04846,2.173,0.02231,191,0.5602,9.258,9.397,0.8929
+us,all,backcast,"SN: sex ratio, national level known",672,0.05579,2.248,0.02482,191,0.5916,9.264,9.397,0.8943
+us,all,backcast,ST: sex ratio + national total,672,0.3085,1.019,0.3029,191,0.822,7.863,9.397,NA
+ecuador,15-44,forward,N: nothing in the block,61,NA,NA,0,25,0,30.95,30.95,0.7049
+ecuador,15-44,forward,S: sex ratio,61,0.166,3.152,0.05268,25,0.52,29.62,30.95,0.6885
+ecuador,15-44,forward,"SN: sex ratio, national level known",61,0.2656,3.156,0.08418,25,0.88,28.26,30.95,0.7377
+ecuador,15-44,forward,ST: sex ratio + national total,61,0.5044,1.219,0.4139,25,0.88,26.68,30.95,NA
+ecuador,all,forward,N: nothing in the block,62,NA,NA,0,31,0,38.61,38.61,0.6613
+ecuador,all,forward,S: sex ratio,62,0.2769,2.356,0.1175,31,0.5161,41.23,38.61,0.6613
+ecuador,all,forward,"SN: sex ratio, national level known",62,0.3602,2.337,0.1541,31,0.7097,37.81,38.61,0.7258
+ecuador,all,forward,ST: sex ratio + national total,62,0.5301,0.8635,0.6139,31,0.8065,18.27,38.61,NA
+brazil,15-44,interior,N: nothing in the block,728,0.2035,0.9074,0.2243,294,0.6871,5.882,6.632,0.9437
+brazil,15-44,interior,S: sex ratio,728,0.3275,0.8816,0.3715,294,0.7619,5.041,6.632,0.9396
+brazil,15-44,interior,"SN: sex ratio, national level known",728,0.3478,0.9268,0.3752,294,0.7517,4.832,6.632,0.9437
+brazil,15-44,interior,ST: sex ratio + national total,728,0.3987,0.9622,0.4144,294,0.7789,4.87,6.632,NA
+brazil,all,interior,N: nothing in the block,728,0.2404,0.9565,0.2513,385,0.6701,7.242,7.7,0.9437
+brazil,all,interior,S: sex ratio,728,0.3296,0.909,0.3626,385,0.7532,6.649,7.7,0.9409
+brazil,all,interior,"SN: sex ratio, national level known",728,0.3469,0.9587,0.3619,385,0.7532,6.636,7.7,0.9423
+brazil,all,interior,ST: sex ratio + national total,728,0.3991,0.9643,0.4139,385,0.774,6.392,7.7,NA
+colombia,all,interior,N: nothing in the block,360,0.2758,0.9049,0.3048,222,0.6486,9.549,9.779,0.9028
+colombia,all,interior,S: sex ratio,360,0.6607,1.023,0.6458,222,0.8423,6.519,9.779,0.9361
+colombia,all,interior,"SN: sex ratio, national level known",360,0.6699,1.034,0.6476,222,0.8468,6.296,9.779,0.9306
+colombia,all,interior,ST: sex ratio + national total,360,0.7026,1.014,0.6931,222,0.8739,6.307,9.779,NA
+ecuador,15-44,interior,N: nothing in the block,281,0.07932,0.9972,0.07954,58,0.6379,19.08,19.71,0.9253
+ecuador,15-44,interior,S: sex ratio,281,0.08337,0.5586,0.1492,58,0.6034,19.91,19.71,0.9288
+ecuador,15-44,interior,"SN: sex ratio, national level known",281,0.101,0.6736,0.15,58,0.6552,18.94,19.71,0.9253
+ecuador,15-44,interior,ST: sex ratio + national total,281,0.1713,0.7941,0.2157,58,0.7931,16.92,19.71,NA
+ecuador,all,interior,N: nothing in the block,282,0.09942,0.7058,0.1409,66,0.6212,19.13,20.13,0.9539
+ecuador,all,interior,S: sex ratio,282,0.1289,0.5228,0.2465,66,0.6515,19.66,20.13,0.9504
+ecuador,all,interior,"SN: sex ratio, national level known",282,0.1377,0.5638,0.2442,66,0.697,19.52,20.13,0.9504
+ecuador,all,interior,ST: sex ratio + national total,282,0.2722,0.845,0.3221,66,0.803,19.52,20.13,NA
+mexico,15-44,interior,N: nothing in the block,640,0.323,1.185,0.2725,253,0.7391,10.52,11.82,0.9172
+mexico,15-44,interior,S: sex ratio,640,0.4921,1.06,0.4643,253,0.8142,10.54,11.82,0.9188
+mexico,15-44,interior,"SN: sex ratio, national level known",640,0.5058,1.098,0.4609,253,0.7984,10.28,11.82,0.925
+mexico,15-44,interior,ST: sex ratio + national total,640,0.5968,0.9912,0.6021,253,0.8735,9.176,11.82,NA
+mexico,all,interior,N: nothing in the block,640,0.3413,1.18,0.2893,314,0.7325,12.85,13.19,0.9219
+mexico,all,interior,S: sex ratio,640,0.4832,1.177,0.4107,314,0.742,11.92,13.19,0.9141
+mexico,all,interior,"SN: sex ratio, national level known",640,0.5257,1.23,0.4273,314,0.7803,11.64,13.19,0.9219
+mexico,all,interior,ST: sex ratio + national total,640,0.6243,1.078,0.5791,314,0.8567,10.6,13.19,NA
+us,15-44,interior,N: nothing in the block,924,0.1649,1.162,0.1419,150,0.6867,7.843,8.078,0.9502
+us,15-44,interior,S: sex ratio,924,0.1736,1.167,0.1487,150,0.68,7.801,8.078,0.9524
+us,15-44,interior,"SN: sex ratio, national level known",924,0.1764,1.187,0.1486,150,0.68,7.789,8.078,0.9535
+us,15-44,interior,ST: sex ratio + national total,924,0.2689,0.8313,0.3234,150,0.8267,6.94,8.078,NA
+us,all,interior,N: nothing in the block,1008,0.1986,1.205,0.1648,226,0.7522,8.452,9.31,0.9444
+us,all,interior,S: sex ratio,1008,0.2009,1.171,0.1715,226,0.7522,8.298,9.31,0.9474
+us,all,interior,"SN: sex ratio, national level known",1008,0.2018,1.175,0.1717,226,0.7566,8.291,9.31,0.9474
+us,all,interior,ST: sex ratio + national total,1008,0.2578,0.851,0.3029,226,0.8186,7.793,9.31,NA
