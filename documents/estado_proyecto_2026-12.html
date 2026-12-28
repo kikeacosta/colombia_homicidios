@@ -190,9 +190,9 @@ siguen en prototipo, y la reconstrucción demográfica necesita unificar
 criterios.</li>
 <li><strong>Hay más datos transcritos que datos usados.</strong> Las
 defunciones de Colombia por departamento, sexo y edad de 1923–1931,
-1943–1944 y 1958–1964 y las municipales de 1961–1967 ya están en la base
-de mortalidad, pero no entran todavía en ningún modelo. Tampoco buena
-parte de lo nuevo de España.</li>
+1943–1944 y 1958–1964 y las municipales de 1951–1953 y 1961–1967 ya
+están en la base de mortalidad, pero no entran todavía en ningún modelo.
+Tampoco buena parte de lo nuevo de España.</li>
 <li><strong>La mejora más prometedora para Colombia ya se puede
 hacer:</strong> usar la razón de sexos de las muertes de 15–44 años en
 lugar de la de todas las edades. En una prueba rápida para 1958–1965, el
@@ -262,7 +262,9 @@ Componente 1: reconstrucción demográfica de Colombia</h1>
 (<code>output/mortalidad_colombia/</code>): defunciones por nivel, sexo,
 edad y causa, con las fuentes comparadas y un diccionario por archivo.
 El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y
-1958–1964, los homicidios de 1915–1930 y las muertes municipales de
+1958–1964, los homicidios de 1915–1930, los de 1966–1977 que dan los
+anuarios departamentales (Bogotá, Santander, Norte de Santander,
+Risaralda y Valle) y las muertes municipales de 1951–1953 y
 1961–1967.</li>
 <li><strong>Serie nacional ajustada 1950–2023</strong> por sexo, edad y
 componente (natural, otras externas, violenta, crisis). La esperanza de
@@ -295,7 +297,11 @@ violentas</td>
 </tr>
 <tr class="even">
 <td>Revisar el script 53</td>
-<td>Está marcado como primera versión</td>
+<td>Está marcado como primera versión. En los 11 casos de 1966–1975
+(departamento y año) en que ya hay muertes violentas registradas, lo que
+estimaba con la razón de sexos quedaba un 21 % por debajo en conjunto
+(3.523 frente a 4.441). Desde el 28 de diciembre usa las
+registradas</td>
 </tr>
 </tbody>
 </table>
@@ -648,7 +654,7 @@ diciembre.</li>
 extraídas para 1923–1931, 1943–1944 y 1958–1978. Con las estadísticas
 vitales, la serie es continua desde 1958.</li>
 <li><strong>Defunciones municipales por sexo</strong> completas para
-1958–1967.</li>
+1958–1967, y sin sexo para parte de los departamentos en 1951–1953.</li>
 </ul>
 <h2 id="qué-falta-3">Qué falta</h2>
 <ul>
@@ -698,11 +704,6 @@ registro</td>
 <td>Causas por edad 1987–1988, con estimación del subregistro (boletín
 447)</td>
 <td>Calibrar los años ochenta</td>
-</tr>
-<tr class="even">
-<td>Muertes por causa en anuarios departamentales: Santander y Norte de
-Santander 1974–1975, Bogotá 1966–1971, Risaralda 1972 y Valle 1977</td>
-<td>Validar en parte los homicidios de 1966–1978</td>
 </tr>
 </tbody>
 </table>

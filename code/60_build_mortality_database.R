@@ -266,6 +266,28 @@ S$bol_mun <- as_long(m61 |> transmute(nivel = "municipal", cod = cod_munic,
                                       nota = cat_note("boletín mensual, cifras provisionales", if_else(!is.na(flag), str_trunc(flag, 150), NA),
                                                       if_else(is.na(cod_munic), "sin cod: localidad o corregimiento sin código DIVIPOLA", NA))),
                      "todas", "bol_mun", 3.5, "dane_boletines", f_m61)
+f_m51 <- paste0(H, "dane_defunciones_municipales_1951_1953.csv")   # no sexes; only the departments with a whole year; blank cells are missing, not zero
+m51 <- rd(f_m51) |> filter(!is.na(deaths_t))
+S$bol_mun51 <- as_long(m51 |> transmute(nivel = "municipal", cod = cod_munic,
+                                        unidad = if_else(is.na(cod_munic), paste0(municipio, " (", unit, ")"), muni_name(cod_munic, municipio)),
+                                        anio = year, total = deaths_t, nombre_fuente = paste0(unit, " / ", name_in_source),
+                                        cobertura = if_else(str_detect(replace_na(flag, ""), "deficientes|incompletos"), "parcial", "completa"),
+                                        nota = cat_note("boletín mensual, cifras provisionales, sin sexo", if_else(!is.na(flag), str_trunc(flag, 150), NA),
+                                                        if_else(is.na(cod_munic), "sin cod: localidad o corregimiento sin código DIVIPOLA", NA))),
+                       "todas", "bol_mun51", 3.5, "dane_boletines", f_m51)
+# registered homicides of 1966-1977 in the departmental yearbooks: cause 148 only, the category of the Registro and the WHO; 149 goes in the note.
+# The all-cause rows have a low rank: they only add a figure to compare with the Registro and the national yearbooks
+f_h66 <- paste0(H, "dane_anuarios_dept_homicidios_1966_1977.csv")
+h66 <- read_csv(f_h66, show_col_types = FALSE) |> mutate(cod = dep_cod(unidad)) |> group_by(unidad, anio) |>
+  mutate(n149 = if (any(causa == "149")) total[causa == "149"] else NA_real_) |> ungroup()
+stopifnot(!anyNA(h66$cod))
+h66_l <- \(d, extra) d |> transmute(nivel = "departamental", cod, unidad = dep_name(cod), anio, total, hombres, mujeres, nombre_fuente = unidad, nota = extra)
+hh <- h66 |> filter(causa == "148")
+S$ane_h66 <- as_long(h66_l(hh, cat_note("anuario departamental, causa 148 (homicidio e intervención legal)",
+                                        if_else(!is.na(hh$n149), paste0("aparte, ", hh$n149, " muertes de la causa 149 (se ignora si fueron intencionales)"), NA),
+                                        if_else(hh$anio == 1977, "la fuente no publica la causa 149", NA))),
+                     "homicidio", "ane_h66", 4.1, "dane_anuarios", f_h66)
+S$ane_t66 <- as_long(h66_l(h66 |> filter(causa == "total"), "anuario departamental, todas las causas"), "todas", "ane_t66", 4.2, "dane_anuarios", f_h66)
 n15 <- rd(f_n15) |> filter(age == "all")
 S$ane_n15 <- as_long(n15 |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres = male, mujeres = female,
                                       nota = cat_note("anuarios 1915-1931, fila de todas las edades (= suma de las edades)", note,
@@ -707,7 +729,7 @@ dic <- c(
 "1. EEVV microdatos 1979-2023 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial).",
 "2. Registro de defunciones 1970-1978: cuadro 2 (por sección y sexo, 1970-1984) y cuadro 1 (total nacional 1915-1984).",
 "3. Estadística vital 1958-1960 (cuadros departamental y municipal) y anuarios 1965-1967 y 1968-1969 (fila `all` = todas las edades).",
-"4. Boletines 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965.",
+"4. Boletines 1951-1953 y 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965 y, en algunos departamentos, 1966-1977 (anuarios departamentales).",
 "5. OMS (totales nacionales por sexo, 1953-2023). 6. LAMBdA (suma de edades, 1926-2015, solo todas las causas). 7. Policía Nacional (homicidios, 1962-2002). 8. Suma nacional de los homicidios departamentales de col_gap (parcial; solo cuando no hay nada mejor).",
 "",
 "Reglas: (a) una celda tiene una sola fuente: nunca se combinan fuentes dentro de un grupo; (b) si la ganadora solo trae total y una fuente inferior trae sexos con **exactamente el mismo total**, se usa esa (es la misma cifra publicada; la nota lo dice); (c) si los sexos de una fuente no suman su total se conserva el total y las filas de sexo quedan `parcial` con nota; (d) en años con unidades agrupadas, ver convención territorial.",
@@ -721,7 +743,7 @@ dic <- c(
 "",
 "- `todas`: todas las defunciones no fetales registradas por la fuente.",
 "- `homicidio` en las EEVV: código 101 de la Lista 105 Colombia de DANE (agresiones; CIE-9 E960-E969 hasta 1997, CIE-10 X85-Y09 desde 1998), igual que `dx_h` en `code/02_summarise_deaths.R` y `dx_homicide` en `code/11_shared_dataset.R`. No incluye intención indeterminada (102) ni intervención legal (103).",
-"- Homicidio en otras fuentes: el que publica cada una (OMS: agresiones; col_gap 1923-1965: homicidios de los anuarios, con las excepciones de 1943-1945, años en que la fuente es `muertes violentas accidentales`, marcados parcial; Policía: homicidios registrados por la Policía, no del registro civil).",
+"- Homicidio en otras fuentes: el que publica cada una (OMS: agresiones; col_gap 1923-1965: homicidios de los anuarios, con las excepciones de 1943-1945, años en que la fuente es `muertes violentas accidentales`, marcados parcial; anuarios departamentales 1966-1977: causa 148, homicidio e intervención legal; las muertes de la causa 149, en las que se ignora la intención, no se suman y van en la nota; Policía: homicidios registrados por la Policía, no del registro civil).",
 "- Las EEVV son por **lugar de ocurrencia** de la defunción; el Registro y los anuarios, por la sección donde se registró; no es residencia.",
 "- Las EEVV incluyen defunciones de sexo no registrado en el total (nota); el subregistro del Caribe antes de 1998 no se corrige.",
 "",
@@ -743,9 +765,10 @@ paste0("| ", srcs$fuente_src, " | ", srcs$fuente_id, " | ", srcs$anios, " | ", s
 "",
 "## Vacíos conocidos",
 "",
-"- Antes de 1979 no hay datos municipales salvo 1924-1936 (col_gap, con vacíos), 1958-1960 y 1961-1967 (boletines, provisionales).",
+"- Antes de 1979 no hay datos municipales salvo 1924-1936 (col_gap, con vacíos), 1951-1953 (boletines, provisionales, sin sexo y solo 10, 9 y 14 departamentos), 1958-1960 y 1961-1967 (boletines, provisionales).",
 "- 1978 no existe en las EEVV; 1979 es un año corto.",
-"- Homicidio departamental 1966-1978 solo en la Policía (jurisdicciones, no departamentos; Antioquia, Cundinamarca y Valle sin su área metropolitana).",
+"- Homicidio departamental 1966-1978: registro civil solo en Bogotá 1966-1971, Risaralda 1972, Santander y Norte de Santander 1974-1975 y Valle 1977; en lo demás, la Policía (jurisdicciones, no departamentos; Antioquia, Cundinamarca y Valle sin su área metropolitana). Las dos fuentes no son comparables: el paso de una a otra en una misma unidad no es un cambio real.",
+"- Las jurisdicciones de Policía sin cod (Metropolitana Bogotá, Magdalena Medio, etc.) son filas aparte: sumarlas con los departamentos del registro civil duplica muertes (por ejemplo, Bogotá 1962-1971).",
 "- Homicidio nacional antes de 1953: total de los anuarios en 1915, 1923, 1924 y 1927-1930, y suma de los departamentos de col_gap en los demás años; siempre parcial.",
 "- Homicidio 1943-1945: no hay. Los anuarios juntan homicidios, suicidios y accidentes; esas cifras están solo en `_fuentes`, sin elegir.",
 "- Total nacional de 1920 y 1930: se usa el del anuario, que es la suma de las edades (83 099 y 94 125); el Registro 1970-1978 da 83 999 y 94 025.",

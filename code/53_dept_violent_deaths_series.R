@@ -24,8 +24,10 @@
 #               10-20 departments with data)
 #   1943-1945   one line for homicides, suicides and accidents: not used as
 #               violent deaths; imputed, with that line as a ceiling
-#   1966-1978   no departmental cause table on disk: imputed, and the
-#               imputations rescaled to the national registered violent
+#   1966-1978   registered (148 + 149) only where a departmental yearbook was
+#               found: Bogotá 1966-1971, Risaralda 1972, Santander and Norte
+#               de Santander 1974-1975; the rest imputed, and the imputations
+#               rescaled to what is left of the national registered violent
 #               deaths of the year (27)
 #   1979-2023   EEVV microdata (deaths_munic_age_1979-2023.rds), the
 #               territories folded into TN until 1984; 1979 lacks
@@ -134,6 +136,14 @@ new_h <- read_csv("data_input/historical/dane_muertes_violentas_1915_1930_depart
   filter(v > 0) |> anti_join(an_h, by = c("cod", "year")) |> mutate(src_v = "anuario")
 cat("homicides added from the 1915-1930 transcription:", paste(unit_names[new_h$cod], new_h$year, new_h$v, collapse = "; "), "\n")
 an_h <- bind_rows(an_h, new_h)
+# 1966-1975: registered violent deaths of a few departments in their own yearbooks (148 homicide + 149 undetermined intent,
+# as in the EEVV; 149 does not exist before 1968). Valle 1977 prints only 148 and is not used
+dep_h <- read_csv("data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv", show_col_types = FALSE) |>
+  filter(causa != "total") |> mutate(cod = unname(code_of[norm_name(iconv(unidad, "UTF-8", "ASCII//TRANSLIT"))])) |>
+  summarise(v = sum(total), v_m = sum(hombres), v_f = sum(mujeres), has149 = "149" %in% causa, .by = c(cod, anio)) |> rename(year = anio) |>
+  filter(has149 | year < 1968) |> select(-has149) |> mutate(src_v = "anuario departamental")
+stopifnot(!anyNA(dep_h$cod), nrow(dep_h) == 11, nrow(semi_join(dep_h, an_h, by = c("cod", "year"))) == 0)
+an_h <- bind_rows(an_h, dep_h)
 # 1943-1945: the anuarios print one line for homicides, suicides and accidents. It is not a homicide count: it leaves
 # the series (those years are imputed) and stays as a ceiling, without the deaths under 1 month where the age is
 # published (1943, 1944: 2,855 in 1944, probably misclassified)
@@ -199,13 +209,16 @@ write_csv(as_tibble(co, rownames = "term") |> transmute(term, estimate = Estimat
 # impute where deaths by sex exist but violent deaths do not
 imp <- panel |> filter(is.na(v), !is.na(d_m), !is.na(d_f), d_m > 0, d_f > 0) |> mutate(lsr = log(d_m / d_f)) |>
   mutate(v_imp = predict(m_cg, newdata = pick(everything()), type = "response", allow.new.levels = TRUE) * d) |> select(cod, year, v_imp)
-# 1966-1978: every unit is imputed and the model, interpolating between the anuario and EEVV eras, runs
-# 10-30 % above the national registered violent deaths (27): rescale the imputations of those years to it
+# 1966-1978: every unit but the few with a departmental yearbook is imputed and the model, interpolating between the
+# anuario and EEVV eras, runs above the national registered violent deaths (27): rescale the imputations of those years
+# to what the registered units leave of it
 nat_reg_v <- read_csv("output/tables/deaths_components_registered_1950-2023.csv", show_col_types = FALSE) |> summarise(nat_v = sum(violent), .by = year)
-all_imp_years <- panel |> summarise(all_imp = all(is.na(v)), .by = year) |> filter(all_imp) |> pull(year)
+all_imp_years <- panel |> summarise(all_imp = all(is.na(v) | src_v == "anuario departamental"), .by = year) |> filter(all_imp) |> pull(year)
+nat_reg_v <- nat_reg_v |> left_join(panel |> filter(src_v == "anuario departamental") |> summarise(reg_v = sum(v), .by = year), by = "year") |>
+  mutate(nat_v = nat_v - replace_na(reg_v, 0))
 imp <- imp |> left_join(nat_reg_v, by = "year") |>
   mutate(k = if_else(year %in% all_imp_years & !is.na(nat_v), nat_v / sum(v_imp), 1), .by = year)
-cat("\nyears with every unit imputed, rescaling factor to the national registered violent deaths:\n")
+cat("\nyears with (almost) every unit imputed, rescaling factor to the national registered violent deaths not in a departmental yearbook:\n")
 print(imp |> filter(year %in% all_imp_years, !is.na(nat_v)) |> summarise(sum_model = round(sum(v_imp)), national = round(first(nat_v)), k = round(first(k), 2), .by = year) |> as.data.frame())
 imp <- imp |> mutate(v_imp = v_imp * k, rescaled = k != 1) |> left_join(ceil_h, by = c("cod", "year")) |>
   mutate(capped = !is.na(external_ceiling) & v_imp > external_ceiling, v_imp = if_else(capped, external_ceiling, v_imp))
