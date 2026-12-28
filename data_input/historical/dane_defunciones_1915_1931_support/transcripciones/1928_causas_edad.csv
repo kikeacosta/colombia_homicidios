@@ -1,0 +1,40 @@
+code,cause,sex,<1,1-2,3-4,5-9,10-14,15-19,20-24,25-29,30-34,35-39,40-44,45-49,50-54,55-59,60-64,65-69,70-74,75-79,80-100,100+,NE,TOTAL
+165,Suicidio por ingerir venenos sólidos o líquidos,H,0,0,0,0,0,0,2,1,4,0,3,1,0,0,1,0,0,0,0,0,1,13
+165,Suicidio por ingerir venenos sólidos o líquidos,M,0,0,0,0,0,0,1,1,0,2,0,0,0,0,0,0,0,0,0,0,0,4
+165,Suicidio por ingerir venenos sólidos o líquidos,T,0,0,0,0,0,0,3,2,4,2,3,1,0,0,1,0,0,0,0,0,1,17
+168,Suicidio por ahorcamiento o estrangulación,H,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,1,0,0,0,4
+168,Suicidio por ahorcamiento o estrangulación,M,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,2
+168,Suicidio por ahorcamiento o estrangulación,T,0,0,0,0,0,0,0,0,1,1,2,0,0,0,0,0,1,1,0,0,0,6
+169,Suicidio por sumersión,H,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+169,Suicidio por sumersión,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+169,Suicidio por sumersión,T,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+170,Suicidio por arma de fuego,H,0,0,0,0,0,3,8,7,4,1,3,2,1,1,0,0,0,0,1,0,0,31
+170,Suicidio por arma de fuego,M,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,3
+170,Suicidio por arma de fuego,T,0,0,0,0,0,3,8,8,5,1,3,3,1,1,0,0,0,0,1,0,0,34
+171,Suicidio por instrumento trinchante o punzante,H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+171,Suicidio por instrumento trinchante o punzante,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+171,Suicidio por instrumento trinchante o punzante,T,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+174,Otros suicidios,H,0,0,0,0,1,4,2,2,3,4,1,0,1,2,2,1,1,1,2,0,2,29
+174,Otros suicidios,M,0,0,0,0,0,1,4,0,2,0,0,2,0,0,0,0,0,0,1,0,0,10
+174,Otros suicidios,T,0,0,0,0,1,5,6,2,5,4,1,2,1,2,2,1,1,1,3,0,2,39
+197,Homicidio por arma de fuego,H,0,0,2,0,1,9,27,22,15,18,11,6,2,3,1,2,2,0,0,0,0,121
+197,Homicidio por arma de fuego,M,0,0,0,1,0,1,2,3,2,0,0,3,1,0,1,0,0,0,0,0,1,15
+197,Homicidio por arma de fuego,T,0,0,2,1,1,10,29,25,17,18,11,9,3,3,2,2,2,0,0,0,1,136
+198,Homicidio por instrumento trinchante o punzante,H,0,0,0,0,0,0,8,4,3,2,5,1,1,0,0,0,0,0,0,0,0,24
+198,Homicidio por instrumento trinchante o punzante,M,0,0,0,0,0,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0,3
+198,Homicidio por instrumento trinchante o punzante,T,0,0,0,0,0,0,8,6,3,3,5,1,1,0,0,0,0,0,0,0,0,27
+199,Homicidio por otros medios,H,0,0,0,0,2,7,12,5,13,15,5,7,1,2,1,1,0,0,1,1,5,78
+199,Homicidio por otros medios,M,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,5
+199,Homicidio por otros medios,T,0,0,0,0,3,8,12,6,14,15,5,7,1,2,1,2,0,0,1,1,5,83
+200,Infanticidio (asesinato de niños menores de 1 año),H,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4
+200,Infanticidio (asesinato de niños menores de 1 año),M,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+200,Infanticidio (asesinato de niños menores de 1 año),T,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6
+202,Otras violencias exteriores,H,2,2,3,7,5,4,17,21,15,16,10,6,3,4,6,5,5,0,1,0,0,132
+202,Otras violencias exteriores,M,1,4,2,3,3,3,5,6,5,2,5,0,0,3,1,0,3,0,3,0,0,49
+202,Otras violencias exteriores,T,3,6,5,10,8,7,22,27,20,18,15,6,3,7,7,5,8,0,4,0,0,181
+203,Muertes violentas por causas desconocidas,H,9,11,6,11,10,15,12,21,21,18,21,9,11,8,6,4,8,0,0,0,189,390
+203,Muertes violentas por causas desconocidas,M,6,8,8,13,12,7,7,4,4,4,4,0,2,2,1,7,2,0,0,0,48,139
+203,Muertes violentas por causas desconocidas,T,15,19,14,24,22,22,19,25,25,22,25,9,13,10,7,11,10,0,0,0,237,529
+,TOTAL CAPITULO,H,36,56,37,56,63,123,192,161,152,126,109,57,44,35,38,22,23,8,12,1,242,1593
+,TOTAL CAPITULO,M,31,45,28,51,26,32,40,34,27,23,18,14,13,10,14,13,13,4,14,0,82,532
+,TOTAL CAPITULO,T,67,101,65,107,89,155,232,195,179,149,127,71,57,45,52,35,36,12,26,1,324,2125

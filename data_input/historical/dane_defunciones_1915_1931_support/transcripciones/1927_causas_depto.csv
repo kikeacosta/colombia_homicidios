@@ -1,0 +1,46 @@
+code,cause,sex,ANTIOQUIA,ATLANTICO,BOLIVAR,BOYACA,CALDAS,CAUCA,CUNDINAMARCA,HUILA,MAGDALENA,NARINO,NORTE_DE_SANTANDER,SANTANDER,TOLIMA,VALLE,CHOCO,META,SAN_ANDRES,CAQUETA,PUTUMAYO,TOTAL
+165,Suicidio por ingerir venenos sólidos o líquidos,H,0,0,0,0,0,0,0,0,2,0,1,0,0,2,0,0,0,0,0,5
+165,Suicidio por ingerir venenos sólidos o líquidos,M,0,0,0,0,1,0,0,0,3,0,0,0,0,1,0,0,0,0,0,5
+165,Suicidio por ingerir venenos sólidos o líquidos,T,0,0,0,0,1,0,0,0,5,0,1,0,0,3,0,0,0,0,0,10
+168,Suicidio por ahorcamiento o estrangulación,H,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,0,0,5
+168,Suicidio por ahorcamiento o estrangulación,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+168,Suicidio por ahorcamiento o estrangulación,T,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,0,0,5
+169,Suicidio por sumersión,H,0,1,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,4,0,10
+169,Suicidio por sumersión,M,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2
+169,Suicidio por sumersión,T,0,1,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,5,0,12
+170,Suicidio por arma de fuego,H,0,4,0,0,5,0,0,0,16,1,0,0,0,10,0,0,0,0,0,36
+170,Suicidio por arma de fuego,M,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,0,0,0,0,3
+170,Suicidio por arma de fuego,T,0,4,0,0,5,0,0,0,18,1,0,0,0,11,0,0,0,0,0,39
+171,Suicidio por instrumento trinchante o punzante,H,0,0,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,3
+171,Suicidio por instrumento trinchante o punzante,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+171,Suicidio por instrumento trinchante o punzante,T,0,0,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,3
+172,Suicidio por precipitación de un lugar elevado,H,0,0,0,0,0,0,0,0,0,6,0,0,0,2,0,0,0,0,0,8
+172,Suicidio por precipitación de un lugar elevado,M,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,2
+172,Suicidio por precipitación de un lugar elevado,T,0,0,0,0,0,0,0,0,0,8,0,0,0,2,0,0,0,0,0,10
+173,Suicidio por aplastamiento,H,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,3
+173,Suicidio por aplastamiento,M,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+173,Suicidio por aplastamiento,T,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,3
+174,Otros suicidios,H,17,2,0,8,1,0,8,2,4,0,0,16,0,2,1,0,0,0,0,61
+174,Otros suicidios,M,0,0,0,2,0,0,2,1,0,0,0,6,0,0,0,0,0,0,0,11
+174,Otros suicidios,T,17,2,0,10,1,0,10,3,4,0,0,22,0,2,1,0,0,0,0,72
+197,Homicidio por arma de fuego,H,98,11,0,0,23,0,0,0,10,,0,0,0,23,0,0,0,0,0,168
+197,Homicidio por arma de fuego,M,8,0,0,0,4,0,0,0,4,0,0,0,0,0,0,0,0,0,0,16
+197,Homicidio por arma de fuego,T,106,11,0,0,27,0,0,0,14,,0,0,0,23,0,0,0,0,0,184
+198,Homicidio por instrumento trinchante o punzante,H,10,1,0,0,1,0,0,0,0,,0,0,0,12,1,0,0,0,1,33
+198,Homicidio por instrumento trinchante o punzante,M,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,1,4
+198,Homicidio por instrumento trinchante o punzante,T,11,1,0,0,1,0,0,0,0,,0,0,0,14,1,0,0,0,2,37
+199,Homicidio por otros medios,H,0,1,0,7,1,0,21,0,18,,37,109,0,13,0,1,0,0,0,210
+199,Homicidio por otros medios,M,0,0,0,0,3,0,7,0,3,0,6,19,0,3,0,2,0,0,0,43
+199,Homicidio por otros medios,T,0,1,0,7,4,0,28,0,21,,43,128,0,16,0,3,0,0,0,253
+200,Infanticidio (asesinato de niños menores de 1 año),H,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+200,Infanticidio (asesinato de niños menores de 1 año),M,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+200,Infanticidio (asesinato de niños menores de 1 año),T,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+202,Otras violencias exteriores,H,4,0,0,0,1,0,230,6,0,0,0,280,0,1,4,1,0,0,0,527
+202,Otras violencias exteriores,M,0,0,0,0,0,0,119,0,0,0,0,68,0,0,0,0,0,0,0,187
+202,Otras violencias exteriores,T,4,0,0,0,1,0,349,6,0,0,0,348,0,1,4,1,0,0,0,714
+203,Muertes violentas por causas desconocidas,H,8,1,0,190,9,0,0,0,0,0,12,0,0,0,0,0,0,5,0,225
+203,Muertes violentas por causas desconocidas,M,3,0,0,80,1,0,0,0,0,0,2,0,0,1,0,0,0,0,0,87
+203,Muertes violentas por causas desconocidas,T,11,1,0,270,10,0,0,0,0,0,14,0,0,1,0,0,0,5,0,312
+,TOTAL CAPITULO,H,287,42,0,211,91,25,335,40,95,,72,405,0,199,19,15,0,10,5,1934
+,TOTAL CAPITULO,M,65,3,0,89,32,8,167,32,32,,17,93,0,53,3,7,0,1,2,635
+,TOTAL CAPITULO,T,352,45,0,300,123,33,502,72,127,,89,498,0,252,22,22,0,11,7,2569
