@@ -1,0 +1,214 @@
+check,year,sex,printed,computed,dif,dep,sr_ratio,dif_pct
+"departments against the national total, all ages",1923,male,45754,45754,0,NA,NA,0
+"departments against the national total, all ages",1923,female,44430,44430,0,NA,NA,0
+"departments against the national total, all ages",1924,male,44916,44916,0,NA,NA,0
+"departments against the national total, all ages",1924,female,42323,42323,0,NA,NA,0
+"departments against the national total, all ages",1925,male,46574,46574,0,NA,NA,0
+"departments against the national total, all ages",1925,female,43821,43821,0,NA,NA,0
+"departments against the national total, all ages",1926,male,52414,52414,0,NA,NA,0
+"departments against the national total, all ages",1926,female,50426,50426,0,NA,NA,0
+"departments against the national total, all ages",1927,male,54484,54484,0,NA,NA,0
+"departments against the national total, all ages",1927,female,51283,51283,0,NA,NA,0
+"departments against the national total, all ages",1928,male,55343,55343,0,NA,NA,0
+"departments against the national total, all ages",1928,female,52231,52231,0,NA,NA,0
+"departments against the national total, all ages",1929,male,51938,51938,0,NA,NA,0
+"departments against the national total, all ages",1929,female,50991,50991,0,NA,NA,0
+"departments against the national total, all ages",1930,male,48260,48260,0,NA,NA,0
+"departments against the national total, all ages",1930,female,45865,45865,0,NA,NA,0
+"departments against the national total, all ages",1931,male,52670,52670,0,NA,NA,0
+"departments against the national total, all ages",1931,female,50694,50694,0,NA,NA,0
+"departments against the national total, all ages",1943,male,85465,85465,0,NA,NA,0
+"departments against the national total, all ages",1943,female,80281,80281,0,NA,NA,0
+"departments against the national total, all ages",1944,male,83879,83879,0,NA,NA,0
+"departments against the national total, all ages",1944,female,78444,78444,0,NA,NA,0
+"departments against the national total, all ages",1958,male,91935,91935,0,NA,NA,0
+"departments against the national total, all ages",1958,female,81759,81759,0,NA,NA,0
+"departments against the national total, all ages",1959,male,92460,92460,0,NA,NA,0
+"departments against the national total, all ages",1959,female,84374,84374,0,NA,NA,0
+"departments against the national total, all ages",1960,male,95214,95214,0,NA,NA,0
+"departments against the national total, all ages",1960,female,87888,87888,0,NA,NA,0
+"departments against the national total, all ages",1961,male,92572,92572,0,NA,NA,0
+"departments against the national total, all ages",1961,female,83040,83040,0,NA,NA,0
+"departments against the national total, all ages",1962,male,93049,93049,0,NA,NA,0
+"departments against the national total, all ages",1962,female,84159,84159,0,NA,NA,0
+"departments against the national total, all ages",1963,male,92557,92557,0,NA,NA,0
+"departments against the national total, all ages",1963,female,84341,84341,0,NA,NA,0
+"departments against the national total, all ages",1964,male,92127,92127,0,NA,NA,0
+"departments against the national total, all ages",1964,female,83222,83222,0,NA,NA,0
+"departments against the national total, all ages",1965,male,94001,94001,0,NA,NA,0
+"departments against the national total, all ages",1965,female,84371,84371,0,NA,NA,0
+"departments against the national total, all ages",1966,male,91830,91830,0,NA,NA,0
+"departments against the national total, all ages",1966,female,82882,82882,0,NA,NA,0
+"departments against the national total, all ages",1967,male,94481,94481,0,NA,NA,0
+"departments against the national total, all ages",1967,female,85195,85195,0,NA,NA,0
+"departments against the national total, all ages",1968,male,89100,89100,0,NA,NA,0
+"departments against the national total, all ages",1968,female,79907,79907,0,NA,NA,0
+"departments against the national total, all ages",1969,male,80933,80934,1,NA,NA,0.0012355899324132307
+"departments against the national total, all ages",1969,female,72949,72948,-1,NA,NA,-0.001370820710359292
+"departments against the national total, all ages",1970,male,71523,71523,0,NA,NA,0
+"departments against the national total, all ages",1970,female,63372,63372,0,NA,NA,0
+"departments against the national total, all ages",1971,male,76865,76865,0,NA,NA,0
+"departments against the national total, all ages",1971,female,67925,67925,0,NA,NA,0
+"departments against the national total, all ages",1972,male,85101,85101,0,NA,NA,0
+"departments against the national total, all ages",1972,female,75341,75341,0,NA,NA,0
+"departments against the national total, all ages",1973,male,87517,87517,0,NA,NA,0
+"departments against the national total, all ages",1973,female,76046,76046,0,NA,NA,0
+"departments against the national total, all ages",1974,male,88190,88190,0,NA,NA,0
+"departments against the national total, all ages",1974,female,74906,74906,0,NA,NA,0
+"departments against the national total, all ages",1975,male,82783,82783,0,NA,NA,0
+"departments against the national total, all ages",1975,female,70455,70455,0,NA,NA,0
+"departments against the national total, all ages",1976,male,83275,83275,0,NA,NA,0
+"departments against the national total, all ages",1976,female,70691,70691,0,NA,NA,0
+"departments against the national total, all ages",1977,male,78948,78948,0,NA,NA,0
+"departments against the national total, all ages",1977,female,66478,66478,0,NA,NA,0
+"departments against the national total, all ages",1978,male,68323,68323,0,NA,NA,0
+"departments against the national total, all ages",1978,female,56290,56290,0,NA,NA,0
+"departments against the national total, 15-44",1923,male,8407,8407,0,NA,NA,0
+"departments against the national total, 15-44",1923,female,8347,8347,0,NA,NA,0
+"departments against the national total, 15-44",1924,male,9726,9726,0,NA,NA,0
+"departments against the national total, 15-44",1924,female,9370,9370,0,NA,NA,0
+"departments against the national total, 15-44",1925,male,10349,10349,0,NA,NA,0
+"departments against the national total, 15-44",1925,female,9948,9948,0,NA,NA,0
+"departments against the national total, 15-44",1926,male,10952,10952,0,NA,NA,0
+"departments against the national total, 15-44",1926,female,10436,10436,0,NA,NA,0
+"departments against the national total, 15-44",1927,male,10614,10614,0,NA,NA,0
+"departments against the national total, 15-44",1927,female,9942,9942,0,NA,NA,0
+"departments against the national total, 15-44",1928,male,10391,10391,0,NA,NA,0
+"departments against the national total, 15-44",1928,female,10013,10013,0,NA,NA,0
+"departments against the national total, 15-44",1929,male,9663,9663,0,NA,NA,0
+"departments against the national total, 15-44",1929,female,9626,9626,0,NA,NA,0
+"departments against the national total, 15-44",1930,male,9271,9271,0,NA,NA,0
+"departments against the national total, 15-44",1930,female,9330,9330,0,NA,NA,0
+"departments against the national total, 15-44",1931,male,9264,9264,0,NA,NA,0
+"departments against the national total, 15-44",1931,female,9614,9614,0,NA,NA,0
+"departments against the national total, 15-44",1943,male,13985,13985,0,NA,NA,0
+"departments against the national total, 15-44",1943,female,14334,14334,0,NA,NA,0
+"departments against the national total, 15-44",1944,male,14005,14005,0,NA,NA,0
+"departments against the national total, 15-44",1944,female,13979,13979,0,NA,NA,0
+"departments against the national total, 15-44",1958,male,14179,14179,0,NA,NA,0
+"departments against the national total, 15-44",1958,female,10787,10787,0,NA,NA,0
+"departments against the national total, 15-44",1959,male,12998,12998,0,NA,NA,0
+"departments against the national total, 15-44",1959,female,10547,10547,0,NA,NA,0
+"departments against the national total, 15-44",1960,male,12502,12502,0,NA,NA,0
+"departments against the national total, 15-44",1960,female,10605,10605,0,NA,NA,0
+"departments against the national total, 15-44",1961,male,13231,13231,0,NA,NA,0
+"departments against the national total, 15-44",1961,female,10654,10654,0,NA,NA,0
+"departments against the national total, 15-44",1962,male,13103,13103,0,NA,NA,0
+"departments against the national total, 15-44",1962,female,10608,10608,0,NA,NA,0
+"departments against the national total, 15-44",1963,male,12742,12742,0,NA,NA,0
+"departments against the national total, 15-44",1963,female,10475,10475,0,NA,NA,0
+"departments against the national total, 15-44",1964,male,12280,12280,0,NA,NA,0
+"departments against the national total, 15-44",1964,female,10515,10515,0,NA,NA,0
+"departments against the national total, 15-44",1965,male,12662,12662,0,NA,NA,0
+"departments against the national total, 15-44",1965,female,10304,10304,0,NA,NA,0
+"departments against the national total, 15-44",1966,male,12466,12466,0,NA,NA,0
+"departments against the national total, 15-44",1966,female,10649,10649,0,NA,NA,0
+"departments against the national total, 15-44",1967,male,12815,12815,0,NA,NA,0
+"departments against the national total, 15-44",1967,female,10899,10899,0,NA,NA,0
+"departments against the national total, 15-44",1968,male,12361,12361,0,NA,NA,0
+"departments against the national total, 15-44",1968,female,10463,10463,0,NA,NA,0
+"departments against the national total, 15-44",1969,male,11573,11573,0,NA,NA,0
+"departments against the national total, 15-44",1969,female,9506,9506,0,NA,NA,0
+"departments against the national total, 15-44",1970,male,10744,10744,0,NA,NA,0
+"departments against the national total, 15-44",1970,female,7907,7907,0,NA,NA,0
+"departments against the national total, 15-44",1971,male,11847,11847,0,NA,NA,0
+"departments against the national total, 15-44",1971,female,8864,8864,0,NA,NA,0
+"departments against the national total, 15-44",1972,male,13199,13199,0,NA,NA,0
+"departments against the national total, 15-44",1972,female,10034,10034,0,NA,NA,0
+"departments against the national total, 15-44",1973,male,14292,14292,0,NA,NA,0
+"departments against the national total, 15-44",1973,female,10523,10523,0,NA,NA,0
+"departments against the national total, 15-44",1974,male,14822,14822,0,NA,NA,0
+"departments against the national total, 15-44",1974,female,10376,10376,0,NA,NA,0
+"departments against the national total, 15-44",1975,male,14176,14176,0,NA,NA,0
+"departments against the national total, 15-44",1975,female,9707,9707,0,NA,NA,0
+"departments against the national total, 15-44",1976,male,14923,14922,-1,NA,NA,-0.006701065469409636
+"departments against the national total, 15-44",1976,female,9700,9700,0,NA,NA,0
+"departments against the national total, 15-44",1977,male,14685,14685,0,NA,NA,0
+"departments against the national total, 15-44",1977,female,9213,9213,0,NA,NA,0
+"departments against the national total, 15-44",1978,male,14203,14203,0,NA,NA,0
+"departments against the national total, 15-44",1978,female,8408,8408,0,NA,NA,0
+ages against the total of the row,1968,male,2197,2177,-20,Bolívar,NA,-0.9103322712790168
+ages against the total of the row,1968,female,1933,1953,20,Bolívar,NA,1.0346611484738748
+ages against the total of the row,1968,male,197,207,10,La Guajira,NA,5.0761421319796955
+ages against the total of the row,1968,female,165,155,-10,La Guajira,NA,-6.0606060606060606
+ages against the total of the row,1969,male,1,0,-1,Guainía,NA,-100
+ages against the total of the row,1969,female,0,1,1,Guainía,NA,Inf
+"panel against the deaths of 65, all ages",1958,both,25297,25291,-6,antioquia,0.999546004842615,-0.02371822745780132
+"panel against the deaths of 65, all ages",1967,both,28096,28096,0,antioquia,0.9998574125185251,0
+"panel against the deaths of 65, all ages",1986,both,27653,27667,14,antioquia,0.9997648175379866,0.050627418363287886
+"panel against the deaths of 65, all ages",2011,both,29132,29134,2,antioquia,1.0001187366421276,0.0068653027598517095
+"panel against the deaths of 65, all ages",2012,both,29023,29027,4,antioquia,1.0002404713237947,0.013782172759535541
+"panel against the deaths of 65, all ages",2013,both,28481,28482,1,antioquia,1.0000625625625625,0.0035111126716056316
+"panel against the deaths of 65, all ages",1943,both,5335,5335,0,atlantico,0.9718971535350007,0
+"panel against the deaths of 65, all ages",1958,both,5633,5634,1,atlantico,1.000345065562457,0.017752529735487306
+"panel against the deaths of 65, all ages",1944,both,8671,8671,0,bolivar,1.0009245226569359,0
+"panel against the deaths of 65, all ages",1958,both,6873,6874,1,bolivar,1.000865053443312,0.014549687181725593
+"panel against the deaths of 65, all ages",1988,both,7885,7886,1,bolivar,1.0002239140170175,0.012682308180088777
+"panel against the deaths of 65, all ages",1995,both,8321,8322,1,bolivar,1.0002118195297607,0.012017786323759164
+"panel against the deaths of 65, all ages",2005,both,12718,12719,1,bolivar,1.000138888888889,0.007862871520679353
+"panel against the deaths of 65, all ages",2010,both,14134,14135,1,bolivar,1.0001248283610038,0.007075137965190321
+"panel against the deaths of 65, all ages",1927,both,11994,12003,9,boyaca,0.9998015481468099,0.0750375187593797
+"panel against the deaths of 65, all ages",1958,both,10224,10234,10,boyaca,1.0015239932481312,0.09780907668231612
+"panel against the deaths of 65, all ages",1958,both,21283,21280,-3,caldas,1.000124571072654,-0.014095757177089696
+"panel against the deaths of 65, all ages",1997,both,13711,13712,1,caldas,0.9998128392288977,0.0072934140471154546
+"panel against the deaths of 65, all ages",2006,both,14192,14194,2,caldas,0.9999469759906381,0.014092446448703494
+"panel against the deaths of 65, all ages",2007,both,14652,14653,1,caldas,1.0001161035643795,0.006825006825006825
+"panel against the deaths of 65, all ages",1958,both,7958,7959,1,cauca,1.0002462447672988,0.012565971349585323
+"panel against the deaths of 65, all ages",2003,both,4576,4578,2,cauca,1.0007135212272564,0.043706293706293704
+"panel against the deaths of 65, all ages",1943,both,22669,22669,0,cundinamarca,0.9998235322393847,0
+"panel against the deaths of 65, all ages",1958,both,24382,24379,-3,cundinamarca,1.0007462837406276,-0.012304158805676318
+"panel against the deaths of 65, all ages",1985,both,32222,32238,16,cundinamarca,0.99951255403099,0.04965551486561976
+"panel against the deaths of 65, all ages",1986,both,27579,27601,22,cundinamarca,0.9999697046534536,0.07977084013198447
+"panel against the deaths of 65, all ages",1987,both,28224,28261,37,cundinamarca,1.0017414119736172,0.13109410430839002
+"panel against the deaths of 65, all ages",1988,both,27783,27792,9,cundinamarca,0.9998456144685393,0.032393909944930355
+"panel against the deaths of 65, all ages",1996,both,37418,37419,1,cundinamarca,0.9999369363687961,0.0026725105564166978
+"panel against the deaths of 65, all ages",1997,both,36224,36225,1,cundinamarca,1.0000481486831334,0.002760600706713781
+"panel against the deaths of 65, all ages",1929,both,2563,2667,104,huila,1.0306622389237767,4.057744830277019
+"panel against the deaths of 65, all ages",1958,both,4798,4799,1,huila,1.0003932363350374,0.020842017507294707
+"panel against the deaths of 65, all ages",1996,both,3511,3512,1,huila,0.9993468321358588,0.028481913984619765
+"panel against the deaths of 65, all ages",2007,both,5196,5197,1,huila,0.9995194617972128,0.01924557351809084
+"panel against the deaths of 65, all ages",1958,both,4250,4253,3,magdalena,1.0013321492007106,0.07058823529411765
+"panel against the deaths of 65, all ages",1943,both,8475,8475,0,narino,1.0047372341461402,0
+"panel against the deaths of 65, all ages",1958,both,9349,9347,-2,narino,0.999584803819805,-0.02139266231682533
+"panel against the deaths of 65, all ages",2004,both,5553,5554,1,narino,0.999589995899959,0.018008283810552854
+"panel against the deaths of 65, all ages",2005,both,3873,3874,1,narino,1.000462748727441,0.025819777949909632
+"panel against the deaths of 65, all ages",2007,both,6157,6168,11,narino,1.0031911807368727,0.17865843755075525
+"panel against the deaths of 65, all ages",2003,both,6845,6846,1,norte_de_santander,0.9996001599360256,0.014609203798392988
+"panel against the deaths of 65, all ages",2005,both,6072,6074,2,norte_de_santander,1.0005451076587626,0.03293807641633729
+"panel against the deaths of 65, all ages",1927,both,9395,9114,-281,santander,1.0060061908457552,-2.9909526343799895
+"panel against the deaths of 65, all ages",1958,both,11333,11336,3,santander,1.0001449781509268,0.026471366804906027
+"panel against the deaths of 65, all ages",2007,both,9755,9756,1,santander,1.0001798237727026,0.010251153254741158
+"panel against the deaths of 65, all ages",1929,both,1293,1189,-104,territorios,0.9627255106605039,-8.043310131477185
+"panel against the deaths of 65, all ages",1943,both,3283,3283,0,territorios,0.9975544931625626,0
+"panel against the deaths of 65, all ages",1958,both,4556,4560,4,territorios,0.9980979553019497,0.08779631255487269
+"panel against the deaths of 65, all ages",1969,both,7057,7056,-1,territorios,1.0003106554830692,-0.014170327334561429
+"panel against the deaths of 65, all ages",1985,both,8191,8197,6,territorios,1.0001071588659671,0.07325112928824319
+"panel against the deaths of 65, all ages",1986,both,7202,7237,35,territorios,0.997863052085284,0.4859761177450708
+"panel against the deaths of 65, all ages",1987,both,7881,7931,50,territorios,0.9996566226202069,0.6344372541555641
+"panel against the deaths of 65, all ages",1988,both,7262,7286,24,territorios,1.001631612317154,0.33048746901679976
+"panel against the deaths of 65, all ages",1989,both,7286,7308,22,territorios,1.0005295975091602,0.30194894317869886
+"panel against the deaths of 65, all ages",1991,both,7494,7508,14,territorios,1.0005141470328922,0.18681611956231653
+"panel against the deaths of 65, all ages",1995,both,8315,8316,1,territorios,0.9996623902768398,0.012026458208057728
+"panel against the deaths of 65, all ages",1997,both,9294,9298,4,territorios,1.000165886822237,0.043038519474930065
+"panel against the deaths of 65, all ages",2001,both,11581,11586,5,territorios,1.0002596039377196,0.04317416457991538
+"panel against the deaths of 65, all ages",2002,both,11847,11852,5,territorios,0.9994088888888889,0.042204777580822146
+"panel against the deaths of 65, all ages",2003,both,11395,11409,14,territorios,1.0001945848581881,0.12286090390522159
+"panel against the deaths of 65, all ages",2004,both,11999,12017,18,territorios,0.9999776053915678,0.15001250104175348
+"panel against the deaths of 65, all ages",2005,both,11452,11468,16,territorios,1.000602235200513,0.13971358714635
+"panel against the deaths of 65, all ages",2006,both,11464,11482,18,territorios,1.000446036507568,0.15701325889741802
+"panel against the deaths of 65, all ages",2007,both,11520,11538,18,territorios,1.000411825143532,0.15625
+"panel against the deaths of 65, all ages",2010,both,11993,11994,1,territorios,1.000130958617077,0.008338197281747686
+"panel against the deaths of 65, all ages",2011,both,11761,11762,1,territorios,1.000134210173131,0.008502678343678259
+"panel against the deaths of 65, all ages",2012,both,11851,11852,1,territorios,1.0001317523056652,0.00843810648890389
+"panel against the deaths of 65, all ages",2015,both,12581,12582,1,territorios,1.0001293493726555,0.007948493760432399
+"panel against the deaths of 65, all ages",1944,both,10545,10545,0,tolima,0.9962061691108123,0
+"panel against the deaths of 65, all ages",1958,both,11655,11657,2,tolima,0.9999667489800271,0.01716001716001716
+"panel against the deaths of 65, all ages",1997,both,6337,6338,1,tolima,1.000267594327,0.015780337699226762
+"panel against the deaths of 65, all ages",2003,both,7025,7026,1,tolima,0.9996644295302014,0.014234875444839857
+"panel against the deaths of 65, all ages",2005,both,7176,7180,4,tolima,1.0009501187648455,0.055741360089186176
+"panel against the deaths of 65, all ages",2006,both,7145,7146,1,tolima,0.9996652159357213,0.013995801259622114
+"panel against the deaths of 65, all ages",1944,both,14482,14482,0,valle_del_cauca,1.0027791906897687,0
+"panel against the deaths of 65, all ages",1958,both,19327,19328,1,valle_del_cauca,1.0000934841544358,0.00517410875976613
+"panel against the deaths of 65, all ages",1997,both,21394,21395,1,valle_del_cauca,0.999882200494758,0.004674207721791156
+"panel against the deaths of 65, all ages",2004,both,24324,24326,2,valle_del_cauca,1.0001343544269783,0.0082223318533136
+"panel against the deaths of 65, all ages",2005,both,24603,24604,1,valle_del_cauca,1.000067713976165,0.00406454497419014
