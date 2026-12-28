@@ -116,9 +116,11 @@ Cuatro precisiones:
 - **La Policía cuenta otra cosa.** No depende del certificado de defunción, y su relación con las estadísticas
   vitales cambia de un departamento a otro. Por eso entra al modelo con un sesgo propio, no como una medición
   directa.
-- **1966-1978 no tiene homicidios por departamento en las estadísticas vitales.** Los anuarios dejan de
-  publicarlos en 1965 y los microdatos empiezan en 1979. En esos años solo hay Policía, el total nacional de la
-  OMS y la razón de sexos.
+- **1966-1978 no tiene un cuadro de homicidios para todos los departamentos en las estadísticas vitales.** Los
+  anuarios nacionales dejan de publicarlo en 1965 y los microdatos empiezan en 1979. En esos años el modelo usa
+  la Policía, el total nacional de la OMS y la razón de sexos. Algunos anuarios departamentales sí traen
+  homicidios de las defunciones registradas (Bogotá, Santander, Norte de Santander, Risaralda y Valle, en años
+  sueltos). El modelo no los usa; sirven para contrastarlo (sección 5.3).
 
 # 4. El modelo
 
@@ -408,9 +410,10 @@ Las cuatro figuras siguientes muestran la prueba para las 15 unidades. En cada p
   sin pistas del bloque (solo une lo que el modelo sabe de antes y de después), la azul la que usa la razón
   de sexos y la naranja la que usa además la Policía. La banda azul es el intervalo de 90 % de la predicción
   con razón de sexos.
-- **Franja crema, 1966-1978:** no hay homicidios en las estadísticas vitales para contrastar. Se muestran las
-  mismas tres lecturas, pero ahí no se puede decir cuál acierta; el único conteo es el de la Policía. En ese
-  tramo la línea naranja es el modelo completo, que además usa el total nacional de la OMS.
+- **Franja crema, 1966-1978:** no hay un cuadro de homicidios de las estadísticas vitales para todas las
+  unidades. Se muestran las mismas tres lecturas, y el único conteo dibujado es el de la Policía. Los pocos datos
+  departamentales que permiten un contraste están en la sección 5.3. En ese tramo la línea naranja es el modelo
+  completo, que además usa el total nacional de la OMS.
 
 ![Observado y predicho, unidades 1 a 4](../figures/08_backcast/backcast_predictive_check_all_1.png)
 
@@ -422,15 +425,30 @@ Las cuatro figuras siguientes muestran la prueba para las 15 unidades. En cada p
 
 ## 5.3 Otras comprobaciones
 
-Tres más:
+Cuatro más:
 
 - **Picos.** En 1958 la suma de las unidades es 88 % del conteo de los anuarios, y en 1949, 84 %. Antes de
   tratar las celdas erróneas eran 76 % y 74 %.
 - **Tramo 1966-1978 frente a la OMS.** La suma queda 9 % a 12 % por encima de la OMS en 1966-1968 y entre
   0 % y 3 % por debajo en 1972-1977. La Policía tiene una caída de 37 % en 1969 que la OMS no muestra, y el
   modelo solo la corrige en parte.
-- **Reparto en 1966-1978.** No hay dato para contrastarlo. La incertidumbre de cada unidad baja de 0,32 sin
-  insumos a 0,188 con Policía; añadir la razón de sexos y la OMS la deja en 0,175.
+- **Reparto en 1966-1978.** Solo se puede contrastar en unas pocas unidades (punto siguiente). La incertidumbre
+  de cada unidad baja de 0,32 sin insumos a 0,188 con Policía; añadir la razón de sexos y la OMS la deja en
+  0,175.
+- **Contraste con anuarios departamentales, 1974-1975.** Los anuarios de Santander y Norte de Santander publican
+  las defunciones registradas por causa. El modelo no usa estos datos departamentales. Los cuatro valores caen
+  dentro del intervalo de 90 %, pero son solo dos unidades y dos años:
+
+  | Unidad | Año | Estadísticas vitales | Modelo (intervalo de 90 %) | Diferencia |
+  |---|---|---|---|---|
+  | Santander | 1974 | 482 | 467 (354-613) | −3 % |
+  | Santander | 1975 | 463 | 483 (371-627) | +4 % |
+  | Norte de Santander | 1974 | 301 | 246 (182-330) | −18 % |
+  | Norte de Santander | 1975 | 241 | 217 (162-289) | −10 % |
+
+  Las estadísticas vitales suman homicidio e intervención legal (causa 148) y lesiones de intención ignorada
+  (causa 149), la misma convención del modelo. Fuentes: *Anuario Estadístico de Santander 1974-1975*, pp. 54 y
+  57, y *Anuario Estadístico de Norte de Santander 1974-1975*, pp. 35 y 38.
 
 # 6. De homicidios registrados a totales
 
@@ -564,9 +582,10 @@ municipio equivocado baja de 20,5 % a 18,6 %.
 - **Antes de 1946 la serie depende de anuarios con huecos**, y la incertidumbre es alta (0,25).
 - **Los picos de La Violencia quedan algo aplanados**: 12 % a 16 % por debajo del anuario en Tolima, Caldas y
   Valle en 1958.
-- **En 1966-1978 el reparto entre departamentos descansa en la Policía**, cuyo sesgo es inestable. La OMS
-  fija el total del país en esos años, pero no dice nada de cómo se distribuye. Los intervalos de ese tramo
-  probablemente son demasiado estrechos.
+- **En 1966-1978 el reparto entre departamentos descansa sobre todo en la Policía**, cuyo sesgo es inestable.
+  La OMS fija el total del país en nueve de esos años, pero no dice nada de cómo se distribuye. Solo se ha
+  podido contrastar en Santander y Norte de Santander (1974-1975). Los intervalos de ese tramo probablemente son
+  demasiado estrechos.
 - **Las tasas usan población de censos sin corregir por omisión**, que va de 4 % a 12 % según el censo.
 - **La serie de totales empieza en 1950** y no incluye los homicidios del conflicto ni las desapariciones que
   las estimaciones de sistemas múltiples añaden a nivel nacional en 1985-2018.

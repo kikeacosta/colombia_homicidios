@@ -89,7 +89,7 @@ Combinaciones de unidad y año con homicidios publicados, de las 15 unidades del
 
 ## Qué falta
 
-- **1966–1978 no se puede validar.** No hay homicidios por departamento en las estadísticas vitales. El modelo depende de la Policía, cuya serie tiene un salto en 1969.
+- **1966–1978 solo se puede validar en parte.** Las estadísticas vitales dan homicidios a nivel nacional en casi todos los años, pero no un cuadro para todos los departamentos. En Santander y Norte de Santander (1974–1975), el modelo queda entre 18 % por debajo y 4 % por encima. El reparto entre los demás depende sobre todo de la Policía, cuya serie cae 37 % en 1969 sin que lo hagan las estadísticas vitales.
 - **Los intervalos son demasiado estrechos hacia atrás.** Los del 90 % cubren cerca del 65 %.
 - **Los picos de La Violencia salen aplanados** entre 12 % y 16 %, y 1949 se lee como error en Santander y Valle porque no hay dato de 1950.
 - **1915–1922 no debe usarse.**
@@ -206,6 +206,7 @@ Todos estos archivos están en `data_input/reference/`. El informe usa de ellos 
 | Nacimientos 1915–1931 por departamento | Reconstruir la población antes de 1950 |
 | Defunciones registradas y estimadas por departamento, 1970–1975 (boletín 314) | Contraste directo de la completitud |
 | Causas por edad 1987–1988, con estimación del subregistro (boletín 447) | Calibrar los años ochenta |
+| Muertes por causa en anuarios departamentales: Santander y Norte de Santander 1974–1975, Bogotá 1966–1971, Risaralda 1972 y Valle 1977 | Validar en parte los homicidios de 1966–1978 |
 
 # 7. Datos adicionales que convendría buscar
 
@@ -215,7 +216,7 @@ La disponibilidad de estas fuentes viene de los inventarios del proyecto. No la 
 
 | Prioridad | Qué buscar | Dónde | Qué resolvería |
 |---|---|---|---|
-| Alta | Homicidios por departamento, 1966–1978 | Archivo del DANE, *Revista Criminalidad*, Medicina Legal. Ningún PDF revisado los tiene | El único periodo que no se puede validar |
+| Alta | Homicidios por departamento, 1966–1978 | Archivo del DANE, *Revista Criminalidad*, Medicina Legal. Ningún PDF revisado los da para todos los departamentos; algunos anuarios departamentales, para el suyo | Solo se puede validar en parte |
 | Alta | Homicidios por departamento en 1925–1926, 1932–1935, 1937, 1941–1942 y 1950, y separados de accidentes en 1943–1945 | Entre los 170 PDF pendientes; archivos departamentales | El comienzo de La Violencia; 1950 es el más importante |
 | Alta | Microdatos censales de 1964 a 2005 | IPUMS International | Población por edad y departamento, migración y mortalidad infantil |
 | Media | Definición y origen de la serie de la Policía 1962–2002 | Policía Nacional o quien entregó el archivo | Entender el salto de 1969 y poder citarla |

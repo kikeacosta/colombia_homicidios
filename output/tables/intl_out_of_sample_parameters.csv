@@ -1,0 +1,317 @@
+country,ages,test,block,model,link,pi_m,s_eta,s_u,s_0,loglik,convergence
+brazil,15-44,backcast,1979-1993,N: nothing in the block,log,0.921217,0.0890302,0.0271829,1.86088e-4,1542.63,0
+brazil,15-44,backcast,1979-1993,S: sex ratio,log,0.921217,0.0998664,0.0307857,3.88566e-6,1943.95,0
+brazil,15-44,backcast,1979-1993,"SN: sex ratio, national level known",log,0.921217,0.0980471,0.0293056,1.90266e-4,1963.62,0
+brazil,15-44,interior,1985-1992,N: nothing in the block,log,0.918012,0.102085,0.0336754,6.15657e-5,1672.97,0
+brazil,15-44,interior,1985-1992,S: sex ratio,log,0.918012,0.101266,0.034347,1.52546e-4,1940.25,0
+brazil,15-44,interior,1985-1992,"SN: sex ratio, national level known",log,0.918012,0.101328,0.0343502,2.11862e-4,1940.35,0
+brazil,15-44,interior,1995-2002,N: nothing in the block,log,0.917035,0.109404,0.0351024,3.1768e-4,1552.92,0
+brazil,15-44,interior,1995-2002,S: sex ratio,log,0.917035,0.107878,0.0341826,5.06325e-4,1855.71,0
+brazil,15-44,interior,1995-2002,"SN: sex ratio, national level known",log,0.917035,0.107722,0.0340771,1.73524e-4,1858.07,0
+brazil,15-44,interior,2003-2010,N: nothing in the block,log,0.914987,0.117789,0.0386325,2.91516e-4,1458.64,0
+brazil,15-44,interior,2003-2010,S: sex ratio,log,0.914987,0.114035,0.0356479,1.0169e-4,1786.35,0
+brazil,15-44,interior,2003-2010,"SN: sex ratio, national level known",log,0.914987,0.114153,0.0356037,1.22629e-4,1786.34,0
+brazil,15-44,interior,2011-2018,N: nothing in the block,log,0.913879,0.111088,0.0363806,4.38477e-4,1506.93,0
+brazil,15-44,interior,2011-2018,S: sex ratio,log,0.913879,0.109119,0.0354819,1.37203e-4,1805.89,0
+brazil,15-44,interior,2011-2018,"SN: sex ratio, national level known",log,0.913879,0.110144,0.0357586,1.77961e-4,1796.52,0
+brazil,15-44,other cut,1979-1988,S: sex ratio,log,0.920244,0.0866769,0.0445754,3.23508e-4,1976.56,0
+brazil,15-44,other cut,1979-1988,"SN: sex ratio, national level known",log,0.920244,0.0835317,0.0452731,2.76554e-4,1987.09,0
+brazil,15-44,other cut,1979-1998,S: sex ratio,log,0.923178,0.0978311,0.0277401,1.42896e-4,1889.35,0
+brazil,15-44,other cut,1979-1998,"SN: sex ratio, national level known",log,0.923178,0.0967862,0.0264872,4.19826e-5,1887.42,0
+brazil,15-44,other cut,1979-2003,S: sex ratio,log,0.923668,0.0949919,0.0277876,2.95342e-4,1767.76,0
+brazil,15-44,other cut,1979-2003,"SN: sex ratio, national level known",log,0.923668,0.0949205,0.028004,1.28203e-4,1768.61,0
+brazil,15-44,other cut,1979-2008,S: sex ratio,log,0.923951,0.0955298,0.0310806,1.19445e-11,1604.32,0
+brazil,15-44,other cut,1979-2008,"SN: sex ratio, national level known",log,0.923951,0.0957776,0.03016,1.96856e-4,1606.12,0
+brazil,15-44,backcast,1979-1993,S: sex ratio,logit,0.921217,0.135878,0.030582,1.17014e-4,1757.16,0
+brazil,15-44,backcast,1979-1993,"SN: sex ratio, national level known",logit,0.921217,0.134786,0.0293453,2.163e-4,1776.34,0
+brazil,15-44,interior,1985-1992,S: sex ratio,logit,0.918012,0.136989,0.0342763,2.08786e-5,1734.48,0
+brazil,15-44,interior,1985-1992,"SN: sex ratio, national level known",logit,0.918012,0.13705,0.0342565,2.05988e-5,1734.93,0
+brazil,15-44,interior,1995-2002,S: sex ratio,logit,0.917035,0.145317,0.0340604,2.03483e-5,1654.43,0
+brazil,15-44,interior,1995-2002,"SN: sex ratio, national level known",logit,0.917035,0.145169,0.0339905,2.03138e-5,1656.48,0
+brazil,15-44,interior,2003-2010,S: sex ratio,logit,0.914987,0.152051,0.0358383,4.26816e-6,1592.29,0
+brazil,15-44,interior,2003-2010,"SN: sex ratio, national level known",logit,0.914987,0.152206,0.0358254,4.11754e-6,1591.96,0
+brazil,15-44,interior,2011-2018,S: sex ratio,logit,0.913879,0.14191,0.0356565,2.69021e-5,1634.38,0
+brazil,15-44,interior,2011-2018,"SN: sex ratio, national level known",logit,0.913879,0.143481,0.0360514,2.03453e-5,1622.96,0
+brazil,15-44,other cut,1979-1988,S: sex ratio,logit,0.920244,0.131486,0.0392304,2.53389e-4,1763.88,0
+brazil,15-44,other cut,1979-1988,"SN: sex ratio, national level known",logit,0.920244,0.129846,0.038505,3.45929e-5,1777.19,0
+brazil,15-44,other cut,1979-1998,S: sex ratio,logit,0.923178,0.137445,0.0258375,1.49731e-4,1731.16,0
+brazil,15-44,other cut,1979-1998,"SN: sex ratio, national level known",logit,0.923178,0.132538,0.0267309,1.61601e-4,1734.85,0
+brazil,15-44,other cut,1979-2003,S: sex ratio,logit,0.923668,0.140683,0.0251488,1.5145e-4,1631.62,0
+brazil,15-44,other cut,1979-2003,"SN: sex ratio, national level known",logit,0.923668,0.139097,0.0251254,1.3418e-4,1640.01,0
+brazil,15-44,other cut,1979-2008,S: sex ratio,logit,0.923951,0.144474,0.0270911,1.86437e-4,1505.63,0
+brazil,15-44,other cut,1979-2008,"SN: sex ratio, national level known",logit,0.923951,0.142742,0.0275017,2.84005e-4,1511.64,0
+brazil,all,backcast,1979-1993,N: nothing in the block,log,0.893056,0.115654,0.0106367,4.0741e-5,2016.94,0
+brazil,all,backcast,1979-1993,S: sex ratio,log,0.893056,0.126344,0.0170495,6.62909e-5,2601.35,0
+brazil,all,backcast,1979-1993,"SN: sex ratio, national level known",log,0.893056,0.119161,0.019063,4.54943e-5,2605.52,0
+brazil,all,dynamic year,2009-2019,N: nothing in the block,log,0.889029,0.148976,0.0185544,1.60451e-4,1790.59,0
+brazil,all,dynamic year,2009-2019,S: sex ratio,log,0.889029,0.145262,0.0168036,1.29529e-4,2478.19,0
+brazil,all,dynamic year,2009-2019,"SN: sex ratio, national level known",log,0.889029,0.145168,0.016985,1.21399e-4,2474.4,0
+brazil,all,interior,1985-1992,N: nothing in the block,log,0.890162,0.135339,0.0161642,1.6889e-4,2201.38,0
+brazil,all,interior,1985-1992,S: sex ratio,log,0.890162,0.134884,0.0162716,7.63257e-5,2637.45,0
+brazil,all,interior,1985-1992,"SN: sex ratio, national level known",log,0.890162,0.134898,0.0163225,7.26559e-5,2636,0
+brazil,all,interior,1995-2002,N: nothing in the block,log,0.889012,0.144416,0.0163194,1.43229e-4,2098.77,0
+brazil,all,interior,1995-2002,S: sex ratio,log,0.889012,0.143465,0.0158526,1.13498e-4,2576.44,0
+brazil,all,interior,1995-2002,"SN: sex ratio, national level known",log,0.889012,0.143422,0.0158098,1.23808e-4,2576.81,0
+brazil,all,interior,2003-2010,N: nothing in the block,log,0.889443,0.153981,0.0176838,1.07812e-4,2008.91,0
+brazil,all,interior,2003-2010,S: sex ratio,log,0.889443,0.152151,0.016176,9.78991e-5,2516.06,0
+brazil,all,interior,2003-2010,"SN: sex ratio, national level known",log,0.889443,0.152138,0.0161931,9.72296e-5,2516.04,0
+brazil,all,interior,2011-2018,N: nothing in the block,log,0.888681,0.146676,0.0178392,1.58856e-4,2025.72,0
+brazil,all,interior,2011-2018,S: sex ratio,log,0.888681,0.144312,0.016456,1.16929e-4,2538.41,0
+brazil,all,interior,2011-2018,"SN: sex ratio, national level known",log,0.888681,0.144541,0.0166045,1.14787e-4,2533.8,0
+brazil,all,other cut,1979-1988,S: sex ratio,log,0.893389,0.12949,0.0458196,2.17686e-4,2330.7,0
+brazil,all,other cut,1979-1988,"SN: sex ratio, national level known",log,0.893389,0.131721,0.0181096,9.25742e-5,2651.3,0
+brazil,all,other cut,1979-1998,S: sex ratio,log,0.893082,0.120973,0.0168417,1.2444e-4,2568.1,0
+brazil,all,other cut,1979-1998,"SN: sex ratio, national level known",log,0.893082,0.115264,0.0171498,7.64172e-5,2587.63,0
+brazil,all,other cut,1979-2003,S: sex ratio,log,0.892024,0.121851,0.0183843,2.01573e-6,2447.58,0
+brazil,all,other cut,1979-2003,"SN: sex ratio, national level known",log,0.892024,0.113928,0.0195533,5.87456e-5,2449.44,0
+brazil,all,other cut,1979-2008,S: sex ratio,log,0.89168,0.123716,0.0175096,6.67738e-5,2358.72,0
+brazil,all,other cut,1979-2008,"SN: sex ratio, national level known",log,0.89168,0.124443,0.0196766,8.10552e-5,2333.57,0
+brazil,all,backcast,1979-1993,S: sex ratio,logit,0.893056,0.131585,0.0168868,6.2966e-5,2576.36,0
+brazil,all,backcast,1979-1993,"SN: sex ratio, national level known",logit,0.893056,0.127894,0.0179172,8.843e-5,2578.23,0
+brazil,all,interior,1985-1992,S: sex ratio,logit,0.890162,0.143381,0.0162694,1.23046e-4,2591.4,0
+brazil,all,interior,1985-1992,"SN: sex ratio, national level known",logit,0.890162,0.143396,0.0163199,1.05769e-4,2589.98,0
+brazil,all,interior,1995-2002,S: sex ratio,logit,0.889012,0.152923,0.0158406,8.72396e-5,2527.82,0
+brazil,all,interior,1995-2002,"SN: sex ratio, national level known",logit,0.889012,0.152886,0.0157987,8.82003e-5,2528.16,0
+brazil,all,interior,2003-2010,S: sex ratio,logit,0.889443,0.161722,0.0161877,5.06344e-5,2469.26,0
+brazil,all,interior,2003-2010,"SN: sex ratio, national level known",logit,0.889443,0.161737,0.0162022,5.02077e-5,2469.22,0
+brazil,all,interior,2011-2018,S: sex ratio,logit,0.888681,0.152967,0.0164551,1.1067e-4,2494.78,0
+brazil,all,interior,2011-2018,"SN: sex ratio, national level known",logit,0.888681,0.153231,0.0166014,1.13109e-4,2490.24,0
+brazil,all,other cut,1979-1988,S: sex ratio,logit,0.893389,0.135502,0.0281011,1.66722e-4,2541.95,0
+brazil,all,other cut,1979-1988,"SN: sex ratio, national level known",logit,0.893389,0.142377,0.0165761,9.00338e-5,2626.87,0
+brazil,all,other cut,1979-1998,S: sex ratio,logit,0.893082,0.125943,0.0162203,1.56727e-4,2558.01,0
+brazil,all,other cut,1979-1998,"SN: sex ratio, national level known",logit,0.893082,0.123035,0.016453,8.50888e-5,2561.47,0
+brazil,all,other cut,1979-2003,S: sex ratio,logit,0.892024,0.127874,0.0172022,4.72373e-5,2442.17,0
+brazil,all,other cut,1979-2003,"SN: sex ratio, national level known",logit,0.892024,0.129149,0.0175333,6.88483e-5,2447.22,0
+brazil,all,other cut,1979-2008,S: sex ratio,logit,0.89168,0.137021,0.0167149,2.21015e-5,2345.38,0
+brazil,all,other cut,1979-2008,"SN: sex ratio, national level known",logit,0.89168,0.133226,0.0184873,2.63341e-5,2331.57,0
+colombia,all,backcast,1979-1993,N: nothing in the block,log,0.9,0.129637,0.00990415,2.04395e-4,1025,0
+colombia,all,backcast,1979-1993,S: sex ratio,log,0.9,0.135331,0.0080432,7.41395e-5,1436.61,0
+colombia,all,backcast,1979-1993,"SN: sex ratio, national level known",log,0.9,0.126011,0.0137086,1.44688e-4,1406.47,0
+colombia,all,dynamic year,1986-1996,N: nothing in the block,log,0.9,0.138949,0.00770149,1.72557e-4,1118.13,0
+colombia,all,dynamic year,1986-1996,S: sex ratio,log,0.9,0.140352,0.00794734,1.15004e-4,1428.8,0
+colombia,all,dynamic year,1986-1996,"SN: sex ratio, national level known",log,0.9,0.139921,0.00797789,1.04084e-4,1432.32,0
+colombia,all,interior,1985-1997,N: nothing in the block,log,0.9,0.13661,0.00736243,1.08038e-4,1045.89,0
+colombia,all,interior,1985-1997,S: sex ratio,log,0.9,0.139701,0.00767738,1.55924e-4,1410.08,0
+colombia,all,interior,1985-1997,"SN: sex ratio, national level known",log,0.9,0.139677,0.00766785,1.50909e-4,1411.42,0
+colombia,all,interior,1998-2010,N: nothing in the block,log,0.9,0.143031,0.0107476,3.19197e-4,965.149,0
+colombia,all,interior,1998-2010,S: sex ratio,log,0.9,0.141629,0.00959103,1.43731e-4,1364.77,0
+colombia,all,interior,1998-2010,"SN: sex ratio, national level known",log,0.9,0.142387,0.00965329,1.31316e-4,1361.5,0
+colombia,all,other cut,1979-1988,S: sex ratio,log,0.9,0.138235,0.00712748,1.24118e-4,1509.62,0
+colombia,all,other cut,1979-1988,"SN: sex ratio, national level known",log,0.9,0.114646,0.00898394,2.27902e-4,1462.87,0
+colombia,all,other cut,1979-1998,S: sex ratio,log,0.9,0.121918,0.0111099,5.33699e-5,1341.41,0
+colombia,all,other cut,1979-1998,"SN: sex ratio, national level known",log,0.9,0.122638,0.0136141,1.43245e-4,1330.79,0
+colombia,all,other cut,1979-2003,S: sex ratio,log,0.9,0.113703,0.0157039,2.01664e-4,1250.54,0
+colombia,all,other cut,1979-2003,"SN: sex ratio, national level known",log,0.9,0.129434,0.0192004,4.36581e-4,1246.97,0
+colombia,all,backcast,1979-1993,S: sex ratio,logit,0.9,0.170618,0.00758993,8.17903e-5,1397.96,0
+colombia,all,backcast,1979-1993,"SN: sex ratio, national level known",logit,0.9,0.191439,0.00785326,5.36081e-5,1374.4,0
+colombia,all,interior,1985-1997,S: sex ratio,logit,0.9,0.15926,0.00748163,1.46103e-4,1372.81,0
+colombia,all,interior,1985-1997,"SN: sex ratio, national level known",logit,0.9,0.15924,0.0074658,1.4705e-4,1374.27,0
+colombia,all,interior,1998-2010,S: sex ratio,logit,0.9,0.160367,0.00941792,1.53638e-4,1332,0
+colombia,all,interior,1998-2010,"SN: sex ratio, national level known",logit,0.9,0.161436,0.00947197,9.94616e-5,1328.37,0
+colombia,all,other cut,1979-1988,S: sex ratio,logit,0.9,0.135799,0.00745438,1.48809e-4,1460.53,0
+colombia,all,other cut,1979-1988,"SN: sex ratio, national level known",logit,0.9,0.185568,0.0071588,0.0125131,1405.8,0
+colombia,all,other cut,1979-1998,S: sex ratio,logit,0.9,0.147902,0.0108173,6.03358e-4,1311.08,0
+colombia,all,other cut,1979-1998,"SN: sex ratio, national level known",logit,0.9,0.137762,0.0141966,1.38883e-4,1295.82,0
+colombia,all,other cut,1979-2003,S: sex ratio,logit,0.9,0.139786,0.0200627,1.36373e-4,1216.26,0
+colombia,all,other cut,1979-2003,"SN: sex ratio, national level known",logit,0.9,0.151107,0.0176621,6.64564e-4,1224.82,0
+ecuador,15-44,backcast,1990-2004,N: nothing in the block,log,0.905196,0.27108,0.0236026,0.027323,-95.4342,0
+ecuador,15-44,backcast,1990-2004,S: sex ratio,log,0.905196,0.252623,0.0225854,0.0220251,26.8405,0
+ecuador,15-44,backcast,1990-2004,"SN: sex ratio, national level known",log,0.905196,0.26576,0.0245351,0.0262181,24.1033,0
+ecuador,15-44,forward,2021-2024,N: nothing in the block,log,0.899094,0.162172,0.0306073,0.00881257,27.9472,0
+ecuador,15-44,forward,2021-2024,S: sex ratio,log,0.899094,0.162754,0.0437056,0.015121,18.5193,0
+ecuador,15-44,forward,2021-2024,"SN: sex ratio, national level known",log,0.899094,0.165063,0.0507798,0.0161151,6.5958,0
+ecuador,15-44,interior,1995-2002,N: nothing in the block,log,0.906494,0.245769,0.0293915,0.0237772,-116.583,0
+ecuador,15-44,interior,1995-2002,S: sex ratio,log,0.906494,0.238928,0.0301215,0.0173671,-38.2295,0
+ecuador,15-44,interior,1995-2002,"SN: sex ratio, national level known",log,0.906494,0.238239,0.029985499999999998,0.0188282,-37.7458,0
+ecuador,15-44,interior,2005-2012,N: nothing in the block,log,0.905905,0.235997,0.0267548,0.0228575,-103.78,0
+ecuador,15-44,interior,2005-2012,S: sex ratio,log,0.905905,0.233261,0.0309651,0.0178002,-32.2952,0
+ecuador,15-44,interior,2005-2012,"SN: sex ratio, national level known",log,0.905905,0.233749,0.0313735,0.0150814,-31.5931,0
+ecuador,15-44,other cut,1990-1999,S: sex ratio,log,0.90573,0.237884,0.0240662,0.0256744,8.67302,0
+ecuador,15-44,other cut,1990-1999,"SN: sex ratio, national level known",log,0.90573,0.236467,0.0240919,0.0304336,6.67016,0
+ecuador,15-44,other cut,1990-2009,S: sex ratio,log,0.902349,0.267348,0.0263006,0.0261735,40.9254,0
+ecuador,15-44,other cut,1990-2009,"SN: sex ratio, national level known",log,0.902349,0.265449,0.0279791,0.0218834,42.1477,0
+ecuador,15-44,backcast,1990-2004,S: sex ratio,logit,0.905196,0.316866,0.0229046,0.0177426,-30.0281,0
+ecuador,15-44,backcast,1990-2004,"SN: sex ratio, national level known",logit,0.905196,0.316178,0.0240063,0.0193242,-30.9184,0
+ecuador,15-44,forward,2021-2024,S: sex ratio,logit,0.899094,0.200353,0.0434143,0.0149614,-57.5655,0
+ecuador,15-44,forward,2021-2024,"SN: sex ratio, national level known",logit,0.899094,0.203356,0.0502918,0.0159497,-69.4993,0
+ecuador,15-44,interior,1995-2002,S: sex ratio,logit,0.906494,0.301428,0.0291991,0.0160643,-110.979,0
+ecuador,15-44,interior,1995-2002,"SN: sex ratio, national level known",logit,0.906494,0.300829,0.0290337,0.017369,-110.067,0
+ecuador,15-44,interior,2005-2012,S: sex ratio,logit,0.905905,0.295078,0.0296393,0.016386,-105.759,0
+ecuador,15-44,interior,2005-2012,"SN: sex ratio, national level known",logit,0.905905,0.295143,0.0300734,0.0138692,-105.268,0
+ecuador,15-44,other cut,1990-1999,S: sex ratio,logit,0.90573,0.299994,0.0232233,0.0175537,-61.9704,0
+ecuador,15-44,other cut,1990-1999,"SN: sex ratio, national level known",logit,0.90573,0.296363,0.0236621,0.0175173,-59.9271,0
+ecuador,15-44,other cut,1990-2009,S: sex ratio,logit,0.902349,0.327486,0.0258834,0.0190986,0.461265,0
+ecuador,15-44,other cut,1990-2009,"SN: sex ratio, national level known",logit,0.902349,0.335073,0.0271,0.0120975,2.31794,0
+ecuador,all,backcast,1990-2004,N: nothing in the block,log,0.880496,0.364009,3.55291e-4,0.0196621,234.571,0
+ecuador,all,backcast,1990-2004,S: sex ratio,log,0.880496,0.341227,0.00673325,0.0174799,606.586,0
+ecuador,all,backcast,1990-2004,"SN: sex ratio, national level known",log,0.880496,0.340348,0.00885006,0.0158963,601.267,0
+ecuador,all,dynamic year,2018-2024,N: nothing in the block,log,0.875742,0.255191,0.0117161,3.77665e-4,445.885,0
+ecuador,all,dynamic year,2018-2024,S: sex ratio,log,0.875742,0.25681,0.0135608,0.0243777,577.429,0
+ecuador,all,dynamic year,2018-2024,"SN: sex ratio, national level known",log,0.875742,0.261896,0.0156664,0.0192951,581.323,0
+ecuador,all,forward,2021-2024,N: nothing in the block,log,0.874603,0.253608,0.0115131,0.00395765,506.139,0
+ecuador,all,forward,2021-2024,S: sex ratio,log,0.874603,0.254893,0.0153259,0.0178356,570.097,0
+ecuador,all,forward,2021-2024,"SN: sex ratio, national level known",log,0.874603,0.257391,0.0178445,0.0175125,556.637,0
+ecuador,all,interior,1995-2002,N: nothing in the block,log,0.88261,0.343131,0.0105295,0.0152237,323.583,0
+ecuador,all,interior,1995-2002,S: sex ratio,log,0.88261,0.338743,0.0109616,0.0139611,534.056,0
+ecuador,all,interior,1995-2002,"SN: sex ratio, national level known",log,0.88261,0.338636,0.011097,0.013403,535.13,0
+ecuador,all,interior,2005-2012,N: nothing in the block,log,0.882432,0.329249,0.0105854,0.015954,342.868,0
+ecuador,all,interior,2005-2012,S: sex ratio,log,0.882432,0.325313,0.0107484,0.0147869,545.622,0
+ecuador,all,interior,2005-2012,"SN: sex ratio, national level known",log,0.882432,0.324987,0.0108713,0.0140531,549.937,0
+ecuador,all,other cut,1990-1999,S: sex ratio,log,0.881665,0.325955,0.0084163,0.0152952,585.108,0
+ecuador,all,other cut,1990-1999,"SN: sex ratio, national level known",log,0.881665,0.320041,0.00841052,0.0161506,583.838,0
+ecuador,all,other cut,1990-2009,S: sex ratio,log,0.87651,0.373393,0.00704442,0.0195093,633.334,0
+ecuador,all,other cut,1990-2009,"SN: sex ratio, national level known",log,0.87651,0.37488,0.0105635,0.01762,629.87,0
+ecuador,all,backcast,1990-2004,S: sex ratio,logit,0.880496,0.362505,0.00544968,0.0182749,602.734,0
+ecuador,all,backcast,1990-2004,"SN: sex ratio, national level known",logit,0.880496,0.366846,0.00799944,0.0171897,597.215,0
+ecuador,all,forward,2021-2024,S: sex ratio,logit,0.874603,0.266055,0.015298,0.0178323,551.126,0
+ecuador,all,forward,2021-2024,"SN: sex ratio, national level known",logit,0.874603,0.26879,0.0177693,0.0175255,537.7,0
+ecuador,all,interior,1995-2002,S: sex ratio,logit,0.88261,0.354558,0.0109198,0.0137691,517.38,0
+ecuador,all,interior,1995-2002,"SN: sex ratio, national level known",logit,0.88261,0.354498,0.011035,0.013242,518.487,0
+ecuador,all,interior,2005-2012,S: sex ratio,logit,0.882432,0.342073,0.0127578,9.22629e-8,524.249,0
+ecuador,all,interior,2005-2012,"SN: sex ratio, national level known",logit,0.882432,0.341449,0.0127375,2.02388e-8,529.392,0
+ecuador,all,other cut,1990-1999,S: sex ratio,logit,0.881665,0.349296,0.00804683,0.0145236,573.734,0
+ecuador,all,other cut,1990-1999,"SN: sex ratio, national level known",logit,0.881665,0.35185,0.00796207,0.0209942,572.772,0
+ecuador,all,other cut,1990-2009,S: sex ratio,logit,0.87651,0.386651,0.00481325,0.0193835,633.992,0
+ecuador,all,other cut,1990-2009,"SN: sex ratio, national level known",logit,0.87651,0.389768,0.00838553,0.0165103,630.458,0
+mexico,15-44,backcast,1990-2004,N: nothing in the block,log,0.892097,0.253018,0.0348893,0.0217346,582.1,0
+mexico,15-44,backcast,1990-2004,S: sex ratio,log,0.892097,0.237021,0.0417331,0.0551675,668.221,0
+mexico,15-44,backcast,1990-2004,"SN: sex ratio, national level known",log,0.892097,0.241727,0.0343054,0.0106226,1084.06,0
+mexico,15-44,interior,1996-2003,N: nothing in the block,log,0.895631,0.227875,0.0299827,0.0194064,862.402,0
+mexico,15-44,interior,1996-2003,S: sex ratio,log,0.895631,0.224261,0.0297498,0.0151288,1178.19,0
+mexico,15-44,interior,1996-2003,"SN: sex ratio, national level known",log,0.895631,0.224143,0.0298613,0.0148746,1178.6,0
+mexico,15-44,interior,2004-2011,N: nothing in the block,log,0.894451,0.188436,0.0293861,0.0215928,985.043,0
+mexico,15-44,interior,2004-2011,S: sex ratio,log,0.894451,0.195217,0.0262732,0.0279247,1236.81,0
+mexico,15-44,interior,2004-2011,"SN: sex ratio, national level known",log,0.894451,0.196458,0.0268611,0.0255515,1243.65,0
+mexico,15-44,interior,2012-2018,N: nothing in the block,log,0.897,0.207816,0.0278072,0.0240324,927.063,0
+mexico,15-44,interior,2012-2018,S: sex ratio,log,0.897,0.209998,0.028323,0.019034,1171.9,0
+mexico,15-44,interior,2012-2018,"SN: sex ratio, national level known",log,0.897,0.20914,0.0278988,0.0187404,1178.74,0
+mexico,15-44,other cut,1990-1999,S: sex ratio,log,0.891527,0.227705,0.0350983,0.0415464,852.954,0
+mexico,15-44,other cut,1990-1999,"SN: sex ratio, national level known",log,0.891527,0.232815,0.0323056,0.017866,1137.35,0
+mexico,15-44,other cut,1990-2009,S: sex ratio,log,0.891021,0.209565,0.0364945,0.0890405,585.749,0
+mexico,15-44,other cut,1990-2009,"SN: sex ratio, national level known",log,0.891021,0.21866,0.0225079,0.0282724,1069.99,0
+mexico,15-44,backcast,1990-2004,S: sex ratio,logit,0.892097,0.305829,0.0357732,0.00605509,969.584,0
+mexico,15-44,backcast,1990-2004,"SN: sex ratio, national level known",logit,0.892097,0.309375,0.0321857,0.00791941,983.141,0
+mexico,15-44,interior,1996-2003,S: sex ratio,logit,0.895631,0.288123,0.0293775,0.013519,1011.72,0
+mexico,15-44,interior,1996-2003,"SN: sex ratio, national level known",logit,0.895631,0.287995,0.0294701,0.013262,1012.19,0
+mexico,15-44,interior,2004-2011,S: sex ratio,logit,0.894451,0.255007,0.025475,0.0260056,1069.87,0
+mexico,15-44,interior,2004-2011,"SN: sex ratio, national level known",logit,0.894451,0.255723,0.0264791,0.0233804,1076.95,0
+mexico,15-44,interior,2012-2018,S: sex ratio,logit,0.897,0.265323,0.0277377,0.0176721,1025.09,0
+mexico,15-44,interior,2012-2018,"SN: sex ratio, national level known",logit,0.897,0.264355,0.0274042,0.0174278,1031.37,0
+mexico,15-44,other cut,1990-1999,S: sex ratio,logit,0.891527,0.294554,0.0338216,0.0102203,1004.34,0
+mexico,15-44,other cut,1990-1999,"SN: sex ratio, national level known",logit,0.891527,0.293831,0.0307147,0.0118985,1013.74,0
+mexico,15-44,other cut,1990-2009,S: sex ratio,logit,0.891021,0.312163,0.0314032,0.017286,1015.15,0
+mexico,15-44,other cut,1990-2009,"SN: sex ratio, national level known",logit,0.891021,0.296888,0.0296407,0.0140395,1025.39,0
+mexico,all,backcast,1990-2004,N: nothing in the block,log,0.881729,0.293457,0.011898,0.016585,1059.07,0
+mexico,all,backcast,1990-2004,S: sex ratio,log,0.881729,0.297667,0.0131097,0.0132429,2010.39,0
+mexico,all,backcast,1990-2004,"SN: sex ratio, national level known",log,0.881729,0.295621,0.0122735,0.0148103,2012.74,0
+mexico,all,dynamic year,2006-2016,N: nothing in the block,log,0.88092,0.205093,0.0108988,0.0174292,1423.34,0
+mexico,all,dynamic year,2006-2016,S: sex ratio,log,0.88092,0.21795900000000001,0.0110621,0.0151485,2156.67,0
+mexico,all,dynamic year,2006-2016,"SN: sex ratio, national level known",log,0.88092,0.219578,0.0111308,0.0152726,2146.3,0
+mexico,all,interior,1996-2003,N: nothing in the block,log,0.882863,0.265237,0.0103541,0.0162185,1504.81,0
+mexico,all,interior,1996-2003,S: sex ratio,log,0.882863,0.261321,0.0111737,0.0135949,2076.22,0
+mexico,all,interior,1996-2003,"SN: sex ratio, national level known",log,0.882863,0.261346,0.0111782,0.0135733,2077.05,0
+mexico,all,interior,2004-2011,N: nothing in the block,log,0.881133,0.223599,0.0112415,0.0156513,1622.83,0
+mexico,all,interior,2004-2011,S: sex ratio,log,0.881133,0.228503,0.0105804,0.014857800000000001,2164.62,0
+mexico,all,interior,2004-2011,"SN: sex ratio, national level known",log,0.881133,0.230499,0.010734,0.0147117,2161.09,0
+mexico,all,interior,2012-2018,N: nothing in the block,log,0.881849,0.239823,0.00991787,0.0177617,1599.64,0
+mexico,all,interior,2012-2018,S: sex ratio,log,0.881849,0.2391,0.0104937,0.0145097,2107.84,0
+mexico,all,interior,2012-2018,"SN: sex ratio, national level known",log,0.881849,0.240776,0.0104852,0.0145421,2102.36,0
+mexico,all,other cut,1990-1999,S: sex ratio,log,0.880114,0.277313,0.0148463,0.0121178,2040.22,0
+mexico,all,other cut,1990-1999,"SN: sex ratio, national level known",log,0.880114,0.273462,0.0108841,0.0159104,2033.39,0
+mexico,all,other cut,1990-2009,S: sex ratio,log,0.88217,0.255389,0.0129641,0.0136961,2047.48,0
+mexico,all,other cut,1990-2009,"SN: sex ratio, national level known",log,0.88217,0.265329,0.011940600000000001,0.0145035,2055.19,0
+mexico,all,backcast,1990-2004,S: sex ratio,logit,0.881729,0.303857,0.0127208,0.0141065,1995.68,0
+mexico,all,backcast,1990-2004,"SN: sex ratio, national level known",logit,0.881729,0.30772,0.0117523,0.0142389,2000.87,0
+mexico,all,interior,1996-2003,S: sex ratio,logit,0.882863,0.276189,0.0110695,0.0136105,2038.32,0
+mexico,all,interior,1996-2003,"SN: sex ratio, national level known",logit,0.882863,0.276112,0.0110642,0.0135997,2039.17,0
+mexico,all,interior,2004-2011,S: sex ratio,logit,0.881133,0.242133,0.0104168,0.014906,2125.61,0
+mexico,all,interior,2004-2011,"SN: sex ratio, national level known",logit,0.881133,0.244359,0.0105528,0.0147573,2122.2,0
+mexico,all,interior,2012-2018,S: sex ratio,logit,0.881849,0.251155,0.0104426,0.0145133,2073.36,0
+mexico,all,interior,2012-2018,"SN: sex ratio, national level known",logit,0.881849,0.252922,0.010428400000000001,0.0145555,2067.68,0
+mexico,all,other cut,1990-1999,S: sex ratio,logit,0.880114,0.289145,0.014206,0.0124574,2018.88,0
+mexico,all,other cut,1990-1999,"SN: sex ratio, national level known",logit,0.880114,0.286566,0.0110743,0.0150533,2015.94,0
+mexico,all,other cut,1990-2009,S: sex ratio,logit,0.88217,0.273998,0.0121515,0.0140855,2033.09,0
+mexico,all,other cut,1990-2009,"SN: sex ratio, national level known",logit,0.88217,0.278115,0.0118588,0.0141682,2037.32,0
+us,15-44,backcast,1968-1982,N: nothing in the block,log,0.805898,0.0657612,0.0190294,7.22209e-19,3399.76,0
+us,15-44,backcast,1968-1982,S: sex ratio,log,0.805898,0.0707118,0.0199958,0.0199995,4222.17,0
+us,15-44,backcast,1968-1982,"SN: sex ratio, national level known",log,0.805898,0.0739189,0.0217273,0.0241746,4151.44,0
+us,15-44,interior,1984-1991,N: nothing in the block,log,0.806798,0.0730261,0.0183359,0.00568425,3877.37,0
+us,15-44,interior,1984-1991,S: sex ratio,log,0.806798,0.073059,0.0201065,3.81335e-4,4408.14,0
+us,15-44,interior,1984-1991,"SN: sex ratio, national level known",log,0.806798,0.0730719,0.0202387,3.68148e-4,4405.49,0
+us,15-44,interior,1992-1999,N: nothing in the block,log,0.802345,0.0757729,0.0191975,8.80933e-7,3821.57,0
+us,15-44,interior,1992-1999,S: sex ratio,log,0.802345,0.0758548,0.0201953,0.00168888,4365.47,0
+us,15-44,interior,1992-1999,"SN: sex ratio, national level known",log,0.802345,0.075853,0.0202035,0.00168925,4364.78,0
+us,15-44,interior,2006-2013,N: nothing in the block,log,0.804356,0.0744027,0.0209312,4.01835e-4,3849.3,0
+us,15-44,interior,2006-2013,S: sex ratio,log,0.804356,0.074425,0.0202233,3.73784e-4,4413.9,0
+us,15-44,interior,2006-2013,"SN: sex ratio, national level known",log,0.804356,0.0744224,0.0202287,3.73714e-4,4414.01,0
+us,15-44,other cut,1968-1977,S: sex ratio,log,0.805807,0.0700309,0.0209626,0.0200693,4355.75,0
+us,15-44,other cut,1968-1977,"SN: sex ratio, national level known",log,0.805807,0.0735156,0.0220856,0.0257851,4270.94,0
+us,15-44,other cut,1968-1987,S: sex ratio,log,0.811282,0.0754466,0.0194155,0.00586651,4089.1,0
+us,15-44,other cut,1968-1987,"SN: sex ratio, national level known",log,0.811282,0.077937,0.0206867,0.0188451,4025.28,0
+us,15-44,other cut,1968-1992,S: sex ratio,log,0.812524,0.0702135,0.0211681,0.0132995,3952.47,0
+us,15-44,other cut,1968-1992,"SN: sex ratio, national level known",log,0.812524,0.0785865,0.0196506,0.0127041,3929.91,0
+us,15-44,other cut,1968-1997,S: sex ratio,log,0.812743,0.0702406,0.0187579,0.0179933,3758.13,0
+us,15-44,other cut,1968-1997,"SN: sex ratio, national level known",log,0.812743,0.0769123,0.0195234,0.0205366,3733.85,0
+us,15-44,other cut,1968-2002,S: sex ratio,log,0.827699,0.0773976,0.0215469,0.0176948,3545.14,0
+us,15-44,other cut,1968-2002,"SN: sex ratio, national level known",log,0.827699,0.100389,0.0182675,0.0055022099999999996,3542.87,0
+us,15-44,backcast,1968-1982,S: sex ratio,logit,0.805898,0.0759771,0.0209392,0.00841622,4165.45,0
+us,15-44,backcast,1968-1982,"SN: sex ratio, national level known",logit,0.805898,0.0764887,0.0227634,0.0127386,4135.6,0
+us,15-44,interior,1984-1991,S: sex ratio,logit,0.806798,0.0815367,0.0201037,3.6511e-4,4260.21,0
+us,15-44,interior,1984-1991,"SN: sex ratio, national level known",logit,0.806798,0.0815521,0.0202351,3.29633e-4,4257.58,0
+us,15-44,interior,1992-1999,S: sex ratio,logit,0.802345,0.0849681,0.0202306,3.73181e-4,4215.16,0
+us,15-44,interior,1992-1999,"SN: sex ratio, national level known",logit,0.802345,0.0849646,0.0202395,3.71403e-4,4214.49,0
+us,15-44,interior,2006-2013,S: sex ratio,logit,0.804356,0.0835309,0.0202316,3.77906e-4,4260.4,0
+us,15-44,interior,2006-2013,"SN: sex ratio, national level known",logit,0.804356,0.0835282,0.0202367,3.78333e-4,4260.51,0
+us,15-44,other cut,1968-1977,S: sex ratio,logit,0.805807,0.0759732,0.0207538,0.00990345,4283.09,0
+us,15-44,other cut,1968-1977,"SN: sex ratio, national level known",logit,0.805807,0.0769819,0.0219957,0.0129983,4252.61,0
+us,15-44,other cut,1968-1987,S: sex ratio,logit,0.811282,0.0778141,0.0196745,0.0103284,4031.31,0
+us,15-44,other cut,1968-1987,"SN: sex ratio, national level known",logit,0.811282,0.0796931,0.0211941,0.0088853,4002.88,0
+us,15-44,other cut,1968-1992,S: sex ratio,logit,0.812524,0.0754659,0.0205214,0.0073875,3898.01,0
+us,15-44,other cut,1968-1992,"SN: sex ratio, national level known",logit,0.812524,0.0781818,0.0208857,0.00328167,3890.73,0
+us,15-44,other cut,1968-1997,S: sex ratio,logit,0.812743,0.072332,0.0210672,0.00991916,3726.81,0
+us,15-44,other cut,1968-1997,"SN: sex ratio, national level known",logit,0.812743,0.0753001,0.0210248,0.0123712,3721.52,0
+us,15-44,other cut,1968-2002,S: sex ratio,logit,0.827699,0.0748318,0.0218507,0.0112523,3574.4,0
+us,15-44,other cut,1968-2002,"SN: sex ratio, national level known",logit,0.827699,0.0817353,0.0220686,0.00452645,3565.51,0
+us,all,backcast,1968-1982,N: nothing in the block,log,0.774055,0.0767353,0.00644396,8.73456e-7,5784.7,0
+us,all,backcast,1968-1982,S: sex ratio,log,0.774055,0.0765804,0.00681508,8.4637e-5,7685.69,0
+us,all,backcast,1968-1982,"SN: sex ratio, national level known",log,0.774055,0.076754,0.00697175,6.10009e-5,7673.29,0
+us,all,dynamic year,1986-1996,N: nothing in the block,log,0.777919,0.0800196,0.0063349,2.19768e-5,6267.19,0
+us,all,dynamic year,1986-1996,S: sex ratio,log,0.777919,0.0804036,0.00682397,1.47501e-7,7676.76,0
+us,all,dynamic year,1986-1996,"SN: sex ratio, national level known",log,0.777919,0.0804324,0.00678872,2.2586e-7,7680.13,0
+us,all,interior,1984-1991,N: nothing in the block,log,0.780189,0.0828361,0.00681663,5.09314e-5,6683.95,0
+us,all,interior,1984-1991,S: sex ratio,log,0.780189,0.0829499,0.00671856,2.33145e-5,7757.7,0
+us,all,interior,1984-1991,"SN: sex ratio, national level known",log,0.780189,0.0829565,0.00672056,2.31411e-5,7757.35,0
+us,all,interior,1992-1999,N: nothing in the block,log,0.776885,0.0847391,0.00663641,3.24802e-5,6685.6,0
+us,all,interior,1992-1999,S: sex ratio,log,0.776885,0.0849261,0.00670524,5.70284e-5,7736.58,0
+us,all,interior,1992-1999,"SN: sex ratio, national level known",log,0.776885,0.08493,0.00670126,5.62017e-5,7736.82,0
+us,all,interior,2006-2013,N: nothing in the block,log,0.777305,0.0851627,0.00698502,4.2778e-5,6624.41,0
+us,all,interior,2006-2013,S: sex ratio,log,0.777305,0.0851768,0.00672815,1.26788e-5,7748.7,0
+us,all,interior,2006-2013,"SN: sex ratio, national level known",log,0.777305,0.0851768,0.006727,1.28528e-5,7748.91,0
+us,all,other cut,1968-1977,S: sex ratio,log,0.775914,0.07962,0.00696041,1.83662e-6,7800.9,0
+us,all,other cut,1968-1977,"SN: sex ratio, national level known",log,0.775914,0.0796523,0.00704106,8.58763e-5,7795.04,0
+us,all,other cut,1968-1987,S: sex ratio,log,0.777958,0.0777753,0.00668059,1.00083e-5,7510.72,0
+us,all,other cut,1968-1987,"SN: sex ratio, national level known",log,0.777958,0.0779807,0.00700121,4.12969e-5,7511.48,0
+us,all,other cut,1968-1992,S: sex ratio,log,0.777535,0.0787609,0.00688347,2.03765e-5,7321.76,0
+us,all,other cut,1968-1992,"SN: sex ratio, national level known",log,0.777535,0.0796224,0.00664425,4.07809e-5,7326.7,0
+us,all,other cut,1968-1997,S: sex ratio,log,0.774756,0.0723776,0.0070269,8.12094e-5,7216.6,0
+us,all,other cut,1968-1997,"SN: sex ratio, national level known",log,0.774756,0.0715329,0.00678103,2.63058e-4,7232.67,0
+us,all,other cut,1968-2002,S: sex ratio,log,0.786943,0.0748924,0.00714927,1.05547e-5,7039.15,0
+us,all,other cut,1968-2002,"SN: sex ratio, national level known",log,0.786943,0.0741539,0.00674373,3.82844e-5,7061.89,0
+us,all,backcast,1968-1982,S: sex ratio,logit,0.774055,0.0774568,0.00672117,8.46312e-5,7668.27,0
+us,all,backcast,1968-1982,"SN: sex ratio, national level known",logit,0.774055,0.077688,0.00695927,1.53091e-4,7660.17,0
+us,all,interior,1984-1991,S: sex ratio,logit,0.780189,0.0839622,0.00671924,3.30269e-5,7740.01,0
+us,all,interior,1984-1991,"SN: sex ratio, national level known",logit,0.780189,0.0839688,0.00672124,3.27245e-5,7739.66,0
+us,all,interior,1992-1999,S: sex ratio,logit,0.776885,0.0859758,0.00670599,5.45497e-5,7718.34,0
+us,all,interior,1992-1999,"SN: sex ratio, national level known",logit,0.776885,0.085978,0.00670212,5.42655e-5,7718.58,0
+us,all,interior,2006-2013,S: sex ratio,logit,0.777305,0.0862836,0.00672827,2.64339e-5,7729.83,0
+us,all,interior,2006-2013,"SN: sex ratio, national level known",logit,0.777305,0.0862836,0.00672712,2.67055e-5,7730.04,0
+us,all,other cut,1968-1977,S: sex ratio,logit,0.775914,0.0806504,0.00690318,1.06639e-4,7784.22,0
+us,all,other cut,1968-1977,"SN: sex ratio, national level known",logit,0.775914,0.0806699,0.00697293,3.01622e-5,7779.17,0
+us,all,other cut,1968-1987,S: sex ratio,logit,0.777958,0.0789314,0.00666245,2.02164e-5,7496.23,0
+us,all,other cut,1968-1987,"SN: sex ratio, national level known",logit,0.777958,0.078874,0.00697516,4.44838e-5,7500.79,0
+us,all,other cut,1968-1992,S: sex ratio,logit,0.777535,0.0796189,0.00690003,3.4092e-5,7316.26,0
+us,all,other cut,1968-1992,"SN: sex ratio, national level known",logit,0.777535,0.080307,0.00676002,2.44345e-5,7321.81,0
+us,all,other cut,1968-1997,S: sex ratio,logit,0.774756,0.0725359,0.00689077,1.77653e-4,7210.68,0
+us,all,other cut,1968-1997,"SN: sex ratio, national level known",logit,0.774756,0.0715444,0.00690076,9.72685e-5,7227.39,0
+us,all,other cut,1968-2002,S: sex ratio,logit,0.786943,0.0752475,0.00714825,6.55914e-5,7035.34,0
+us,all,other cut,1968-2002,"SN: sex ratio, national level known",logit,0.786943,0.074824,0.00691518,1.43015e-4,7057.58,0
