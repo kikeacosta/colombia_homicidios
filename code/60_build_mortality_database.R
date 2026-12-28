@@ -14,8 +14,11 @@
 # input : data_inter/deaths_munic_1979-2023.rds                     (EEVV)
 #         output/deaths_pop_munic_1985_2023.csv.gz                  (municipal pop)
 #         data_input/historical/dane_defunciones_1970_1978_cuadro0{1,2}_*.csv
-#         data_input/historical/dane_defunciones_196{5_1967,8_1969}_secciones_sexo_edad.csv
+#         data_input/historical/dane_defunciones_{1958_1964,1965_1967,1968_1969}_secciones_sexo_edad.csv
 #         data_input/historical/dane_vitales_1958_1960_{departamental,municipal}.csv
+#         data_input/historical/dane_defunciones_municipales_1961_1967.csv
+#         data_input/historical/dane_defunciones_{1915_1931,1923_1931,1940_1944,1943_1944}_*.csv
+#         data_input/historical/dane_muertes_violentas_1915_1930_*.csv
 #         data_input/historical/col_gap_analysis_1920_1985_*  (deaths, homicides, population)
 #         data_input/historical/lambda_Col_Deaths{m,f}.txt
 #         data_input/historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx
@@ -31,7 +34,8 @@
 #
 # Selection: per (nivel, unit, year, cause) ONE source is chosen for the whole
 # group of sexes (total, men, women); order EEVV > Registro de defunciones
-# 1970-1978 > Estadística vital 1958-60 / anuarios 1965-69 > col_gap anuarios >
+# 1970-1978 > Estadística vital 1958-60 / anuarios 1965-69 / boletines 1961-67 (municipal) >
+# anuario 1940-44 > col_gap anuarios > anuarios 1915-31 >
 # OMS > LAMBdA > Policía > (sum of col_gap departmental homicides). The EEVV
 # year 1979 (short year) is demoted below any other source. If the winner has
 # only a total and a lower source has sexes with the SAME total, that source
@@ -186,7 +190,8 @@ f_c2 <- paste0(H, "dane_defunciones_1970_1978_cuadro02_secciones_sexo_1970_1984.
 c1 <- read_csv(f_c1, show_col_types = FALSE)
 S$reg_c1 <- as_long(tibble(nivel = "nacional", cod = "00", unidad = "Colombia", anio = c1$year, total = c1$deaths,
                            nota = "Registro de defunciones 1970-1978, cuadro 1 (total nacional 1915-1984)"),
-                    "todas", "reg_c1", 2.1, "dane_registro_def_1970_1978", f_c1)
+                    "todas", "reg_c1", 2.1, "dane_registro_def_1970_1978", f_c1,
+                    demote = \(a) a %in% c(1920, 1930, 1943))   # 1920, 1930: one digit off the sum of ages; 1943: one death off the table with sexes
 c2 <- read_csv(f_c2, show_col_types = FALSE, col_types = cols(.default = "c")) |>
   mutate(across(c(year, total, male, female), as.numeric),
          cod = case_when(unit == "Total nacional" ~ "00", unit == "Intendencias y comisarías" ~ "TN", TRUE ~ cod_dpto),
@@ -203,7 +208,8 @@ cat("Vitales 1958-60 / 1965-69...\n")
 unit_cod <- function(u) ifelse(norm(u) == "total nacional", "00", dep_cod(u))
 f_a <- paste0(H, "dane_defunciones_1968_1969_secciones_sexo_edad.csv")
 f_b <- paste0(H, "dane_defunciones_1965_1967_secciones_sexo_edad.csv")
-for (ff in list(c(f_b, "ane_6567", 3.1), c(f_a, "ane_6869", 3.2))) {
+f_c <- paste0(H, "dane_defunciones_1958_1964_secciones_sexo_edad.csv")   # low rank: the all-age totals come from the sources above; it adds the sexes to compare
+for (ff in list(c(f_b, "ane_6567", 3.1), c(f_a, "ane_6869", 3.2), c(f_c, "ane_5864", 4.15))) {
   d <- read_csv(ff[1], show_col_types = FALSE, col_types = cols(.default = "c")) |> filter(age == "all") |>
     mutate(across(c(year, male, female, total), as.numeric), cod = unit_cod(unit),
            nivel = if_else(cod == "00", "nacional", "departamental"))
@@ -211,7 +217,7 @@ for (ff in list(c(f_b, "ane_6567", 3.1), c(f_a, "ane_6869", 3.2))) {
   S[[ff[2]]] <- as_long(d |> transmute(nivel, cod, unidad = if_else(cod == "00", "Colombia", dep_name(cod)), anio = year,
                                        total, hombres = male, mujeres = female, nombre_fuente = unit,
                                        nota = cat_note(if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA),
-                                                       hist_nota(cod, year), "fila 'all' (todas las edades)")),
+                                                       hist_nota(cod, year), if_else(cod == "25" & year == 1960, "en este cuadro, sin Bogotá", NA), "fila 'all' (todas las edades)")),
                         "todas", ff[2], as.numeric(ff[3]), "dane_anuarios", ff[1])
 }
 f_vd <- paste0(H, "dane_vitales_1958_1960_departamental.csv")
@@ -241,6 +247,54 @@ vms <- vm |> summarise(total = if (any(is.na(deaths_t))) NA_real_ else sum(death
                                     "no seleccionable: la unidad se publica agrupada en el cuadro departamental", NA)))
 S$vit_dsum <- as_long(vms, "todas", "vit_dsum", 3.4, "dane_vitales_1958_1960", f_vm)
 
+## 3b. Boletines 1961-1967 (municipal) and anuarios 1915-1931 / 1940-1944 ------
+cat("Boletines 1961-67, anuarios 1915-31 / 1940-44...\n")
+f_m61 <- paste0(H, "dane_defunciones_municipales_1961_1967.csv")
+f_n15 <- paste0(H, "dane_defunciones_1915_1931_nacional_edad.csv")
+f_d23 <- paste0(H, "dane_defunciones_1923_1931_departamento_sexo_edad.csv")
+f_n40 <- paste0(H, "dane_defunciones_1940_1944_nacional_sexo_edad.csv")
+f_d43 <- paste0(H, "dane_defunciones_1943_1944_secciones_sexo_edad_capitulo.csv")
+f_h15 <- paste0(H, "dane_muertes_violentas_1915_1930_departamento_sexo.csv")
+f_h15n <- paste0(H, "dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv")
+rd <- \(f) read_csv(f, show_col_types = FALSE, col_types = cols(.default = "c")) |>
+  mutate(across(any_of(c("year", "male", "female", "total", "deaths_m", "deaths_f", "deaths_t", "chapter")), as.numeric))
+m61 <- rd(f_m61)
+S$bol_mun <- as_long(m61 |> transmute(nivel = "municipal", cod = cod_munic,
+                                      unidad = if_else(is.na(cod_munic), paste0(municipio, " (", unit, ")"), muni_name(cod_munic, municipio)),
+                                      anio = year, total = deaths_t, hombres = deaths_m, mujeres = deaths_f, nombre_fuente = paste0(unit, " / ", name_in_source),
+                                      cobertura = if_else(str_detect(replace_na(flag, ""), "ncompleta|nicamente"), "parcial", "completa"),
+                                      nota = cat_note("boletín mensual, cifras provisionales", if_else(!is.na(flag), str_trunc(flag, 150), NA),
+                                                      if_else(is.na(cod_munic), "sin cod: localidad o corregimiento sin código DIVIPOLA", NA))),
+                     "todas", "bol_mun", 3.5, "dane_boletines", f_m61)
+n15 <- rd(f_n15) |> filter(age == "all")
+S$ane_n15 <- as_long(n15 |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres = male, mujeres = female,
+                                      nota = cat_note("anuarios 1915-1931, fila de todas las edades (= suma de las edades)", note,
+                                                      if_else(year %in% c(1920, 1930), "el Registro 1970-1978 da una cifra que difiere en un dígito; se prefiere esta, que es la suma de las edades", NA))),
+                     "todas", "ane_n15", 4.1, "dane_anuarios", f_n15)
+n40 <- rd(f_n40) |> filter(age == "all")
+S$ane_n40 <- as_long(n40 |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres = male, mujeres = female,
+                                      nota = "anuario de 1944, cuadro 32, fila de todas las edades"),
+                     "todas", "ane_n40", 3.9, "dane_anuarios", f_n40)
+d23 <- rd(f_d23) |> filter(age == "all", cod_dpto != "00")
+S$ane_d23 <- as_long(d23 |> transmute(nivel = "departamental", cod = cod_dpto, unidad = dep_name(cod_dpto), anio = year, total, hombres = male, mujeres = female,
+                                      nombre_fuente = unit,
+                                      calidad = if_else(str_detect(replace_na(data_flag, ""), "repeated"), "imputada_por_la_fuente", "observada"),
+                                      cobertura = if_else(data_flag %in% "partial_year", "parcial", "completa"),
+                                      nota = cat_note(note, hist_nota(cod_dpto, year))),
+                     "todas", "ane_d23", 4.1, "dane_anuarios", f_d23)
+# homicides 1915-1930: zero counts that the transcription does not believe and half-year counts stay in the sources table only
+h15 <- rd(f_h15) |> filter(group == "homicide", cod_dpto != "00", !is.na(total)) |>
+  summarise(total = sum(total), hombres = sum(male), mujeres = sum(female), flag = first(data_flag), .by = c(year, unit, cod_dpto))
+S$ane_h15 <- as_long(h15 |> transmute(nivel = "departamental", cod = cod_dpto, unidad = dep_name(cod_dpto), anio = year, total, hombres, mujeres, nombre_fuente = unit,
+                                      bloqueada = !is.na(flag), cobertura = if_else(is.na(flag), "completa", "parcial"),
+                                      nota = cat_note(case_when(flag == "zero_homicides_not_credible" ~ "no seleccionado: cero homicidios con 100 o más muertes violentas",
+                                                                flag == "second_half_only" ~ "no seleccionado: solo el segundo semestre"), hist_nota(cod_dpto, year))),
+                     "homicidio", "ane_h15", 4.1, "dane_anuarios", f_h15)
+h15n <- rd(f_h15n) |> filter(group == "homicide", age == "all") |> summarise(total = sum(total), hombres = sum(male), mujeres = sum(female), .by = year)
+S$ane_h15n <- as_long(h15n |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres, mujeres, cobertura = "parcial",
+                                        nota = "total nacional publicado en el anuario; cada año faltan departamentos sin datos por causa"),
+                      "homicidio", "ane_h15n", 7.4, "dane_anuarios", f_h15n)
+
 ## 4. col_gap anuarios -----------------------------------------------------------
 cat("col_gap...\n")
 bad_dane <- "ubregistro|deficiente|ncompleta|semestre|trimestre|Datos de|No fue posible|cobertura"
@@ -249,7 +303,8 @@ bad_coll <- "copied|estimate|Estimate|No genuine"
 f_nd <- G("national_deaths_clean_v03.csv")
 nd <- read_delim(f_nd, delim = ";", show_col_types = FALSE, name_repair = "minimal")[, 1:7] |> filter(data_available == 1)
 S$gap_nat <- as_long(nd |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres = male, mujeres = female),
-                     "todas", "gap_nat", 4, "dane_anuarios", f_nd)
+                     "todas", "gap_nat", 4, "dane_anuarios", f_nd,
+                     demote = \(a) a == 1943)   # men 68,437 in the transcription, 85,465 in the yearbook
 # departmental deaths: split file where the unit appears separately, aggregated file for pooled years
 f_ag <- G("department_deaths_clean_v06_territories_aggregated.csv")
 f_sp <- G("department_deaths_clean_v06_territories_split.csv")
@@ -287,6 +342,15 @@ ag_l <- mk_dep(ag |> filter(cod == "TN"), f_ag) |> left_join(split_decomposes |>
   select(-use_split)
 S$gap_dep <- as_long(bind_rows(sp_l, ag_l), "todas", "gap_dep", 4, "dane_anuarios", paste0(f_sp, "; ", f_ag))
 S$gap_dep <- S$gap_dep |> mutate(archivo = if_else(cod == "TN", f_ag, f_sp))
+# 1943-44 by section (all chapters): same totals as col_gap, with the printed sexes; the pooled line is blocked
+# in the years in which the split file gives the territories separately
+d43 <- rd(f_d43) |> filter(chapter == 0, age == "all", !cod_dpto %in% "00") |> mutate(cod = coalesce(cod_dpto, "TN")) |>
+  left_join(split_decomposes |> select(year = anio, use_split), by = "year")
+S$ane_d43 <- as_long(d43 |> transmute(nivel = "departamental", cod, unidad = dep_name(cod), anio = year, total, hombres = male, mujeres = female, nombre_fuente = unit,
+                                      bloqueada = cod == "TN" & use_split %in% TRUE,
+                                      nota = cat_note(if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA),
+                                                      if_else(bloqueada, "no seleccionado: las unidades se publican por separado este año (archivo split)", NA), hist_nota(cod, year))),
+                     "todas", "ane_d43", 3.9, "dane_anuarios", f_d43)
 # municipal deaths
 f_md <- G("municipal_deaths_clean_v03.csv")
 md <- read_csv(f_md, show_col_types = FALSE, col_types = cols(dane_code = "d", year = "d", total = "d", male = "d", female = "d",
@@ -307,12 +371,13 @@ hm <- read_csv(f_hm, show_col_types = FALSE) |> filter(data_available == 1) |>
 stopifnot(!any(is.na(hm$cod)))
 hm_l <- hm |> transmute(nivel = "departamental", cod, unidad = dep_name(cod), anio = year, total, hombres = male, mujeres = female,
                         nombre_fuente = department,
+                        bloqueada = year %in% 1943:1945,
                         cobertura = if_else(str_detect(replace_na(known_data_problem, ""), "NOT_pure|did not send|missing"), "parcial", "completa"),
                         nota = cat_note(known_data_problem,
                                         if_else(norm(department) == "cundinamarca sin bogota", "Cundinamarca sin Bogotá (Bogotá aparece aparte)", NA),
                                         if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA),
                                         if_else(cod %in% c("TN_I", "TN_C"), "intendencias o comisarías publicadas por separado ese año; no se suman", NA),
-                                        hist_nota(cod, year), if_else(year %in% 1943:1945, "concepto distinto: muertes violentas accidentales", NA)))
+                                        hist_nota(cod, year), if_else(year %in% 1943:1945, "no seleccionado: homicidios, suicidios y accidentes juntos (muertes violentas accidentales)", NA)))
 S$gap_hom <- as_long(hm_l, "homicidio", "gap_hom", 4, "dane_anuarios", f_hm)
 # national sum of the departmental homicides: extra source row, partial unless every unit with deaths data is present
 units_d <- ag |> filter(data_available == 1) |> mutate(c2 = cod) |> select(anio = year, c2) |> distinct()
@@ -326,10 +391,10 @@ hm_nat$complete <- map2_lgl(hm_nat$year, hm_nat$units, \(y, u) {
   length(ud) > 0 && all(ud %in% u)
 })
 S$gap_homsum <- as_long(hm_nat |> transmute(nivel = "nacional", cod = "00", unidad = "Colombia", anio = year, total, hombres, mujeres,
-                                            nombre_fuente = "suma de unidades",
+                                            nombre_fuente = "suma de unidades", bloqueada = notpure,
                                             cobertura = if_else(complete & !notpure, "completa", "parcial"),
                                             nota = cat_note(paste0("suma de ", n, " unidades de col_gap_department_homicides; no es un total publicado"),
-                                                            if_else(notpure, "concepto distinto (muertes violentas accidentales)", NA),
+                                                            if_else(notpure, "no seleccionado: homicidios, suicidios y accidentes juntos", NA),
                                                             if_else(!complete, "faltan unidades presentes en las defunciones departamentales", NA))),
                         "homicidio", "gap_homsum", 7.5, "dane_anuarios", f_hm)
 
@@ -642,7 +707,7 @@ dic <- c(
 "1. EEVV microdatos 1979-2023 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial).",
 "2. Registro de defunciones 1970-1978: cuadro 2 (por sección y sexo, 1970-1984) y cuadro 1 (total nacional 1915-1984).",
 "3. Estadística vital 1958-1960 (cuadros departamental y municipal) y anuarios 1965-1967 y 1968-1969 (fila `all` = todas las edades).",
-"4. col_gap (transcripciones de los anuarios): defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965.",
+"4. Boletines 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965.",
 "5. OMS (totales nacionales por sexo, 1953-2023). 6. LAMBdA (suma de edades, 1926-2015, solo todas las causas). 7. Policía Nacional (homicidios, 1962-2002). 8. Suma nacional de los homicidios departamentales de col_gap (parcial; solo cuando no hay nada mejor).",
 "",
 "Reglas: (a) una celda tiene una sola fuente: nunca se combinan fuentes dentro de un grupo; (b) si la ganadora solo trae total y una fuente inferior trae sexos con **exactamente el mismo total**, se usa esa (es la misma cifra publicada; la nota lo dice); (c) si los sexos de una fuente no suman su total se conserva el total y las filas de sexo quedan `parcial` con nota; (d) en años con unidades agrupadas, ver convención territorial.",
@@ -678,10 +743,12 @@ paste0("| ", srcs$fuente_src, " | ", srcs$fuente_id, " | ", srcs$anios, " | ", s
 "",
 "## Vacíos conocidos",
 "",
-"- Antes de 1979 no hay datos municipales salvo 1924-1936 (col_gap, con vacíos) y 1958-1960.",
+"- Antes de 1979 no hay datos municipales salvo 1924-1936 (col_gap, con vacíos), 1958-1960 y 1961-1967 (boletines, provisionales).",
 "- 1978 no existe en las EEVV; 1979 es un año corto.",
 "- Homicidio departamental 1966-1978 solo en la Policía (jurisdicciones, no departamentos; Antioquia, Cundinamarca y Valle sin su área metropolitana).",
-"- Homicidio nacional 1923-1952 solo como suma de los departamentos de col_gap (parcial); 1943-1945 es otro concepto.",
+"- Homicidio nacional antes de 1953: total de los anuarios en 1915, 1923, 1924 y 1927-1930, y suma de los departamentos de col_gap en los demás años; siempre parcial.",
+"- Homicidio 1943-1945: no hay. Los anuarios juntan homicidios, suicidios y accidentes; esas cifras están solo en `_fuentes`, sin elegir.",
+"- Total nacional de 1920 y 1930: se usa el del anuario, que es la suma de las edades (83 099 y 94 125); el Registro 1970-1978 da 83 999 y 94 025.",
 "- LAMBdA y OMS se incluyen para comparar; no se verificó si LAMBdA corrige subregistro.",
 "- Subregistro: el Registro 1970-1978 marca `*` y `**` en varios departamentos; el subregistro del Caribe en las EEVV antes de 1998 no está marcado en las fuentes y no se corrige aquí.",
 "- Lo que no reconcilia está en `verification.csv`.",

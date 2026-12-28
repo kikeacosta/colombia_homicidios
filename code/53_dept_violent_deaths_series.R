@@ -22,6 +22,8 @@
 # legal intervention; the anuarios' "homicidios" before 1979)
 #   1923-1965   anuarios DANE by department (col_gap_analysis, 33 years,
 #               10-20 departments with data)
+#   1943-1945   one line for homicides, suicides and accidents: not used as
+#               violent deaths; imputed, with that line as a ceiling
 #   1966-1978   no departmental cause table on disk: imputed, and the
 #               imputations rescaled to the national registered violent
 #               deaths of the year (27)
@@ -125,6 +127,24 @@ an_h <- an_h |> group_by(year) |>
   mutate(cod = if_else(cod == "11" & year < bog_in_cund_d, "25", cod)) |>
   summarise(v = sum(v), v_m = sum(v_m), v_f = sum(v_f), .by = c(cod, year))
 an_h <- fold_tn(an_h, c("v", "v_m", "v_f")) |> mutate(src_v = "anuario")
+# homicides that the 1915-1930 transcription adds to the series above (Nariño 1927); its zeros are not used
+new_h <- read_csv("data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv", show_col_types = FALSE, col_types = cols(cod_dpto = "c")) |>
+  filter(group == "homicide", cod_dpto != "00", is.na(data_flag), year >= 1923, !in_tn(cod_dpto, year)) |>
+  summarise(v = sum(total), v_m = sum(male), v_f = sum(female), .by = c(cod_dpto, year)) |> rename(cod = cod_dpto) |>
+  filter(v > 0) |> anti_join(an_h, by = c("cod", "year")) |> mutate(src_v = "anuario")
+cat("homicides added from the 1915-1930 transcription:", paste(unit_names[new_h$cod], new_h$year, new_h$v, collapse = "; "), "\n")
+an_h <- bind_rows(an_h, new_h)
+# 1943-1945: the anuarios print one line for homicides, suicides and accidents. It is not a homicide count: it leaves
+# the series (those years are imputed) and stays as a ceiling, without the deaths under 1 month where the age is
+# published (1943, 1944: 2,855 in 1944, probably misclassified)
+ceil_h <- an_h |> filter(year %in% 1943:1945) |> select(cod, year, external_registered = v)
+under1m <- read_csv("data_input/historical/dane_defunciones_1943_1944_secciones_sexo_edad_capitulo.csv", show_col_types = FALSE, col_types = cols(cod_dpto = "c")) |>
+  filter(chapter == 17, !cod_dpto %in% "00", age %in% c("all", "under 1 month")) |> mutate(cod = coalesce(cod_dpto, "TN"), age = if_else(age == "all", "ext_all", "ext_u1m")) |>
+  select(cod, year, age, total) |> pivot_wider(names_from = age, values_from = total)
+ceil_h <- ceil_h |> left_join(under1m, by = c("cod", "year"))
+stopifnot(all(ceil_h$external_registered == ceil_h$ext_all, na.rm = TRUE), !anyNA(ceil_h$ext_all[ceil_h$year < 1945]))
+ceil_h <- ceil_h |> mutate(external_ceiling = external_registered - coalesce(ext_u1m, 0)) |> select(cod, year, external_registered, external_ceiling)
+an_h <- an_h |> filter(!year %in% 1943:1945)
 # 1956-1961: Cundinamarca's homicides include Bogotá's. Split with the deaths of each and the ratio of
 # their violent shares in 1962-1965 (Bogotá's share per death relative to Cundinamarca's)
 r_bog <- an_h |> filter(year %in% 1962:1965, cod %in% c("11", "25")) |> inner_join(an_d |> select(cod, year, d), by = c("cod", "year")) |>
@@ -187,7 +207,11 @@ imp <- imp |> left_join(nat_reg_v, by = "year") |>
   mutate(k = if_else(year %in% all_imp_years & !is.na(nat_v), nat_v / sum(v_imp), 1), .by = year)
 cat("\nyears with every unit imputed, rescaling factor to the national registered violent deaths:\n")
 print(imp |> filter(year %in% all_imp_years, !is.na(nat_v)) |> summarise(sum_model = round(sum(v_imp)), national = round(first(nat_v)), k = round(first(k), 2), .by = year) |> as.data.frame())
-imp <- imp |> mutate(v_imp = v_imp * k, rescaled = k != 1) |> select(cod, year, v_imp, rescaled)
+imp <- imp |> mutate(v_imp = v_imp * k, rescaled = k != 1) |> left_join(ceil_h, by = c("cod", "year")) |>
+  mutate(capped = !is.na(external_ceiling) & v_imp > external_ceiling, v_imp = if_else(capped, external_ceiling, v_imp))
+cat("\n1943-1945, imputed violent deaths against the registered external causes (ceiling, without deaths under 1 month):\n")
+print(imp |> filter(!is.na(external_ceiling)) |> summarise(units = n(), capped = sum(capped), imputed = round(sum(v_imp)), ceiling = sum(external_ceiling), external_as_printed = sum(external_registered), .by = year) |> as.data.frame())
+imp <- imp |> select(cod, year, v_imp, rescaled, external_ceiling)
 panel <- panel |> left_join(imp, by = c("cod", "year")) |>
   mutate(v_use = coalesce(v, v_imp),
          method_v = case_when(!is.na(v) ~ src_v, !is.na(v_imp) & rescaled ~ "imputada (cociente de sexo, reescalada al nacional)",
@@ -237,7 +261,7 @@ series <- series |> left_join(nat, by = "year") |>
                             calibrated & mse > 0 ~ "EEVV + MSE",
                             calibrated ~ paste0(method_v, ", calibrado al nacional"),
                             TRUE ~ method_v)) |>
-  select(cod, unit, year, deaths = d, deaths_m = d_m, deaths_f = d_f, violent_registered = v, violent_imputed = v_imp, violent_used = v_use,
+  select(cod, unit, year, deaths = d, deaths_m = d_m, deaths_f = d_f, violent_registered = v, violent_imputed = v_imp, violent_used = v_use, external_ceiling,
          police, mse, base, national_total = nat_total, level, calibrated, method) |>
   arrange(cod, year)
 # annual national ratio before calibration: how far the departments' sum is from the national series

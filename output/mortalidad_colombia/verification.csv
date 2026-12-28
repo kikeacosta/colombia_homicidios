@@ -1,16 +1,17 @@
 check,n,n_failing,note
-"1 clave única (nivel,cod,anio,causa,sexo)",333699,0,"ukey = cod, o el nombre de la unidad cuando cod es NA"
-2 total = hombres + mujeres,111029,1687,"de los que fallan, 1687 tienen las filas de sexo marcadas parcial (total conservado)"
-3 homicidio <= todas,149331,1,fallan: departamental 52 1970 total
+"1 clave única (nivel,cod,anio,causa,sexo)",352378,0,"ukey = cod, o el nombre de la unidad cuando cod es NA"
+2 total = hombres + mujeres,117259,1686,"de los que fallan, 1686 tienen las filas de sexo marcadas parcial (total conservado)"
+3 homicidio <= todas,149271,1,fallan: departamental 52 1970 total
 "4 EEVV nacional vs OMS, todas",27,0,máx. diferencia relativa 0.0124 (año 2003); n_failing = años con diferencia > 5% (); difieren por diseño; media 0.0013
 "4 EEVV nacional vs OMS, homicidio",42,4,"máx. diferencia relativa 0.3624 (año 1979); n_failing = años con diferencia > 5% (1979,1981,2003,2007); difieren por diseño; media 0.0165"
 "5 nacional vs suma de departamentos, todas",109,10,"n_failing = años con |dif| > 1%. Años sin nacional: . Años sin departamentos: . Años con |dif| > 1%: 1920,1921,1922,1956,1957,1958,1959,1960,1961,1979. Detalle en verificacion_nacional_vs_departamentos.csv"
-"5 nacional vs suma de departamentos, homicidio",91,17,"n_failing = años con |dif| > 1%. Años sin nacional: . Años sin departamentos: . Años con |dif| > 1%: 1959,1961,1966,1967,1968,1969,1970,1971,1972,1973,1974,1975,1976,1977,1978,1979,1981. Detalle en verificacion_nacional_vs_departamentos.csv"
-"6 cobertura vs data_availability_information.csv: en inventario, falta en tabla 1",504,0,ninguno
-"6 cobertura vs data_availability_information.csv: en tabla 1, no en inventario",504,0,ninguno
-7 filas nivel=departamental causa=homicidio decada=1920,178,0,
-7 filas nivel=departamental causa=homicidio decada=1930,137,0,
-7 filas nivel=departamental causa=homicidio decada=1940,366,0,
+"5 nacional vs suma de departamentos, homicidio",89,17,"n_failing = años con |dif| > 1%. Años sin nacional: . Años sin departamentos: . Años con |dif| > 1%: 1959,1961,1966,1967,1968,1969,1970,1971,1972,1973,1974,1975,1976,1977,1978,1979,1981. Detalle en verificacion_nacional_vs_departamentos.csv"
+"6 cobertura vs data_availability_information.csv: en inventario, falta en tabla 1",504,6,"nacional/homicidio: 1943,1944,1945 | departamental/homicidio: 1943,1944,1945"
+"6 cobertura vs data_availability_information.csv: en tabla 1, no en inventario",507,9,"nacional/homicidio: 1915 | departamental/homicidio: 1915 | municipal/todas: 1961,1962,1963,1964,1965,1966,1967"
+7 filas nivel=departamental causa=homicidio decada=1910,24,0,
+7 filas nivel=departamental causa=homicidio decada=1920,225,0,
+7 filas nivel=departamental causa=homicidio decada=1930,143,0,
+7 filas nivel=departamental causa=homicidio decada=1940,231,0,
 7 filas nivel=departamental causa=homicidio decada=1950,456,0,
 7 filas nivel=departamental causa=homicidio decada=1960,459,0,
 7 filas nivel=departamental causa=homicidio decada=1970,365,0,
@@ -24,7 +25,7 @@ check,n,n_failing,note
 7 filas nivel=departamental causa=todas decada=1930,487,0,
 7 filas nivel=departamental causa=todas decada=1940,456,0,
 7 filas nivel=departamental causa=todas decada=1950,473,0,
-7 filas nivel=departamental causa=todas decada=1960,656,0,
+7 filas nivel=departamental causa=todas decada=1960,658,0,
 7 filas nivel=departamental causa=todas decada=1970,723,0,
 7 filas nivel=departamental causa=todas decada=1980,990,0,
 7 filas nivel=departamental causa=todas decada=1990,984,0,
@@ -40,16 +41,17 @@ check,n,n_failing,note
 7 filas nivel=municipal causa=todas decada=1920,14121,0,
 7 filas nivel=municipal causa=todas decada=1930,11382,0,
 7 filas nivel=municipal causa=todas decada=1950,4947,0,
-7 filas nivel=municipal causa=todas decada=1960,2556,0,
+7 filas nivel=municipal causa=todas decada=1960,21291,0,
 7 filas nivel=municipal causa=todas decada=1970,2355,0,
 7 filas nivel=municipal causa=todas decada=1980,29934,0,
 7 filas nivel=municipal causa=todas decada=1990,31071,0,
 7 filas nivel=municipal causa=todas decada=2000,33048,0,
 7 filas nivel=municipal causa=todas decada=2010,33135,0,
 7 filas nivel=municipal causa=todas decada=2020,13365,0,
-7 filas nivel=nacional causa=homicidio decada=1920,13,0,
+7 filas nivel=nacional causa=homicidio decada=1910,3,0,
+7 filas nivel=nacional causa=homicidio decada=1920,15,0,
 7 filas nivel=nacional causa=homicidio decada=1930,9,0,
-7 filas nivel=nacional causa=homicidio decada=1940,24,0,
+7 filas nivel=nacional causa=homicidio decada=1940,15,0,
 7 filas nivel=nacional causa=homicidio decada=1950,27,0,
 7 filas nivel=nacional causa=homicidio decada=1960,30,0,
 7 filas nivel=nacional causa=homicidio decada=1970,24,0,
@@ -58,9 +60,9 @@ check,n,n_failing,note
 7 filas nivel=nacional causa=homicidio decada=2000,30,0,
 7 filas nivel=nacional causa=homicidio decada=2010,30,0,
 7 filas nivel=nacional causa=homicidio decada=2020,12,0,
-7 filas nivel=nacional causa=todas decada=1910,5,0,
+7 filas nivel=nacional causa=todas decada=1910,7,0,
 7 filas nivel=nacional causa=todas decada=1920,24,0,
-7 filas nivel=nacional causa=todas decada=1930,16,0,
+7 filas nivel=nacional causa=todas decada=1930,18,0,
 7 filas nivel=nacional causa=todas decada=1940,30,0,
 7 filas nivel=nacional causa=todas decada=1950,30,0,
 7 filas nivel=nacional causa=todas decada=1960,30,0,
