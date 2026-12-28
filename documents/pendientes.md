@@ -4,10 +4,9 @@ Estado al 24 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 ## Modelamiento e informes
 
-1. **Medir en España R (cuánto más mató el hambre a los hombres jóvenes) en 1939–40 con la tabla XXIII**, que ya está transcrita (script 102). Es el primer punto de la sección 8 del informe.
-2. **Cruzar las muertes en prisión por provincia (1933–50) con el exceso de hombres.** El informe solo usa el total nacional.
-3. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
-4. **Volver a correr `code/60_build_mortality_database.R`.** El 24 de diciembre se corrigieron las muertes de Caquetá de 1961 (2.272 → 1.025) y 1962 (2.560 → 1.198) en la serie departamental `v06` y en su variante `_split`. Solo cambia `mortalidad_colombia_fuentes.csv.gz`, que todavía trae las cifras viejas como no elegidas. La base principal y los scripts 53 y 65 usan para esos años la fila de intendencias y comisarías, que no tenía el error.
+1. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
+2. **Volver a correr `code/60_build_mortality_database.R`.** El 24 de diciembre se corrigieron las muertes de Caquetá de 1961 (2.272 → 1.025) y 1962 (2.560 → 1.198) en la serie departamental `v06` y en su variante `_split`. Solo cambia `mortalidad_colombia_fuentes.csv.gz`, que todavía trae las cifras viejas como no elegidas. La base principal y los scripts 53 y 65 usan para esos años la fila de intendencias y comisarías, que no tenía el error.
+3. **Actualizar la cifra de España 1940–42 en los otros documentos.** El informe da ahora 65.000 muertes violentas (60.000–69.000), 40.000 hombres de más por hambre y 27.000–56.000 en la posguerra (script 118). `estado_proyecto_2026-12.md` y `revision_literatura_demografia_historica_espana.md` todavía citan 61.000, 44.000 y 23.000–53.000.
 
 ## Datos
 
