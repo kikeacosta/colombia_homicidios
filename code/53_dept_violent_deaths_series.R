@@ -43,6 +43,13 @@
 #   a spline in year and a department random intercept, fitted on the
 #   department-years with both (anuarios 1923-1965, EEVV 1979-2023), used to
 #   impute the registered violent deaths where only deaths by sex exist.
+#   The spline is too smooth to follow the jump of 1949: alone it put 2,074
+#   violent deaths in 1945 against 1,184 registered in 1946. The imputation
+#   is therefore anchored on the unit's own registered years: the residual of
+#   the model (logit scale) is interpolated between the nearest registered
+#   years on each side; before the first or after the last one, the mean of
+#   the three nearest is held. Checked by hiding registered years
+#   (dept_violent_deaths_imputation_check.csv).
 #   Where the anuario gives deaths without sex (1934, 1939, 1950) the violent
 #   share of the unit is interpolated between its neighbouring years.
 #
@@ -73,6 +80,7 @@
 #               level, from the registry alone
 #
 # output: output/tables/dept_violent_deaths_series_1923-2023.csv
+#         output/tables/dept_violent_deaths_imputation_check.csv
 #         output/tables/dept_violent_deaths_causegap_model.csv
 #         figures/07_departments/dept_violent_series.png
 #         figures/07_departments/dept_violent_causegap_fit.png
@@ -104,6 +112,10 @@ an_d <- read_delim("data_input/historical/col_gap_analysis_1920_1985_department_
   filter(!is.na(total)) |>
   transmute(cod = unname(code_of[norm_name(department)]), year, d = total, d_m = male, d_f = female, src_d = "anuario")
 stopifnot(!anyNA(an_d$cod))
+# 1945: the yearbook of 1945 prints the deaths of the two Santanderes exchanged; those of 1947-1949 correct it
+# (Norte de Santander 7,799; Santander 12,300)
+stopifnot(an_d$d[an_d$cod == "54" & an_d$year == 1945] == 12300, an_d$d[an_d$cod == "68" & an_d$year == 1945] == 7799)
+an_d <- an_d |> mutate(cod = case_when(year == 1945 & cod == "54" ~ "68", year == 1945 & cod == "68" ~ "54", TRUE ~ cod))
 # territories: in the years with an intendencias y comisarías line the territories listed on their own
 # (and Meta until 1959) are inside it and are dropped; without the line they are summed into TN
 in_tn <- function(cod, year) (cod %in% territories & year < 1982) | (cod == "50" & year < 1960)
@@ -218,8 +230,31 @@ r2 <- fitd |> summarise(cor_log = cor(log1p(v), log1p(v_hat)), .by = era)
 cat("correlation of log registered and log fitted violent deaths by era:\n"); print(as.data.frame(r2))
 write_csv(as_tibble(co, rownames = "term") |> transmute(term, estimate = Estimate, se = `Std. Error`), "output/tables/dept_violent_deaths_causegap_model.csv")
 # impute where deaths by sex exist but violent deaths do not
+# the unit's residual, interpolated between its nearest registered years (mean of the three nearest beyond the ends)
+anchor <- function(year_obs, res, year_new) {
+  if (!length(year_obs)) return(rep(0, length(year_new)))
+  i <- order(year_obs); x <- year_obs[i]; r <- res[i]; k <- min(3, length(x))
+  out <- if (length(x) > 1) approx(x, r, xout = year_new)$y else rep(NA_real_, length(year_new))
+  case_when(year_new < x[1] ~ mean(head(r, k)), year_new > x[length(x)] ~ mean(tail(r, k)), length(x) == 1 ~ r[1], TRUE ~ out)
+}
+impute <- function(model, train, new) {
+  train <- train |> mutate(res = log((v + 0.5) / (d - v + 0.5)) - predict(model, newdata = train, type = "link"))
+  new |> mutate(eta = predict(model, newdata = new, type = "link", allow.new.levels = TRUE)) |>
+    mutate(res = anchor(train$year[train$cod == cod[1]], train$res[train$cod == cod[1]], year), .by = cod) |>
+    mutate(v_spline = plogis(eta) * d, v_imp = plogis(eta + res) * d) |> select(-eta, -res)
+}
 imp <- panel |> filter(is.na(v), !is.na(d_m), !is.na(d_f), d_m > 0, d_f > 0) |> mutate(lsr = log(d_m / d_f)) |>
-  mutate(v_imp = predict(m_cg, newdata = pick(everything()), type = "response", allow.new.levels = TRUE) * d) |> select(cod, year, v_imp)
+  impute(m_cg, fitd, new = _) |> select(cod, year, v_imp)
+# check: hide blocks of registered years, refit and impute them, with and without the anchor
+blocks <- list(1923:1924, 1927:1931, 1936:1940, 1946:1949, 1951:1955, 1956:1960, 1961:1965)
+imp_check <- lapply(blocks, \(b) {
+  tr <- fitd |> filter(!year %in% b)
+  m <- glmmTMB(cbind(v, d - v) ~ lsr + ns(year, df = 4) + (1 | cod), data = tr, family = binomial())
+  impute(m, tr, fitd |> filter(year %in% b)) |> mutate(block = paste0(min(b), "-", max(b)))
+}) |> bind_rows() |> summarise(n = n(), registered = sum(v), model_alone = round(sum(v_spline)), anchored = round(sum(v_imp)),
+                               median_error_model = round(100 * median(abs(v_spline - v) / pmax(v, 5)), 1), median_error_anchored = round(100 * median(abs(v_imp - v) / pmax(v, 5)), 1), .by = block)
+cat("\nhidden registered years, imputed with the model alone and anchored on the unit's registered years (median error in %):\n"); print(as.data.frame(imp_check))
+write_csv(imp_check, "output/tables/dept_violent_deaths_imputation_check.csv")
 # 1966-1978: every unit but the few with a departmental yearbook is imputed and the model, interpolating between the
 # anuario and EEVV eras, runs above the national registered violent deaths (27): rescale the imputations of those years
 # to what the registered units leave of it
