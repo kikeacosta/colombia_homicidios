@@ -187,7 +187,7 @@ long[nivel == "departamental", nota := paste0(nota, ". Población DANE (retropro
 long[causa == "violenta" & is.na(def_registradas) & nivel == "nacional", nota := paste0(nota, ". def_registradas no disponible (antes de 1953)")]
 long[causa == "violenta" & nivel == "departamental", nota := paste0(nota, ". def_registradas no disponible por departamento en estos archivos")]
 long[causa == "violenta" & q30 %in% "interpolated", nota := paste0(nota, ". Violentas registradas interpoladas por el proyecto (1970, 1971: sin causas por edad)")]
-long[causa == "violenta" & anio < 1953, nota := paste0(nota, ". 1950-1952: sin detalle de causa, participaciones interpoladas")]
+long[causa == "violenta" & anio < 1953, nota := paste0(nota, ". 1950-1952: total registrado impreso en el anuario (3.227, 3.608 y 4.670); reparto por edad interpolado")]
 long[causa %in% c("natural", "otras_externas") & age < 5, nota := paste0(nota, ". Menores de 5 años: completitud no aplicada (UN IGME)")]
 long[anio_malo %in% TRUE & causa %in% c("natural", "todas"), nota := paste0(nota, ". Año de colapso del registro (1969-1971, 1978-1979): natural 5+ toma el valor ajustado del suavizado")]
 long[nivel == "departamental" & anio == 1985 & cod %in% c("73", "17") & causa %in% c("todas", "crisis"), nota := paste0(nota, ". Incluye Armero (1985)")]

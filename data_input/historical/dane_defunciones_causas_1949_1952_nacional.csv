@@ -1,0 +1,46 @@
+num_causa,causa,d1949,d1950,d1951,d1952
+1,Fiebre tifoidea y paratifoidea,1956,1395,1183,1033
+2,Peste,3,5,0,14
+3,Escarlatina,9,127,22,11
+4,Tos ferina,3427,3423,4188,4103
+5,Difteria,476,518,569,569
+6,Tuberculosis del aparato respiratorio,3874,3674,3722,3279
+7,Todas las demás tuberculosis,419,433,480,373
+8,Paludismo,2619,2697,3091,2826
+9,Sífilis,590,566,518,465
+10,Influenza,1654,2144,2129,2144
+11,Viruela,199,180,218,242
+12,Sarampión,1719,1870,906,721
+13,Tifo,750,644,663,653
+14,Otras infecciosas y parasitarias,6396,6642,6655,5629
+15,Cáncer y otros tumores malignos,3538,3624,3890,4255
+16,Tumores no malignos o sin especificar,607,586,541,491
+17,Reumatismo y gota,702,750,760,811
+18,Diabetes sacarina,260,268,247,285
+19,Alcoholismo,50,32,55,42
+20,Avitaminosis y otras enfermedades generales y de la sangre,5855,6578,7935,6844
+21,Meningitis simple,1867,1825,1878,1875
+22,Lesiones intracraneales,2218,2351,2719,2652
+23,Otras del sistema nervioso y de los sentidos,1043,1191,1126,1029
+24,Enfermedades del corazón,6825,7368,7852,7529
+25,Otras del aparato circulatorio,1183,1214,1277,1361
+26,Bronquitis,7286,7762,7852,7043
+27,Neumonías y bronconeumonías,12449,11953,12033,10617
+28,Otras del aparato respiratorio,1152,1137,1347,1342
+29,Diarrea y enteritis,15991,14428,15683,15335
+30,Apendicitis,126,162,139,137
+31,Enfermedades del hígado y vías biliares,2556,2768,2724,2424
+32,Otras del aparato digestivo,3299,3398,3292,2921
+33,Nefritis,3683,3803,4013,3599
+34,Otras de los aparatos urinario y genital,1199,1203,1018,1015
+35,Infección puerperal,173,150,112,122
+36,"Otras del embarazo, parto y puerperio",1505,1453,1396,1402
+37,"Piel, huesos y órganos de la locomoción",328,305,332,316
+38,"Debilidad congénita, malformaciones y primer año de vida",7068,5829,7393,8497
+39,Senilidad,3143,3454,3464,3141
+40,Suicidios,172,151,189,174
+41,Homicidios,3285,3227,3608,4670
+42,Accidentes automovilísticos,526,642,725,678
+43,Otras muertes violentas o accidentes,3527,4919,4716,4196
+44,Causas no especificadas o mal definidas,38934,43529,42509,36873
+total,Total impreso,154662,160378,165169,153738
