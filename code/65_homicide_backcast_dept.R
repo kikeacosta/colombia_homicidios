@@ -50,18 +50,16 @@
 #          flattened. a transitory white-noise part of eta was tried instead
 #          and its variance was estimated at zero.
 #
-# ages 15-44  the variants Y and SY add the sex ratio of the deaths at ages
-#          15-44 (panel of 114: 1923-31, 1943-44 and from 1958), with the same
-#          identity:
+# ages 15-44  since December 2026 the model also reads the sex ratio of the
+#          deaths at ages 15-44 (panel of 114: 1923-31, 1943-44 and from
+#          1958), with the same identity:
 #            log(Dm / Df)[15-44] = g(rho_y_t + u_y, k eta) + e
 #          k turns the share of homicides in all deaths into their share in
 #          the deaths of 15-44: the part of the victims that are 15-44 (a,
 #          national, by year) times all deaths over deaths of 15-44 (unit and
 #          year). u_y is a fourth state, the deviation of the non-violent
-#          ratio of 15-44 from the national one. Y uses 15-44 instead of all
-#          ages where there are ages, and all ages where there are none
-#          (1915-22, 1932-42, 1945-57); SY uses both. SYC is SY with
-#          intervals that count what SY leaves out:
+#          ratio of 15-44 from the national one. the two ratios are treated
+#          together:
 #            - the deaths of 15-44 are part of all deaths, so the sampling
 #              errors of the two ratios have covariance 1/Dm + 1/Df;
 #            - the steps of u and u_y are correlated (r_u, estimated);
@@ -70,9 +68,13 @@
 #              deviations from the national values, stationary, with the sds
 #              and the persistence measured in the microdata of 1980-2019
 #              (114), not fitted.
-#          the main outputs are
-#          still those of the model with all ages; the variant writes its own
-#          tables (homicide_backcast_age_*), compared by 115.
+#          this is the variant SYC of section 5b, and the main outputs are its
+#          own. it is compared there with
+#            S    all ages only (the main model until December 2026)
+#            Y    15-44 where there are ages, all ages where there are none
+#                 (1915-22, 1932-42, 1945-57)
+#            SY   both ratios, taken as independent
+#          in tables of their own (homicide_backcast_age_*), read by 115.
 #
 # validation  blocks of years in which the homicide counts are hidden and
 #          predicted back: 1946-65 whole, 1946-53 and 1954-65 (anuarios as
@@ -110,8 +112,7 @@
 #          data_input/reference/who_violent_age_colombia_1953-1977.csv
 #          output/deaths_pop_munic_1985_2023.csv.gz
 #          data_inter/deaths_munic_1979-2023.rds  (1979-1984; optional)
-#          output/tables/deaths_15_44_unit_year_1923-2019.csv (114; without it
-#          the variants with ages are skipped)
+#          output/tables/deaths_15_44_unit_year_1923-2019.csv (114)
 #          output/tables/homicide_share_15_44_national.csv    (114)
 #          output/tables/homicide_victims_unit_1979-2019.csv  (114)
 # outputs  output/tables/homicide_backcast_dept_1915-2019.csv
@@ -123,7 +124,7 @@
 #          output/tables/homicide_backcast_gap_information.csv
 #          output/tables/homicide_backcast_national.csv
 #          output/tables/homicide_backcast_age_{parameters,validation_predictions,
-#          dept_1915-2019,gap_readings}.csv, the variants with ages 15-44
+#          dept_1915-2019,gap_readings}.csv, the comparison of the four variants
 #          figures/08_backcast/*.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 rm(list = ls())
@@ -339,18 +340,20 @@ say("partial years:", paste(with(filter(pan, partial), paste(unit, year)), colla
 who_v <- read_csv("data_input/reference/who_violent_age_colombia_1953-1977.csv", show_col_types = FALSE) |>
   summarise(v_who = sum(Deaths1), .by = Year) |> rename(year = Year)
 nat <- pan |>
-  summarise(d = sum(d, na.rm = TRUE),
+  # the denominators of the counts use only the units that have the count.
+  # they go first: after `d = sum(d)` d is the total of the country
+  summarise(d_anu_cov = sum(d[!is.na(h_anu)], na.rm = TRUE), d_eevv_cov = sum(d[!is.na(h_eevv)], na.rm = TRUE),
             dm = sum(dm[!is.na(dm)]), df = sum(df[!is.na(dm)]),
-            d_anu_cov = sum(d[!is.na(h_anu)], na.rm = TRUE), n_anu = sum(!is.na(h_anu)), # counted before h_anu becomes its sum
-            h_anu = sum(h_anu, na.rm = TRUE),
-            h_eevv = sum(h_eevv, na.rm = TRUE), d_adj = sum(d_adj), pop = sum(pop), .by = year) |>
+            n_anu = sum(!is.na(h_anu)), # counted before h_anu becomes its sum
+            h_anu = sum(h_anu, na.rm = TRUE), h_eevv = sum(h_eevv, na.rm = TRUE),
+            d = sum(d, na.rm = TRUE), d_adj = sum(d_adj), pop = sum(pop), .by = year) |>
   left_join(who_v, by = "year") |>
   left_join(pol_nat, by = "year")
 # `out`: years whose homicides are not used (the hidden blocks of 5b)
 add_rho <- function(nat, out = NULL) nat |>
   mutate(
     v_share = case_when(year %in% out ~ NA_real_,
-                        h_eevv > 0 ~ h_eevv / d,
+                        h_eevv > 0 ~ h_eevv / d_eevv_cov, # 1979 lacks two units
                         !is.na(v_who) ~ v_who / d,
                         n_anu >= 8 ~ h_anu / d_anu_cov,
                         TRUE ~ NA_real_),
@@ -387,6 +390,7 @@ say("unit-years with: sex ratio", sum(!is.na(md$y_sr)), "| anuario homicides", s
 # deaths at ages 15-44 (114) ------
 f_age <- "output/tables/deaths_15_44_unit_year_1923-2019.csv"
 has_age <- file.exists(f_age)
+if (!has_age) stop("run code/114_deaths_15_44_unit_panel.R first")
 md <- md |> mutate(y_y = NA_real_, q_y = NA_real_, k_y = NA_real_, rho_y = 0, pi_y = NA_real_)
 if (has_age) {
   # national share of the victims aged 15-44 and share of men among them,
@@ -731,30 +735,84 @@ if (n_cores > 1) {
 
 f_par <- "output/tables/homicide_backcast_parameters.csv"
 f_par_age <- "output/tables/homicide_backcast_age_parameters.csv"
+lab_main <- "ages 15-44 and all ages (SYC)"
+lab_s <- "all ages (S)"
+lab_plain <- "all ages, regular anuario errors only"
+# 3a. all ages only: S, and S without gross errors and jumps (comparisons) ------
 if (reuse) {
   read_fit <- function(z, k) list(par = setNames(z$estimate, z$term), ll = z$loglik[1], conv = z$convergence[1], k = k)
-  old <- read_csv(f_par, show_col_types = FALSE)
-  fit1 <- read_fit(old |> filter(used), 11)
-  fit_plain <- read_fit(old |> filter(!used), 9)
+  old <- read_csv(f_par_age, show_col_types = FALSE)
+  fit_s <- read_fit(old |> filter(model == "S"), 11)
+  fit_plain <- read_fit(read_csv(f_par, show_col_types = FALSE) |> filter(model == lab_plain), 9)
   say("parameters of the last run, not estimated again")
 } else {
-  say("estimating: regular anuario errors only...")
+  say("estimating all ages: regular anuario errors only...")
   fit_plain <- fit_par(md, mixture = FALSE, starts = list(c(0.18, 0.14, 0.013, 0.013, 0.02, 0.02, 0.26, 0.06, 0.11)))
   say("  loglik", round(fit_plain$ll, 1), "| AIC", round(aic_of(fit_plain), 1))
   say("... with gross errors and jumps")
-  fit1 <- fit_par(md, mixture = TRUE, starts = list(c(0.18, 0.14, 0.013, 0.013, 0.02, 0.02, 0.15, 0.06, 0.11),
-                                                    c(0.24, 0.14, 0.02, 0.009, 0.04, 0.009, 0.09, 0.05, 0.11)))
-  say("  loglik", round(fit1$ll, 1), "| AIC", round(aic_of(fit1), 1))
-  print(round(rbind(plain = fit_plain$par, mixture = fit1$par), 4))
+  fit_s <- fit_par(md, mixture = TRUE, starts = list(c(0.18, 0.14, 0.013, 0.013, 0.02, 0.02, 0.15, 0.06, 0.11),
+                                                     c(0.24, 0.14, 0.02, 0.009, 0.04, 0.009, 0.09, 0.05, 0.11)))
+  say("  loglik", round(fit_s$ll, 1), "| AIC", round(aic_of(fit_s), 1))
+  print(round(rbind(plain = fit_plain$par, mixture = fit_s$par), 4))
 }
 
-pars <- bind_rows(
-  tibble(model = "gross errors and jumps", term = names(fit1$par), estimate = fit1$par, loglik = fit1$ll,
-         aic = aic_of(fit1), convergence = fit1$conv, used = TRUE),
-  tibble(model = "regular errors only", term = names(fit_plain$par), estimate = fit_plain$par, loglik = fit_plain$ll,
-         aic = aic_of(fit_plain), convergence = fit_plain$conv, used = FALSE)
-)
-write_csv(pars, "output/tables/homicide_backcast_parameters.csv")
+# 3b. with the deaths of ages 15-44: Y, SY and SYC ------
+# how much the victims of a unit differ from the national ones, measured in
+# the microdata from 1980 (1979 lacks two departments), without the years
+# `out`: moments after taking away the sampling variance
+vic_u <- read_csv("output/tables/homicide_victims_unit_1979-2019.csv", show_col_types = FALSE)
+het_of <- function(out = NULL) {
+  z <- vic_u |> filter(year >= 1980, !year %in% out) |>
+    mutate(A = sum(hom_15_44) / sum(hom), PM = sum(hom_male) / sum(hom), PY = sum(hom_male_15_44) / sum(hom_15_44), .by = year) |>
+    transmute(unit, year,
+              la = log(hom_15_44 / hom / A), qa = (1 - A) / (A * hom),
+              lp = log((hom_male + 0.5) / (hom - hom_male + 0.5)) - qlogis(PM), qp = 1 / (hom * PM * (1 - PM)),
+              ly = log((hom_male_15_44 + 0.5) / (hom_15_44 - hom_male_15_44 + 0.5)) - qlogis(PY))
+  v_a <- mean(z$la^2) - mean(z$qa)
+  v_p <- mean(z$lp^2) - mean(z$qp)
+  # persistence: autocovariances at 1 to 15 years over the variance
+  pr <- inner_join(z, z, by = "unit", suffix = c("", "2"), relationship = "many-to-many") |> mutate(lag = year2 - year) |> filter(lag %in% 1:15) |>
+    summarise(ra = mean(la * la2) / v_a, rp = mean(lp * lp2) / v_p, .by = lag)
+  phi <- optimize(function(f) sum((pr$ra - f^pr$lag)^2 + (pr$rp - f^pr$lag)^2), c(0.5, 0.999))$minimum
+  list(sd_a = sqrt(v_a), sd_p = sqrt(v_p), cor = mean(z$la * z$lp) / sqrt(v_a * v_p),
+       b_y = (mean(z$lp * z$ly) - mean(z$qp)) / v_p, phi = phi)
+}
+with_het <- function(dat, h) { attr(dat, "het") <- h; dat }
+dat_of <- list(S = md, Y = md |> mutate(y_sr = ifelse(is.na(y_y), y_sr, NA)), SY = md, SYC = with_het(md, het_of()))
+print(round(unlist(het_of()), 3))
+st <- list(c(unname(fit_s$par[1:9]), 0.03, 0.015, 0.05, 0.02), c(unname(fit_s$par[1:9]), 0.01, 0.03, 0.02, 0.005))
+# Y reads all ages from 1979 only in two unit-years: the two sds that
+# belong to that equation in those years are held at their value in S
+fix_y <- fit_s$par[c("s_u_mod", "s_0_mod")]
+if (reuse) {
+  fit_y <- read_fit(old |> filter(model == "Y"), 13)
+  fit_sy <- read_fit(old |> filter(model == "SY"), 15)
+} else {
+  say("variants with ages 15-44: Y...")
+  fit_y <- fit_par(dat_of$Y, starts = st, age = TRUE, fixed = fix_y)
+  say("  loglik", round(fit_y$ll, 1), "... SY")
+  fit_sy <- fit_par(dat_of$SY, starts = st, age = TRUE)
+  say("  loglik", round(fit_sy$ll, 1)) # not comparable among S, Y and SY: different data
+}
+if (reuse) {
+  fit_syc <- read_fit(old |> filter(model == "SYC"), 16)
+} else {
+  say("variant SYC...")
+  fit_syc <- fit_par(dat_of$SYC, starts = list(c(pmax(unname(fit_sy$par[c(1:9, 12:15)]), 0.003), 0.7)), age = TRUE, joint = TRUE, p0 = unname(fit_sy$par[10:11]))
+  say("  loglik", round(fit_syc$ll, 1)) # same data as SY
+}
+fits <- list(S = fit_s, Y = fit_y, SY = fit_sy, SYC = fit_syc)
+par_of <- lapply(fits, `[[`, "par")
+print(round(bind_rows(par_of), 4) |> as.data.frame())
+
+# the model: SYC. from here `md` and `fit1` are its data and its parameters
+fit1 <- fit_syc
+md <- dat_of$SYC
+row_of <- function(f, model, used) tibble(model, term = names(f$par), estimate = f$par, loglik = f$ll, aic = aic_of(f), convergence = f$conv, used)
+pars <- bind_rows(row_of(fit_syc, lab_main, TRUE), row_of(fit_s, lab_s, FALSE), row_of(fit_plain, lab_plain, FALSE))
+write_csv(pars, f_par)
+bind_rows(lapply(names(fits), function(k) tibble(model = k, term = names(par_of[[k]]), estimate = par_of[[k]], loglik = fits[[k]]$ll, convergence = fits[[k]]$conv))) |>
+  write_csv(f_par_age)
 
 # anuario cells read as gross errors or as jumps with every source in the model
 flag <- run_model(md, fit1$par, smooth = TRUE) |> transmute(unit, year, p_outlier, p_jump)
@@ -789,7 +847,7 @@ one_run <- function(j) {
   q_truth <- ifelse(is.na(dat$y_e), dat$q_a, dat$q_e)
   dat$y_a[inb] <- NA
   dat$y_e[inb] <- NA
-  if (!vv$use_sr) dat$y_sr[inb] <- NA
+  if (!vv$use_sr) dat$y_sr[inb] <- dat$y_y[inb] <- NA
   if (!vv$use_pol) dat$y_p[inb] <- NA
   # national total of the hidden homicides, year by year, through the
   # national observation of the model (the one of the WHO): the share of
@@ -872,7 +930,7 @@ est <- md |>
 
 est |>
   transmute(unit, unit_label = unit_lab[unit], year, deaths_reg = d, deaths_adj = d_adj, partial_year = partial,
-            pop, sex_ratio_deaths = exp(y_sr), sr_nonviolent, hom_anuario = h_anu,
+            pop, sex_ratio_deaths = exp(y_sr), sex_ratio_15_44 = exp(y_y), sr_nonviolent, hom_anuario = h_anu,
             hom_policia = h_pol, hom_eevv = h_eevv, sources, share_est = h_est, share_lo90 = h_lo,
             share_hi90 = h_hi, hom_est, hom_lo90 = hom_lo, hom_hi90 = hom_hi, rate_est,
             rate_lo90 = rate_lo, rate_hi90 = rate_hi, sd_log_share = sd_eta,
@@ -900,7 +958,7 @@ print(as.data.frame(bias |> mutate(across(where(is.numeric), ~ round(.x, 2)))), 
 gap <- md$year %in% 1966:1978
 gap_run <- function(label, sr, pl, who) {
   dat <- md
-  if (!sr) dat$y_sr[gap] <- NA
+  if (!sr) dat$y_sr[gap] <- dat$y_y[gap] <- NA
   if (!pl) dat$y_p[gap] <- NA
   if (!who) dat$y_w <- NA
   run_model(dat, fit1$par, smooth = TRUE) |> filter(year %in% 1966:1978) |>
@@ -915,63 +973,14 @@ print(as.data.frame(gap_info |> select(-share) |> mutate(sd_log_share = round(sd
                       pivot_wider(names_from = inputs, values_from = sd_log_share)), row.names = FALSE)
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 5b. variants with the sex ratio at ages 15-44 ====
+# 5b. comparison of the variants: with and without ages 15-44 ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# S   the model above: all ages
+# S   all ages only (the main model until December 2026)
 # Y   15-44 where there are ages, all ages where there are none
 # SY  both (the deaths of 15-44 are in the two ratios: their errors are
 #     not independent, which this variant ignores)
-# SYC both, with the dependence and the victims of each unit (see header)
-# nothing above this point changes with them.
+# SYC both, with the dependence and the victims of each unit: the model above
 if (has_age) {
-  # how much the victims of a unit differ from the national ones, measured in
-  # the microdata from 1980 (1979 lacks two departments), without the years
-  # `out`: moments after taking away the sampling variance
-  vic_u <- read_csv("output/tables/homicide_victims_unit_1979-2019.csv", show_col_types = FALSE)
-  het_of <- function(out = NULL) {
-    z <- vic_u |> filter(year >= 1980, !year %in% out) |>
-      mutate(A = sum(hom_15_44) / sum(hom), PM = sum(hom_male) / sum(hom), PY = sum(hom_male_15_44) / sum(hom_15_44), .by = year) |>
-      transmute(unit, year,
-                la = log(hom_15_44 / hom / A), qa = (1 - A) / (A * hom),
-                lp = log((hom_male + 0.5) / (hom - hom_male + 0.5)) - qlogis(PM), qp = 1 / (hom * PM * (1 - PM)),
-                ly = log((hom_male_15_44 + 0.5) / (hom_15_44 - hom_male_15_44 + 0.5)) - qlogis(PY))
-    v_a <- mean(z$la^2) - mean(z$qa)
-    v_p <- mean(z$lp^2) - mean(z$qp)
-    # persistence: autocovariances at 1 to 15 years over the variance
-    pr <- inner_join(z, z, by = "unit", suffix = c("", "2"), relationship = "many-to-many") |> mutate(lag = year2 - year) |> filter(lag %in% 1:15) |>
-      summarise(ra = mean(la * la2) / v_a, rp = mean(lp * lp2) / v_p, .by = lag)
-    phi <- optimize(function(f) sum((pr$ra - f^pr$lag)^2 + (pr$rp - f^pr$lag)^2), c(0.5, 0.999))$minimum
-    list(sd_a = sqrt(v_a), sd_p = sqrt(v_p), cor = mean(z$la * z$lp) / sqrt(v_a * v_p),
-         b_y = (mean(z$lp * z$ly) - mean(z$qp)) / v_p, phi = phi)
-  }
-  with_het <- function(dat, h) { attr(dat, "het") <- h; dat }
-  dat_of <- list(S = md, Y = md |> mutate(y_sr = ifelse(is.na(y_y), y_sr, NA)), SY = md, SYC = with_het(md, het_of()))
-  print(round(unlist(het_of()), 3))
-  st <- list(c(unname(fit1$par[1:9]), 0.03, 0.015, 0.05, 0.02), c(unname(fit1$par[1:9]), 0.01, 0.03, 0.02, 0.005))
-  # Y reads all ages from 1979 only in two unit-years: the two sds that
-  # belong to that equation in those years are held at their value in S
-  fix_y <- fit1$par[c("s_u_mod", "s_0_mod")]
-  if (reuse && file.exists(f_par_age)) {
-    old <- read_csv(f_par_age, show_col_types = FALSE)
-    fit_y <- read_fit(old |> filter(model == "Y"), 13)
-    fit_sy <- read_fit(old |> filter(model == "SY"), 15)
-  } else {
-    say("variants with ages 15-44: Y...")
-    fit_y <- fit_par(dat_of$Y, starts = st, age = TRUE, fixed = fix_y)
-    say("  loglik", round(fit_y$ll, 1), "... SY")
-    fit_sy <- fit_par(dat_of$SY, starts = st, age = TRUE)
-    say("  loglik", round(fit_sy$ll, 1)) # not comparable among S, Y and SY: different data
-  }
-  if (reuse && file.exists(f_par_age) && "SYC" %in% old$model) {
-    fit_syc <- read_fit(old |> filter(model == "SYC"), 16)
-  } else {
-    say("variant SYC...")
-    fit_syc <- fit_par(dat_of$SYC, starts = list(c(pmax(unname(fit_sy$par[c(1:9, 12:15)]), 0.003), 0.7)), age = TRUE, joint = TRUE, p0 = unname(fit_sy$par[10:11]))
-    say("  loglik", round(fit_syc$ll, 1)) # same data as SY
-  }
-  par_of <- list(S = fit1$par, Y = fit_y$par, SY = fit_sy$par, SYC = fit_syc$par)
-  print(round(bind_rows(par_of), 4) |> as.data.frame())
-
   # tasks: block x model x inputs x what the model knows about the block.
   # "known"   as in section 4: parameters and national non-violent ratio
   #           from all the data
@@ -1062,14 +1071,10 @@ if (has_age) {
   val_age <- bind_rows(val_age) |> # the cells read as gross errors stay in the table, marked
     left_join(flag |> transmute(unit, year, gross_error = !is.na(p_outlier) & p_outlier > 0.5), by = c("unit", "year"))
   write_csv(val_age |> mutate(across(where(is.double), ~ signif(.x, 6))), "output/tables/homicide_backcast_age_validation_predictions.csv")
-  # S with everything known has to be the validation of section 4
-  same <- val_age |> filter(model == "S", national == "known", inputs == "S", !gross_error) |>
+  # SYC with everything known has to be the validation of section 4
+  same <- val_age |> filter(model == "SYC", national == "known", inputs == "S", !gross_error) |>
     inner_join(val |> filter(variant == "S: sex ratio") |> transmute(block, unit, year, p0 = il(eta) * d), by = c("block", "unit", "year"))
   stopifnot(nrow(same) == sum(val$variant == "S: sex ratio"), max(abs(same$hom_pred / same$p0 - 1)) < 1e-6)
-
-  bind_rows(lapply(names(par_of), function(k) tibble(model = k, term = names(par_of[[k]]), estimate = par_of[[k]]))) |>
-    left_join(tibble(model = names(par_of), loglik = c(fit1$ll, fit_y$ll, fit_sy$ll, fit_syc$ll), convergence = c(fit1$conv, fit_y$conv, fit_sy$conv, fit_syc$conv)), by = "model") |>
-    write_csv("output/tables/homicide_backcast_age_parameters.csv")
 
   # estimates with every source
   est_age <- bind_rows(lapply(names(par_of), function(k) run_model(dat_of[[k]], par_of[[k]], smooth = TRUE) |> mutate(model = k, .before = 1)))
@@ -1134,7 +1139,7 @@ fig1 <- est |>
   coord_cartesian(ylim = c(1, 400)) +
   facet_wrap(~ unit_lab[unit], ncol = 3) +
   labs(title = "Homicidios por 100.000 habitantes, estimación del modelo e insumos, 1923-2019",
-       subtitle = "Línea: estimación; banda: intervalo de 90 %; entre las líneas punteadas, 1966-1978, solo hay Policía. Escala logarítmica.",
+       subtitle = "Línea: estimación; banda: intervalo de 90 %; entre las líneas punteadas, 1966-1978, la Policía es el único conteo de todas las unidades. Escala logarítmica.",
        x = NULL, y = NULL,
        caption = "Cruces grises: celdas de los anuarios que el modelo lee como error grosero.
 Homicidios entre las defunciones registradas. 1979-2019: homicidio + intención no determinada + intervención legal. Población: censos interpolados.") +
@@ -1182,13 +1187,13 @@ nat_obs <- nat_est |>
 dat_s <- md; dat_s$y_a <- NA; dat_s$y_p <- NA; dat_s$y_w <- NA
 alt_s <- run_model(dat_s, fit1$par, smooth = TRUE) |>
   left_join(md |> select(unit, year, d_adj, pop), by = c("unit", "year")) |>
-  summarise(rate = 1e5 * sum(il(eta) * d_adj) / sum(pop), .by = year) |> mutate(line = "Modelo 1, solo razón de sexos (y EEVV desde 1979)")
+  summarise(rate = 1e5 * sum(il(eta) * d_adj) / sum(pop), .by = year) |> mutate(line = "Modelo 1, solo razones de sexos (y EEVV desde 1979)")
 r_u <- md |> filter(year %in% 1979:1983, !is.na(h_eevv), !is.na(dm)) |>
   summarise(r = sum(dm - pi_m * h_eevv) / sum(df - (1 - pi_m) * h_eevv), .by = unit)
 alt_d <- md |> left_join(r_u, by = "unit") |> mutate(H = (dm - r * df) / (pi_m - r * (1 - pi_m))) |>
   summarise(rate = ifelse(any(is.na(H)), NA, 1e5 * sum(H) / sum(pop)), .by = year) |> mutate(line = "Modelo 3, directo (razón no violenta de 1979-1983)")
 alt <- bind_rows(nat_est |> transmute(year, rate = 1e5 * hom_est / pop, line = "Modelo 1, todas las fuentes"), alt_s, alt_d) |>
-  mutate(line = factor(line, c("Modelo 1, todas las fuentes", "Modelo 1, solo razón de sexos (y EEVV desde 1979)", "Modelo 3, directo (razón no violenta de 1979-1983)")))
+  mutate(line = factor(line, c("Modelo 1, todas las fuentes", "Modelo 1, solo razones de sexos (y EEVV desde 1979)", "Modelo 3, directo (razón no violenta de 1979-1983)")))
 write_csv(alt |> pivot_wider(names_from = line, values_from = rate), "output/tables/homicide_backcast_national_methods.csv")
 fig3 <- ggplot(alt |> filter(year >= 1923), aes(year)) +
   geom_hline(yintercept = 0, colour = "grey70", linewidth = 0.3) +
@@ -1246,7 +1251,7 @@ chk_obs <- est |>
 gap_years <- 1966:1978
 gap_pred <- function(variant, sr, pl, who) {
   dat <- md
-  if (!sr) dat$y_sr[gap] <- NA
+  if (!sr) dat$y_sr[gap] <- dat$y_y[gap] <- NA
   if (!pl) dat$y_p[gap] <- NA
   if (!who) dat$y_w <- NA
   run_model(dat, fit1$par, smooth = TRUE) |>
@@ -1273,7 +1278,7 @@ chk_pol <- est |>
 chk_rect <- tibble(block = c(chk_blocks, "1966-1978")) |>
   mutate(x0 = as.numeric(substr(block, 1, 4)) - 0.5, x1 = as.numeric(substr(block, 6, 9)) + 0.5,
          tipo = ifelse(block == "1966-1978", "gap", "val"))
-chk_lab <- tibble(panel = chk_panel(chk_units), x = 1972, label = "sin dato para\ncontrastar")
+chk_lab <- tibble(panel = chk_panel(chk_units), x = 1972, label = "sin conteo de todas\nlas unidades")
 fig5 <- ggplot() +
   geom_rect(data = chk_rect, aes(xmin = x0, xmax = x1, ymin = 0, ymax = Inf, fill = tipo)) +
   scale_fill_manual(values = c(val = "grey95", gap = "#fbefe1"), guide = "none") +
@@ -1292,7 +1297,7 @@ fig5 <- ggplot() +
   labs(title = "Capacidad predictiva: homicidios observados y predichos en años ocultos al modelo",
        subtitle = paste0("Homicidios por 100.000 habitantes, escala logarítmica. Negro: observado (anuarios hasta 1965, EEVV desde 1979).\n",
                          "Franjas grises: el modelo no vio los homicidios de esos años y los predijo con el insumo indicado. Banda azul: intervalo de 90 % con razón de sexos.\n",
-                         "Franja crema, 1966-1978: no hay dato observado; se muestran las mismas tres lecturas y, en triángulos, el conteo original de la Policía."),
+                         "Franja crema, 1966-1978: las estadísticas vitales no dan el conteo de todas las unidades; se muestran las mismas tres lecturas y, en triángulos, el conteo original de la Policía."),
        x = NULL, y = NULL, colour = NULL, linetype = NULL,
        caption = paste0("La Policía solo existe en 1962-1997; en 1966-1978 la línea naranja es el modelo completo, que además usa el total nacional de la OMS.\n",
                         "Parámetros estimados con todos los datos; solo se ocultan los homicidios del bloque.")) +

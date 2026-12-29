@@ -22,12 +22,13 @@ se apoyan en él: `code/67_homicide_underregistration.R` (de homicidios registra
 - Estima cuántos homicidios se registraron cada año, de 1915 a 2019, en cada una de 15 unidades territoriales
   (departamentos, algunos agrupados).
 - Lo hace combinando cuatro fuentes que por separado son incompletas: los anuarios estadísticos, la Policía,
-  las estadísticas vitales (EEVV) y la razón de sexos de las defunciones.
+  las estadísticas vitales (EEVV) y la razón de sexos de las defunciones, la de todas las edades y la de 15 a 44 años.
 - La pregunta de origen era si la razón de sexos de las defunciones por todas las causas permite predecir
-  homicidios donde no hay causa de muerte. La respuesta del modelo es: **desde 1985, sí; antes de 1966, casi
-  nada**. La serie histórica se sostiene en los anuarios y en la Policía.
-- Con las defunciones de 15 a 44 años la señal sí sirve antes de 1985: el error baja de 21 % a 18 % en 1954-1965 y de
-  20 % a 16 % en 1979-1984. Es una variante recomendada, todavía sin activar (sección 5.4).
+  homicidios donde no hay causa de muerte. La respuesta del modelo es: **desde 1985, sí; en 1954-1984, algo; en
+  1946-1953, no**. La serie histórica se sostiene sobre todo en los anuarios y en la Policía.
+- **Desde el 29 de diciembre de 2026 el modelo principal usa también las defunciones de 15 a 44 años** (la versión que en la
+  sección 5.4 se llama SYC). Al ocultarle los homicidios, el error baja de 21 % a 19 % en 1954-1965 y de 20 % a 16 % en
+  1979-1984 respecto del modelo anterior.
 - El modelo estima homicidios **registrados**. Un segundo paso los convierte en homicidios totales bajo tres
   supuestos de subregistro, más un cuarto escenario que usa directamente la diferencia con la Policía.
 
@@ -79,6 +80,10 @@ la movían de 1,05 a 1,10 como mucho. La razón de sexos de un departamento camb
 5 % por motivos que nada tienen que ver con la violencia, así que una señal de ese tamaño queda tapada por el
 ruido.
 
+**Por qué ayuda la edad.** Entre los 15 y los 44 años muere poca gente por otras causas, y ahí se concentran las víctimas. A
+esas edades los homicidios eran de 13 % a 20 % de las muertes en 1958-1969, frente a 2 % a 4 % en todas las edades. La misma
+identidad, aplicada solo a esas muertes, da una señal bastante mayor.
+
 # 3. Unidades y datos
 
 ## Las 15 unidades
@@ -100,12 +105,13 @@ agrupan con su departamento de origen:
 | Fuente | Años | Qué aporta | Celdas unidad-año |
 |---|---|---|---|
 | Defunciones por sexo: anuarios hasta 1978, EEVV desde 1979 | 1915-2019 | la razón de sexos | 1.525 |
+| Defunciones de 15 a 44 años por sexo: anuarios hasta 1978, EEVV desde 1979 | 1923-1931 (con huecos), 1943-1944 y 1958-2019 | la razón de sexos a esas edades | 1.082 |
 | Homicidios de los anuarios estadísticos | 1923-1965, con huecos | conteo de homicidios en las estadísticas vitales | 417 |
 | Homicidios de la Policía Nacional | 1962-1997 | conteo independiente del registro de defunciones | 540 |
 | Muertes violentas de EEVV (microdatos) | 1979-2019 | conteo de homicidios en las estadísticas vitales | 612 |
 | Muertes violentas de la OMS | disponible 1953-1977 (sin 1970, 1971 ni 1973); el modelo la usa en 1966-1977 | solo el total nacional, no por departamento | 9 años usados |
 
-Cuatro precisiones:
+Cinco precisiones:
 
 - **La serie de la OMS existe desde 1953, pero el modelo solo la usa desde 1966.** En 1953-1965 es la misma
   estadística vital que los anuarios: en once de esos trece años el total de la OMS coincide con la suma de los
@@ -113,6 +119,10 @@ Cuatro precisiones:
   la OMS) y 1961 (420 más), y en ambas la diferencia corresponde a una celda departamental que falta o está
   mal: Valle del Cauca en 1959 y Tolima en 1961.
 
+- **La edad por unidad no existe en todos los años.** Falta en 1915-1922, 1932-1942 y 1945-1957; ahí el modelo solo tiene la
+  razón de sexos de todas las edades. En 1957 hay una estimación parcial, que no se usa. El panel
+  (`code/114_deaths_15_44_unit_panel.R`) difiere en una muerte como mucho de los totales nacionales impresos y en menos de
+  0,3 % de las cifras de la OMS.
 - **"Homicidio" en EEVV** incluye homicidio, lesiones de intención no determinada e intervención legal. Es la
   convención del resto del proyecto.
 - **La Policía cuenta otra cosa.** No depende del certificado de defunción, y su relación con las estadísticas
@@ -120,7 +130,7 @@ Cuatro precisiones:
   directa.
 - **1966-1978 no tiene un cuadro de homicidios para todos los departamentos en las estadísticas vitales.** Los
   anuarios nacionales dejan de publicarlo en 1965 y los microdatos empiezan en 1979. En esos años el modelo usa
-  la Policía, el total nacional de la OMS y la razón de sexos. Algunos anuarios departamentales sí traen
+  la Policía, el total nacional de la OMS y las dos razones de sexos. Algunos anuarios departamentales sí traen
   homicidios de las defunciones registradas (Bogotá, Santander, Norte de Santander, Risaralda y Valle, en años
   sueltos). El modelo no los usa; sirven para contrastarlo (sección 5.3).
 
@@ -141,14 +151,15 @@ Es un **modelo de espacio de estados**, también llamado modelo de estados laten
 Es la misma familia de modelos que se usa para seguir la posición de un vehículo con un GPS impreciso: se sabe
 que el vehículo no salta de un sitio a otro, y cada lectura del GPS corrige un poco la posición estimada.
 
-## 4.2 Las tres cantidades ocultas
+## 4.2 Las cantidades ocultas
 
-Para cada unidad $d$ y cada año $t$ el modelo lleva tres estados:
+Para cada unidad $d$ y cada año $t$ el modelo lleva seis estados. Los cuatro primeros son:
 
 | Estado | Qué es |
 |---|---|
 | $\eta_{d,t}$ | logit de la proporción de homicidios en las defunciones registradas: $\eta = \log\big(h/(1-h)\big)$, el logaritmo de los homicidios sobre las demás defunciones. Es lo que se quiere estimar |
 | $u_{d,t}$ | cuánto se aparta la razón de sexos no violenta de la unidad de la nacional, en logaritmos |
+| $u^{y}_{d,t}$ | lo mismo que $u$, para las defunciones de 15 a 44 años |
 | $\beta_{d,t}$ | sesgo de la Policía: cuánto se aparta el logit de la proporción que da la Policía del que dan las estadísticas vitales |
 
 Se trabaja en esta escala porque un cambio de 0,10 significa "cerca de 10 %" cuando la proporción es pequeña,
@@ -158,7 +169,7 @@ escala de la primera versión del modelo. Se cambió al logit después de probar
 cuatro países (script 78, y el [informe de la validación internacional](reporte_validacion_internacional.html)):
 el error es el mismo y los intervalos cubren mejor. En Colombia las estimaciones cambiaron menos de 1 %.
 
-Los tres evolucionan como una **caminata aleatoria**: el valor de un año es el del año anterior más un cambio
+Los cuatro evolucionan como una **caminata aleatoria**: el valor de un año es el del año anterior más un cambio
 pequeño e impredecible.
 
 $$\eta_{d,t} = \eta_{d,t-1} + \varepsilon^{\eta}_{d,t} \qquad
@@ -167,7 +178,7 @@ u_{d,t} = u_{d,t-1} + \varepsilon^{u}_{d,t} \qquad
 
 Cada $\varepsilon$ es un número al azar con media cero y una desviación estándar propia: $\sigma_\eta$,
 $\sigma_u$ y $\sigma_\beta$. Esas desviaciones dicen cuánto puede moverse cada estado en un año. Por ejemplo,
-$\sigma_\eta = 0{,}18$ significa que la proporción de homicidios cambia típicamente un 18 % de un año al
+$\sigma_\eta = 0{,}20$ significa que la proporción de homicidios cambia típicamente un 20 % de un año al
 siguiente. El modelo las estima a partir de los datos.
 
 La razón de sexos no violenta de la unidad se arma con dos piezas:
@@ -178,7 +189,14 @@ $\rho^{\text{nac}}_t$ es el logaritmo de la razón de sexos no violenta del paí
 se calcula antes, a partir de las defunciones nacionales por sexo y de la proporción nacional de muertes
 violentas (anuarios, OMS y EEVV según el año). Recoge la tendencia común a todo el país, que es fuerte: la
 razón de sexos de las defunciones pasa de 1,04 en los años veinte a 1,29 en los ochenta por razones ajenas a la
-violencia. Al estado $u$ le queda solo lo propio de cada unidad.
+violencia. Al estado $u$ le queda solo lo propio de cada unidad. Para las muertes de 15 a 44 años hay otra serie nacional,
+calculada igual con las muertes y las víctimas de esas edades, y otro desvío propio, $u^{y}$. Los cambios anuales de $u$ y de
+$u^{y}$ están correlacionados: lo que altera una razón no violenta suele alterar también la otra.
+
+**Los otros dos estados describen a las víctimas de cada unidad:** cuánto se apartan de las nacionales la parte que tenía de 15
+a 44 años ($a_{d,t}$, en logaritmos) y la proporción de hombres ($m_{d,t}$, en escala logit). Hacen falta para pasar de los
+homicidios de todas las edades a los de 15 a 44 años. No son caminatas aleatorias: oscilan alrededor de cero, el valor
+nacional. Su tamaño y su persistencia no se estiman con el modelo; se midieron en los microdatos de 1980-2019 (sección 4.6).
 
 ## 4.3 Cómo se relaciona cada fuente con lo oculto
 
@@ -210,7 +228,24 @@ la Policía coincide con los anuarios (1962-1965) o con EEVV (1979-1997), y se p
 $$\log\!\left(\frac{D_{M,d,t}}{D_{F,d,t}}\right) = g\!\left(\rho^{\text{nac}}_t + u_{d,t},\; \eta_{d,t}\right) + e^{R}_{d,t}$$
 
 $g$ es el logaritmo de la fórmula de $R$ de la sección 2, con $\rho = \exp(\rho^{\text{nac}}_t + u_{d,t})$ y
-$h = \operatorname{logit}^{-1}(\eta_{d,t}) = 1/(1 + e^{-\eta_{d,t}})$. Es la única relación del modelo que no es una simple suma.
+$h = \operatorname{logit}^{-1}(\eta_{d,t}) = 1/(1 + e^{-\eta_{d,t}})$. La proporción de hombres entre las víctimas, $\pi = 0{,}90$, se
+desplaza en cada unidad según el estado $m_{d,t}$.
+
+**Razón de sexos de 15 a 44 años.** Es la misma identidad, escrita solo para esas muertes:
+
+$$\log\!\left(\frac{D^{y}_{M,d,t}}{D^{y}_{F,d,t}}\right) = g\!\left(\rho^{y,\text{nac}}_t + u^{y}_{d,t},\; \operatorname{logit}(k_{d,t}\, h_{d,t})\right) + e^{Y}_{d,t}
+\qquad k_{d,t} = \alpha_t\, e^{a_{d,t}}\, \frac{D_{d,t}}{D^{y}_{d,t}}$$
+
+El factor $k_{d,t}$ convierte la proporción de homicidios en todas las muertes en la que tienen entre las de 15 a 44 años.
+$\alpha_t$ es la parte de las víctimas del país que tenía esas edades en el año, y $D_{d,t}/D^{y}_{d,t}$, cuántas muertes hay en
+total por cada una de esas edades. Aquí la proporción de hombres es la nacional de las víctimas de 15 a 44 años, desplazada
+también según $m_{d,t}$.
+
+**Las dos razones no son independientes.** Las muertes de 15 a 44 años están dentro de las de todas las edades, así que sus
+errores de muestreo tienen covarianza $1/D_M + 1/D_F$. El modelo las lee juntas, con esa covarianza. Sin ella contaría dos
+veces parte de la misma información y sus intervalos saldrían demasiado estrechos.
+
+Estas dos son las relaciones del modelo que no son una simple suma.
 
 **Total nacional de la OMS.** Si $V_t$ son las muertes violentas del país según la OMS y $D_t$ las defunciones
 nacionales:
@@ -223,10 +258,10 @@ se usa en 1966-1977: en 1953-1965 la serie de la OMS es la suma de los mismos an
 modelo.
 
 **El tamaño de los errores.** Cada error tiene dos partes. Una es propia de la fuente ($\sigma_A$ para los
-anuarios, $\sigma_P$ para la Policía, $\sigma_R$ para la razón de sexos) y el modelo la estima. La otra es el
+anuarios, $\sigma_P$ para la Policía, $\sigma_R$ y $\sigma_{R^y}$ para las dos razones de sexos) y el modelo la estima. La otra es el
 azar de contar pocos casos: con 20 homicidios, uno más o uno menos cambia el resultado un 5 %; con 2.000, no se
 nota. Esa segunda parte se calcula con el propio conteo (vale $1/A + 1/(D-A)$ para un conteo $A$ entre $D$
-defunciones, y $1/D_M + 1/D_F$ para la razón de sexos), de modo que las unidades pequeñas pesan menos.
+defunciones, y $1/D_M + 1/D_F$ para la razón de sexos, con las muertes de cada grupo de edad), de modo que las unidades pequeñas pesan menos.
 
 ## 4.4 Celdas erróneas en los anuarios
 
@@ -239,28 +274,30 @@ Para evitarlo, cada celda de anuario puede ser de tres tipos:
 
 | Tipo | Qué supone el modelo | Probabilidad estimada |
 |---|---|---|
-| Regular | la celda mide bien, con el error normal $\sigma_A$ | 95,7 % |
-| Error grosero | la celda está mal: su error es mucho mayor (desviación estándar adicional de 1,5 en la escala de $\eta$) | 3,3 % |
-| Salto | la celda está bien y fue el nivel de homicidios el que cambió bruscamente respecto del año anterior | 1,0 % |
+| Regular | la celda mide bien, con el error normal $\sigma_A$ | 95,6 % |
+| Error grosero | la celda está mal: su error es mucho mayor (desviación estándar adicional de 1,5 en la escala de $\eta$) | 3,7 % |
+| Salto | la celda está bien y fue el nivel de homicidios el que cambió bruscamente respecto del año anterior | 0,7 % |
 
 El modelo no decide a mano cuál es cuál. Para cada celda calcula qué tan compatible es con cada tipo, dado lo
 que ya sabe de ese año por las demás fuentes y por los años vecinos, y pondera las tres lecturas. De las 417
-celdas, nueve quedan leídas como error grosero con probabilidad mayor de 50 %:
+celdas, diez quedan leídas como error grosero con probabilidad mayor de 50 %:
 
 | Unidad | Año | Anuario | Estimación del modelo |
 |---|---|---|---|
-| Antioquia | 1923 | 3 | 86 |
-| Valle del Cauca | 1959 | 52 | 926 |
-| Santander | 1949 | 643 | 374 |
-| Valle del Cauca | 1949 | 670 | 602 |
-| Tolima | 1951 | 365 | 445 |
-| Huila | 1953 | 182 | 168 |
-| Huila | 1959 | 77 | 113 |
+| Antioquia | 1923 | 3 | 85 |
+| Valle del Cauca | 1959 | 52 | 831 |
+| Tolima | 1930 | 11 | 38 |
+| Huila | 1953 | 182 | 157 |
+| Valle del Cauca | 1949 | 670 | 569 |
+| Tolima | 1951 | 365 | 417 |
 | Nariño | 1930 | 26 | 17 |
-| Territorios | 1940 | 36 | 26 |
+| Territorios | 1940 | 36 | 25 |
+| Santander | 1949 | 643 | 371 |
+| Antioquia | 1952 | 705 | 500 |
 
-Las dos primeras son errores evidentes. Santander y Valle en 1949 probablemente no lo son: es el arranque de
-La Violencia, y el modelo lo confunde con un error porque en 1950 no hay dato que lo confirme.
+Las dos primeras son errores evidentes. En Valle 1959 ya se conoce la cifra correcta, 995: el anuario tiene la columna corrida
+una fila. El modelo todavía lee el 52 (sección 8). Santander y Valle en 1949 y Antioquia en 1952 probablemente no son errores:
+son años de La Violencia, y en 1949 el modelo no tiene dato de 1950 que confirme la subida.
 
 ## 4.5 Cómo se estima
 
@@ -272,45 +309,56 @@ El procedimiento se llama **filtro de Kalman** y tiene dos pasadas:
 2. **Hacia atrás.** Recorre los años de 2019 a 1915 y revisa cada estimación con lo que se supo después. Así
    un año sin datos queda informado por los años anteriores y por los posteriores.
 
-Se le dice filtro de Kalman *extendido* porque la relación de la razón de sexos ($g$) no es una suma simple y
+Se le dice filtro de Kalman *extendido* porque la relación de las razones de sexos ($g$) no es una suma simple y
 hay que aproximarla en cada paso por una recta.
 
-Las 15 unidades se estiman a la vez, porque el total de la OMS las liga. Son 45 estados por año (tres por
+Las 15 unidades se estiman a la vez, porque el total de la OMS las liga. Son 90 estados por año (seis por
 unidad).
 
-Las desviaciones estándar y las dos probabilidades se eligen por **máxima verosimilitud**: se toman los valores
+Las desviaciones estándar, la correlación entre los cambios de $u$ y $u^{y}$ y las dos probabilidades se eligen por **máxima verosimilitud**: se toman los valores
 con los que los datos observados resultan más probables. Con esos valores fijos se hacen las dos pasadas.
 
 ## 4.6 Los parámetros estimados
 
-Las desviaciones de $\eta$, de $u$ y de la razón de sexos tienen un valor antes de 1979 y otro desde 1979,
+Las desviaciones de $\eta$, de $u$, de $u^{y}$ y de las razones de sexos tienen un valor antes de 1979 y otro desde 1979,
 porque con los microdatos de EEVV el comportamiento cambia.
 
 | Parámetro | Valor | Lectura |
 |---|---|---|
-| $\sigma_\eta$, antes de 1979 | 0,179 | la proporción de homicidios cambia típicamente 18 % por año |
-| $\sigma_\eta$, desde 1979 | 0,159 | 16 % por año |
-| $\sigma_u$, antes de 1979 | 0,010 | la razón de sexos no violenta de una unidad deriva cerca de 1 % por año respecto de la nacional |
-| $\sigma_u$, desde 1979 | 0,008 | algo menos |
-| $\sigma_R$, antes de 1979 | 0,021 | la razón de sexos tiene un ruido propio de 2 % que la violencia no explica |
-| $\sigma_R$, desde 1979 | menos de 0,0001 | prácticamente ninguno: con buenos datos la identidad contable se cumple casi exacta |
-| $\sigma_A$ | 0,129 | una celda regular de anuario se aparta 13 % del valor estimado |
+| $\sigma_\eta$, antes de 1979 | 0,202 | la proporción de homicidios cambia típicamente 20 % por año |
+| $\sigma_\eta$, desde 1979 | 0,160 | 16 % por año |
+| $\sigma_u$, antes de 1979 | 0,013 | la razón de sexos no violenta de una unidad deriva cerca de 1 % por año respecto de la nacional |
+| $\sigma_u$, desde 1979 | 0,007 | algo menos |
+| $\sigma_{u^y}$, antes de 1979 | 0,029 | la de 15 a 44 años deriva cerca de 3 % por año |
+| $\sigma_{u^y}$, desde 1979 | 0,025 | algo menos |
+| Correlación entre los cambios de $u$ y $u^{y}$ | 0,70 | las dos razones no violentas se mueven en buena parte juntas |
+| $\sigma_R$, antes de 1979 | 0,018 | la razón de sexos de todas las edades tiene un ruido propio de 2 % que la violencia no explica |
+| $\sigma_{R^y}$, antes de 1979 | 0,017 | lo mismo para la de 15 a 44 años |
+| $\sigma_R$ y $\sigma_{R^y}$, desde 1979 | menos de 0,0001 | prácticamente ninguno: con buenos datos la identidad contable se cumple casi exacta |
+| $\sigma_A$ | 0,084 | una celda regular de anuario se aparta 8 % del valor estimado |
 | $\sigma_P$ | 0,067 | ruido de la Policía de un año a otro, una vez descontado su sesgo |
-| $\sigma_\beta$ | 0,121 | el sesgo de la Policía cambia hasta 12 % por año: es inestable |
-| Probabilidad de error grosero | 0,033 | una de cada 30 celdas de anuario |
-| Probabilidad de salto | 0,010 | una de cada 100 |
+| $\sigma_\beta$ | 0,122 | el sesgo de la Policía cambia hasta 12 % por año: es inestable |
+| Probabilidad de error grosero | 0,037 | una de cada 27 celdas de anuario |
+| Probabilidad de salto | 0,007 | una de cada 141 |
 
-Valores fijados, no estimados: $\pi = 0{,}90$; error de EEVV 0,03; error del total de la OMS 0,05; desviación
-adicional de un error grosero 1,5 y de un salto 1,0.
+Valores fijados, no estimados: $\pi = 0{,}90$ en todas las edades; error de EEVV 0,03; error del total de la OMS 0,05;
+desviación adicional de un error grosero 1,5 y de un salto 1,0.
 
-Dos de estos números resumen el resultado. El ruido de la razón de sexos antes de 1979 (0,021) es del mismo
-tamaño que la señal que producen homicidios de 1 % a 3 % de las defunciones, y por eso la razón de sexos
-informa poco en ese periodo. Y la inestabilidad del sesgo de la Policía (0,121 por año) es la razón de que el
-tramo 1966-1978 tenga intervalos anchos aunque haya dato policial todos los años.
+**Víctimas de cada unidad, medidas en los microdatos de 1980-2019.** La parte de 15 a 44 años se aparta de la nacional 8 %
+(desviación estándar), y la proporción de hombres, 0,20 en escala logit. Las dos diferencias van juntas (correlación de 0,73) y
+duran: la correlación de un año al siguiente es 0,96. Antes de 1979 no hay microdatos, así que se supone que las víctimas
+variaban entre unidades tanto como después.
 
-Tratar las celdas de anuario como posibles errores mejora mucho el ajuste: la log-verosimilitud pasa de
-2.974,3 a 3.032,3 con dos parámetros más. (Estas log-verosimilitudes no se comparan con las de la primera
-versión en escala log, que eran 3.086,5 y 3.145,1: los datos están en otra escala.)
+Dos de estos números resumen el resultado. El ruido de la razón de sexos de todas las edades antes de 1979 (0,018) es del
+mismo tamaño que la señal que producen homicidios de 1 % a 3 % de las defunciones, y por eso esa razón sola informa poco en ese
+periodo. Y la inestabilidad del sesgo de la Policía (0,122 por año) es la razón de que el tramo 1966-1978 tenga intervalos
+anchos aunque haya dato policial todos los años.
+
+Tratar las celdas de anuario como posibles errores mejora mucho el ajuste: en el modelo de todas las edades, donde se hizo la
+prueba, la log-verosimilitud pasa de 2.974,5 a 3.032,6 con dos parámetros más.
+
+**Hay dos soluciones casi iguales.** Según el punto de partida, la estimación llega a una log-verosimilitud de 4.361,2 o de
+4.360,2. Se usa la primera. Para los años con datos da lo mismo: los homicidios de 1946-1965 cambian menos de 0,1 %.
 
 ## 4.7 Qué produce
 
@@ -324,14 +372,14 @@ La incertidumbre depende de qué fuentes hay cada año:
 
 | Periodo | Fuentes de homicidio | Desviación estándar típica de $\eta$ |
 |---|---|---|
-| 1915-1922 | ninguna | 0,48 |
+| 1915-1922 | ninguna | 0,51 |
 | 1923-1945 | anuarios, con huecos | 0,25 |
-| 1946-1965 | anuarios (y Policía desde 1962) | 0,13 |
-| 1966-1978 | Policía y total de la OMS | 0,17 |
+| 1946-1965 | anuarios (y Policía desde 1962) | 0,12 |
+| 1966-1978 | Policía y total de la OMS | 0,16 |
 | 1979-1984 | EEVV y Policía | 0,05 |
 | 1985-2019 | EEVV | 0,04 |
 
-Una desviación de 0,17 equivale a un intervalo de 90 % de cerca de 24 % hacia abajo y 32 % hacia arriba.
+Una desviación de 0,16 equivale a un intervalo de 90 % de cerca de 23 % hacia abajo y 30 % hacia arriba.
 
 ![Estimación del modelo e insumos por unidad](../figures/08_backcast/backcast_rate_by_unit.png)
 
@@ -339,64 +387,68 @@ Una desviación de 0,17 equivale a un intervalo de 90 % de cerca de 24 % hacia a
 
 Que el modelo siga los datos que ve no prueba nada. La prueba es ocultarle los homicidios de un bloque de años
 y pedirle que los prediga con lo que le queda. Se hizo con cinco bloques y tres conjuntos de insumos dentro del
-bloque: ninguno (el modelo solo interpola entre los años vecinos), la razón de sexos, y la razón de sexos más
+bloque: ninguno (el modelo solo interpola entre los años vecinos), las dos razones de sexos, y las dos razones más
 la Policía.
 
 Error absoluto mediano de la predicción, en las 15 unidades:
 
-| Bloque oculto | Sin insumos | Razón de sexos | Razón de sexos + Policía |
+| Bloque oculto | Sin insumos | Razones de sexos | Razones de sexos + Policía |
 |---|---|---|---|
 | 1946-1953 | 41 % | 40 % | no hay Policía |
-| 1954-1965 | 23 % | 21 % | 20 % |
-| 1979-1984 | 19 % | 20 % | 18 % |
-| 1985-1997 | 20 % | 9 % | 7 % |
-| 1998-2010 | 16 % | 7 % | no se usa Policía |
+| 1954-1965 | 23 % | 19 % | 17 % |
+| 1979-1984 | 18 % | 16 % | 14 % |
+| 1985-1997 | 19 % | 9 % | 8 % |
+| 1998-2010 | 16 % | 5 % | no se usa Policía |
 
-- **Desde 1985 la razón de sexos reduce el error a menos de la mitad.** Sigue la subida de los ochenta y el
+Las cifras no cuentan las celdas que el modelo lee como error grosero (sección 4.4).
+
+- **Desde 1985 las razones de sexos reducen el error a menos de la mitad.** Siguen la subida de los ochenta y el
   pico de 1991 sin ver un solo homicidio de esos años.
-- **Antes de 1966 no mejora la interpolación.** Es lo que anticipaba el ejemplo de la sección 2.
-- **En 1979-1984 ninguna fuente le gana a interpolar**, y con Policía los intervalos resultan demasiado
-  estrechos: solo 66 % de los valores observados cae dentro del intervalo de 90 %.
-- **El arranque de La Violencia no es predecible desde los años anteriores.** En el bloque 1946-1953 la
-  cobertura del intervalo de 90 % es de 72 %.
+- **En 1954-1965 y en 1979-1984 mejoran algo la interpolación.** Antes de usar la edad no la mejoraban.
+- **En 1946-1953 no ayudan.** No hay edad por unidad, y el arranque de La Violencia no es predecible desde los años
+  anteriores: la cobertura del intervalo de 90 % es de 71 %.
+- **En 1979-1984 los intervalos siguen siendo estrechos cuando se usa la Policía:** solo 72 % de los valores observados cae
+  dentro del intervalo de 90 %. Sin la Policía es 83 %.
+
+Aquí los parámetros se estiman con todos los años. La sección 5.4 repite la prueba sin que los homicidios del bloque
+intervengan en nada.
 
 ## 5.1 Resumen por unidad
 
 La tabla repite la prueba unidad por unidad. Cada celda de error trae dos números: el error absoluto mediano
-sin insumos en el bloque y con la razón de sexos. La cobertura es el porcentaje de valores observados que cae
-dentro del intervalo de 90 % de la predicción con razón de sexos, en los cinco bloques; lo esperable es 90 %.
+sin insumos en el bloque y con las dos razones de sexos. La cobertura es el porcentaje de valores observados que cae
+dentro del intervalo de 90 % de la predicción con razones de sexos, en los cinco bloques; lo esperable es 90 %.
 
-| Unidad | Homicidios como % de las defunciones, 1946-1965 | Error 1946-1965: sin insumos / razón de sexos | Error 1979-1984: sin insumos / razón de sexos | Homicidios como % de las defunciones, 1985-2010 | Error 1985-2010: sin insumos / razón de sexos | Cobertura del intervalo de 90 % |
+| Unidad | Homicidios como % de las defunciones, 1946-1965 | Error 1946-1965: sin insumos / razones de sexos | Error 1979-1984: sin insumos / razones de sexos | Homicidios como % de las defunciones, 1985-2010 | Error 1985-2010: sin insumos / razones de sexos | Cobertura del intervalo de 90 % |
 |---|---|---|---|---|---|---|
-| Antioquia | 1,9 % | 33 % / 40 % | 13 % / 10 % | 23,2 % | 29 % / 3 % | 80 % |
-| Atlántico | 0,7 % | 85 % / 80 % | 40 % / 28 % | 7,0 % | 14 % / 11 % | 82 % |
-| Bolívar + Córdoba + Sucre | 0,9 % | 20 % / 24 % | 13 % / 12 % | 8,2 % | 15 % / 16 % | 92 % |
-| Boyacá | 2,0 % | 22 % / 20 % | 14 % / 16 % | 7,0 % | 20 % / 13 % | 88 % |
-| Caldas + Quindío + Risaralda | 3,3 % | 31 % / 20 % | 32 % / 22 % | 14,4 % | 21 % / 5 % | 88 % |
-| Cauca | 1,5 % | 34 % / 35 % | 46 % / 51 % | 15,5 % | 12 % / 8 % | 84 % |
-| Cundinamarca + Bogotá | 1,7 % | 13 % / 9 % | 29 % / 44 % | 9,6 % | 14 % / 6 % | 82 % |
-| Huila | 2,4 % | 54 % / 53 % | 27 % / 27 % | 10,2 % | 19 % / 9 % | 84 % |
-| Magdalena + Cesar | 1,8 % | 43 % / 35 % | 10 % / 11 % | 15,8 % | 10 % / 10 % | 94 % |
-| Nariño | 0,6 % | 18 % / 18 % | 42 % / 39 % | 9,5 % | 14 % / 11 % | 98 % |
-| Norte de Santander | 3,6 % | 12 % / 12 % | 21 % / 12 % | 15,3 % | 20 % / 9 % | 96 % |
-| Santander | 3,1 % | 19 % / 19 % | 12 % / 12 % | 9,4 % | 19 % / 7 % | 96 % |
-| Territorios | 2,5 % | 22 % / 19 % | 18 % / 7 % | 23,4 % | 15 % / 4 % | 90 % |
-| Tolima | 4,9 % | 60 % / 47 % | 15 % / 23 % | 9,2 % | 27 % / 18 % | 57 % |
-| Valle del Cauca | 4,3 % | 38 % / 26 % | 34 % / 26 % | 17,1 % | 16 % / 3 % | 90 % |
-| **Las 15 unidades** | | **29 % / 26 %** | **19 % / 20 %** | | **18 % / 8 %** | |
+| Antioquia | 1,9 % | 20 % / 22 % | 9 % / 8 % | 23,2 % | 29 % / 2 % | 90 % |
+| Atlántico | 0,7 % | 84 % / 78 % | 36 % / 21 % | 7,0 % | 14 % / 13 % | 82 % |
+| Bolívar + Córdoba + Sucre | 0,9 % | 25 % / 17 % | 14 % / 14 % | 8,2 % | 15 % / 15 % | 86 % |
+| Boyacá | 2,0 % | 23 % / 22 % | 13 % / 6 % | 7,0 % | 20 % / 8 % | 92 % |
+| Caldas + Quindío + Risaralda | 3,3 % | 33 % / 12 % | 29 % / 19 % | 14,4 % | 21 % / 4 % | 86 % |
+| Cauca | 1,5 % | 34 % / 34 % | 38 % / 23 % | 15,5 % | 11 % / 8 % | 86 % |
+| Cundinamarca + Bogotá | 1,7 % | 11 % / 9 % | 30 % / 39 % | 9,6 % | 14 % / 7 % | 80 % |
+| Huila | 2,4 % | 58 % / 59 % | 22 % / 21 % | 10,2 % | 18 % / 8 % | 76 % |
+| Magdalena + Cesar | 1,8 % | 40 % / 36 % | 13 % / 14 % | 15,8 % | 11 % / 7 % | 90 % |
+| Nariño | 0,6 % | 16 % / 22 % | 42 % / 49 % | 9,5 % | 17 % / 14 % | 88 % |
+| Norte de Santander | 3,6 % | 8 % / 16 % | 15 % / 13 % | 15,3 % | 20 % / 6 % | 98 % |
+| Santander | 3,1 % | 17 % / 14 % | 10 % / 15 % | 9,4 % | 20 % / 9 % | 98 % |
+| Territorios | 2,5 % | 29 % / 22 % | 16 % / 5 % | 23,4 % | 16 % / 4 % | 92 % |
+| Tolima | 4,9 % | 53 % / 24 % | 13 % / 23 % | 9,2 % | 26 % / 11 % | 73 % |
+| Valle del Cauca | 4,3 % | 35 % / 24 % | 21 % / 18 % | 17,1 % | 17 % / 3 % | 94 % |
+| **Las 15 unidades** | | **28 % / 23 %** | **18 % / 16 %** | | **18 % / 7 %** | |
 
 Qué se lee en la tabla:
 
-- **En 1985-2010 la razón de sexos mejora la predicción en 13 de las 15 unidades.** Las mejoras mayores están
-  donde los homicidios pesan más: Antioquia (de 29 % a 3 %), Valle (de 16 % a 3 %), Territorios (de 15 % a 4 %)
-  y Caldas (de 21 % a 5 %). No mejora en Bolívar + Córdoba + Sucre ni en Magdalena + Cesar, las dos unidades
-  con peor registro de defunciones.
-- **En 1946-1965 ayuda sobre todo donde la violencia fue alta.** Tolima (de 60 % a 47 %), Valle (de 38 % a 26 %),
-  Caldas (de 31 % a 20 %) y Magdalena (de 43 % a 35 %). En el resto no cambia o empeora un poco, y los errores
-  siguen siendo grandes en casi todas partes.
-- **Tolima es la unidad peor cubierta**: solo 57 % de sus valores observados cae dentro del intervalo. Es
-  donde los cambios fueron más bruscos (el pico de 1956-1958 y la caída posterior).
-- **Atlántico tiene el error más alto de 1946-1965** (más de 80 %) porque sus conteos son muy pequeños: los
+- **En 1985-2010 las razones de sexos mejoran la predicción en 14 de las 15 unidades.** Las mejoras mayores están
+  donde los homicidios pesan más: Antioquia (de 29 % a 2 %), Caldas (de 21 % a 4 %), Valle (de 17 % a 3 %) y Territorios
+  (de 16 % a 4 %). No mejora en Bolívar + Córdoba + Sucre, una de las dos unidades con peor registro de defunciones.
+- **En 1946-1965 ayudan sobre todo donde la violencia fue alta.** Tolima (de 53 % a 24 %), Caldas (de 33 % a 12 %) y Valle
+  (de 35 % a 24 %). También en Bolívar (de 25 % a 17 %). Empeoran Norte de Santander (de 8 % a 16 %) y Nariño (de 16 % a
+  22 %), y en Huila y Cauca casi nada cambia.
+- **Tolima es la unidad peor cubierta**: 73 % de sus valores observados cae dentro del intervalo. Es donde los cambios fueron
+  más bruscos (el pico de 1956-1958 y la caída posterior). Le sigue Huila, con 76 %.
+- **Atlántico tiene el error más alto de 1946-1965** (cerca de 80 %) porque sus conteos son muy pequeños: los
   homicidios eran 0,7 % de las defunciones.
 
 La tabla se calcula con `output/tables/homicide_backcast_validation_predictions.csv`, que trae cada predicción
@@ -409,9 +461,9 @@ Las cuatro figuras siguientes muestran la prueba para las 15 unidades. En cada p
 - **Negro:** los datos originales, sin ajuste por subregistro. Círculos huecos para los anuarios, puntos
   llenos para EEVV y triángulos para la Policía.
 - **Franjas grises:** los cinco bloques ocultos. Dentro de cada uno, la línea gris punteada es la predicción
-  sin pistas del bloque (solo une lo que el modelo sabe de antes y de después), la azul la que usa la razón
+  sin pistas del bloque (solo une lo que el modelo sabe de antes y de después), la azul la que usa las dos razones
   de sexos y la naranja la que usa además la Policía. La banda azul es el intervalo de 90 % de la predicción
-  con razón de sexos.
+  con razones de sexos.
 - **Franja crema, 1966-1978:** no hay un cuadro de homicidios de las estadísticas vitales para todas las
   unidades. Se muestran las mismas tres lecturas, y el único conteo dibujado es el de la Policía. Los pocos datos
   departamentales que permiten un contraste están en la sección 5.3. En ese tramo la línea naranja es el modelo
@@ -427,96 +479,86 @@ Las cuatro figuras siguientes muestran la prueba para las 15 unidades. En cada p
 
 ## 5.3 Otras comprobaciones
 
-Cuatro más:
+Cinco más:
 
-- **Picos.** En 1958 la suma de las unidades es 88 % del conteo de los anuarios, y en 1949, 84 %. Antes de
-  tratar las celdas erróneas eran 76 % y 74 %.
-- **Tramo 1966-1978 frente a la OMS.** La suma queda 9 % a 12 % por encima de la OMS en 1966-1968 y entre
-  0 % y 3 % por debajo en 1972-1977. La Policía tiene una caída de 37 % en 1969 que la OMS no muestra, y el
-  modelo solo la corrige en parte.
+- **Picos.** En 1958 la suma de las unidades es 94 % del conteo de los anuarios, y en 1949, 84 %. Con el modelo anterior eran
+  88 % y 84 %.
+- **Tramo 1966-1978 frente a la OMS.** La suma queda 7 % a 10 % por encima de la OMS en 1966-1968 y entre
+  1 % y 4 % por debajo en 1972-1977. La Policía tiene una caída de 37 % en 1969 que la OMS no muestra, y el
+  modelo solo la corrige en parte: ese año queda 9 % por debajo.
 - **Reparto en 1966-1978.** Solo se puede contrastar en unas pocas unidades (punto siguiente). La incertidumbre
-  de cada unidad baja de 0,32 sin insumos a 0,188 con Policía; añadir la razón de sexos y la OMS la deja en
-  0,175.
-- **Contraste con anuarios departamentales, 1974-1975.** Los anuarios de Santander y Norte de Santander publican
-  las defunciones registradas por causa. El modelo no usa estos datos departamentales. Los cuatro valores caen
-  dentro del intervalo de 90 %, pero son solo dos unidades y dos años:
+  de cada unidad baja de 0,33 sin insumos a 0,19 con la Policía; añadir las razones de sexos y la OMS la deja en
+  0,16.
+- **Contraste con homicidios que el modelo no lee.** Los anuarios departamentales y dos correcciones de los nacionales dan
+  defunciones por homicidio que no entran en la estimación. Se transcribieron en diciembre de 2026 (scripts 120 y 121).
+  Los seis valores que cubren la unidad entera caen dentro del intervalo de 90 %:
 
-  | Unidad | Año | Estadísticas vitales | Modelo (intervalo de 90 %) | Diferencia |
-  |---|---|---|---|---|
-  | Santander | 1974 | 482 | 467 (354-613) | −3 % |
-  | Santander | 1975 | 463 | 483 (371-627) | +4 % |
-  | Norte de Santander | 1974 | 301 | 246 (182-330) | −18 % |
-  | Norte de Santander | 1975 | 241 | 217 (162-289) | −10 % |
+  | Unidad | Año | Estadísticas vitales | Modelo (intervalo de 90 %) | Diferencia | Modelo anterior |
+  |---|---|---|---|---|---|
+  | Valle del Cauca | 1959 | 995 | 831 (611-1.126) | −16 % | 926 |
+  | Tolima | 1961 | 420 | 490 (413-579) | +17 % | 543 |
+  | Santander | 1974 | 482 | 510 (404-641) | +6 % | 467 |
+  | Santander | 1975 | 463 | 502 (402-627) | +8 % | 484 |
+  | Norte de Santander | 1974 | 301 | 252 (190-333) | −16 % | 246 |
+  | Norte de Santander | 1975 | 241 | 219 (167-286) | −9 % | 217 |
 
-  Las estadísticas vitales suman homicidio e intervención legal (causa 148) y lesiones de intención ignorada
-  (causa 149), la misma convención del modelo. Fuentes: *Anuario Estadístico de Santander 1974-1975*, pp. 54 y
-  57, y *Anuario Estadístico de Norte de Santander 1974-1975*, pp. 35 y 38.
+  La diferencia media es de 12 % con los dos modelos, así que esta prueba respalda el nivel de las estimaciones pero no
+  distingue entre versiones. Las cifras suman homicidio e intervención legal y, desde 1968, lesiones de intención ignorada
+  (causas 148 y 149), la misma convención del modelo.
+- **Límites inferiores.** Otros ocho valores cubren solo una parte de la unidad (Bogotá 1966-1971, Risaralda 1972) o de la
+  convención (Valle 1977, sin la causa 149). Los ocho son menores que la estimación, como debe ser. Todo está en
+  `output/tables/backcast_external_checks.csv`.
 
-## 5.4 ¿Mejora si se usa la edad de las defunciones?
+## 5.4 Qué aporta la edad de las defunciones
 
-**Sí, donde la señal era débil.** Entre los 15 y los 44 años los homicidios eran de 13 % a 20 % de las muertes en
-1958-1969, frente a 2 % a 4 % en todas las edades. Con la razón de sexos de esas edades y los intervalos corregidos (SYC),
-el error baja de 21 % a 18 % en 1954-1965 y de 20 % a 16 % en 1979-1984. Desde 1985 cambia poco.
-
-**Cómo entra.** Es la misma identidad de la sección 2, escrita para las muertes de 15 a 44 años, con su propia razón no
-violenta en cada unidad (un cuarto estado). Se compararon cuatro versiones:
+El modelo principal lee la razón de sexos de todas las edades y la de 15 a 44 años. Se eligió después de comparar cuatro
+versiones:
 
 | Versión | Razón de sexos que usa |
 |---|---|
-| S | todas las edades (el modelo actual) |
-| SY | todas las edades y, además, 15-44 años donde hay edad |
-| SYC | lo mismo que SY, con los intervalos corregidos |
+| S | solo todas las edades (el modelo principal hasta diciembre de 2026) |
+| SY | todas las edades y, además, 15-44 años donde hay edad, como si fueran independientes |
+| **SYC** | **lo mismo que SY, con los intervalos corregidos: el modelo principal** |
 | Y | 15-44 años donde hay edad; todas las edades donde no |
-
-**Dónde hay edad por unidad:** 1923-1931 (con huecos), 1943-1944, 1958-1978 y desde 1979. No la hay en 1932-1942 ni en
-1945-1957. En 1957 hay una estimación parcial, publicada después de esta prueba, que no se usa. El panel
-(`code/114_deaths_15_44_unit_panel.R`) difiere en una muerte como mucho de los totales nacionales impresos y en menos de
-0,3 % de las cifras de la OMS.
 
 ### Los intervalos corregidos (SYC)
 
 Los intervalos de SY eran demasiado estrechos desde 1985: los de 90 % cubrían 79 % de los casos en 1985-1997. SYC tiene en
-cuenta tres cosas que SY dejaba fuera:
+cuenta tres cosas que SY dejaba fuera, descritas en las secciones 4.2 y 4.3:
 
-1. **Las dos razones comparten muertes.** Las de 15 a 44 años están dentro de las de todas las edades, así que sus errores
-   de muestreo tienen covarianza $1/D_m + 1/D_f$, con las muertes de hombres y de mujeres de todas las edades. Es exacta y
-   no añade parámetros.
-2. **Las dos razones no violentas se mueven juntas.** La correlación entre sus cambios anuales es el único parámetro nuevo
-   que se estima: 0,69.
-3. **Las víctimas no son iguales en todas las unidades.** SY aplicaba a todas la edad y el sexo de las víctimas del país. En
-   los microdatos de 1980-2019, la parte de víctimas de 15 a 44 años se aparta de la nacional en 8 % (desviación
-   estándar), y la proporción de hombres, en 0,20 en escala logit. Esas diferencias duran: la correlación de un año al
-   siguiente es 0,96. Entran como dos estados más por unidad, con esas magnitudes medidas y no ajustadas.
+1. **Las dos razones comparten muertes**, así que sus errores de muestreo no son independientes. La covarianza es exacta y no
+   añade parámetros.
+2. **Las dos razones no violentas se mueven juntas.** Su correlación es el único parámetro nuevo que se estima.
+3. **Las víctimas no son iguales en todas las unidades.** SY aplicaba a todas la edad y el sexo de las víctimas del país.
 
-El tamaño de estas correcciones no se ajustó para mejorar la cobertura. Con los mismos datos, la log-verosimilitud sube de 4.273 a 4.360. Antes
-de 1979 no hay microdatos, así que se supone que las víctimas variaban entre unidades tanto como después.
+El tamaño de estas correcciones no se ajustó para mejorar la cobertura. Con los mismos datos, la log-verosimilitud sube de 4.273 a 4.361.
 
 ### Error y cobertura por bloque
 
-Homicidios ocultos, predichos con la razón de sexos y sin la Policía. El error es el absoluto mediano; la cobertura es la
+Homicidios ocultos, predichos con las razones de sexos y sin la Policía. El error es el absoluto mediano; la cobertura es la
 del intervalo de 90 %. En las columnas «fuera de muestra», los parámetros y las series nacionales se calculan sin los
 homicidios del bloque. En las otras se usan los de todo el periodo.
 
 | Bloque oculto | Celdas | Error: S / SY / SYC | Cobertura: S / SY / SYC | Error fuera de muestra: S / SY / SYC | Cobertura fuera de muestra: S / SY / SYC |
 |---|---|---|---|---|---|
-| 1946-1953, sin edad | 101 | 40 % / 41 % / 40 % | 72 % / 68 % / 70 % | 40 % / 40 % / 41 % | 63 % / 63 % / 64 % |
-| 1954-1965, edad desde 1958 | 177 | 21 % / 16 % / 18 % | 92 % / 92 % / 93 % | 23 % / 16 % / 19 % | 92 % / 96 % / 95 % |
-| — solo 1958-1965 | 117 | 19 % / 13 % / 16 % | 91 % / 92 % / 95 % | 20 % / 14 % / 15 % | 91 % / 96 % / 96 % |
-| — solo 1954-1957 | 60 | 26 % / 23 % / 23 % | 92 % / 92 % / 88 % | 26 % / 24 % / 26 % | 93 % / 97 % / 95 % |
-| 1979-1984 | 87 | 20 % / 14 % / 16 % | 77 % / 80 % / 83 % | 19 % / 15 % / 15 % | 70 % / 68 % / 80 % |
-| 1985-1997 | 195 | 9 % / 8 % / 9 % | 88 % / 79 % / 86 % | 8 % / 7 % / 7 % | 89 % / 75 % / 87 % |
+| 1946-1953, sin edad | 100 | 38 % / 40 % / 40 % | 73 % / 69 % / 71 % | 39 % / 40 % / 40 % | 64 % / 64 % / 65 % |
+| 1954-1965, edad desde 1958 | 178 | 21 % / 16 % / 19 % | 92 % / 92 % / 93 % | 22 % / 16 % / 19 % | 92 % / 96 % / 96 % |
+| — solo 1958-1965 | 118 | 18 % / 13 % / 15 % | 92 % / 92 % / 95 % | 20 % / 14 % / 16 % | 92 % / 96 % / 96 % |
+| — solo 1954-1957 | 60 | 26 % / 23 % / 25 % | 92 % / 92 % / 88 % | 26 % / 24 % / 26 % | 93 % / 97 % / 95 % |
+| 1979-1984 | 87 | 20 % / 14 % / 16 % | 76 % / 80 % / 83 % | 19 % / 15 % / 15 % | 70 % / 68 % / 80 % |
+| 1985-1997 | 195 | 9 % / 8 % / 9 % | 88 % / 79 % / 86 % | 8 % / 7 % / 7 % | 89 % / 75 % / 86 % |
 | 1998-2010 | 195 | 7 % / 6 % / 5 % | 93 % / 88 % / 95 % | 6 % / 5 % / 5 % | 93 % / 86 % / 92 % |
 
 - **La corrección arregla los intervalos desde 1985.** Fuera de muestra, la cobertura de 1985-1997 sube 11 puntos respecto
-  de SY (de 5 a 19 al remuestrear unidades) y la de 1998-2010, 6 (de 3 a 11). Los intervalos de SYC siguen siendo más
-  estrechos que los del modelo actual.
+  de SY (de 4 a 18 al remuestrear unidades) y la de 1998-2010, 6 (de 3 a 11). Los intervalos de SYC siguen siendo más
+  estrechos que los del modelo anterior.
 - **Cuesta 2 puntos de error en 1954-1965** frente a SY (de 0 a 4 fuera de muestra). En los demás bloques el error fuera
   de muestra de las dos es casi igual.
-- **Frente al modelo actual, SYC baja el error** 4 puntos en 1954-1965 (de −9 a 0, fuera de muestra) y 4 en 1979-1984 (de −8 a −1).
+- **Frente al modelo anterior, SYC baja el error** 4 puntos en 1954-1965 (de −9 a 0, fuera de muestra) y 4 en 1979-1984 (de −8 a −1).
   La primera mejora queda en el límite de lo que se distingue del azar.
 - **Quedan dos bloques con intervalos cortos.** En 1979-1984 SYC cubre 80 % a 83 %. En 1946-1953, donde no hay edad, cubre
-  64 % a 70 %: el arranque de La Violencia sigue sin poder predecirse.
-- **Con la Policía además**, el error de SYC es 17 % en 1954-1965 y 14 % en 1979-1984, frente a 20 % y 18 % del modelo actual.
+  65 % a 71 %: el arranque de La Violencia sigue sin poder predecirse.
+- **Con la Policía además**, el error de SYC es 17 % en 1954-1965 y 14 % en 1979-1984, frente a 20 % y 18 % del modelo anterior.
 - **La versión Y** queda cerca: 17 %, 14 %, 9 % y 5 % de error en los cuatro bloques desde 1954, y 83 % de cobertura en
   1985-1997.
 
@@ -533,38 +575,38 @@ Cada celda da S, SY y SYC, en ese orden.
 
 | Unidad | Error 1958-1965 (años con edad) | Error 1979-1984 | Error 1985-2010 | Cobertura, los cinco bloques |
 |---|---|---|---|---|
-| Antioquia | 26 % / 13 % / 13 % | 10 % / 9 % / 8 % | 3 % / 5 % / 2 % | 80 % / 76 % / 86 % |
-| Atlántico | 98 % / 98 % / 99 % | 28 % / 12 % / 20 % | 11 % / 13 % / 13 % | 82 % / 82 % / 82 % |
-| Bolívar + Córdoba + Sucre | 27 % / 16 % / 15 % | 12 % / 12 % / 14 % | 16 % / 16 % / 15 % | 92 % / 82 % / 86 % |
-| Boyacá | 13 % / 24 % / 19 % | 16 % / 6 % / 6 % | 13 % / 9 % / 8 % | 88 % / 92 % / 92 % |
+| Antioquia | 26 % / 13 % / 13 % | 10 % / 9 % / 8 % | 3 % / 5 % / 2 % | 82 % / 78 % / 90 % |
+| Atlántico | 99 % / 98 % / 98 % | 28 % / 12 % / 21 % | 11 % / 13 % / 13 % | 82 % / 82 % / 82 % |
+| Bolívar + Córdoba + Sucre | 27 % / 16 % / 15 % | 12 % / 12 % / 14 % | 16 % / 16 % / 15 % | 92 % / 80 % / 86 % |
+| Boyacá | 13 % / 24 % / 18 % | 17 % / 6 % / 6 % | 13 % / 9 % / 8 % | 88 % / 92 % / 92 % |
 | Caldas + Quindío + Risaralda | 21 % / 12 % / 15 % | 22 % / 16 % / 19 % | 5 % / 5 % / 4 % | 88 % / 84 % / 86 % |
-| Cauca | 19 % / 23 % / 22 % | 51 % / 29 % / 23 % | 8 % / 8 % / 8 % | 84 % / 75 % / 86 % |
-| Cundinamarca + Bogotá | 3 % / 11 % / 5 % | 44 % / 41 % / 39 % | 6 % / 6 % / 7 % | 82 % / 76 % / 80 % |
-| Huila | 17 % / 17 % / 30 % | 27 % / 19 % / 21 % | 9 % / 10 % / 8 % | 84 % / 78 % / 76 % |
-| Magdalena + Cesar | 34 % / 24 % / 33 % | 11 % / 12 % / 14 % | 10 % / 6 % / 7 % | 94 % / 86 % / 90 % |
-| Nariño | 14 % / 13 % / 16 % | 39 % / 48 % / 49 % | 11 % / 13 % / 14 % | 98 % / 86 % / 88 % |
+| Cauca | 19 % / 23 % / 21 % | 51 % / 29 % / 23 % | 8 % / 8 % / 8 % | 84 % / 75 % / 86 % |
+| Cundinamarca + Bogotá | 3 % / 11 % / 5 % | 43 % / 41 % / 39 % | 6 % / 6 % / 7 % | 82 % / 76 % / 80 % |
+| Huila | 16 % / 19 % / 29 % | 27 % / 19 % / 21 % | 9 % / 10 % / 8 % | 84 % / 78 % / 76 % |
+| Magdalena + Cesar | 34 % / 24 % / 35 % | 11 % / 12 % / 14 % | 10 % / 6 % / 7 % | 94 % / 86 % / 90 % |
+| Nariño | 14 % / 13 % / 15 % | 39 % / 48 % / 49 % | 11 % / 13 % / 14 % | 98 % / 86 % / 88 % |
 | Norte de Santander | 14 % / 10 % / 14 % | 12 % / 13 % / 13 % | 9 % / 6 % / 6 % | 96 % / 92 % / 98 % |
 | Santander | 26 % / 8 % / 10 % | 12 % / 16 % / 15 % | 7 % / 9 % / 9 % | 96 % / 92 % / 98 % |
-| Territorios | 14 % / 5 % / 10 % | 7 % / 4 % / 5 % | 4 % / 5 % / 4 % | 90 % / 92 % / 92 % |
-| Tolima | 47 % / 13 % / 15 % | 23 % / 24 % / 23 % | 18 % / 10 % / 11 % | 57 % / 63 % / 73 % |
-| Valle del Cauca | 14 % / 8 % / 20 % | 26 % / 15 % / 18 % | 3 % / 3 % / 3 % | 90 % / 92 % / 94 % |
+| Territorios | 14 % / 5 % / 12 % | 7 % / 4 % / 5 % | 4 % / 5 % / 4 % | 90 % / 92 % / 92 % |
+| Tolima | 47 % / 13 % / 15 % | 22 % / 23 % / 23 % | 18 % / 10 % / 11 % | 57 % / 63 % / 73 % |
+| Valle del Cauca | 14 % / 8 % / 20 % | 27 % / 15 % / 18 % | 3 % / 3 % / 3 % | 88 % / 92 % / 94 % |
 
 ![Error por unidad, con y sin la edad](../figures/08_backcast/backcast_age_error_by_unit.png)
 
-La figura compara el modelo actual con SYC.
+La figura compara el modelo anterior con SYC.
 
 - **En 1958-1965 mejoran sobre todo** Tolima (de 47 % a 15 % con SYC), Santander (de 26 % a 10 %), Antioquia (de 26 % a
   13 %) y Bolívar (de 27 % a 15 %).
-- **Empeoran** Huila (de 17 % a 30 %), Valle del Cauca (de 14 % a 20 %) y Boyacá (de 13 % a 19 %). En 1979-1984 empeora
+- **Empeoran** Huila (de 16 % a 29 %), Valle del Cauca (de 14 % a 20 %) y Boyacá (de 13 % a 18 %). En 1979-1984 empeora
   Nariño (de 39 % a 49 %).
 - **Caldas y Cundinamarca.** En una regresión exploratoria entre departamentos las dos empeoraban con la edad. Aquí Caldas
   mejora (de 21 % a 15 %) y Cundinamarca empeora poco (de 3 % a 5 %). En Cundinamarca la razón de 15-44 años sin homicidios
   es alta de por sí: 1,03 en 1958-1965, frente a 0,92 de media. La regresión lo leía como violencia; este modelo aprende el
   nivel propio de cada unidad.
-- **Cundinamarca en 1979-1984 falla con todas las versiones** (44 % con S y 39 % con SYC): predicen de más.
+- **Cundinamarca en 1979-1984 falla con todas las versiones** (43 % con S y 39 % con SYC): predicen de más.
 - **Atlántico en 1958-1965 no tiene arreglo:** sus homicidios eran menos de 1 % de las muertes.
-- **Valle 1959** (52 homicidios, una errata evidente) no entra en estas cifras. Con esa celda y la otra que el modelo lee
-  como error en el bloque, los errores medianos de 1954-1965 son iguales.
+- **Valle 1959** (52 homicidios, una errata evidente) no entra en estas cifras. Si se incluye, los errores medianos de 1954-1965
+  cambian menos de 0,3 puntos.
 
 ### 1966-1978: la Policía y las estadísticas vitales
 
@@ -574,40 +616,43 @@ La figura compara el modelo actual con SYC.
   hubieran bajado así, la razón de hombres a mujeres de 15 a 44 años habría pasado de 1,18 a 1,10, con la misma razón no
   violenta. Subió a 1,22. Para que la Policía tuviera razón, la razón no violenta tendría que haber subido 12 % en un año.
 - **Pasa en casi todo el país.** Entre 1966-1968 y 1969-1971, la Policía cae respecto del modelo sin Policía en 14 de las
-  15 unidades. Las caídas mayores están en Atlántico y Cundinamarca (más de la mitad) y Tolima (47 %).
+  15 unidades. Las caídas mayores están en Atlántico y Cundinamarca (más de la mitad) y Tolima (45 %).
 - **Bogotá lo confirma con datos directos:** de 1968 a 1969 la Policía pasa de 770 a 285 homicidios, y las estadísticas
   vitales, de 402 a 484 (*Anuario Estadístico de Bogotá 1970-1971*, p. 49).
 - **Santander y Norte de Santander no deciden entre versiones.** Los cuatro valores caen en el intervalo de todas:
 
-  | Unidad y año | Estadísticas vitales | Modelo actual | SYC | SYC sin Policía |
+  | Unidad y año | Estadísticas vitales | Modelo anterior | SYC | SYC sin Policía |
   |---|---|---|---|---|
-  | Santander 1974 | 482 | 467 (−3 %) | 510 (+6 %) | 533 (+11 %) |
-  | Santander 1975 | 463 | 483 (+4 %) | 504 (+9 %) | 511 (+10 %) |
-  | Norte de Santander 1974 | 301 | 246 (−18 %) | 252 (−16 %) | 278 (−8 %) |
-  | Norte de Santander 1975 | 241 | 217 (−10 %) | 219 (−9 %) | 246 (+2 %) |
+  | Santander 1974 | 482 | 467 (−3 %) | 510 (+6 %) | 534 (+11 %) |
+  | Santander 1975 | 463 | 484 (+5 %) | 502 (+8 %) | 510 (+10 %) |
+  | Norte de Santander 1974 | 301 | 246 (−18 %) | 252 (−16 %) | 279 (−7 %) |
+  | Norte de Santander 1975 | 241 | 217 (−10 %) | 219 (−9 %) | 247 (+3 %) |
 
-  La diferencia media es de 9 % con el modelo actual, 10 % con SYC y 8 % con SYC sin Policía. Es de 5 % si solo se
+  La diferencia media es de 9 % con el modelo anterior, 10 % con SYC y 8 % con SYC sin Policía. Es de 5 % si solo se
   interpola, así que esta prueba no demuestra que la edad mejore.
 - **El total del país en 1973**, que el modelo no usa, queda 4 % por debajo de las estadísticas vitales con las dos
   versiones.
 
-### Recomendación
+### Por qué SYC es la versión principal
 
-**SYC debe ser la versión principal.** Baja el error antes de 1985, no lo aumenta después y sus intervalos cubren desde 1985
-casi lo mismo que los del modelo actual, siendo más estrechos. En una puntuación que premia a la vez el acierto y la anchura
-justa (la densidad logarítmica del error), supera al modelo actual en los cinco bloques. SY acierta algo más en 1954-1965,
-pero sus intervalos prometen una precisión que no tiene.
+Baja el error antes de 1985, no lo aumenta después y sus intervalos cubren desde 1985 casi lo mismo que los del modelo anterior,
+siendo más estrechos. En una puntuación que premia a la vez el acierto y la anchura justa (la densidad logarítmica del error),
+supera al modelo anterior en los cinco bloques. SY acierta algo más en 1954-1965, pero sus intervalos prometen una precisión que
+no tiene.
 
-**Todavía no se ha activado.** Las tablas y figuras de las demás secciones, y los scripts 66 a 69, siguen con el modelo
-actual. El cambio sería pequeño:
+El cambio en las estimaciones es pequeño:
 
-| | Modelo actual | SYC |
+| | Modelo anterior (S) | Modelo principal (SYC) |
 |---|---|---|
-| Homicidios estimados, 1946-1965 | 81.366 | 81.629 |
-| Homicidios estimados, 1966-1978 | 73.845 | 73.401 |
-| Homicidios estimados en 1958 (OMS: 6.966) | 6.103 | 6.582 |
+| Homicidios estimados, 1946-1965 | 81.368 | 81.598 |
+| Homicidios estimados, 1966-1978 | 73.862 | 73.432 |
+| Homicidios estimados en 1958 (OMS: 6.966) | 6.104 | 6.553 |
 | Cambio por unidad, total de 1966-1978 | | de −4 % (Caldas) a +7 % (Santander) |
 | Desviación estándar típica de $\eta$, 1966-1978 | 0,175 | 0,161 |
+
+En la misma revisión se corrigió un denominador: con anuarios incompletos, la proporción nacional de homicidios se dividía por
+las muertes de todo el país y no por las de las unidades con dato. Afectaba a la razón nacional no violenta en 0,007 o menos.
+Ninguna estimación por unidad y año cambia más de 0,8 % por esa causa.
 
 # 6. De homicidios registrados a totales
 
@@ -645,7 +690,7 @@ tres escenarios con esta fórmula (más abajo hay un cuarto, que no usa el índi
 |---|---|---|---|---|
 | Sin corrección (criterio del script 42) | 0 | 1,00 | 1,00 | 1,00 |
 | Central | 0,41 | 1,03 a 1,12 | 1,40 | 1,38 |
-| Como cualquier defunción (criterio del script 30) | 1 | 1,08 a 1,35 | 2,27 | 2,22 |
+| Como cualquier defunción (criterio del script 30) | 1 | 1,08 a 1,36 | 2,28 | 2,23 |
 
 Desde 1998 todos los escenarios son el conteo registrado.
 
@@ -659,7 +704,7 @@ Dos señales respaldan el escenario central:
 - La pendiente de la prueba es parecida en otros periodos: 0,37 en 1962-1965 y 0,46 en 1979-1984, aunque con
   errores estándar grandes (0,21 a 0,23).
 - En las cinco unidades con completitud menor de 0,7, los homicidios registrados saltan 51 % entre 1995-1997 y
-  1998-2000. Con el escenario central el salto es de 11 %, parecido al del resto del país; con el escenario
+  1998-2000. Con el escenario central el salto es de 10 %, parecido al del resto del país; con el escenario
   alto la serie cae 29 %.
 
 ## Un cuarto escenario: la Policía donde supera a las estadísticas vitales
@@ -679,22 +724,22 @@ Este escenario solo existe para 1962-1997, los años en que el modelo usa la Pol
 
 | Periodo | Factor nacional, escenario Policía | Factor nacional, escenario central |
 |---|---|---|
-| 1962-1965 | 1,20 | 1,05 |
-| 1966-1978 | 1,11 | 1,04 |
+| 1962-1965 | 1,19 | 1,05 |
+| 1966-1978 | 1,12 | 1,04 |
 | 1979-1984 | 1,10 | 1,06 |
 | 1985-1997 | 1,05 | 1,06 |
 
 - **Los dos caminos coinciden en dónde faltan homicidios.** La correlación entre unidades de las dos
-  correcciones es 0,87. En 1962-1997, Magdalena + Cesar sube 50 % con la Policía y 38 % con el central;
+  correcciones es 0,87. En 1962-1997, Magdalena + Cesar sube 51 % con la Policía y 38 % con el central;
   Bolívar + Córdoba + Sucre, 40 % y 39 %. En 1985-1997 el factor nacional es casi el mismo.
 - **Difieren donde el índice y la Policía dicen cosas distintas.** En Cauca el índice da mal registro (el
-  central sube 16 %) pero la Policía cuenta menos que las vitales (sube 3 %). En Tolima y Nariño pasa lo
-  contrario: 25 % y 41 % con la Policía, 10 % y 25 % con el central.
-- **Hereda los quiebres de la Policía.** El factor nacional es de 1,25 a 1,30 en 1964-1968, cae a 1,10 en
-  1969 y a 1,05 desde 1970. Esa caída está en la serie policial y no en la de la OMS, así que el escalón de
+  central sube 16 %) pero la Policía cuenta menos que las vitales (sube 4 %). En Tolima y Nariño pasa lo
+  contrario: 24 % y 41 % con la Policía, 10 % y 25 % con el central.
+- **Hereda los quiebres de la Policía.** El factor nacional es de 1,26 a 1,33 en 1964-1968, cae a 1,12 en
+  1969 y queda entre 1,05 y 1,08 en 1970-1972. Esa caída está en la serie policial y no en la de la OMS, así que el escalón de
   1969 es en buena parte un artefacto.
-- **Empalma peor en 1998.** En las unidades con completitud menor de 0,7 deja un salto de 36 % entre
-  1995-1997 y 1998-2000, frente a 11 % del escenario central.
+- **Empalma peor en 1998.** En las unidades con completitud menor de 0,7 deja un salto de 33 % entre
+  1995-1997 y 1998-2000, frente a 10 % del escenario central.
 - **No cubre antes de 1962**, que es cuando el registro era peor.
 
 Sirve como contraste independiente del escenario central más que como reemplazo: confirma su tamaño donde se
@@ -736,15 +781,21 @@ municipio equivocado baja de 20,5 % a 18,6 %.
 
 # 8. Límites
 
-- **1915-1922 no se debe usar.** No hay ningún dato de homicidios y la estimación descansa solo en la razón de
-  sexos. Dos formas equivalentes de calcularla difieren por un factor de 2,5.
+- **1915-1922 no se debe usar.** No hay ningún dato de homicidios ni de edad, y la estimación descansa solo en la razón de
+  sexos de todas las edades. En el modelo anterior, dos formas equivalentes de calcularla diferían por un factor de 2,5. En el
+  actual hay dos juegos de parámetros que se ajustan casi igual de bien a los datos (sección 4.6), y dan 3.714 o 5.004 homicidios
+  en esos ocho años.
 - **Antes de 1946 la serie depende de anuarios con huecos**, y la incertidumbre es alta (0,25).
-- **Los picos de La Violencia quedan algo aplanados**: 12 % a 16 % por debajo del anuario en Tolima, Caldas y
-  Valle en 1958.
+- **El arranque de La Violencia queda aplanado:** en 1949 la suma es 16 % menor que la de los anuarios, y Santander y Valle se
+  leen en parte como errores. El pico de 1958 pierde poca altura: 2 % en Caldas y 7 % en Tolima y Valle.
+- **Todavía no lee los homicidios transcritos en diciembre de 2026:** Valle 1959 (995, no 52), Tolima 1961 (420), Bogotá
+  1934-1961 y el total nacional de 1950 (3.227).
+- **Los intervalos cubren de menos en dos periodos:** 1946-1953 y 1979-1984 (sección 5.4).
 - **En 1966-1978 el reparto entre departamentos descansa sobre todo en la Policía**, cuyo sesgo es inestable.
   La OMS fija el total del país en nueve de esos años, pero no dice nada de cómo se distribuye. Solo se ha
   podido contrastar en Santander y Norte de Santander (1974-1975). Los intervalos de ese tramo probablemente son
-  demasiado estrechos.
+  demasiado estrechos: en 1979-1984, cuando el modelo tampoco ve las estadísticas vitales y sí la Policía, cubren 72 % y no
+  90 %.
 - **Las tasas usan población de censos sin corregir por omisión**, que va de 4 % a 12 % según el censo.
 - **La serie de totales empieza en 1950** y no incluye los homicidios del conflicto ni las desapariciones que
   las estimaciones de sistemas múltiples añaden a nivel nacional en 1985-2018.
@@ -765,9 +816,10 @@ municipio equivocado baja de 20,5 % a 18,6 %.
 | Parámetros | `output/tables/homicide_backcast_parameters.csv` |
 | Validación por bloques | `output/tables/homicide_backcast_validation.csv` y `homicide_backcast_validation_predictions.csv` |
 | Muertes de 15 a 44 años por unidad (panel) | `code/114_deaths_15_44_unit_panel.R`, `output/tables/deaths_15_44_unit_year_1923-2019.csv` |
+| Contraste con homicidios que el modelo no lee | `output/tables/backcast_external_checks.csv` |
 | Comparación con y sin edad | `code/115_backcast_age_comparison.R`, `output/tables/backcast_age_scores_block.csv` y `backcast_age_scores_unit.csv` |
-| Víctimas por unidad, para los intervalos de SYC | `output/tables/homicide_victims_unit_1979-2019.csv` |
-| Estimaciones de las variantes con edad | `output/tables/homicide_backcast_age_dept_1915-2019.csv` |
+| Víctimas por unidad, para las diferencias entre unidades | `output/tables/homicide_victims_unit_1979-2019.csv` |
+| Estimaciones de las cuatro versiones | `output/tables/homicide_backcast_age_dept_1915-2019.csv` |
 | Homicidios totales por escenario | `output/tables/homicide_total_dept_1950-2019.csv` |
 | Índice de completitud | `output/tables/homicide_underreg_completeness_index.csv` |
 | Escenario Policía frente al central, por unidad | `output/tables/homicide_underreg_police_scenario.csv` |
@@ -789,8 +841,12 @@ municipio equivocado baja de 20,5 % a 18,6 %.
 | $\rho^{\text{nac}}_t$ | logaritmo de la razón de sexos no violenta del país |
 | $\eta$ | estado: $\operatorname{logit} h = \log\big(h/(1-h)\big)$ |
 | $u$ | estado: desvío de la unidad respecto de $\rho^{\text{nac}}_t$ |
+| $D^{y}$, $\rho^{y}$, $u^{y}$ | lo mismo que $D$, $\rho$ y $u$, solo con las defunciones de 15 a 44 años |
+| $a$, $m$ | estados: diferencia entre las víctimas de la unidad y las del país, en la parte de 15 a 44 años y en la proporción de hombres |
+| $\alpha_t$ | parte de las víctimas del país que tenía de 15 a 44 años |
+| $k$ | factor que pasa la proporción de homicidios de todas las edades a la de 15 a 44 años |
 | $\beta$ | estado: sesgo de la Policía, en la escala de $\eta$ |
-| $g$ | función que da el logaritmo de $R$ a partir de $\log \rho$ y $\eta$ |
+| $g$ | función que da el logaritmo de una razón de sexos a partir de $\log \rho$ y $\eta$ |
 | $A$, $E$, $P$ | homicidios según los anuarios, EEVV y la Policía |
 | $V_t$ | muertes violentas del país según la OMS |
 | $w_{d,t}$ | peso de la unidad en las defunciones del país |

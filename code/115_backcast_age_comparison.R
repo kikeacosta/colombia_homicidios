@@ -2,11 +2,11 @@
 # 115. Does the sex ratio at ages 15-44 improve the model of 65?
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # reads the tables written by 65 (section 5b); fits nothing. compares
-#   S   sex ratio of all ages (the present model)
+#   S   sex ratio of all ages (the main model until December 2026)
 #   Y   15-44 where there are ages, all ages elsewhere
 #   SY  both
 #   SYC both, with intervals that count the deaths that the two ratios share
-#       and the victims of each unit
+#       and the victims of each unit: the main model
 # in the hidden blocks (by block, by unit, with and without the cells read as
 # gross errors, Valle 1959 among them) and in 1966-1978 (Policia, WHO total
 # and the vital statistics of Santander and Norte de Santander, 1974-1975).
@@ -14,7 +14,11 @@
 # the intervals of the change in error come from resampling whole units,
 # because the years of a unit are not independent.
 #
-# outputs  output/tables/backcast_age_scores_{block,unit}.csv
+# the last part compares the main model with homicides registered in the vital
+# statistics that it does not read (scripts 120 and 121).
+#
+# outputs  output/tables/backcast_external_checks.csv
+#          output/tables/backcast_age_scores_{block,unit}.csv
 #          output/tables/backcast_age_1966-1978_{checks,police}.csv
 #          output/tables/backcast_age_{1969_step,bogota_1966-1971}.csv
 #          figures/08_backcast/backcast_age_{error_by_unit,1966-1978}.png
@@ -170,13 +174,32 @@ stopifnot(!anyNA(bog$policia), nrow(bog) == 6)
 write_csv(bog, "output/tables/backcast_age_bogota_1966-1971.csv")
 cat("\n== Bogota, 1966-1971 ==\n"); show(bog, 0)
 
-# 4. figures ====
+# 4. homicides that the model does not read ====
+# a part of the unit (Bogota, Risaralda) or of the convention (Valle 1977:
+# code 148 alone) gives a lower limit, not a value to match
+h <- "data_input/historical/"
+ann <- read_csv(paste0(h, "dane_anuarios_dept_homicidios_1966_1977.csv"), show_col_types = FALSE) |>
+  filter(causa %in% c("148", "149")) |> rename(year = anio) |> summarise(vital = sum(total), .by = c(unidad, year))
+new <- read_csv(paste0(h, "dane_homicidios_1950_1961_nuevos.csv"), show_col_types = FALSE) |>
+  filter(nivel == "departamental") |> transmute(unidad, year = anio, vital = total)
+where <- c("Bogot\u00e1" = "cundinamarca", "Risaralda" = "caldas", "Santander" = "santander", "Norte de Santander" = "norte_de_santander",
+           "Valle del Cauca" = "valle_del_cauca", "Tolima" = "tolima")
+ext <- bind_rows(new, ann) |>
+  mutate(unit = unname(where[unidad]), covers = ifelse(unidad %in% c("Bogot\u00e1", "Risaralda") | (unidad == "Valle del Cauca" & year == 1977), "part", "whole")) |>
+  left_join(rd("homicide_backcast_dept_1915-2019.csv") |> select(unit, year, hom_est, hom_lo90, hom_hi90, hom_policia, hom_anuario_read = hom_anuario), by = c("unit", "year")) |>
+  left_join(rd("homicide_backcast_age_dept_1915-2019.csv") |> filter(model == "S") |> select(unit, year, hom_est_S = hom_est), by = c("unit", "year")) |>
+  mutate(dif_pct = ifelse(covers == "whole", 100 * (hom_est / vital - 1), NA), inside90 = ifelse(covers == "whole", vital >= hom_lo90 & vital <= hom_hi90, vital <= hom_hi90))
+stopifnot(!anyNA(ext$unit), !anyNA(ext$hom_est), nrow(ext) == 14)
+write_csv(ext |> mutate(across(where(is.double) & !any_of("year"), ~ signif(.x, 5))), "output/tables/backcast_external_checks.csv")
+cat("\n== homicides that the model does not read ==\n"); show(ext, 0)
+
+# 5. figures ====
 base <- theme_minimal(base_size = 10) +
   theme(panel.grid.minor = element_blank(), panel.grid.major = element_line(colour = "grey92", linewidth = 0.3), legend.position = "top",
         legend.title = element_blank(), strip.text = element_text(face = "bold", hjust = 0), plot.title = element_text(face = "bold"),
         plot.title.position = "plot", plot.caption = element_text(colour = "grey40", hjust = 0))
-mod_lab <- c(S = "Todas las edades (modelo actual)", SYC = "Todas las edades + 15-44 años")
-mod_col <- c("Todas las edades (modelo actual)" = "#2a78d6", "Todas las edades + 15-44 años" = "#eb6834")
+mod_lab <- c(S = "Todas las edades (modelo anterior)", SYC = "Todas las edades + 15-44 años")
+mod_col <- c("Todas las edades (modelo anterior)" = "#2a78d6", "Todas las edades + 15-44 años" = "#eb6834")
 per_lab <- c("1958-1965 (with ages)" = "1958-1965 (años con edad)", "1979-1984" = "1979-1984", "1985-2010 (with ages)" = "1985-2010")
 f1 <- by_unit |> filter(inputs == "S", national == "known", model %in% names(mod_lab), period %in% names(per_lab)) |>
   mutate(modelo = factor(mod_lab[model], mod_lab), periodo = factor(per_lab[period], per_lab))
@@ -187,12 +210,12 @@ p1 <- ggplot(f1 |> mutate(unit_label = factor(unit_label, ord)), aes(error, unit
   scale_colour_manual(values = mod_col) + scale_shape_manual(values = c(16, 17)) +
   scale_x_continuous(limits = c(0, NA), labels = \(x) paste0(x, " %")) + facet_wrap(~periodo, scales = "free_x") +
   labs(title = "Error al predecir homicidios ocultos, por unidad, con y sin la edad de las defunciones",
-       subtitle = "Error absoluto mediano de los años ocultos. Unidades ordenadas por el error del modelo actual en 1958-1965. La escala cambia entre paneles.",
+       subtitle = "Error absoluto mediano de los años ocultos. Unidades ordenadas por el error del modelo anterior en 1958-1965. La escala cambia entre paneles.",
        x = NULL, y = NULL,
        caption = "Predicción con la razón de sexos de las defunciones, sin homicidios ni Policía en el bloque. Sin las celdas de los anuarios leídas como error (Valle 1959).") + base
 ggsave("figures/08_backcast/backcast_age_error_by_unit.png", p1, w = 11, h = 5.6, bg = "white", dpi = 160)
 
-lin <- c(S = "Todas las edades, con Policía (modelo actual)", SYC = "Todas las edades + 15-44, con Policía", SYw = "Todas las edades + 15-44, sin Policía")
+lin <- c(S = "Todas las edades, con Policía (modelo anterior)", SYC = "Todas las edades + 15-44, con Policía", SYw = "Todas las edades + 15-44, sin Policía")
 g2 <- g |> filter((model %in% c("S", "SYC") & inputs == "SPW") | (model == "SYC" & inputs == "SW")) |>
   mutate(linea = factor(lin[ifelse(inputs == "SW", "SYw", model)], lin))
 two <- c(santander = "Santander", norte_de_santander = "Norte de Santander")
@@ -212,6 +235,6 @@ p2 <- ggplot(f2 |> mutate(panel = factor(panel, lev)), aes(year)) +
   scale_x_continuous(breaks = seq(1966, 1978, 3)) + facet_wrap(~panel, scales = "free_y") +
   guides(colour = guide_legend(nrow = 3), linetype = guide_legend(nrow = 3), shape = guide_legend(nrow = 2)) +
   labs(title = "Homicidios registrados en 1966-1978: estimaciones, Policía y estadísticas vitales",
-       subtitle = "Las tres estimaciones usan el total nacional de la OMS. Banda: intervalo de 90 % de la variante con Policía.", x = NULL, y = NULL,
+       subtitle = "Las tres estimaciones usan el total nacional de la OMS. Banda: intervalo de 90 % del modelo principal (línea naranja continua).", x = NULL, y = NULL,
        caption = "Estadísticas vitales: OMS para Colombia; anuarios de Santander y de Norte de Santander 1974-1975 (homicidio, intervención legal e intención ignorada).") + base
 ggsave("figures/08_backcast/backcast_age_1966-1978.png", p2, w = 11, h = 5, bg = "white", dpi = 160)

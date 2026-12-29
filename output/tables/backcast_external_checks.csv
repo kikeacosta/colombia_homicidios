@@ -1,0 +1,15 @@
+unidad,year,vital,unit,covers,hom_est,hom_lo90,hom_hi90,hom_policia,hom_anuario_read,hom_est_S,dif_pct,inside90
+Valle del Cauca,1959,995,valle_del_cauca,whole,831.12,610.94,1125.8,NA,52,925.63,-16.47,TRUE
+Tolima,1961,420,tolima,whole,489.52,413,579.39,NA,NA,543.07,16.553,TRUE
+Bogotá,1966,327,cundinamarca,part,494.01,406.85,599.43,812,NA,519.74,NA,TRUE
+Bogotá,1967,334,cundinamarca,part,572.01,458.51,712.83,995,NA,610.37,NA,TRUE
+Bogotá,1968,402,cundinamarca,part,724.66,570.87,918.36,1311,NA,769.52,NA,TRUE
+Bogotá,1969,484,cundinamarca,part,557.42,423.69,732.13,623,NA,591.4,NA,TRUE
+Bogotá,1970,595,cundinamarca,part,692.59,517.85,924.36,736,NA,720.11,NA,TRUE
+Bogotá,1971,663,cundinamarca,part,741.98,553.56,991.87,769,NA,767.7,NA,TRUE
+Risaralda,1972,149,caldas,part,409.56,306.83,545.35,372,NA,452.16,NA,TRUE
+Santander,1974,482,santander,whole,509.65,404.12,640.88,358,NA,467.14,5.7366,TRUE
+Santander,1975,463,santander,whole,502.33,401.58,626.59,383,NA,484.02,8.494,TRUE
+Norte de Santander,1974,301,norte_de_santander,whole,251.7,189.73,332.68,233,NA,246.02,-16.379,TRUE
+Norte de Santander,1975,241,norte_de_santander,whole,218.92,166.84,286.34,198,NA,216.98,-9.1621,TRUE
+Valle del Cauca,1977,551,valle_del_cauca,part,659.27,537.68,806.95,592,NA,657.74,NA,TRUE
