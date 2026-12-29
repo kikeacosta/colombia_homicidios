@@ -332,6 +332,15 @@ f_sp <- G("department_deaths_clean_v06_territories_split.csv")
 ag <- read_any(f_ag, ";") |> mutate(cod = dep_cod(str_replace_all(department, "_", " ")))
 sp <- read_any(f_sp, ";") |> mutate(cod = dep_cod(str_replace_all(department, "_", " ")))
 stopifnot(!any(is.na(ag$cod)), !any(is.na(sp$cod)))
+# 1945: the yearbook of 1945 prints the deaths of the two Santanderes exchanged; those of 1947-1949 give them corrected
+fix_santanderes <- function(d) {
+  a <- which(d$year == 1945 & d$cod == "54"); b <- which(d$year == 1945 & d$cod == "68")
+  stopifnot(length(a) == 1, length(b) == 1, d$total[a] == 12300, d$total[b] == 7799)
+  d$cod[c(a, b)] <- c("68", "54")
+  d$data_flag_dane_note[c(a, b)] <- NA; d$data_flag_collaborator_note[c(a, b)] <- NA
+  d
+}
+ag <- fix_santanderes(ag); sp <- fix_santanderes(sp)
 pool <- ag |> filter(cod == "TN", data_available == 1, !is.na(total)) |>
   select(anio = year, ptot = total, M = existent_intendencias_and_comisarias_per_year)
 pool$members <- lapply(pool$M, \(m) if (is.na(m)) character() else dep_cod(str_split(m, ", ")[[1]]))
@@ -351,6 +360,7 @@ mk_dep <- function(d, file) {
               calidad = if_else(imp, "imputada_por_la_fuente", "observada"),
               cobertura = if_else(par, "parcial", "completa"),
               nota = cat_note(flag_note(data_flag_dane_note, data_flag_collaborator_note),
+                              if_else(year == 1945 & cod %in% c("54", "68"), "el anuario de 1945 intercambia Santander y Norte de Santander; cifra corregida según los de 1947-1949", NA),
                               if_else(cod == "TN", "unidad agrupada tal como se publica; no se divide", NA), hist_nota(cod, year)))
 }
 sp_l <- mk_dep(sp, f_sp) |> left_join(mem_long, by = c("cod", "anio")) |>
