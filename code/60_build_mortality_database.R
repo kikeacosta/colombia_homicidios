@@ -336,7 +336,7 @@ stopifnot(!any(is.na(ag$cod)), !any(is.na(sp$cod)))
 fix_santanderes <- function(d) {
   a <- which(d$year == 1945 & d$cod == "54"); b <- which(d$year == 1945 & d$cod == "68")
   stopifnot(length(a) == 1, length(b) == 1, d$total[a] == 12300, d$total[b] == 7799)
-  d$cod[c(a, b)] <- c("68", "54")
+  d$cod[c(a, b)] <- c("68", "54"); d$department[c(a, b)] <- d$department[c(b, a)]   # the name goes with the code
   d$data_flag_dane_note[c(a, b)] <- NA; d$data_flag_collaborator_note[c(a, b)] <- NA
   d
 }
