@@ -4,9 +4,12 @@
 # the 15 stable units of 65, in the years with deaths by age:
 #   1923-1931  anuarios (rows copied from another year or without age left out)
 #   1943-1944  anuarios, all causes (chapter 0)
+#   1957       estimated: January-September published by age, the rest of the
+#              year distributed (13 % of the deaths; dane_defunciones_1957_
+#              estimacion_support). 65 leaves it out with BACKCAST_1957=0
 #   1958-1978  anuarios and boletines, four files
 #   1979-2019  EEVV microdata by municipality and age (02)
-# there are no deaths by department and age in 1932-1942 and 1945-1957.
+# there are no deaths by department and age in 1932-1942 and 1945-1956.
 #
 # checks   ages add up to the printed total of each row; units add up to the
 #          printed national total, all ages and 15-44; all ages of the panel
@@ -39,11 +42,12 @@ rd <- function(f) read_csv(paste0(h_dir, f), show_col_types = FALSE,
                            col_types = cols(cod_dpto = "c", data_flag = "c", note = "c", .default = "?")) |> suppressWarnings()
 a23 <- rd("dane_defunciones_1923_1931_departamento_sexo_edad.csv") |> mutate(src = "1923-1931")
 a43 <- rd("dane_defunciones_1943_1944_secciones_sexo_edad_capitulo.csv") |> filter(chapter == 0) |> mutate(src = "1943-1944")
+a57 <- rd("dane_defunciones_1957_estimacion_secciones_sexo_edad.csv") |> mutate(src = "1957 (estimated in part)")
 a58 <- rd("dane_defunciones_1958_1964_secciones_sexo_edad.csv") |> mutate(src = "1958-1964")
 a65 <- rd("dane_defunciones_1965_1967_secciones_sexo_edad.csv") |> mutate(src = "1965-1967")
 a68 <- rd("dane_defunciones_1968_1969_secciones_sexo_edad.csv") |> mutate(src = "1968-1969")
 a70 <- rd("dane_defunciones_1970_1978_cuadro11_secciones_edad.csv") |> mutate(src = "1970-1978")
-raw <- bind_rows(a23, a43, a58, a65, a68, a70) |>
+raw <- bind_rows(a23, a43, a57, a58, a65, a68, a70) |>
   select(src, year, dep = unit, cod_dpto, age, male, female, any_of("data_flag")) |>
   mutate(across(c(male, female), as.numeric), data_flag = replace_na(data_flag, ""),
          nat = cod_dpto %in% "00")
