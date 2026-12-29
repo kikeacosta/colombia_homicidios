@@ -21,6 +21,8 @@ check,year,sex,printed,computed,dif,dep,sr_ratio,dif_pct
 "departments against the national total, all ages",1943,female,80281,80281,0,NA,NA,0
 "departments against the national total, all ages",1944,male,83879,83879,0,NA,NA,0
 "departments against the national total, all ages",1944,female,78444,78444,0,NA,NA,0
+"departments against the national total, all ages",1957,male,91231,91231,0,NA,NA,0
+"departments against the national total, all ages",1957,female,82642,82642,0,NA,NA,0
 "departments against the national total, all ages",1958,male,91935,91935,0,NA,NA,0
 "departments against the national total, all ages",1958,female,81759,81759,0,NA,NA,0
 "departments against the national total, all ages",1959,male,92460,92460,0,NA,NA,0
@@ -85,6 +87,8 @@ check,year,sex,printed,computed,dif,dep,sr_ratio,dif_pct
 "departments against the national total, 15-44",1943,female,14334,14334,0,NA,NA,0
 "departments against the national total, 15-44",1944,male,14005,14005,0,NA,NA,0
 "departments against the national total, 15-44",1944,female,13979,13979,0,NA,NA,0
+"departments against the national total, 15-44",1957,male,13618,13618,0,NA,NA,0
+"departments against the national total, 15-44",1957,female,10869,10869,0,NA,NA,0
 "departments against the national total, 15-44",1958,male,14179,14179,0,NA,NA,0
 "departments against the national total, 15-44",1958,female,10787,10787,0,NA,NA,0
 "departments against the national total, 15-44",1959,male,12998,12998,0,NA,NA,0
@@ -139,9 +143,7 @@ ages against the total of the row,1969,female,0,1,1,Guainía,NA,Inf
 "panel against the deaths of 65, all ages",2011,both,29132,29134,2,antioquia,1.0001187366421276,0.0068653027598517095
 "panel against the deaths of 65, all ages",2012,both,29023,29027,4,antioquia,1.0002404713237947,0.013782172759535541
 "panel against the deaths of 65, all ages",2013,both,28481,28482,1,antioquia,1.0000625625625625,0.0035111126716056316
-"panel against the deaths of 65, all ages",1943,both,5335,5335,0,atlantico,0.9718971535350007,0
 "panel against the deaths of 65, all ages",1958,both,5633,5634,1,atlantico,1.000345065562457,0.017752529735487306
-"panel against the deaths of 65, all ages",1944,both,8671,8671,0,bolivar,1.0009245226569359,0
 "panel against the deaths of 65, all ages",1958,both,6873,6874,1,bolivar,1.000865053443312,0.014549687181725593
 "panel against the deaths of 65, all ages",1988,both,7885,7886,1,bolivar,1.0002239140170175,0.012682308180088777
 "panel against the deaths of 65, all ages",1995,both,8321,8322,1,bolivar,1.0002118195297607,0.012017786323759164
@@ -155,7 +157,6 @@ ages against the total of the row,1969,female,0,1,1,Guainía,NA,Inf
 "panel against the deaths of 65, all ages",2007,both,14652,14653,1,caldas,1.0001161035643795,0.006825006825006825
 "panel against the deaths of 65, all ages",1958,both,7958,7959,1,cauca,1.0002462447672988,0.012565971349585323
 "panel against the deaths of 65, all ages",2003,both,4576,4578,2,cauca,1.0007135212272564,0.043706293706293704
-"panel against the deaths of 65, all ages",1943,both,22669,22669,0,cundinamarca,0.9998235322393847,0
 "panel against the deaths of 65, all ages",1958,both,24382,24379,-3,cundinamarca,1.0007462837406276,-0.012304158805676318
 "panel against the deaths of 65, all ages",1985,both,32222,32238,16,cundinamarca,0.99951255403099,0.04965551486561976
 "panel against the deaths of 65, all ages",1986,both,27579,27601,22,cundinamarca,0.9999697046534536,0.07977084013198447
@@ -168,7 +169,6 @@ ages against the total of the row,1969,female,0,1,1,Guainía,NA,Inf
 "panel against the deaths of 65, all ages",1996,both,3511,3512,1,huila,0.9993468321358588,0.028481913984619765
 "panel against the deaths of 65, all ages",2007,both,5196,5197,1,huila,0.9995194617972128,0.01924557351809084
 "panel against the deaths of 65, all ages",1958,both,4250,4253,3,magdalena,1.0013321492007106,0.07058823529411765
-"panel against the deaths of 65, all ages",1943,both,8475,8475,0,narino,1.0047372341461402,0
 "panel against the deaths of 65, all ages",1958,both,9349,9347,-2,narino,0.999584803819805,-0.02139266231682533
 "panel against the deaths of 65, all ages",2004,both,5553,5554,1,narino,0.999589995899959,0.018008283810552854
 "panel against the deaths of 65, all ages",2005,both,3873,3874,1,narino,1.000462748727441,0.025819777949909632
@@ -179,7 +179,6 @@ ages against the total of the row,1969,female,0,1,1,Guainía,NA,Inf
 "panel against the deaths of 65, all ages",1958,both,11333,11336,3,santander,1.0001449781509268,0.026471366804906027
 "panel against the deaths of 65, all ages",2007,both,9755,9756,1,santander,1.0001798237727026,0.010251153254741158
 "panel against the deaths of 65, all ages",1929,both,1293,1189,-104,territorios,0.9627255106605039,-8.043310131477185
-"panel against the deaths of 65, all ages",1943,both,3283,3283,0,territorios,0.9975544931625626,0
 "panel against the deaths of 65, all ages",1958,both,4556,4560,4,territorios,0.9980979553019497,0.08779631255487269
 "panel against the deaths of 65, all ages",1969,both,7057,7056,-1,territorios,1.0003106554830692,-0.014170327334561429
 "panel against the deaths of 65, all ages",1985,both,8191,8197,6,territorios,1.0001071588659671,0.07325112928824319
@@ -201,13 +200,11 @@ ages against the total of the row,1969,female,0,1,1,Guainía,NA,Inf
 "panel against the deaths of 65, all ages",2011,both,11761,11762,1,territorios,1.000134210173131,0.008502678343678259
 "panel against the deaths of 65, all ages",2012,both,11851,11852,1,territorios,1.0001317523056652,0.00843810648890389
 "panel against the deaths of 65, all ages",2015,both,12581,12582,1,territorios,1.0001293493726555,0.007948493760432399
-"panel against the deaths of 65, all ages",1944,both,10545,10545,0,tolima,0.9962061691108123,0
 "panel against the deaths of 65, all ages",1958,both,11655,11657,2,tolima,0.9999667489800271,0.01716001716001716
 "panel against the deaths of 65, all ages",1997,both,6337,6338,1,tolima,1.000267594327,0.015780337699226762
 "panel against the deaths of 65, all ages",2003,both,7025,7026,1,tolima,0.9996644295302014,0.014234875444839857
 "panel against the deaths of 65, all ages",2005,both,7176,7180,4,tolima,1.0009501187648455,0.055741360089186176
 "panel against the deaths of 65, all ages",2006,both,7145,7146,1,tolima,0.9996652159357213,0.013995801259622114
-"panel against the deaths of 65, all ages",1944,both,14482,14482,0,valle_del_cauca,1.0027791906897687,0
 "panel against the deaths of 65, all ages",1958,both,19327,19328,1,valle_del_cauca,1.0000934841544358,0.00517410875976613
 "panel against the deaths of 65, all ages",1997,both,21394,21395,1,valle_del_cauca,0.999882200494758,0.004674207721791156
 "panel against the deaths of 65, all ages",2004,both,24324,24326,2,valle_del_cauca,1.0001343544269783,0.0082223318533136

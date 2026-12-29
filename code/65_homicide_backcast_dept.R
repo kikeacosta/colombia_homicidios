@@ -29,7 +29,9 @@
 #            logit(H_eevv / D)    = eta + e               (1979-2019, near exact)
 #            logit(H_policia / D) = eta + beta + e        (1962-1997)
 #          plus one national observation that links the units:
-#            logit(V_who / D_nat) = logit(sum_d w_d invlogit(eta_d)) + e   (1966-1977)
+#            logit(V_nat / D_nat) = logit(sum_d w_d invlogit(eta_d)) + e   (1950, 1966-1977)
+#          1950 is the total printed in the yearbook of 1951-52: there is no
+#          table by department for that year.
 #          the WHO series is the national vital statistics by cause. in
 #          1953-65 it is the sum of the anuario counts already in the model,
 #          so it is used only in 1966-1977 (nine years with cause detail),
@@ -50,9 +52,20 @@
 #          flattened. a transitory white-noise part of eta was tried instead
 #          and its variance was estimated at zero.
 #
+# counts of a part of a unit  Bogota (1934-35, 1937, 1941-45, 1950, 1966-71) and
+#          Risaralda (1972) have homicides in yearbooks of their own, in years
+#          when the rest of their unit has none. the count is divided by the
+#          share of the part in the homicides of the unit, which is known in
+#          other years and follows a random walk (logit scale) in between; the
+#          uncertainty of the share goes into the variance of the cell. the
+#          errors of the share in consecutive years are almost the same error,
+#          so their variance is multiplied by the number of years in the run.
+#          these cells inform the model but are never used as truth in the
+#          validation. Santander and Norte de Santander 1974-75 are whole units.
+#
 # ages 15-44  since December 2026 the model also reads the sex ratio of the
 #          deaths at ages 15-44 (panel of 114: 1923-31, 1943-44 and from
-#          1958), with the same identity:
+#          1957), with the same identity:
 #            log(Dm / Df)[15-44] = g(rho_y_t + u_y, k eta) + e
 #          k turns the share of homicides in all deaths into their share in
 #          the deaths of 15-44: the part of the victims that are 15-44 (a,
@@ -72,7 +85,7 @@
 #          own. it is compared there with
 #            S    all ages only (the main model until December 2026)
 #            Y    15-44 where there are ages, all ages where there are none
-#                 (1915-22, 1932-42, 1945-57)
+#                 (1915-22, 1932-42, 1945-56)
 #            SY   both ratios, taken as independent
 #          in tables of their own (homicide_backcast_age_*), read by 115.
 #
@@ -109,6 +122,10 @@
 #
 # inputs   data_input/historical/col_gap_analysis_*  (deaths, homicides, pop)
 #          data_input/historical/Homicidio 1962-2002 por depto de Policia_v1.xlsx
+#          data_input/historical/dane_homicidios_1950_1961_nuevos.csv  (121)
+#          data_input/historical/dane_bogota_homicidios_1925_1961.csv  (121)
+#          data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv (120)
+#          data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
 #          data_input/reference/who_violent_age_colombia_1953-1977.csv
 #          output/deaths_pop_munic_1985_2023.csv.gz
 #          data_inter/deaths_munic_1979-2023.rds  (1979-1984; optional)
@@ -123,6 +140,7 @@
 #          output/tables/homicide_backcast_police_bias.csv
 #          output/tables/homicide_backcast_gap_information.csv
 #          output/tables/homicide_backcast_national.csv
+#          output/tables/homicide_backcast_new_counts.csv  (each new count, hidden and predicted)
 #          output/tables/homicide_backcast_age_{parameters,validation_predictions,
 #          dept_1915-2019,gap_readings}.csv, the comparison of the four variants
 #          figures/08_backcast/*.png
@@ -139,7 +157,11 @@ yrs <- 1915:2019
 pi_m <- 0.90 # male share of homicides (0.87-0.92 in anuarios and EEVV)
 s_e <- 0.03 # sd of the EEVV observation of eta (near exact by construction)
 pol_years <- 1962:1997 # the Policia series is used up to the 1998 certificate
-who_years <- 1966:1977 # WHO national violent deaths as a constraint (see header)
+who_years <- c(1950, 1966:1977) # national violent deaths as a constraint: DANE 1950, WHO the rest (see header)
+# the ages of 1957 by department are estimated for 13 % of the deaths (114).
+# with them the median error in the hidden block 1954-65 goes from 20 % to
+# 17 % (lower rmse in 10 of 15 units). BACKCAST_1957=0 leaves them out
+use_1957 <- Sys.getenv("BACKCAST_1957", "1") == "1"
 s_w <- 0.05 # sd of the WHO national observation (log share), fixed
 s_out <- 1.5 # extra sd of an anuario cell that is a gross error (log scale), fixed
 s_jump <- 1 # extra sd of eta in a year with a jump (log scale), fixed
@@ -217,13 +239,23 @@ dth_c <- read_delim(paste0(h_dir, "col_gap_analysis_1920_1985_department_deaths_
                     delim = ";", show_col_types = FALSE) |>
   transmute(dep = norm_name(department), year, d = total, dm = male, df = female) |>
   filter(!is.na(d), d > 0, !(dep == "bogota" & year <= 1961)) |>
-  mutate(unit = unname(unit_map[dep]))
-stopifnot(!anyNA(dth_c$unit))
+  # the yearbook of 1945 prints the deaths of the two Santanderes exchanged:
+  # those of 1947, 1948 and 1949 give 12,300 to Santander and 7,799 to Norte
+  mutate(dep = case_when(year == 1945 & dep == "santander" ~ "norte_de_santander",
+                         year == 1945 & dep == "norte_de_santander" ~ "santander", TRUE ~ dep),
+         unit = unname(unit_map[dep]))
+stopifnot(!anyNA(dth_c$unit), dth_c$d[dth_c$dep == "santander" & dth_c$year == 1945] == 12300)
 
 # homicides 1923-1965, anuarios (1943-45 are "violent and accidental deaths").
 # a unit-year is kept only if every component with deaths that year reports.
+hom_new <- read_csv(paste0(h_dir, "dane_homicidios_1950_1961_nuevos.csv"), show_col_types = FALSE)
 hom_c <- read_csv(paste0(h_dir, "col_gap_analysis_1920_1985_department_homicides_clean_v02.csv"), show_col_types = FALSE) |>
   transmute(dep = norm_name(department), year, hh = total) |>
+  # Valle 1959 (995, not the misprinted 52) and Tolima 1961 (420): script 121
+  rows_upsert(hom_new |> filter(nivel == "departamental") |> transmute(dep = norm_name(unidad), year = anio, hh = total), by = c("dep", "year")) |>
+  # Narino 1927 (12), missing in the series
+  rows_upsert(read_csv(paste0(h_dir, "dane_muertes_violentas_1915_1930_departamento_sexo.csv"), show_col_types = FALSE) |>
+                filter(group == "homicide", year == 1927, cod_dpto == "52") |> summarise(hh = sum(total)) |> mutate(dep = "narino", year = 1927), by = c("dep", "year")) |>
   filter(!is.na(hh), !(year %in% 1943:1945)) |>
   mutate(dep = case_when(dep == "cundinamarca_sin_bogota" ~ "cundinamarca",
                          dep == "bogota" & year <= 1961 ~ "cundinamarca",
@@ -336,9 +368,70 @@ pan <- pan |>
   ungroup()
 say("partial years:", paste(with(filter(pan, partial), paste(unit, year)), collapse = "; "))
 
+# homicides in the yearbooks of single departments ------
+# 148 homicide + 149 undetermined intent, the convention of the EEVV; 149 does
+# not exist before 1968. Valle 1977 prints 148 alone and is not used
+own <- read_csv(paste0(h_dir, "dane_anuarios_dept_homicidios_1966_1977.csv"), show_col_types = FALSE) |>
+  filter(causa != "total") |>
+  summarise(h = sum(total), has149 = "149" %in% causa, .by = c(unidad, anio)) |>
+  filter(has149 | anio < 1968) |>
+  transmute(dep = norm_name(unidad), year = anio, h)
+whole <- own |> filter(dep %in% c("santander", "norte_de_santander")) |> transmute(unit = dep, year, h_own = h)
+stopifnot(nrow(own) == 11, nrow(whole) == 4)
+pan <- pan |> left_join(whole, by = c("unit", "year")) |> mutate(h_anu = coalesce(h_anu, h_own)) |> select(-h_own)
+# the parts: Bogota (1934-61 from the yearbooks of the city, without 1948, when
+# 343 deaths by firearm were counted as accidents) and Risaralda
+bog <- read_csv(paste0(h_dir, "dane_bogota_homicidios_1925_1961.csv"), show_col_types = FALSE) |>
+  filter(anio >= 1934, anio != 1948) |> transmute(dep = "bogota", year = anio, h = homicidios)
+bog65 <- read_csv(paste0(h_dir, "col_gap_analysis_1920_1985_department_homicides_clean_v02.csv"), show_col_types = FALSE) |>
+  transmute(dep = norm_name(department), year, h = total) |> filter(dep == "bogota", year %in% 1962:1965, !is.na(h))
+part_unit <- c(bogota = "cundinamarca", risaralda = "caldas")
+part_cod <- c(bogota = "11", risaralda = "66")
+part_eevv <- bind_rows(
+  sh |> summarise(h = sum(dx_v), .by = c(cod_dpto, year)),
+  if (has_7984) read_rds(f_7984) |> filter(year %in% 1979:1984) |> mutate(cod_dpto = sprintf("%02d", as.integer(cod_dpto))) |> summarise(h = sum(dx_v), .by = c(cod_dpto, year))
+) |> filter(cod_dpto %in% part_cod) |> transmute(dep = names(part_cod)[match(cod_dpto, part_cod)], year, h)
+parts <- bind_rows(bog, bog65, own |> filter(dep %in% names(part_unit)), part_eevv) |>
+  filter(h > 0) |> # the 1979 microdata lack Caldas and Risaralda
+  mutate(unit = unname(part_unit[dep])) |>
+  left_join(pan |> transmute(unit, year, d, h_unit = coalesce(h_eevv, h_anu)), by = c("unit", "year"))
+stopifnot(!any(duplicated(parts[c("dep", "year")])), all(parts$h < parts$h_unit, na.rm = TRUE))
+# share of the part in the homicides of its unit: random walk on the logit
+# scale plus an error, both variances by maximum likelihood; mean and sd of
+# every year given all the years with a share
+share_rw <- function(z) {
+  k <- z |> filter(!is.na(h_unit)) |> arrange(year)
+  y <- qlogis(k$h / k$h_unit)
+  v <- 1 / k$h + 1 / (k$h_unit - k$h)
+  D <- abs(outer(k$year, k$year, "-"))
+  M <- outer(k$year, k$year, pmin) - min(k$year)
+  n <- length(y)
+  cv <- function(p) exp(p[1]) * M + diag(exp(p[2]) + v) + 100 # diffuse level in the first year
+  nll <- function(p) { L <- chol(cv(p)); e <- backsolve(L, y - mean(y), transpose = TRUE); sum(log(diag(L))) + 0.5 * sum(e^2) }
+  p <- optim(c(log(0.01), log(0.01)), nll)$par
+  Ci <- solve(cv(p))
+  at <- z$year[is.na(z$h_unit)]
+  # the walk runs both ways from the first year with a share
+  c0 <- outer(at, k$year, function(a, b) ifelse(a > min(k$year), pmin(a, b) - min(k$year), 0)) * exp(p[1]) + 100
+  v0 <- abs(at - min(k$year)) * exp(p[1]) + 100
+  tibble(year = at, m = drop(mean(y) + c0 %*% Ci %*% (y - mean(y))), s = sqrt(pmax(v0 - rowSums((c0 %*% Ci) * c0), 0) + exp(p[2])), s_step = exp(p[1] / 2), s_err = exp(p[2] / 2))
+}
+part_obs <- parts |> group_by(dep) |> group_modify(~ .x |> filter(is.na(h_unit)) |> left_join(share_rw(.x), by = "year")) |> ungroup() |>
+  arrange(dep, year) |>
+  mutate(run = cumsum(c(TRUE, diff(year) > 1 | dep[-1] != dep[-n()]))) |>
+  mutate(share = plogis(m), s_log = (1 - share) * s, n_run = n(), .by = run) |>
+  mutate(h_part = h / share, q_part = 1 / h + n_run * s_log^2)
+cat("\n== parts of a unit: count, share in the unit and implied count of the unit ==\n")
+print(as.data.frame(part_obs |> transmute(dep, unit, year, h, share = round(share, 3), sd_log = round(s_log, 3), n_run, h_part = round(h_part), sd_step = round(s_step, 3), sd_err = round(s_err, 3))), row.names = FALSE)
+stopifnot(nrow(part_obs) == 16, !anyNA(part_obs$h_part))
+pan <- pan |> left_join(part_obs |> select(unit, year, h_part, q_part), by = c("unit", "year"))
+stopifnot(all(is.na(pan$h_part) | (is.na(pan$h_anu) & is.na(pan$h_eevv))))
+
 # national share of violent deaths and national non-violent sex ratio ------
 who_v <- read_csv("data_input/reference/who_violent_age_colombia_1953-1977.csv", show_col_types = FALSE) |>
   summarise(v_who = sum(Deaths1), .by = Year) |> rename(year = Year)
+v_nat <- bind_rows(who_v |> rename(v_nat = v_who), hom_new |> filter(nivel == "nacional") |> transmute(year = anio, v_nat = total))
+stopifnot(!any(duplicated(v_nat$year)))
 nat <- pan |>
   # the denominators of the counts use only the units that have the count.
   # they go first: after `d = sum(d)` d is the total of the country
@@ -348,13 +441,14 @@ nat <- pan |>
             h_anu = sum(h_anu, na.rm = TRUE), h_eevv = sum(h_eevv, na.rm = TRUE),
             d = sum(d, na.rm = TRUE), d_adj = sum(d_adj), pop = sum(pop), .by = year) |>
   left_join(who_v, by = "year") |>
+  left_join(v_nat, by = "year") |>
   left_join(pol_nat, by = "year")
 # `out`: years whose homicides are not used (the hidden blocks of 5b)
 add_rho <- function(nat, out = NULL) nat |>
   mutate(
     v_share = case_when(year %in% out ~ NA_real_,
                         h_eevv > 0 ~ h_eevv / d_eevv_cov, # 1979 lacks two units
-                        !is.na(v_who) ~ v_who / d,
+                        !is.na(v_nat) ~ v_nat / d,
                         n_anu >= 8 ~ h_anu / d_anu_cov,
                         TRUE ~ NA_real_),
     v_share = approx(year[!is.na(v_share)], v_share[!is.na(v_share)], year, rule = 2)$y,
@@ -371,8 +465,9 @@ md <- pan |>
   mutate(
     y_sr = ifelse(!is.na(dm) & dm > 0 & df > 0, log(dm / df), NA),
     q_sr = 1 / dm + 1 / df,
-    y_a = ifelse(!is.na(h_anu) & h_anu > 0 & h_anu < d, lk(h_anu / d), NA),
-    q_a = q_lk(h_anu, d),
+    y_t = ifelse(!is.na(h_anu) & h_anu > 0 & h_anu < d, lk(h_anu / d), NA), # count of the whole unit: the only one used as truth
+    y_a = ifelse(is.na(h_part), y_t, lk(h_part / d)),
+    q_a = ifelse(is.na(h_part), q_lk(h_anu, d), q_part),
     y_e = ifelse(!is.na(h_eevv) & h_eevv > 0 & h_eevv < d, lk(h_eevv / d), NA),
     q_e = q_lk(h_eevv, d),
     y_p = ifelse(year %in% pol_years & !is.na(h_pol) & h_pol > 0 & h_pol < d_adj, lk(h_pol / d_adj), NA),
@@ -380,12 +475,12 @@ md <- pan |>
   ) |>
   # national WHO observation (the same value in every row of the year) and
   # the weight of each unit in the national deaths
-  left_join(nat |> transmute(year, y_w = ifelse(year %in% who_years & !is.na(v_who), lk(v_who / d_adj), NA)), by = "year") |>
+  left_join(nat |> transmute(year, y_w = ifelse(year %in% who_years & !is.na(v_nat), lk(v_nat / d_adj), NA)), by = "year") |>
   mutate(w = d_adj / sum(d_adj), .by = year) |>
   arrange(unit, year)
 stopifnot(nrow(md) == length(yrs) * n_distinct(md$unit), all(md$year == rep(yrs, n_distinct(md$unit))))
-say("unit-years with: sex ratio", sum(!is.na(md$y_sr)), "| anuario homicides", sum(!is.na(md$y_a)),
-    "| Policia", sum(!is.na(md$y_p)), "| EEVV", sum(!is.na(md$y_e)), "| years with WHO:", n_distinct(md$year[!is.na(md$y_w)]))
+say("unit-years with: sex ratio", sum(!is.na(md$y_sr)), "| anuario homicides", sum(!is.na(md$y_t)), "| part of the unit", sum(!is.na(md$h_part)),
+    "| Policia", sum(!is.na(md$y_p)), "| EEVV", sum(!is.na(md$y_e)), "| years with a national total:", n_distinct(md$year[!is.na(md$y_w)]))
 
 # deaths at ages 15-44 (114) ------
 f_age <- "output/tables/deaths_15_44_unit_year_1923-2019.csv"
@@ -398,6 +493,7 @@ if (has_age) {
   vic <- read_csv("output/tables/homicide_share_15_44_national.csv", show_col_types = FALSE)
   fill <- function(x, year) approx(year[is.finite(x)], x[is.finite(x)], year, rule = 2)$y
   age_p <- read_csv(f_age, show_col_types = FALSE) |>
+    filter(use_1957 | year != 1957) |>
     # the 1979 microdata lack two departments (see `short` above)
     semi_join(md |> filter(!is.na(d), year < 1979 | !is.na(h_eevv)), by = c("unit", "year"))
   # the national series of 15-44; `out`: years whose homicides are not used
@@ -843,10 +939,11 @@ one_run <- function(j) {
   has_pol <- any(!is.na(md$y_p[inb]))
   if (vv$use_pol && !has_pol) return(NULL)
   dat <- if (vv$offset) md else md0
-  truth <- ifelse(is.na(dat$y_e), dat$y_a, dat$y_e)
+  truth <- ifelse(is.na(dat$y_e), dat$y_t, dat$y_e)
   q_truth <- ifelse(is.na(dat$y_e), dat$q_a, dat$q_e)
   dat$y_a[inb] <- NA
   dat$y_e[inb] <- NA
+  dat$y_w[inb] <- NA # 1950
   if (!vv$use_sr) dat$y_sr[inb] <- dat$y_y[inb] <- NA
   if (!vv$use_pol) dat$y_p[inb] <- NA
   # national total of the hidden homicides, year by year, through the
@@ -923,14 +1020,14 @@ est <- md |>
     hom_est = h_est * d_adj, hom_lo = h_lo * d_adj, hom_hi = h_hi * d_adj,
     rate_est = 1e5 * hom_est / pop, rate_lo = 1e5 * hom_lo / pop, rate_hi = 1e5 * hom_hi / pop,
     sr_nonviolent = exp(rho + u),
-    sources = paste0(ifelse(!is.na(y_sr), "S", ""), ifelse(!is.na(y_a), "A", ""),
+    sources = paste0(ifelse(!is.na(y_sr), "S", ""), ifelse(!is.na(y_t), "A", ""), ifelse(!is.na(h_part), "B", ""), # B: count of a part of the unit
                      ifelse(!is.na(y_p), "P", ""), ifelse(!is.na(y_e), "E", "")),
     sources = ifelse(sources == "", "none", sources)
   )
 
 est |>
   transmute(unit, unit_label = unit_lab[unit], year, deaths_reg = d, deaths_adj = d_adj, partial_year = partial,
-            pop, sex_ratio_deaths = exp(y_sr), sex_ratio_15_44 = exp(y_y), sr_nonviolent, hom_anuario = h_anu,
+            pop, sex_ratio_deaths = exp(y_sr), sex_ratio_15_44 = exp(y_y), sr_nonviolent, hom_anuario = h_anu, hom_from_part = h_part,
             hom_policia = h_pol, hom_eevv = h_eevv, sources, share_est = h_est, share_lo90 = h_lo,
             share_hi90 = h_hi, hom_est, hom_lo90 = hom_lo, hom_hi90 = hom_hi, rate_est,
             rate_lo90 = rate_lo, rate_hi90 = rate_hi, sd_log_share = sd_eta,
@@ -940,6 +1037,34 @@ est |>
             police_bias_log = ifelse(year %in% pol_years, log(il(eta + beta) / il(eta)), NA),
             police_bias_sd = ifelse(year %in% pol_years, sd_beta, NA)) |>
   write_csv("output/tables/homicide_backcast_dept_1915-2019.csv")
+
+# the counts added in December 2026, each one hidden and predicted from the rest
+# (runs of consecutive years together), and Valle 1977, which is not read
+new_c <- bind_rows(
+  tibble(unit = c("valle_del_cauca", "tolima"), year = c(1959, 1961), count = "whole unit"),
+  whole |> transmute(unit, year, count = "whole unit"),
+  part_obs |> transmute(unit, year, count = paste("part of the unit:", dep), n_part = h)
+) |> arrange(unit, year) |> mutate(run = cumsum(c(TRUE, diff(year) > 1 | unit[-1] != unit[-n()])))
+new_chk <- bind_rows(lapply(unique(new_c$run), function(r) {
+  z <- new_c |> filter(run == r)
+  dat <- md
+  dat$y_a[paste(dat$unit, dat$year) %in% paste(z$unit, z$year)] <- NA
+  run_model(dat, fit1$par, smooth = TRUE) |> inner_join(z, by = c("unit", "year"))
+})) |>
+  left_join(est |> select(unit, year, d_adj, h_anu, h_part, hom_est, hom_lo, hom_hi, h_pol), by = c("unit", "year")) |>
+  transmute(unit, year, count, n_part, hom_count = coalesce(h_anu, h_part), hom_hidden = il(eta) * d_adj,
+            hidden_lo90 = il(eta - z90 * sd_eta) * d_adj, hidden_hi90 = il(eta + z90 * sd_eta) * d_adj,
+            dif_pct = 100 * (hom_hidden / hom_count - 1), hom_est, hom_lo90 = hom_lo, hom_hi90 = hom_hi, hom_policia = h_pol)
+dat <- md; dat$y_w[dat$year == 1950] <- NA; dat$y_a[dat$year == 1950] <- NA
+new_nat <- run_model(dat, fit1$par, smooth = TRUE) |> left_join(md |> select(unit, year, d_adj), by = c("unit", "year")) |>
+  filter(year == 1950) |> summarise(hom_hidden = sum(il(eta) * d_adj)) |>
+  mutate(unit = "Colombia", year = 1950, count = "whole country", hom_count = nat$v_nat[nat$year == 1950], dif_pct = 100 * (hom_hidden / hom_count - 1), hom_est = sum(est$hom_est[est$year == 1950]))
+v77 <- est |> filter(unit == "valle_del_cauca", year == 1977) |>
+  transmute(unit, year, count = "not read: code 148 alone", hom_count = 551, hom_est, hom_lo90 = hom_lo, hom_hi90 = hom_hi, hom_policia = h_pol)
+new_chk <- bind_rows(new_chk, new_nat, v77)
+write_csv(new_chk |> mutate(across(where(is.double) & !year, ~ signif(.x, 6))), "output/tables/homicide_backcast_new_counts.csv")
+cat("\n== counts added in December 2026, hidden and predicted ==\n")
+print(as.data.frame(new_chk |> mutate(across(where(is.double), ~ round(.x)))), row.names = FALSE)
 
 # Policia bias: model estimate and the raw overlaps it comes from
 bias <- est |>
@@ -954,13 +1079,16 @@ write_csv(bias, "output/tables/homicide_backcast_police_bias.csv")
 cat("\n== Policia against the vital-statistics concept (log ratios) ==\n")
 print(as.data.frame(bias |> mutate(across(where(is.numeric), ~ round(.x, 2)))), row.names = FALSE)
 
-# what each source contributes in the real gap, 1966-1978: sd of log share
+# what each source contributes in the real gap, 1966-1978: sd of log share.
+# the counts of single departments (yearbooks) are left out of these readings, so
+# that they can be compared with them (115); the estimates above do use them
 gap <- md$year %in% 1966:1978
 gap_run <- function(label, sr, pl, who) {
   dat <- md
+  dat$y_a[gap] <- NA
   if (!sr) dat$y_sr[gap] <- dat$y_y[gap] <- NA
   if (!pl) dat$y_p[gap] <- NA
-  if (!who) dat$y_w <- NA
+  if (!who) dat$y_w[gap] <- NA
   run_model(dat, fit1$par, smooth = TRUE) |> filter(year %in% 1966:1978) |>
     summarise(sd_log_share = mean(sd_eta), share = il(mean(eta)), .by = unit) |> mutate(inputs = label)
 }
@@ -1002,6 +1130,7 @@ if (has_age) {
     inb <- dat$year %in% yy
     dat$y_a[inb] <- NA
     dat$y_e[inb] <- NA
+    dat$y_w[inb] <- NA # 1950
     if (!grepl("S", inputs)) dat$y_sr[inb] <- dat$y_y[inb] <- NA
     if (!grepl("P", inputs)) dat$y_p[inb] <- NA
     if (nat) dat <- hide_nat(dat, yy)
@@ -1046,7 +1175,7 @@ if (has_age) {
   one_task <- function(i) {
     z <- tasks[i, ]
     dat <- dat_of[[z$model]]
-    truth <- ifelse(is.na(dat$y_e), dat$y_a, dat$y_e)
+    truth <- ifelse(is.na(dat$y_e), dat$y_t, dat$y_e)
     q_truth <- ifelse(is.na(dat$y_e), dat$q_a, dat$q_e)
     p <- if (z$nat == "refit") { r <- refit[refit$block == z$block & refit$model == z$model, ]; setNames(r$estimate, r$term) } else par_of[[z$model]]
     dat_h <- hide_block(dat, blocks[[z$block]], z$inputs, z$nat != "known")
@@ -1092,9 +1221,10 @@ if (has_age) {
     bind_rows(lapply(c("N", "S", "P", "SP", "W", "SW", "PW", "SPW"), function(inp) {
       if (k != "S" && !grepl("S", inp)) return(NULL)
       dat <- dat_of[[k]]
+      dat$y_a[g66] <- NA # yearbooks of single departments: 115 compares with them
       if (!grepl("S", inp)) dat$y_sr[g66] <- dat$y_y[g66] <- NA
       if (!grepl("P", inp)) dat$y_p[g66] <- NA
-      if (!grepl("W", inp)) dat$y_w <- NA
+      if (!grepl("W", inp)) dat$y_w[g66] <- NA
       run_model(dat, par_of[[k]], smooth = TRUE) |> filter(year %in% 1966:1978) |> mutate(model = k, inputs = inp, .before = 1)
     }))
   }))
@@ -1167,13 +1297,13 @@ ggsave("figures/08_backcast/backcast_validation.png", fig2, w = 10, h = 8, bg = 
 
 # 6.3 national sum against the national sources
 nat_est <- est |> summarise(hom_est = sum(hom_est), pop = sum(pop), .by = year) |>
-  left_join(nat |> select(year, v_who, h_pol, h_eevv, h_anu, n_anu), by = "year")
+  left_join(nat |> select(year, v_who, v_nat, h_pol, h_eevv, h_anu, n_anu), by = "year")
 nat_est |>
   transmute(year, pop, hom_est, hom_who = v_who, hom_policia = h_pol, hom_eevv = ifelse(h_eevv > 0, h_eevv, NA),
             hom_anuario = ifelse(n_anu > 0, h_anu, NA), units_anuario = n_anu) |>
   write_csv("output/tables/homicide_backcast_national.csv")
 nat_obs <- nat_est |>
-  transmute(year, pop, Anuarios = ifelse(n_anu == 15, h_anu, NA), `Policía` = h_pol, EEVV = ifelse(h_eevv > 0, h_eevv, NA),
+  transmute(year, pop, Anuarios = case_when(n_anu == 15 ~ h_anu, year == 1950 ~ v_nat), `Policía` = h_pol, EEVV = ifelse(h_eevv > 0, h_eevv, NA),
             `OMS (nacional)` = v_who) |>
   pivot_longer(-c(year, pop), names_to = "source", values_to = "n") |>
   filter(!is.na(n)) |>
@@ -1252,8 +1382,9 @@ gap_years <- 1966:1978
 gap_pred <- function(variant, sr, pl, who) {
   dat <- md
   if (!sr) dat$y_sr[gap] <- dat$y_y[gap] <- NA
+  dat$y_a[gap] <- NA
   if (!pl) dat$y_p[gap] <- NA
-  if (!who) dat$y_w <- NA
+  if (!who) dat$y_w[gap] <- NA
   run_model(dat, fit1$par, smooth = TRUE) |>
     filter(year %in% gap_years) |> # every unit goes to the table; the figure keeps four
     transmute(block = "1966-1978", variant, unit, year, eta, sd_eta)
