@@ -1,136 +1,136 @@
 era,unit,family,n,median_abs_error_pct
-1946-1965,antioquia,state-space (60),19,28.350399142267236
-1946-1965,atlantico,state-space (60),19,70.66827161271493
-1946-1965,bolivar,state-space (60),19,15.229092604314598
-1946-1965,boyaca,state-space (60),19,15.386226074381316
-1946-1965,caldas,state-space (60),19,8.358762606251657
-1946-1965,cauca,state-space (60),19,32.878735690267916
-1946-1965,cundinamarca,state-space (60),19,48.88212334038822
-1946-1965,huila,state-space (60),17,58.29528882405606
-1946-1965,magdalena,state-space (60),19,32.66588659359344
-1946-1965,narino,state-space (60),19,23.192527712415856
-1946-1965,norte_de_santander,state-space (60),19,15.75340953615032
-1946-1965,santander,state-space (60),18,22.70520000121916
-1946-1965,territorios,state-space (60),19,20.642911603805956
-1946-1965,tolima,state-space (60),17,40.98109099001041
-1946-1965,valle_del_cauca,state-space (60),17,14.285244731764468
-1979-1984,antioquia,state-space (60),6,21.503987076885295
-1979-1984,atlantico,state-space (60),6,32.85239134900294
-1979-1984,bolivar,state-space (60),6,17.148160759535052
-1979-1984,boyaca,state-space (60),6,7.3590797802641275
-1979-1984,caldas,state-space (60),5,9.592126603354023
-1979-1984,cauca,state-space (60),6,36.91134129116554
-1979-1984,cundinamarca,state-space (60),6,20.766955126223852
-1979-1984,huila,state-space (60),6,19.47343600262489
-1979-1984,magdalena,state-space (60),6,6.234002316226251
-1979-1984,narino,state-space (60),6,29.652966240580746
-1979-1984,norte_de_santander,state-space (60),5,9.075404035368372
-1979-1984,santander,state-space (60),5,6.7097084283672555
-1979-1984,territorios,state-space (60),6,3.992844449345545
-1979-1984,tolima,state-space (60),6,28.602069610028913
-1979-1984,valle_del_cauca,state-space (60),6,13.934991969991762
-1985-2010,antioquia,state-space (60),26,3.074228022194286
-1985-2010,atlantico,state-space (60),26,12.25798366031155
-1985-2010,bolivar,state-space (60),26,15.090184674389572
-1985-2010,boyaca,state-space (60),26,11.157277686068074
-1985-2010,caldas,state-space (60),26,3.5432649684628945
-1985-2010,cauca,state-space (60),26,7.008875725630226
-1985-2010,cundinamarca,state-space (60),26,6.773468185994558
-1985-2010,huila,state-space (60),26,7.817222692950354
-1985-2010,magdalena,state-space (60),26,9.168388918839382
-1985-2010,narino,state-space (60),26,8.750438442528374
-1985-2010,norte_de_santander,state-space (60),26,7.96034804342185
-1985-2010,santander,state-space (60),26,8.668015552130537
-1985-2010,territorios,state-space (60),26,3.530994721301478
-1985-2010,tolima,state-space (60),26,18.782321803915092
-1985-2010,valle_del_cauca,state-space (60),26,2.978050453365505
-1946-1965,antioquia,"simple (64), trained on all",19,43.598971545996946
-1946-1965,atlantico,"simple (64), trained on all",19,141.16651999647564
-1946-1965,bolivar,"simple (64), trained on all",19,70.56910335735631
-1946-1965,boyaca,"simple (64), trained on all",19,41.40604725990138
-1946-1965,caldas,"simple (64), trained on all",19,34.112557554772394
-1946-1965,cauca,"simple (64), trained on all",19,19.417207832628357
-1946-1965,cundinamarca,"simple (64), trained on all",19,12.793560771420376
-1946-1965,huila,"simple (64), trained on all",17,57.3952068599625
-1946-1965,magdalena,"simple (64), trained on all",19,41.99085431017298
-1946-1965,narino,"simple (64), trained on all",19,77.39335805151232
-1946-1965,norte_de_santander,"simple (64), trained on all",19,31.778181452939048
-1946-1965,santander,"simple (64), trained on all",18,17.219540181712333
-1946-1965,territorios,"simple (64), trained on all",19,34.73491818234966
-1946-1965,tolima,"simple (64), trained on all",17,58.09024312400155
-1946-1965,valle_del_cauca,"simple (64), trained on all",17,18.44794349358385
-1946-1965,antioquia,"simple (64), trained on modern",19,87.63027622618706
-1946-1965,atlantico,"simple (64), trained on modern",19,179.97483772531834
-1946-1965,bolivar,"simple (64), trained on modern",19,70.7632034511487
-1946-1965,boyaca,"simple (64), trained on modern",19,44.416436204387544
-1946-1965,caldas,"simple (64), trained on modern",19,21.942404816638938
-1946-1965,cauca,"simple (64), trained on modern",19,36.41242713041846
-1946-1965,cundinamarca,"simple (64), trained on modern",19,29.128629213561386
-1946-1965,huila,"simple (64), trained on modern",17,32.860386879520796
-1946-1965,magdalena,"simple (64), trained on modern",19,50.40241915031316
-1946-1965,narino,"simple (64), trained on modern",19,190.73253491918703
-1946-1965,norte_de_santander,"simple (64), trained on modern",19,35.47527443419425
-1946-1965,santander,"simple (64), trained on modern",18,56.43632328758541
-1946-1965,territorios,"simple (64), trained on modern",19,27.03787971140139
-1946-1965,tolima,"simple (64), trained on modern",17,60.47344610740857
-1946-1965,valle_del_cauca,"simple (64), trained on modern",17,18.131193269516743
-1979-1984,antioquia,"simple (64), trained on all",6,19.091900636169278
-1979-1984,atlantico,"simple (64), trained on all",6,30.863386928372822
-1979-1984,bolivar,"simple (64), trained on all",6,14.589288232150166
-1979-1984,boyaca,"simple (64), trained on all",6,31.47020887262366
-1979-1984,caldas,"simple (64), trained on all",5,15.723027234356412
-1979-1984,cauca,"simple (64), trained on all",6,8.247174003284584
-1979-1984,cundinamarca,"simple (64), trained on all",6,7.790079096386537
-1979-1984,huila,"simple (64), trained on all",6,14.481635258262616
-1979-1984,magdalena,"simple (64), trained on all",6,29.08120862316725
-1979-1984,narino,"simple (64), trained on all",6,47.648215330000745
-1979-1984,norte_de_santander,"simple (64), trained on all",5,81.19449544304653
-1979-1984,santander,"simple (64), trained on all",5,11.888856917556524
-1979-1984,territorios,"simple (64), trained on all",6,21.432493021055077
-1979-1984,tolima,"simple (64), trained on all",6,83.26191796108847
-1979-1984,valle_del_cauca,"simple (64), trained on all",6,61.3418022090238
-1979-1984,antioquia,"simple (64), trained on modern",6,6.235684755148246
-1979-1984,atlantico,"simple (64), trained on modern",6,17.616877971805167
-1979-1984,bolivar,"simple (64), trained on modern",6,14.3413739056668
-1979-1984,boyaca,"simple (64), trained on modern",6,40.44662931197542
-1979-1984,caldas,"simple (64), trained on modern",5,13.82402459540094
-1979-1984,cauca,"simple (64), trained on modern",6,35.3598865616727
-1979-1984,cundinamarca,"simple (64), trained on modern",6,11.790170862579268
-1979-1984,huila,"simple (64), trained on modern",6,11.316973520606899
-1979-1984,magdalena,"simple (64), trained on modern",6,27.719011323407077
-1979-1984,narino,"simple (64), trained on modern",6,115.68969583225221
-1979-1984,norte_de_santander,"simple (64), trained on modern",5,16.345548042654844
-1979-1984,santander,"simple (64), trained on modern",5,24.875549084441296
-1979-1984,territorios,"simple (64), trained on modern",6,5.3375118213112085
-1979-1984,tolima,"simple (64), trained on modern",6,16.513054648970932
-1979-1984,valle_del_cauca,"simple (64), trained on modern",6,42.13408870411973
-1985-2010,antioquia,"simple (64), trained on all",26,5.110674032394996
-1985-2010,atlantico,"simple (64), trained on all",26,21.924451791175215
-1985-2010,bolivar,"simple (64), trained on all",26,27.65590446917208
-1985-2010,boyaca,"simple (64), trained on all",26,25.518391957563054
-1985-2010,caldas,"simple (64), trained on all",26,4.8551406691298595
-1985-2010,cauca,"simple (64), trained on all",26,18.67712101729284
-1985-2010,cundinamarca,"simple (64), trained on all",26,11.977407234960191
-1985-2010,huila,"simple (64), trained on all",26,15.517554929726007
-1985-2010,magdalena,"simple (64), trained on all",26,10.008674973148345
-1985-2010,narino,"simple (64), trained on all",26,16.9431237941983
-1985-2010,norte_de_santander,"simple (64), trained on all",26,19.7248460298317
-1985-2010,santander,"simple (64), trained on all",26,29.966565518042724
-1985-2010,territorios,"simple (64), trained on all",26,9.120538757228713
-1985-2010,tolima,"simple (64), trained on all",26,19.521320172288497
-1985-2010,valle_del_cauca,"simple (64), trained on all",26,9.040199556878353
-1985-2010,antioquia,"simple (64), trained on modern",26,7.839705099507838
-1985-2010,atlantico,"simple (64), trained on modern",26,11.859661872803128
-1985-2010,bolivar,"simple (64), trained on modern",26,9.5720872014580909
-1985-2010,boyaca,"simple (64), trained on modern",26,19.842296741308324
-1985-2010,caldas,"simple (64), trained on modern",26,5.301550256504061
-1985-2010,cauca,"simple (64), trained on modern",26,10.292871918006325
-1985-2010,cundinamarca,"simple (64), trained on modern",26,6.641296164472877
-1985-2010,huila,"simple (64), trained on modern",26,7.580611849343333
-1985-2010,magdalena,"simple (64), trained on modern",26,15.72099748857041
-1985-2010,narino,"simple (64), trained on modern",26,14.623683247360963
-1985-2010,norte_de_santander,"simple (64), trained on modern",26,5.281560838526866
-1985-2010,santander,"simple (64), trained on modern",26,8.254197509835064
-1985-2010,territorios,"simple (64), trained on modern",26,5.237766456441717
-1985-2010,tolima,"simple (64), trained on modern",26,18.374767145172605
-1985-2010,valle_del_cauca,"simple (64), trained on modern",26,3.7062420325614296
+1946-1965,antioquia,state-space (65),18,15.644033002886303
+1946-1965,atlantico,state-space (65),19,73.01104750624549
+1946-1965,bolivar,state-space (65),19,16.570278711621533
+1946-1965,boyaca,state-space (65),19,18.01084232061224
+1946-1965,caldas,state-space (65),19,18.071682769577755
+1946-1965,cauca,state-space (65),19,30.05872847438711
+1946-1965,cundinamarca,state-space (65),19,11.447062767937787
+1946-1965,huila,state-space (65),18,61.61184353503769
+1946-1965,magdalena,state-space (65),19,34.663325413709245
+1946-1965,narino,state-space (65),19,24.065399481002935
+1946-1965,norte_de_santander,state-space (65),19,19.948571552659878
+1946-1965,santander,state-space (65),18,17.688228491208225
+1946-1965,territorios,state-space (65),19,15.332296152357305
+1946-1965,tolima,state-space (65),17,18.06766792289296
+1946-1965,valle_del_cauca,state-space (65),17,12.363734768455048
+1979-1984,antioquia,state-space (65),6,11.006017342835605
+1979-1984,atlantico,state-space (65),6,26.096047748668028
+1979-1984,bolivar,state-space (65),6,14.70692845452708
+1979-1984,boyaca,state-space (65),6,5.93959587198018
+1979-1984,caldas,state-space (65),5,15.273042905171874
+1979-1984,cauca,state-space (65),6,13.640392908428389
+1979-1984,cundinamarca,state-space (65),6,17.438483046535936
+1979-1984,huila,state-space (65),6,13.67392750382047
+1979-1984,magdalena,state-space (65),6,8.004679053708086
+1979-1984,narino,state-space (65),6,41.202658505989966
+1979-1984,norte_de_santander,state-space (65),5,12.154043795439717
+1979-1984,santander,state-space (65),5,11.75401531060003
+1979-1984,territorios,state-space (65),6,4.449537893521938
+1979-1984,tolima,state-space (65),6,26.708154571986352
+1979-1984,valle_del_cauca,state-space (65),6,11.307831198771733
+1985-2010,antioquia,state-space (65),26,2.678630933807935
+1985-2010,atlantico,state-space (65),26,11.482200035384714
+1985-2010,bolivar,state-space (65),26,14.710874467311841
+1985-2010,boyaca,state-space (65),26,8.651847685751719
+1985-2010,caldas,state-space (65),26,3.757052106654463
+1985-2010,cauca,state-space (65),26,7.5140280676511235
+1985-2010,cundinamarca,state-space (65),26,6.478247744094329
+1985-2010,huila,state-space (65),26,7.167220159271781
+1985-2010,magdalena,state-space (65),26,6.952814096221694
+1985-2010,narino,state-space (65),26,13.050887116269728
+1985-2010,norte_de_santander,state-space (65),26,5.980433890678272
+1985-2010,santander,state-space (65),26,8.408107936960613
+1985-2010,territorios,state-space (65),26,3.6311163974465046
+1985-2010,tolima,state-space (65),26,11.416804231460603
+1985-2010,valle_del_cauca,state-space (65),26,2.579130837920085
+1946-1965,antioquia,"simple (69), trained on all",18,42.882896207266555
+1946-1965,atlantico,"simple (69), trained on all",19,143.44868804480703
+1946-1965,bolivar,"simple (69), trained on all",19,71.38893697152797
+1946-1965,boyaca,"simple (69), trained on all",19,41.224550118498215
+1946-1965,caldas,"simple (69), trained on all",19,33.74238496599198
+1946-1965,cauca,"simple (69), trained on all",19,19.45706473084853
+1946-1965,cundinamarca,"simple (69), trained on all",19,14.935300378977646
+1946-1965,huila,"simple (69), trained on all",18,54.230518327931264
+1946-1965,magdalena,"simple (69), trained on all",19,42.17867049033413
+1946-1965,narino,"simple (69), trained on all",19,77.64961610245484
+1946-1965,norte_de_santander,"simple (69), trained on all",19,32.71204236551024
+1946-1965,santander,"simple (69), trained on all",18,18.324572828447195
+1946-1965,territorios,"simple (69), trained on all",19,36.12082924728235
+1946-1965,tolima,"simple (69), trained on all",17,56.17148952184237
+1946-1965,valle_del_cauca,"simple (69), trained on all",17,17.59644237758513
+1946-1965,antioquia,"simple (69), trained on modern",18,91.73863380089234
+1946-1965,atlantico,"simple (69), trained on modern",19,179.97465269455097
+1946-1965,bolivar,"simple (69), trained on modern",19,70.76314348305436
+1946-1965,boyaca,"simple (69), trained on modern",19,44.41641736864141
+1946-1965,caldas,"simple (69), trained on modern",19,22.93273845347017
+1946-1965,cauca,"simple (69), trained on modern",19,36.412284648478476
+1946-1965,cundinamarca,"simple (69), trained on modern",19,29.12868128907149
+1946-1965,huila,"simple (69), trained on modern",18,32.19510257277604
+1946-1965,magdalena,"simple (69), trained on modern",19,50.4023332342644
+1946-1965,narino,"simple (69), trained on modern",19,190.73225096115945
+1946-1965,norte_de_santander,"simple (69), trained on modern",19,35.4752455848889
+1946-1965,santander,"simple (69), trained on modern",18,56.43633276752011
+1946-1965,territorios,"simple (69), trained on modern",19,27.037899432450317
+1946-1965,tolima,"simple (69), trained on modern",17,59.81956272252455
+1946-1965,valle_del_cauca,"simple (69), trained on modern",17,18.13119025194141
+1979-1984,antioquia,"simple (69), trained on all",6,20.327102165627036
+1979-1984,atlantico,"simple (69), trained on all",6,30.65636915745816
+1979-1984,bolivar,"simple (69), trained on all",6,14.883414367671065
+1979-1984,boyaca,"simple (69), trained on all",6,31.331382763573824
+1979-1984,caldas,"simple (69), trained on all",5,15.486485904629399
+1979-1984,cauca,"simple (69), trained on all",6,8.277251813811153
+1979-1984,cundinamarca,"simple (69), trained on all",6,7.818898642967359
+1979-1984,huila,"simple (69), trained on all",6,14.293404287501165
+1979-1984,magdalena,"simple (69), trained on all",6,28.85651832179305
+1979-1984,narino,"simple (69), trained on all",6,47.72383225672735
+1979-1984,norte_de_santander,"simple (69), trained on all",5,81.75517770604381
+1979-1984,santander,"simple (69), trained on all",5,11.919165476305317
+1979-1984,territorios,"simple (69), trained on all",6,21.382850986549574
+1979-1984,tolima,"simple (69), trained on all",6,86.42957531472587
+1979-1984,valle_del_cauca,"simple (69), trained on all",6,61.71031145161599
+1979-1984,antioquia,"simple (69), trained on modern",6,6.23569557117537
+1979-1984,atlantico,"simple (69), trained on modern",6,17.616792717519168
+1979-1984,bolivar,"simple (69), trained on modern",6,14.341320051165084
+1979-1984,boyaca,"simple (69), trained on modern",6,40.4465187394137
+1979-1984,caldas,"simple (69), trained on modern",5,13.824005676998185
+1979-1984,cauca,"simple (69), trained on modern",6,35.359816365380645
+1979-1984,cundinamarca,"simple (69), trained on modern",6,11.790178363283982
+1979-1984,huila,"simple (69), trained on modern",6,11.31698906535531
+1979-1984,magdalena,"simple (69), trained on modern",6,27.718965991746757
+1979-1984,narino,"simple (69), trained on modern",6,115.68971294741965
+1979-1984,norte_de_santander,"simple (69), trained on modern",5,16.34556396079747
+1979-1984,santander,"simple (69), trained on modern",5,24.87546791951508
+1979-1984,territorios,"simple (69), trained on modern",6,5.337536020777323
+1979-1984,tolima,"simple (69), trained on modern",6,16.512923113698374
+1979-1984,valle_del_cauca,"simple (69), trained on modern",6,42.13384082742372
+1985-2010,antioquia,"simple (69), trained on all",26,5.087972651300721
+1985-2010,atlantico,"simple (69), trained on all",26,20.514937377130927
+1985-2010,bolivar,"simple (69), trained on all",26,27.100273919056328
+1985-2010,boyaca,"simple (69), trained on all",26,28.532024165655915
+1985-2010,caldas,"simple (69), trained on all",26,5.730890632685298
+1985-2010,cauca,"simple (69), trained on all",26,15.967254382314334
+1985-2010,cundinamarca,"simple (69), trained on all",26,12.218235156644553
+1985-2010,huila,"simple (69), trained on all",26,14.32638520517271
+1985-2010,magdalena,"simple (69), trained on all",26,9.452961120679603
+1985-2010,narino,"simple (69), trained on all",26,17.1023618517272
+1985-2010,norte_de_santander,"simple (69), trained on all",26,19.95571411512236
+1985-2010,santander,"simple (69), trained on all",26,31.018994227033126
+1985-2010,territorios,"simple (69), trained on all",26,7.8902586379463235
+1985-2010,tolima,"simple (69), trained on all",26,17.11989325950655
+1985-2010,valle_del_cauca,"simple (69), trained on all",26,9.301052311563513
+1985-2010,antioquia,"simple (69), trained on modern",26,7.839608983647767
+1985-2010,atlantico,"simple (69), trained on modern",26,11.85975341926836
+1985-2010,bolivar,"simple (69), trained on modern",26,9.571952433538245
+1985-2010,boyaca,"simple (69), trained on modern",26,19.842300929890396
+1985-2010,caldas,"simple (69), trained on modern",26,5.301555452437129
+1985-2010,cauca,"simple (69), trained on modern",26,10.292803011810697
+1985-2010,cundinamarca,"simple (69), trained on modern",26,6.641277309007865
+1985-2010,huila,"simple (69), trained on modern",26,7.580536976478736
+1985-2010,magdalena,"simple (69), trained on modern",26,15.720957919519062
+1985-2010,narino,"simple (69), trained on modern",26,14.623615349706315
+1985-2010,norte_de_santander,"simple (69), trained on modern",26,5.281531457866439
+1985-2010,santander,"simple (69), trained on modern",26,8.254203027012835
+1985-2010,territorios,"simple (69), trained on modern",26,5.2376394315583665
+1985-2010,tolima,"simple (69), trained on modern",26,18.37476155530086
+1985-2010,valle_del_cauca,"simple (69), trained on modern",26,3.7062524347091674
