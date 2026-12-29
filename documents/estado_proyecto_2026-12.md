@@ -13,15 +13,15 @@ header-includes: |
 # 1. En breve
 
 - **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y la reconstrucción demográfica necesita unificar criterios.
-- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad. De ellas, solo las defunciones por edad entran en un modelo, el departamental de homicidios (todas menos 1957). Tampoco buena parte de lo nuevo de España.
-- **El modelo de homicidios de Colombia ya usa la razón de sexos de las muertes de 15–44 años,** desde el 29 de diciembre. Al ocultarle los homicidios, el error mediano baja de 21 % a 19 % en 1954–1965 y de 20 % a 16 % en 1979–1984 (sección 3.2).
+- **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad. De ellas, solo las defunciones por edad entran en un modelo, el departamental de homicidios. Tampoco buena parte de lo nuevo de España.
+- **El modelo de homicidios de Colombia ya usa la razón de sexos de las muertes de 15–44 años,** desde el 29 de diciembre. Al ocultarle los homicidios, el error mediano baja de 21 % a 18 % en 1954–1965 y de 20 % a 15 % en 1979–1984 (sección 3.2). También lee los homicidios transcritos en diciembre.
 - **En España, la cifra de la guerra bajó al corregir la inscripción tardía:** de 280.000–300.000 a 235.000–265.000 muertes violentas. Queda sin explicar la diferencia con Salas (sección 5).
 - **Lo más valioso por buscar:** homicidios por departamento de 1966–1978, los años de anuarios que faltan antes de 1951, y los microdatos censales de 1973 a 2005.
 
 | Componente | Estado | Lo que más falta |
 |---|---|---|
 | 1. Reconstrucción demográfica de Colombia | Completa a nivel nacional (1950–2023); por departamento solo desde 1985 | Ajuste departamental antes de 1985; un solo criterio de subregistro |
-| 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Añadir los homicidios recién transcritos; calibrar 1915–1922; resolver 1966–1978 |
+| 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Corregir los intervalos; resolver 1966–1978; 1950 por departamento |
 | 3. Validación en América | Terminada en lo esencial | Intervalos hacia atrás; prueba totalmente fuera de muestra |
 | 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Explicar la diferencia con Salas; repartir por provincia la inscripción tardía |
 | 5. Datos y biblioteca del DANE | Muy avanzada | Unos 170 PDF por descargar |
@@ -57,17 +57,17 @@ header-includes: |
 ## Qué está hecho
 
 - **Modelo departamental 1915–2019** (script 65), en 15 unidades. Combina anuarios, Policía, estadísticas vitales y la razón de sexos de las defunciones, de todas las edades y de 15–44 años.
-- **Homicidios registrados estimados:** 22.800 en 1915–1945, 81.600 en 1946–1965, 73.400 en 1966–1978, 373.600 en 1979–1997 y 475.600 en 1998–2019.
+- **Homicidios registrados estimados:** 19.000 en 1923–1945 (1915–1922 no debe usarse), 82.000 en 1946–1965, 73.400 en 1966–1978, 373.600 en 1979–1997 y 475.600 en 1998–2019.
 - **Paso de registrados a totales** desde 1950 (script 67), reparto municipal de 1958–1960 (script 66) y comparación con un modelo más simple.
 
 Error mediano al ocultarle al modelo los homicidios de cada periodo:
 
 | Periodo oculto | Sin razón de sexos | Con razón de sexos |
 |---|---|---|
-| 1946–1953 | 41 % | 40 % |
-| 1954–1965 | 23 % | 19 % |
-| 1979–1984 | 18 % | 16 % |
-| 1985–1997 | 19 % | 9 % |
+| 1946–1953 | 39 % | 38 % |
+| 1954–1965 | 24 % | 18 % |
+| 1979–1984 | 18 % | 15 % |
+| 1985–1997 | 19 % | 8 % |
 | 1998–2010 | 16 % | 5 % |
 
 **Lectura:** desde 1985 funciona bien. En 1954–1984 la razón de sexos aporta algo. En 1946–1953, sin edad por departamento, no aporta y el resultado depende de los anuarios.
@@ -78,20 +78,21 @@ Combinaciones de unidad y año con homicidios publicados, de las 15 unidades del
 
 | Años | Con dato | Sin dato |
 |---|---|---|
-| 1923–1935 | 75 | 120 |
+| 1923–1935 | 76 | 119 |
 | 1936–1942 | 58 | 47 |
 | 1943–1945 | 0 | 45 |
 | 1946–1950 | 60 | 15 (todo 1950) |
 | 1951–1957 | 105 | 0 |
-| 1958–1965 | 119 | 1 |
+| 1958–1965 | 120 | 0 |
+
+En nueve de los años sin dato de Cundinamarca con Bogotá (1934, 1935, 1937, 1941–1945 y 1950) el modelo usa los homicidios de Bogotá, ampliados a la unidad entera.
 
 ## Qué falta
 
-- **1966–1978 solo se puede validar en parte.** Las estadísticas vitales dan homicidios a nivel nacional en casi todos los años, pero no un cuadro para todos los departamentos. En Santander y Norte de Santander (1974–1975), el modelo queda entre 16 % por debajo y 8 % por encima. El reparto entre los demás depende sobre todo de la Policía, cuya serie cae 37 % en 1969 sin que lo hagan las estadísticas vitales.
+- **1966–1978 solo se puede validar en parte.** Las estadísticas vitales dan homicidios a nivel nacional en casi todos los años, pero no un cuadro para todos los departamentos. En Santander y Norte de Santander (1974–1975), el modelo, sin ver esos datos, queda entre 17 % por debajo y 7 % por encima. El reparto entre los demás depende sobre todo de la Policía, cuya serie cae 37 % en 1969 sin que lo hagan las estadísticas vitales.
 - **Los intervalos son demasiado estrechos en dos periodos.** Fuera de muestra, los del 90 % cubren 80 % en 1979–1984 y 65 % en 1946–1953. En 1915–1922, sin homicidios anteriores, falta aplicar la corrección de la validación internacional.
-- **El arranque de La Violencia sale aplanado:** 1949 queda 16 % por debajo de los anuarios y se lee como error en Santander y Valle porque no hay dato de 1950.
-- **No lee todavía los homicidios transcritos en diciembre:** Valle 1959, Tolima 1961, Bogotá 1934–1961 y el total nacional de 1950.
-- **1915–1922 no debe usarse.**
+- **El arranque de La Violencia sale aplanado:** 1949 queda 15 % por debajo de los anuarios y se lee como error en Santander y Valle. El total nacional de 1950, ya incluido, no lo resuelve: falta el dato por departamento.
+- **1915–1922 no debe usarse.** La estimación es inestable: 5.300 homicidios con la edad de 1957 y 3.800 sin ella.
 - **Desde 1950, los totales no incluyen** las muertes del conflicto sin registrar ni las desapariciones.
 - **El README describe solo el modelo municipal antiguo.**
 
@@ -117,7 +118,7 @@ Con Valle 1959 incluido, la mejora se mantiene (36 % y 24 % en la primera prueba
 **Cautelas:**
 
 - No mejora en todas partes. Gana en 12 de 14 unidades, sobre todo en Nariño, Atlántico, Bolívar y Boyacá. Empeora en Caldas (de 10 % a 20 %) y en Cundinamarca con Bogotá (de 11 % a 57 %).
-- El error no se compara con el del modelo 65, que además aprovecha los años vecinos. Ese modelo ganó menos con la edad: de 21 % a 19 % en 1954–1965.
+- El error no se compara con el del modelo 65, que además aprovecha los años vecinos. Ese modelo ganó menos con la edad: de 21 % a 18 % en 1954–1965.
 - Es una exploración. El código no está en el repositorio.
 
 ### 3.3 Lista de mejoras

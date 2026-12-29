@@ -39,7 +39,7 @@
 #
 # limits     - 1946-1948 are still badly covered: without the homicides of the
 #              block the model puts the rise of La Violencia too early and
-#              gives 1.5 to 2 times the homicides registered (geometric mean).
+#              gives 1.4 to 2 times the homicides registered (geometric mean).
 #              a wider interval does not correct a bias
 #            - 1915-22: no block tests it. the evidence is the backcast of
 #              Colombia 1979-1993 in 117 (72 % to 92 %, b without Colombia)
