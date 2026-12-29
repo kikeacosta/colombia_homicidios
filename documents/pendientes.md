@@ -12,6 +12,7 @@ Estado al 28 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - Corregir a la vez un denominador en `code/65`: con anuarios incompletos (1923–1931, 1938 y 1939), la proporción nacional de homicidios se divide por las muertes de todo el país y no por las de las unidades con dato. Mueve la razón nacional no violenta en 0,014 o menos (0,018 en 1979, por otra suma del mismo bloque).
 4. **Revisar los homicidios imputados de 1941–1945 en el script 53.** Parecen altos: 1.405, 1.567, 1.896, 1.983 y 2.085, y caen a 1.184 en 1946, el primer año con registro. El modelo departamental (`code/65`, variante S) da entre 1.242 y 1.490 en esos cinco años. El tope de muertes violentas que se puso para 1943–1945 no llega a actuar en ninguna unidad. Los homicidios registrados en Bogotá apuntan a lo mismo: 85, 97, 75, 87 y 55 en 1941–1945, frente a 117 en 1940 y 66 en 1946, es decir, sin subida. Desde el 29 de diciembre el script 53 usa esos registros de Bogotá para Cundinamarca, pero las cifras nacionales casi no cambian (1.418, 1.593, 1.891, 2.000 y 2.074): el problema está en los demás departamentos.
 5. **Volver a correr el script 67.** Sus salidas en `main` no corresponden a sus datos de entrada actuales: al correrlo, el total central de homicidios de 1978 cambia en 60 (de 7.403) y el alto en 171 (de 8.185). No viene de la corrección de 1950-1952 (script 40). Hacerlo junto con el punto 3.
+6. **Usar la edad observada de 1951 y 1952 en el script 40.** Ya puede leerla de `data_input/historical/dane_defunciones_causas_edad_1951_1952.csv` (44 causas, sexo y edad; script 122) en lugar del patrón de 1953; 1950 sigue sin edad. Homicidios: causa 41; otras externas: 40, 42 y 43; mal definidas: 39 y 44. Leer antes las notas: hay 32 y 68 homicidios sin edad, las celdas difieren en una o dos muertes de algunos totales impresos y las mujeres de 1952 tienen celdas dudosas en causas naturales.
 
 ## Datos
 
@@ -24,7 +25,6 @@ Estado al 28 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - **Añadir Tolima 1961** (420, deducido: 377 hombres y 43 mujeres) y el **total nacional de 1950** (3.227). La OMS empieza en 1953 y no se solapa.
    - **Añadir Bogotá 1934-1961**, que da 1934, 1935, 1937, 1941-1945 y 1950, años sin homicidios de ningún departamento. No usar 1926-1933. En 1940-1961 hay que restarla de Cundinamarca, no sumarla.
    - Falta el cuadro por departamento de 1950: `LD_70104_1950_EJ_2` trae cuadros de 1938 y 1939. Buscar el anuario de 1950 en la biblioteca del DANE, y otro ejemplar del de 1961 (falta la p. 109, homicidios del Tolima).
-4. **Transcribir las causas por edad y sexo de 1951 y 1952.** Están en `LD_70104_1951_1952_EJ_2`, cuadros 50 y 51 (pp. 78-89 del PDF); los cuadros 48 y 49 (pp. 70-77) las dan por departamento y sexo. El script 40 usa los totales impresos de 1950-1952, pero reparte la edad con el patrón de 1953.
 
 ## DANE (repositorio `dane_biblioteca`)
 
