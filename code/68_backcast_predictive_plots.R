@@ -137,7 +137,7 @@ txt_readings <- sub(" 2 ", " dos ", sub(" 3 ", " tres ", sub(" 4 ", " cuatro ", 
 draw_check <- function(u, n_col, page = "") {
   on_panel <- function(z) z |> filter(unit %in% u) |> mutate(panel = factor(unit_lab[unit], unit_lab[u]))
   obs_u <- on_panel(obs)
-  lab <- tibble(panel = factor(unit_lab[u], unit_lab[u]), x = 1972, label = "sin dato para\ncontrastar")
+  lab <- tibble(panel = factor(unit_lab[u], unit_lab[u]), x = 1972, label = "sin conteo de todas\nlas unidades")
   ggplot() +
     geom_rect(data = rect, aes(xmin = x0, xmax = x1, ymin = 0, ymax = Inf, fill = tipo)) +
     scale_fill_manual(values = c(val = "grey95", gap = "#fbefe1"), guide = "none") +
@@ -162,8 +162,8 @@ draw_check <- function(u, n_col, page = "") {
     labs(title = paste0("Capacidad predictiva: homicidios observados y predichos en años ocultos al modelo", page),
          subtitle = paste0(txt_measure, ". En negro, los datos originales, sin ajuste por subregistro: anuarios hasta 1965, EEVV desde 1979 y Policía en ", min(pol_years), "-", max(pol_years), ".\n",
                            "Franjas grises: el modelo no vio los homicidios de esos años y los predijo con el insumo indicado.", txt_band, "\n",
-                           "Franja crema, 1966-1978: no hay homicidios en las estadísticas vitales para contrastar; se muestran ", txt_readings,
-                           "; el único conteo es el de la Policía."),
+                           "Franja crema, 1966-1978: las estadísticas vitales no dan el conteo de todas las unidades; se muestran ", txt_readings,
+                           "; el único conteo de todas las unidades es el de la Policía."),
          x = NULL, y = NULL, colour = NULL, linetype = NULL,
          caption = paste0(if ("SP" %in% variants) "El modelo usa la Policía solo en 1962-1997; en 1966-1978 la línea naranja es el modelo completo, que además usa el total nacional de la OMS.\n" else "",
                           "Parámetros estimados con todos los datos; solo se ocultan los homicidios del bloque.")) +
