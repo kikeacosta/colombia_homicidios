@@ -25,8 +25,13 @@
 #               136-137, external 138-149, violent 148-149. For 1974-1977 the
 #               same table reproduces the WHO total, external and violent
 #               cells (checked below); its ill-defined count is 2 % higher
-#   1950-1952, 1971: no cause detail; the shares are interpolated
-#               on the logit scale by sex and age (held at 1953 before it)
+#   1950-1952   DANE, Anuario 1951-1952, Cuadro 45: national totals by cause,
+#               without sex or age. The pattern by sex and age is that of 1953,
+#               scaled so that violent, other external and ill-defined deaths
+#               add up to the printed totals (homicides of 1951-1952 also by
+#               sex, from the departmental tables)
+#   1971        no cause detail; the shares are interpolated on the logit
+#               scale by sex and age
 # Deaths of unknown age are spread proportionally within year, sex and
 # component. The shares are applied to the registered deaths by age of 22
 # (the series used everywhere else), so the three components add up to it.
@@ -158,6 +163,29 @@ out <-
             violent = registered * p_ext * p_viol_ext,
             ill_defined = registered * p_ill, shares_source = src) |>
   arrange(year, sex, age)
+
+# 1950-1952: scale the pattern of 1953 to the printed national totals by cause
+c45 <- read_csv("data_input/historical/dane_defunciones_causas_1949_1952_nacional.csv", show_col_types = FALSE, col_types = cols(num_causa = "c")) |>
+  pivot_longer(starts_with("d19"), names_to = "year", values_to = "dx", names_prefix = "d", names_transform = as.integer) |> filter(year >= 1950)
+tot45 <- c45 |> summarise(printed = dx[num_causa == "total"], causes = sum(dx[num_causa != "total"]), violent = dx[num_causa == "41"],
+                          other_external = sum(dx[num_causa %in% c("40", "42", "43")]), ill_defined = sum(dx[num_causa %in% c("39", "44")]), .by = year)
+stopifnot(nrow(tot45) == 3, tot45$printed == tot45$causes,
+          abs(tot45$printed - (out |> filter(year <= 1952) |> summarise(r = sum(registered), .by = year) |> arrange(year))$r) < 1)
+hom_sex <- read_csv("data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv", show_col_types = FALSE) |>
+  filter(year %in% 1951:1952, !is.na(total)) |> summarise(m = sum(male), f = sum(female), total = sum(total), .by = year) |> arrange(year)
+stopifnot(hom_sex$total == tot45$violent[tot45$year >= 1951], hom_sex$m + hom_sex$f == hom_sex$total)
+early <- out |> filter(year <= 1952) |> left_join(tot45 |> select(year, V = violent, O = other_external, I = ill_defined), by = "year") |>
+  left_join(hom_sex |> select(year, m, f) |> pivot_longer(c(m, f), names_to = "sex", values_to = "VS"), by = c("year", "sex")) |>
+  mutate(v_sex = violent / sum(violent), .by = c(year, sex)) |>
+  mutate(violent_new = if_else(is.na(VS), violent * V / sum(violent), v_sex * VS), other_new = other_external * O / sum(other_external),
+         ill_new = ill_defined * I / sum(ill_defined), .by = year)
+cat("1950-1952, printed national totals against the interpolation used before:\n")
+print(early |> summarise(violent_before = round(sum(violent)), violent = round(sum(violent_new)), other_before = round(sum(other_external)), other = round(sum(other_new)),
+                         ill_before = round(sum(ill_defined)), ill = round(sum(ill_new)), .by = year) |> as.data.frame())
+early <- early |> transmute(year, sex, age, pop, registered, natural = registered - violent_new - other_new, other_external = other_new, violent = violent_new,
+                            ill_defined = ill_new, shares_source = "DANE anuario 1951-1952 (total), edad interpolada")
+stopifnot(early$natural > 0, early$ill_defined <= early$natural)
+out <- bind_rows(early, out |> filter(year > 1952)) |> arrange(year, sex, age)
 stopifnot(all(abs(out$natural + out$other_external + out$violent - out$registered) < 1e-6))
 write_csv(out, "output/tables/deaths_components_registered_1950-2023.csv")
 
@@ -168,7 +196,7 @@ print(out |> filter(year %in% c(1950, 1953, 1960, 1970, 1975, 1980, 1985, 1990, 
 
 # check against the violent deaths already used by 30 (WHO A149 / A148-A149 and dx_v)
 v30 <- read_csv("output/tables/deaths_by_cause_sex_age_1953-2023.csv", show_col_types = FALSE) |> summarise(v30 = sum(violent_reg), .by = year)
-cmp30 <- out |> filter(shares_source != "interpolado") |> summarise(v = sum(violent), .by = year) |> inner_join(v30, by = "year") |>
+cmp30 <- out |> filter(!str_detect(shares_source, "interpolad")) |> summarise(v = sum(violent), .by = year) |> inner_join(v30, by = "year") |>
   mutate(rel = v / v30 - 1)
 cat("\nviolent deaths here against script 30 (which interpolates 1970 and 1971 and scales nothing): years differing by more than 1 %:\n")
 print(cmp30 |> filter(abs(rel) > 0.01) |> mutate(v = round(v), v30 = round(v30), rel = round(rel, 3)) |> as.data.frame())
@@ -194,7 +222,7 @@ out |>
   scale_y_continuous(labels = scales::percent_format(accuracy = 1)) +
   scale_x_continuous(breaks = seq(1960, 2020, 20)) +
   labs(title = "Defunciones registradas por causas externas como proporción del total, por sexo y edad, Colombia 1950-2023",
-       subtitle = "El resto son muertes naturales (incluidas las mal definidas). Franjas grises: años sin detalle de causa, proporciones interpoladas",
+       subtitle = "El resto son muertes naturales (incluidas las mal definidas). Franjas grises: años sin causas por edad (1950-1952, solo el total impreso; 1971, proporciones interpoladas)",
        x = NULL, y = "% de las defunciones registradas", col = NULL) +
   theme_bw(base_size = 11) +
   theme(panel.grid.minor = element_blank(), panel.grid.major = element_line(colour = "grey92"), legend.position = "bottom",
