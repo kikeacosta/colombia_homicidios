@@ -1,6 +1,6 @@
 # Validación internacional: ¿cuánto sirve la razón de sexos de las defunciones para reconstruir las muertes violentas?
 
-*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11) · scripts `code/70` a `78`, `86`, `88`, `90`, `116` y `117` (`intl_*`)*
+*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117` y `125` (`intl_*`)*
 
 ## Cómo leer este documento
 
@@ -12,21 +12,22 @@
 | 3. Los tres métodos | Cómo funciona cada uno, qué supone y qué datos necesita |
 | 4. Los datos | Los cinco países |
 | 5. Las pruebas | Qué se oculta, cómo se mide el error, con un ejemplo paso a paso |
-| 6. Resultados | Error de cada método en cada país, intervalos y versiones. **La prueba más estricta está en 6.9** |
+| 6. Resultados | Error de cada método en cada país, con la incertidumbre de las diferencias; intervalos y versiones |
 | 7. Qué implica | Para Colombia y para España |
 | 8. Qué falta | Para el método y para convertir el informe en artículo |
-| Anexo | Dónde está cada cosa |
+| Anexo | Dónde está cada cosa, y las tablas anteriores al 29 de diciembre |
 
 ## Resumen
 
 - **La pregunta.** En Colombia antes de 1966 no se conocen bien las muertes violentas por departamento. El modelo las reconstruye a partir de la razón hombres/mujeres de todas las muertes, que sí se conoce. Para saber cuánto confiar en eso, se probó donde la respuesta es conocida: Brasil, México, Estados Unidos, Ecuador y Colombia 1979–2019. Se ocultan años, cada método los estima y se compara con lo registrado.
-- **La razón de sexos ayuda mucho cuando la violencia pesa mucho en el total de muertes.** En Colombia (12–14 % de las muertes) el error se reduce a la mitad: de 18 % a 8 % en años intermedios, y de 35 % a 18 % hacia atrás. En las edades 15–44 de Brasil y México (18–25 % de las muertes) el error baja un 20–25 %.
-- **Ayuda poco o nada donde la violencia pesa poco:** EE. UU. (1 % de las muertes) y México, Brasil y Ecuador con todas las edades (4–5 %). Ahí la señal de la violencia es más chica que el ruido de la razón de sexos.
-- **Hacia atrás, con 15 años sin datos, puede empeorar.** La razón de sexos de las muertes no violentas cambia lentamente por otras causas, como el envejecimiento, y el modelo lo confunde con violencia.
+- **La razón de sexos ayuda mucho en Colombia,** donde la violencia es el 12–14 % de las muertes: el error baja de 18 % a 9 % en años intermedios y de 36 % a 21 % hacia atrás. Las dos mejoras se distinguen del azar.
+- **En los demás países ayuda poco, y solo en las edades 15–44:** baja el error entre un 14 % y un 23 % en Brasil (años intermedios y hacia atrás) y en México (años intermedios). Con todas las edades, donde la violencia es el 1–6 % de las muertes, no se ve una mejora clara en ninguno.
+- **Hacia atrás, con 15 años sin datos, puede empeorar.** Pasa en Ecuador con todas las edades y en EE. UU. 15–44. La razón de sexos de las muertes no violentas cambia lentamente por otras causas, como el envejecimiento, y el modelo lo confunde con violencia.
 - **Ante el año de mayor cambio de cada país** (Colombia 1991, México 2011, Brasil 2014, EE. UU. 1991, Ecuador 2023), la razón de sexos baja el error a la mitad en Colombia (24 % → 11 %) y en un tercio en Brasil (21 % → 14 %), sin usar nada de los años ocultos. En México y en el salto de Ecuador la mejora que se veía antes desaparece al hacer la prueba del todo fuera de muestra.
-- **De los tres métodos, el modelo de estados ocultos es el mejor o empata en casi todo.** El estimador directo, el que se usa en España, solo es competitivo donde la violencia pesa más de ~10 % de las muertes, y sobre totales de varios años. Ese es el caso de España en la guerra.
-- **Los intervalos del 90 % son confiables en años intermedios** (contienen el valor real el 90–96 % de las veces), **pero demasiado estrechos hacia atrás** (64–88 %). Una corrección que crece con la distancia al último dato los lleva a 78–99 % en países que no se usaron para calibrarla, y a cerca del 90 % a cualquier distancia (sección 6.10).
-- **La prueba totalmente fuera de muestra cambia poco las conclusiones** (sección 6.9). En Colombia hacia atrás el error sube de 18 % a 21 %, frente a 36 % sin la razón de sexos. En años intermedios casi no cambia.
+- **De los tres métodos, el modelo de estados ocultos es el mejor o empata en casi todo.** Si se conoce el total nacional, gana a la regresión en seis de las nueve pruebas de años intermedios y no pierde en ninguna. Hacia atrás casi siempre empatan, y la regresión solo gana con claridad en Ecuador.
+- **El estimador directo, el que se usa en España, solo compite en Colombia,** y sobre totales de varios años. Ahí empata en años intermedios y, con tendencia, gana hacia atrás (11 % frente a 24 %). Ese es el caso de España en la guerra: mucha violencia y totales de varios años.
+- **Los intervalos del 90 % son confiables en años intermedios** (contienen el valor real el 89–96 % de las veces), **pero demasiado estrechos hacia atrás** (66–92 %). Una corrección que crece con la distancia al último dato los lleva a 78–99 % en países que no se usaron para calibrarla, y a cerca del 90 % a cualquier distancia (sección 6.10).
+- **Estas cifras son del todo fuera de muestra:** nada de los años ocultos entra en el cálculo. El orden general de los métodos es el mismo que en la versión anterior de este informe, pero varias ventajas que publicaba no se distinguen del azar. Ante el salto de Ecuador en 2021–24, ningún método es fiable.
 - **Los cambios de un año a otro solo se siguen bien en Colombia:** el modelo acierta la dirección el 80–84 % de las veces. En los demás países, hacia atrás, solo se puede interpretar el nivel (sección 6.11).
 
 ## 1. La pregunta
@@ -174,7 +175,7 @@ Por eso el estimador directo es el único aplicable donde no hay ningún dato de
 | **Años intermedios** | Bloques de 7–8 años (13 en Colombia), con datos antes y después; por ejemplo, Brasil 1985–92, 1995–2002, 2003–10 y 2011–18 | Huecos en una serie |
 | **Hacia atrás** | Los primeros 15 años, con datos solo después | La reconstrucción del pasado, como en la Colombia histórica |
 | **Hacia adelante** | Ecuador 2021–24, cuando la violencia se duplicó, con datos solo antes | Un salto de violencia sin años posteriores |
-| **Bloque común** (script 88) | 2011–18 en todos los países | La misma prueba en todos |
+| **Bloque común** (scripts 88 y 125) | 2011–18 en todos los países | La misma prueba en todos |
 | **Año más dinámico** (script 90) | 11 años centrados en el año de mayor cambio de cada país | La prueba más dura para la interpolación |
 
 En cada bloque se ocultan las violentas de todas las unidades a la vez, y cada bloque se prueba por separado: los demás años siguen visibles.
@@ -187,7 +188,7 @@ En cada celda (unidad × año oculto):
 
 y luego se toma la **mediana** de las celdas. Un error de 8 % quiere decir que en la mitad de las celdas el error fue menor que 8 %.
 
-**Ejemplo: de dónde sale el 18 % de Colombia "sin pistas"** (primera celda de la tabla 1).
+**Ejemplo: de dónde sale el 18 % de Colombia "sin pistas"** (primera celda de errores de la tabla 1). Los valores de Antioquia son de la versión anterior, con los parámetros de todos los años; fuera de muestra el resultado de "sin pistas" es también 18 %.
 
 1. **Se oculta un bloque.** En el bloque 1985–97 se borran las muertes violentas de los 15 departamentos: 15 × 13 = 195 celdas.
 2. **Cada método las estima.** "Sin pistas" solo sabe lo que pasó hasta 1984 y desde 1998.
@@ -212,83 +213,134 @@ Todas las celdas de las tablas se calculan igual, cambiando el país, las edades
 - **Cobertura:** la proporción de celdas cuyo valor real cae dentro del intervalo del 90 %. Lo ideal es 0,90. Menos quiere decir que el modelo cree saber más de lo que sabe.
 - **Error sobre el total del bloque:** se suman las violentas de todos los años ocultos de cada unidad antes de medir el error. Así se usa el estimador directo en España, y así el ruido de un año se compensa con el de otro.
 
-### 5.4 Tres cautelas
+### 5.4 La incertidumbre de las diferencias
 
-- **En las tablas 1 y 2 y en las secciones 6.2 a 6.8, los parámetros vienen del ajuste con todos los datos,** como en el modelo de Colombia. La sección 6.9 los reestima sin cada bloque.
-- **Hay una pequeña filtración:** ρ_t, la razón de sexos nacional no violenta, se calcula con la proporción violenta nacional, que en los años ocultos sí se conoce. La sección 6.9 también la cierra.
+Que un método tenga menos error que otro puede deberse a qué estados hay en el país. Para saberlo, en las tablas 1 a 3 se remuestrean 2.000 veces los estados de cada país, con todos sus años, y se vuelve a calcular la diferencia de error. Si el intervalo del 95 % incluye el cero, **la diferencia no se distingue del azar**.
+
+Límites de esos intervalos:
+- Dejan fijos los ajustes, los bloques y los países. No dicen qué pasaría en otra época ni en otro país. Esto pesa más hacia atrás, donde hay un solo bloque por país.
+- Son muchas comparaciones y no hay corrección por ello. Una diferencia cuyo intervalo roza el cero no debe destacarse.
+
+### 5.5 Tres cautelas
+
+- **Las secciones 6.1 y 6.4 son del todo fuera de muestra** (script 125): las muertes violentas de los años ocultos se borran antes de calcular nada. **En las secciones 6.2, 6.3 y 6.5 a 6.8 los parámetros vienen del ajuste con todos los datos,** y la razón de sexos nacional no violenta (ρ_t) usa la proporción violenta nacional de los años ocultos. La sección 6.9 mide cuánto cambia eso.
+- **Conocer el total nacional es una ventaja real,** no una filtración: por eso los métodos que lo usan se comparan solo entre sí.
 - **El error mide el nivel, no los cambios** de un año a otro. Esos están en la sección 6.11.
 
 ## 6. Resultados
 
-### 6.1 Los tres métodos en las mismas celdas (scripts 72 y 86)
+### 6.1 Los tres métodos en las mismas celdas (script 125)
 
-**En cada celda,** el error mediano (%). Más bajo es mejor. **En negrita,** el mejor método de la fila, sin contar "Sin pistas". Las cuatro primeras columnas de métodos usan la misma información; las tres últimas además conocen el total nacional.
+**Qué sabe cada método de los años ocultos:**
 
-**Tabla 1. Error por unidad y año (%)**
+| Columna | Método | Sabe del año oculto |
+|---|---|---|
+| N | Estados ocultos, sin la razón de sexos: la referencia | nada |
+| S | 1. Estados ocultos | las muertes de hombres y de mujeres |
+| D | 3. Directo | lo mismo |
+| DN | 3. Directo con tendencia | lo mismo |
+| ST | 1. Estados ocultos con total | lo mismo y el total nacional de violentas |
+| B1 | 2. Regresión | igual que ST |
+| DT | 3. Directo con total | igual que ST |
+| DNT | 3. Directo con tendencia y total | igual que ST |
 
-| País | Edades | Prueba | Violentas, % | Sin pistas | 1. Estados ocultos (S) | 3. Directo (D) | 3. Directo + tendencia (DN) | 1. Con total (ST) | 2. Regresión (B1) | 3. Directo con total (DT) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Colombia | todas | intermedios | 14,3 | 18 | **8** | 12 | 11 | **7** | **7** | 10 |
-| Colombia | todas | hacia atrás | 11,9 | 35 | **18** | 25 | **18** | 16 | **14** | 27 |
-| Brasil | todas | intermedios | 5,5 | 10 | **9** | 20 | 19 | **8** | 17 | 19 |
-| Brasil | todas | hacia atrás | 4,4 | 23 | **32** | 60 | 52 | **26** | **26** | 52 |
-| Brasil | 15–44 | intermedios | 25,2 | 8 | **6** | 14 | 13 | **6** | 11 | 13 |
-| Brasil | 15–44 | hacia atrás | 18,9 | 17 | **13** | 53 | 29 | **14** | 16 | 58 |
-| México | todas | intermedios | 3,8 | 17 | **15** | 41 | 41 | **12** | 19 | 41 |
-| México | todas | hacia atrás | 3,7 | 25 | **25** | 71 | 50 | **24** | 25 | 35 |
-| México | 15–44 | intermedios | 17,6 | 16 | **13** | 39 | 35 | **12** | 16 | 35 |
-| México | 15–44 | hacia atrás | 15,3 | 22 | **21** | 47 | 46 | **19** | 21 | 45 |
-| Ecuador | todas | intermedios | 4,5 | 21 | **21** | 86 | 82 | 20 | **16** | 71 |
-| Ecuador | todas | hacia atrás | 3,9 | 30 | **37** | 96 | 96 | 37 | **21** | 97 |
-| Ecuador | todas | hacia adelante | 6,2 | 58 | **48** | 97 | 97 | **33** | 44 | 93 |
-| Ecuador | 15–44 | intermedios | 17,9 | 21 | **19** | 65 | 61 | 18 | **15** | 58 |
-| Ecuador | 15–44 | hacia atrás | 15,3 | 29 | **29** | 92 | 89 | 27 | **24** | 93 |
-| Ecuador | 15–44 | hacia adelante | 30,4 | 50 | **38** | 66 | 71 | **23** | 34 | 60 |
-| EE. UU. | todas | intermedios | 0,9 | 9 | **9** | 98 | 98 | **8** | 11 | 96 |
-| EE. UU. | todas | hacia atrás | 1,0 | 18 | **17** | 971 | 100 | **13** | 16 | 41 |
-| EE. UU. | 15–44 | intermedios | 9,3 | 9 | **8** | 83 | 76 | **7** | 11 | 63 |
-| EE. UU. | 15–44 | hacia atrás | 9,3 | 15 | **19** | 98 | 97 | 17 | **15** | 97 |
+**Tabla 1. Error por unidad y año (%).** Error mediano; más bajo es mejor. En negrita, el menor de cada grupo: sin total (S, D, DN) y con total (ST, B1, DT, DNT).
 
-*La negrita marca el mejor de cada grupo: sin el total nacional (S, D, DN) y con él (ST, B1, DT).*
+| Prueba | País | Edades | Violentas, % | Sin pistas (N) | S | D | DN | ST | B1 | DT | DNT |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| intermedios | Colombia | todas | 14,2 | 18 | **9** | 12 | 11 | **7** | 7 | 10 | 11 |
+| intermedios | Brasil | todas | 5,5 | 10 | **9** | 25 | 21 | **8** | 17 | 20 | 20 |
+| intermedios | Brasil | 15–44 | 25,4 | 8 | **7** | 16 | 14 | **6** | 11 | 13 | 13 |
+| intermedios | México | todas | 3,9 | 17 | **16** | 49 | 43 | **13** | 19 | 54 | 40 |
+| intermedios | México | 15–44 | 17,9 | 16 | **14** | 33 | 31 | **12** | 16 | 32 | 32 |
+| intermedios | Ecuador | todas | 4,5 | 21 | **22** | 80 | 78 | 21 | **16** | 62 | 74 |
+| intermedios | Ecuador | 15–44 | 17,9 | 20 | **21** | 58 | 60 | 18 | **15** | 49 | 55 |
+| intermedios | EE. UU. | todas | 0,9 | 9 | **9** | 99 | 98 | **8** | 11 | 98 | 97 |
+| intermedios | EE. UU. | 15–44 | 9,3 | 9 | **9** | 88 | 78 | **7** | 11 | 71 | 73 |
+| hacia atrás | Colombia | todas | 11,9 | 36 | 21 | 22 | **19** | 18 | **14** | 19 | 18 |
+| hacia atrás | Brasil | todas | 4,4 | 23 | **33** | 61 | 43 | **24** | 26 | 32 | 38 |
+| hacia atrás | Brasil | 15–44 | 18,9 | 17 | **13** | 55 | 30 | **13** | 16 | 58 | 29 |
+| hacia atrás | México | todas | 3,7 | 24 | **25** | 59 | 49 | 25 | **25** | 39 | 42 |
+| hacia atrás | México | 15–44 | 15,3 | 21 | **22** | 44 | 56 | **19** | 21 | 48 | 43 |
+| hacia atrás | Ecuador | todas | 3,9 | 29 | **39** | 95 | 96 | 39 | **21** | 95 | 95 |
+| hacia atrás | Ecuador | 15–44 | 15,3 | 29 | **33** | 93 | 76 | 30 | **24** | 89 | 67 |
+| hacia atrás | EE. UU. | todas | 1,0 | 18 | **18** | 1.249 | 122 | **13** | 16 | 40 | 100 |
+| hacia atrás | EE. UU. | 15–44 | 9,3 | 15 | **18** | 99 | 99 | **15** | 15 | 96 | 92 |
+| hacia adelante | Ecuador | todas | 6,2 | 57 | **56** | 91 | 97 | 63 | **44** | 92 | 87 |
+| hacia adelante | Ecuador | 15–44 | 30,4 | 49 | **50** | 55 | 91 | 40 | 34 | **34** | 85 |
+
+*La versión anterior, con parámetros de todos los años, está en el anexo (tabla A1).*
+
+**Tabla 2. Diferencias de error por unidad y año, en puntos (intervalo del 95 %).** Negativa: gana el primer método. En negrita, las que se distinguen del azar.
+
+| Prueba | País | Edades | S − N | D − S | DN − S | B1 − ST | DNT − ST |
+|---|---|---|---|---|---|---|---|
+| intermedios | Colombia | todas | **−9,5** (−12,7 a −5,8) | **3,0** (0,8 a 5,9) | **2,4** (0,0 a 6,0) | 0,1 (−1,3 a 1,6) | **3,3** (0,8 a 6,5) |
+| intermedios | Brasil | todas | **−0,7** (−1,8 a −0,0) | **15,7** (11,2 a 21,0) | **12,2** (9,2 a 17,1) | **9,2** (6,5 a 12,4) | **12,9** (9,4 a 17,6) |
+| intermedios | Brasil | 15–44 | **−1,4** (−2,3 a −0,5) | **9,0** (6,6 a 12,2) | **7,0** (4,7 a 10,3) | **5,3** (3,6 a 7,7) | **6,9** (4,9 a 9,9) |
+| intermedios | México | todas | −1,0 (−3,7 a 1,8) | **32,9** (25,5 a 43,1) | **27,0** (18,9 a 37,5) | **6,2** (3,1 a 9,5) | **27,0** (19,2 a 38,7) |
+| intermedios | México | 15–44 | **−2,3** (−4,7 a −0,2) | **18,9** (13,5 a 27,7) | **17,3** (13,0 a 26,0) | **3,9** (1,8 a 6,7) | **19,2** (13,8 a 27,6) |
+| intermedios | Ecuador | todas | 1,1 (−3,2 a 5,1) | **57,2** (38,6 a 67,8) | **55,5** (35,9 a 67,8) | −4,8 (−8,2 a 0,4) | **52,9** (31,9 a 70,7) |
+| intermedios | Ecuador | 15–44 | 0,4 (−2,0 a 2,2) | **37,1** (24,0 a 53,7) | **38,9** (21,3 a 55,1) | −2,2 (−5,8 a 0,8) | **37,3** (18,7 a 57,1) |
+| intermedios | EE. UU. | todas | −0,3 (−0,6 a 0,1) | **90,3** (88,9 a 91,5) | **89,0** (85,6 a 90,2) | **3,9** (2,6 a 5,7) | **89,1** (74,8 a 90,2) |
+| intermedios | EE. UU. | 15–44 | −0,1 (−0,5 a 0,2) | **79,5** (70,6 a 86,3) | **69,0** (57,8 a 78,1) | **3,7** (2,3 a 5,3) | **65,5** (55,7 a 74,1) |
+| intermedios | Promedio de países | todas | **−2,1** (−3,3 a −0,8) | **39,8** (35,5 a 43,0) | **37,2** (32,7 a 40,7) | **2,9** (1,8 a 4,4) | **37,0** (31,7 a 41,5) |
+| intermedios | Promedio de países | 15–44 | **−0,8** (−1,8 a −0,2) | **36,1** (31,6 a 41,4) | **33,0** (28,1 a 38,3) | **2,7** (1,6 a 3,9) | **32,2** (26,8 a 38,4) |
+| hacia atrás | Colombia | todas | **−14,3** (−24,7 a −3,2) | 0,3 (−11,8 a 12,5) | −2,3 (−11,7 a 3,5) | −3,5 (−10,2 a 3,7) | 0,2 (−6,0 a 6,2) |
+| hacia atrás | Brasil | todas | 9,5 (−4,1 a 25,7) | **27,5** (12,5 a 42,5) | 10,3 (−6,8 a 24,9) | 1,8 (−11,7 a 11,6) | **13,9** (2,0 a 24,0) |
+| hacia atrás | Brasil | 15–44 | **−3,9** (−9,1 a −0,3) | **41,5** (31,3 a 52,5) | **17,1** (8,6 a 28,3) | 3,4 (−0,3 a 7,8) | **16,2** (8,8 a 27,2) |
+| hacia atrás | México | todas | 1,3 (−4,6 a 9,8) | **33,7** (19,5 a 56,2) | **24,2** (10,6 a 42,4) | −0,2 (−6,8 a 10,7) | **16,6** (7,9 a 31,8) |
+| hacia atrás | México | 15–44 | 1,7 (−3,4 a 7,4) | **22,2** (12,9 a 34,0) | **33,7** (19,1 a 46,6) | 2,2 (−2,7 a 7,7) | **24,0** (13,1 a 34,0) |
+| hacia atrás | Ecuador | todas | **9,6** (1,4 a 20,0) | **56,4** (45,5 a 63,8) | **56,8** (44,1 a 63,8) | **−17,6** (−29,3 a −8,1) | **56,1** (40,7 a 64,1) |
+| hacia atrás | Ecuador | 15–44 | 4,3 (−4,6 a 13,1) | **59,5** (52,6 a 64,5) | **42,6** (30,7 a 55,7) | **−5,7** (−10,3 a −1,6) | **37,2** (23,9 a 56,3) |
+| hacia atrás | EE. UU. | todas | −0,2 (−0,9 a 0,4) | **1.231,0** (1.025,0 a 1.502,0) | **104,8** (81,1 a 180,8) | **3,0** (0,2 a 5,7) | **86,5** (79,1 a 88,2) |
+| hacia atrás | EE. UU. | 15–44 | **2,6** (0,5 a 5,7) | **80,9** (77,3 a 83,5) | **81,2** (76,2 a 83,9) | 0,2 (−4,8 a 4,0) | **76,5** (58,2 a 84,7) |
+| hacia atrás | Promedio de países | todas | 1,2 (−2,9 a 6,0) | **269,9** (228,3 a 324,3) | **38,8** (30,2 a 54,2) | −3,3 (−7,6 a 0,5) | **34,6** (29,8 a 38,2) |
+| hacia atrás | Promedio de países | 15–44 | 1,2 (−1,9 a 4,1) | **51,0** (46,9 a 55,4) | **43,6** (38,1 a 48,7) | 0,0 (−2,3 a 2,1) | **38,5** (31,8 a 44,6) |
+| hacia adelante | Ecuador | todas | −0,6 (−2,0 a 6,6) | 34,3 (−9,0 a 49,2) | **40,6** (27,2 a 51,8) | −19,1 (−53,7 a 1,6) | 23,9 (−22,9 a 45,0) |
+| hacia adelante | Ecuador | 15–44 | 1,0 (−1,3 a 4,1) | 5,7 (−22,3 a 49,5) | 41,2 (−4,7 a 51,4) | −5,8 (−23,1 a 7,7) | **45,4** (3,3 a 57,9) |
+
+![Qué método se equivoca menos, y con qué seguridad](../figures/09_international/intl_three_methods_oos_differences.png)
 
 **Cómo se lee:**
-1. **Compare "Sin pistas" con la columna S** para ver cuánto aporta la razón de sexos. En Colombia, mucho (18 → 8, 35 → 18). En EE. UU. con todas las edades, nada (9 → 9).
-2. **Sin el total nacional, el modelo de estados ocultos es el mejor en todas las filas** salvo Colombia hacia atrás, donde empata con DN. Pero en tres pruebas hacia atrás (Brasil y Ecuador con todas las edades, EE. UU. en 15–44) es peor que no usar la razón de sexos: ahí la razón cambió por otras causas.
-3. **Con el total nacional, ST y la regresión simple se reparten las filas.** La regresión gana en Ecuador (salvo hacia adelante) y en Colombia hacia atrás. Saber el total nacional ayuda mucho ante un salto: en Ecuador hacia adelante, de 48 % a 33 %.
-4. **El estimador directo solo es competitivo en Colombia.** En los demás casos va de 13 % a 971 %. Donde la violencia pesa menos de ~5 %, entre el 10 % y el 44 % de sus estimaciones son negativas.
-5. **El peso de la violencia es lo que más explica el error de todos los métodos.** Con menos de ~5 % de muertes violentas y sin el total nacional, ningún método le gana con claridad a la interpolación.
+1. **S − N dice cuánto aporta la razón de sexos.** En Colombia, mucho: 9,5 puntos menos de error en años intermedios y 14,3 hacia atrás. En 15–44 ayuda en Brasil (las dos pruebas) y en México (años intermedios). En Brasil con todas las edades la mejora es de 0,7 puntos y su intervalo roza el cero. En las demás pruebas no se ve mejora.
+2. **Hacia atrás la razón de sexos empeora el resultado en Ecuador con todas las edades y en EE. UU. 15–44.** En Brasil con todas las edades el error sube de 23 % a 33 %, pero la diferencia no se distingue del azar.
+3. **Sin el total nacional, el modelo de estados ocultos gana al directo en casi todas las pruebas.** Las excepciones son Colombia hacia atrás, donde empatan, y el salto de Ecuador, donde el directo tampoco se distingue de S (aunque DN es peor con todas las edades).
+4. **Con el total nacional, ST gana a la regresión en años intermedios** en Brasil, México y EE. UU.; en Colombia y Ecuador no se distinguen. Hacia atrás la regresión solo gana con claridad en Ecuador. Pero ahí la razón de sexos no es lo que ayuda: en 15–44, la misma regresión sin ella se equivoca menos (20 % frente a 24 %).
+5. **Ante el salto de Ecuador en 2021–24 ningún método es fiable:** los errores van de 34 % a 97 %. Conocer el total nacional no arregla el modelo de estados ocultos (63 % con todas las edades y 40 % en 15–44).
+6. **El estimador directo solo compite en Colombia.** En los demás países, en años intermedios y hacia atrás, su error va de 13 % a 1.249 %. Donde la violencia pesa menos del 5 %, hasta la mitad de sus estimaciones son negativas y se dejan en el mínimo.
 
-**Tabla 2. Error sobre el total del bloque por unidad (%)**
+**Tabla 3. Error sobre el total del bloque por unidad (%)**
 
-| País | Edades | Prueba | Sin pistas | 1. Estados ocultos (S) | 3. Directo (D) | 3. Directo + tendencia (DN) | 1. Con total (ST) | 2. Regresión (B1) | 3. Directo con total (DT) |
-|---|---|---|---|---|---|---|---|---|---|
-| Colombia | todas | intermedios | 20 | 7 | **6** | 8 | 6 | **4** | 7 |
-| Colombia | todas | hacia atrás | 36 | 15 | 15 | **10** | 12 | **9** | 13 |
-| Brasil | todas | intermedios | 10 | **7** | 14 | 13 | **6** | 13 | 12 |
-| Brasil | todas | hacia atrás | 20 | **32** | 37 | 41 | 23 | **20** | 35 |
-| Brasil | 15–44 | intermedios | 8 | **5** | 10 | 8 | **4** | 10 | 8 |
-| Brasil | 15–44 | hacia atrás | 13 | **6** | 36 | 16 | **9** | 10 | 36 |
-| México | todas | intermedios | 14 | **11** | 25 | 24 | **9** | 14 | 25 |
-| México | todas | hacia atrás | 26 | **22** | 56 | 33 | **23** | 30 | 29 |
-| México | 15–44 | intermedios | 11 | **9** | 23 | 20 | **8** | 13 | 19 |
-| México | 15–44 | hacia atrás | 22 | **23** | 40 | 40 | 22 | **16** | 42 |
-| Ecuador | todas | intermedios | 15 | **14** | 53 | 51 | **10** | **10** | 50 |
-| Ecuador | todas | hacia atrás | 15 | **38** | 80 | 74 | 24 | **18** | 88 |
-| Ecuador | todas | hacia adelante | 52 | **43** | 95 | 49 | **22** | 58 | 89 |
-| Ecuador | 15–44 | intermedios | 13 | **14** | 48 | 49 | 13 | **10** | 39 |
-| Ecuador | 15–44 | hacia atrás | 21 | **27** | 88 | 86 | 22 | **17** | 94 |
-| Ecuador | 15–44 | hacia adelante | 51 | 38 | 73 | **31** | **17** | 24 | 37 |
-| EE. UU. | todas | intermedios | 6 | **6** | 54 | 57 | **5** | 8 | 55 |
-| EE. UU. | todas | hacia atrás | 10 | **11** | 937 | 92 | **12** | 14 | 32 |
-| EE. UU. | 15–44 | intermedios | 6 | **6** | 48 | 39 | **5** | 10 | 36 |
-| EE. UU. | 15–44 | hacia atrás | 10 | **16** | 57 | 82 | 13 | **12** | 71 |
+| Prueba | País | Edades | Violentas, % | Sin pistas (N) | S | D | DN | ST | B1 | DT | DNT |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| intermedios | Colombia | todas | 14,2 | 20 | 7 | 7 | **7** | 5 | **4** | 5 | 7 |
+| intermedios | Brasil | todas | 5,5 | 10 | **8** | 20 | 16 | **6** | 13 | 16 | 15 |
+| intermedios | Brasil | 15–44 | 25,4 | 8 | **5** | 12 | 9 | **4** | 10 | 8 | 8 |
+| intermedios | México | todas | 3,9 | 14 | **14** | 28 | 29 | **9** | 14 | 30 | 28 |
+| intermedios | México | 15–44 | 17,9 | 11 | **10** | 19 | 19 | **9** | 13 | 18 | 20 |
+| intermedios | Ecuador | todas | 4,5 | 15 | **15** | 53 | 44 | **10** | 10 | 29 | 30 |
+| intermedios | Ecuador | 15–44 | 17,9 | 13 | **14** | 41 | 39 | 14 | **10** | 35 | 41 |
+| intermedios | EE. UU. | todas | 0,9 | 6 | **6** | 50 | 51 | **5** | 8 | 63 | 43 |
+| intermedios | EE. UU. | 15–44 | 9,3 | 6 | **6** | 44 | 34 | **5** | 10 | 33 | 36 |
+| hacia atrás | Colombia | todas | 11,9 | 36 | 24 | 16 | **11** | 11 | 9 | 9 | **7** |
+| hacia atrás | Brasil | todas | 4,4 | 21 | 27 | 41 | **27** | 23 | **20** | 29 | 24 |
+| hacia atrás | Brasil | 15–44 | 18,9 | 14 | **7** | 39 | 26 | **8** | 10 | 40 | 25 |
+| hacia atrás | México | todas | 3,7 | 23 | 22 | 42 | **22** | 24 | 30 | **18** | 26 |
+| hacia atrás | México | 15–44 | 15,3 | 19 | **20** | 24 | 35 | 20 | **16** | 27 | 24 |
+| hacia atrás | Ecuador | todas | 3,9 | 12 | **33** | 66 | 76 | 30 | **18** | 67 | 65 |
+| hacia atrás | Ecuador | 15–44 | 15,3 | 23 | **28** | 64 | 53 | 26 | **17** | 64 | 44 |
+| hacia atrás | EE. UU. | todas | 1,0 | 10 | **11** | 1.207 | 191 | **12** | 14 | 36 | 80 |
+| hacia atrás | EE. UU. | 15–44 | 9,3 | 10 | **14** | 55 | 81 | 13 | **12** | 62 | 70 |
+| hacia adelante | Ecuador | todas | 6,2 | 50 | 51 | **33** | 63 | 73 | 58 | 31 | **26** |
+| hacia adelante | Ecuador | 15–44 | 30,4 | 50 | 50 | **38** | 67 | 37 | 24 | **13** | 20 |
+
+*La versión anterior está en el anexo (tabla A2). Los intervalos de las diferencias, en `output/tables/intl_three_methods_oos_differences.csv`.*
 
 **Cómo se lee:**
-1. **Los errores bajan en todos los métodos,** porque los errores de años distintos se compensan.
-2. **En Colombia el estimador directo alcanza al modelo de estados ocultos:** 6 % frente a 7 % en años intermedios, y 10 % (con tendencia) frente a 15 % hacia atrás. Es la condición en que se usa en España: violencia por encima del 10 % de las muertes y totales de varios años.
-3. **En los demás países queda muy por detrás:** 8–95 % en Brasil, México y Ecuador, y 32–937 % en EE. UU.
-
-![Los tres métodos en los mismos años ocultos](../figures/09_international/intl_three_methods.png)
+1. **Los errores bajan en la mayoría de los casos,** porque los errores de años distintos se compensan. Hacia atrás en Colombia no: S pasa de 21 % a 24 %, porque tiende a sobrestimar todos los años.
+2. **En Colombia el estimador directo alcanza al modelo de estados ocultos.** En años intermedios empatan en 7 %. Hacia atrás, el directo con tendencia se equivoca menos: 11 % frente a 24 % (12,4 puntos, de 1,5 a 18,2). Es la condición en que se usa en España: violencia por encima del 10 % de las muertes y totales de varios años.
+3. **En los demás países el directo queda por detrás en años intermedios:** entre 9 % y 53 % de error en Brasil, México y Ecuador, y entre 34 % y 51 % en EE. UU., frente a 5–15 % de S.
 
 ### 6.2 El error según el peso de la violencia
 
@@ -318,27 +370,47 @@ Es la sección 2.2 vista en los datos: la razón de sexos reduce el error donde 
 
 Dentro de cada país la razón de sexos ayuda más en los bloques donde la violencia pesa más y cambia más, como Brasil 2011–18 o México 2004–11.
 
-### 6.4 El mismo bloque en todos los países, 2011–2018 (script 88)
+### 6.4 El mismo bloque en todos los países, 2011–2018 (script 125)
 
-Para comparar los países en igualdad de condiciones, se ocultan los mismos años en todos. Error mediano por unidad y año (%):
+Para comparar los países en igualdad de condiciones, se ocultan los mismos años en todos. Error mediano por unidad y año (%), fuera de muestra:
 
-| País | Edades | Violentas, % | Sin pistas (N) | Razón de sexos (S) | Con total (ST) | Regresión (B1) | Directo (D) |
-|---|---|---|---|---|---|---|---|
-| Colombia | todas | 7 | 9 | 6 | 5 | 14 | 14 |
-| Brasil | todas | 6 | 12 | 8 | 6 | 15 | 14 |
-| Brasil | 15–44 | 30 | 10 | 7 | 5 | 12 | 9 |
-| México | todas | 5 | 18 | 15 | 15 | 19 | 47 |
-| México | 15–44 | 23 | 19 | 13 | 13 | 16 | 25 |
-| Ecuador | todas | 3 | 31 | 31 | 23 | 29 | 96 |
-| Ecuador | 15–44 | 13 | 28 | 25 | 21 | 25 | 71 |
-| EE. UU. | todas | 0,7 | 9 | 9 | 8 | 14 | 99 |
-| EE. UU. | 15–44 | 8 | 9 | 9 | 8 | 13 | 85 |
+| País | Edades | Violentas, % | Sin pistas (N) | S | D | DN | ST | B1 | DT | DNT |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Colombia | todas | 7,4 | 9 | **7** | 14 | 13 | **5** | 14 | 12 | 11 |
+| Brasil | todas | 5,6 | 12 | **11** | 14 | 13 | **6** | 15 | 17 | 12 |
+| Brasil | 15–44 | 29,5 | 10 | **8** | 9 | 10 | **5** | 12 | 7 | 8 |
+| México | todas | 4,7 | 18 | **16** | 47 | 28 | **14** | 19 | 56 | 28 |
+| México | 15–44 | 23,0 | 19 | **13** | 25 | 22 | **12** | 16 | 22 | 20 |
+| Ecuador | todas | 2,9 | 31 | **27** | 95 | 91 | **23** | 29 | 92 | 80 |
+| Ecuador | 15–44 | 12,8 | 28 | **25** | 67 | 65 | **21** | 25 | 82 | 66 |
+| EE. UU. | todas | 0,7 | 9 | **9** | 99 | 98 | **8** | 14 | 99 | 97 |
+| EE. UU. | 15–44 | 8,2 | 9 | **9** | 91 | 72 | **8** | 13 | 96 | 70 |
+
+Diferencias, en puntos (intervalo del 95 %):
+
+| País | Edades | S − N | D − S | DN − S | B1 − ST | DNT − ST |
+|---|---|---|---|---|---|---|
+| Colombia | todas | −1,6 (−5,1 a 0,4) | **6,3** (2,7 a 9,6) | **5,3** (1,3 a 9,7) | **8,4** (5,0 a 15,9) | **5,8** (3,9 a 10,6) |
+| Brasil | todas | −1,1 (−4,7 a 0,8) | **3,6** (0,5 a 8,3) | 2,3 (−1,7 a 7,3) | **9,0** (4,2 a 17,2) | **6,1** (3,2 a 8,9) |
+| Brasil | 15–44 | **−2,2** (−4,9 a −0,2) | 1,1 (−1,7 a 4,2) | 1,6 (−0,0 a 3,9) | **7,0** (3,1 a 12,1) | **2,3** (0,8 a 4,1) |
+| México | todas | −2,5 (−8,1 a 1,0) | **31,9** (15,4 a 51,4) | **12,5** (3,4 a 23,4) | 4,4 (−3,3 a 11,6) | **14,1** (5,6 a 23,1) |
+| México | 15–44 | **−5,9** (−9,9 a −1,6) | **11,7** (7,1 a 19,6) | **9,4** (5,8 a 17,2) | 3,3 (−0,4 a 8,0) | **8,0** (4,5 a 15,1) |
+| Ecuador | todas | −3,9 (−10,4 a 3,1) | **68,0** (58,4 a 76,5) | **64,2** (47,8 a 71,2) | 6,0 (−1,6 a 14,3) | **57,5** (39,0 a 70,5) |
+| Ecuador | 15–44 | −2,6 (−10,1 a 2,7) | **41,5** (28,6 a 58,6) | **40,2** (23,7 a 62,6) | 4,1 (−1,6 a 11,7) | **45,3** (30,7 a 62,5) |
+| EE. UU. | todas | 0,1 (−0,3 a 0,5) | **90,2** (88,5 a 91,4) | **89,1** (85,1 a 90,5) | **6,0** (3,1 a 8,9) | **89,3** (77,1 a 91,1) |
+| EE. UU. | 15–44 | 0,1 (−0,3 a 0,7) | **82,1** (62,3 a 88,9) | **63,5** (50,9 a 83,7) | **5,1** (2,8 a 6,8) | **62,1** (47,3 a 81,5) |
+| Promedio de países | todas | **−1,8** (−3,8 a −0,3) | **40,0** (35,9 a 44,4) | **34,7** (30,9 a 37,5) | **6,8** (4,2 a 9,8) | **34,5** (29,6 a 37,9) |
+| Promedio de países | 15–44 | **−2,6** (−4,8 a −0,8) | **34,1** (27,7 a 39,4) | **28,7** (22,8 a 37,0) | **4,9** (2,8 a 7,4) | **29,4** (23,9 a 36,0) |
 
 ![Observado y estimado en 2015](../figures/09_international/intl_holdout_2015.png)
 
-*La figura muestra, por estado, lo observado y lo estimado en 2015, un año en medio del bloque.*
+*La figura muestra, por estado, lo observado y lo estimado en 2015, un año en medio del bloque. Es de la versión anterior (script 88). Fuera de muestra, el error de S en ese año sube sobre todo en México (de 21 % a 28 %) y en Brasil (de 9 % a 12 %), con todas las edades.*
 
-**Lo que muestra:** el mismo orden que las tablas 1 y 2. La razón de sexos ayuda en Colombia, Brasil y México 15–44, y no en EE. UU. ni en Ecuador con todas las edades. El estimador directo solo se acerca en Brasil 15–44, donde la violencia es el 30 % de las muertes.
+**Lo que muestra:**
+1. **La razón de sexos reduce el error con claridad solo en Brasil y México 15–44.** En Colombia baja de 9 % a 7 %, pero con 15 departamentos la diferencia no se distingue del azar. En esos años la violencia en Colombia ya era el 7 % de las muertes, la mitad que antes, y la interpolación funciona bien.
+2. **En promedio de los países hay una mejora pequeña:** 1,8 puntos con todas las edades y 2,6 en 15–44.
+3. **Con el total nacional, ST gana a la regresión** en Colombia, Brasil y EE. UU., y no se distinguen en México ni en Ecuador.
+4. **El estimador directo solo se acerca en Brasil 15–44,** donde la violencia es el 30 % de las muertes.
 
 ### 6.5 El año de mayor cambio de cada país (script 90)
 
@@ -412,7 +484,7 @@ Error mediano y cobertura con la razón de sexos (S):
 
 ### 6.9 La prueba totalmente fuera de muestra (script 116)
 
-**Qué usaba de más la validación de las tablas 1 y 2.** En los años ocultos no se veían las muertes violentas de cada unidad, pero cuatro cantidades del modelo sí las habían visto:
+**Qué usaba de más la validación anterior (tablas A1 y A2 del anexo).** En los años ocultos no se veían las muertes violentas de cada unidad, pero cuatro cantidades del modelo sí las habían visto:
 1. las tres velocidades y ruidos, estimados con todos los años;
 2. π, la proporción de hombres entre las víctimas (salvo en Colombia, donde es un supuesto fijo);
 3. el punto de partida de cada unidad;
@@ -420,7 +492,7 @@ Error mediano y cobertura con la razón de sexos (S):
 
 **Qué se hizo.** Se borraron las muertes violentas de los años ocultos antes de cualquier cálculo y se volvió a estimar todo en cada bloque. En S, ρ_t de los años ocultos también se estima, con el mismo modelo aplicado a la serie nacional, y su incertidumbre entra en el intervalo. ST conoce el total nacional por definición, así que solo cambian sus parámetros.
 
-**Tabla 3. Error y cobertura, antes y después.** *N, S y ST*: las variantes de la sección 3.1. *Antes*: la versión de la tabla 1. *Fuera*: todo reestimado sin el bloque. *Corregida*: los mismos intervalos con la corrección de la sección 6.10, calibrada sin usar el país de la fila.
+**Tabla 4. Error y cobertura, antes y después.** *N, S y ST*: las variantes de la sección 3.1. *Antes*: la versión anterior. El error es aquí la mediana de todas las celdas de la prueba, y no el promedio de las medianas de los bloques; por eso puede diferir en 1 punto del de las tablas 1 y A1. *Fuera*: todo reestimado sin el bloque. *Corregida*: los mismos intervalos con la corrección de la sección 6.10, calibrada sin usar el país de la fila.
 
 *Error mediano (%):*
 
@@ -476,7 +548,7 @@ Error mediano y cobertura con la razón de sexos (S):
 
 **Cómo se lee:**
 1. **En años intermedios no cambia casi nada:** el error sube como mucho 2 puntos y la cobertura sigue entre 0,89 y 0,96.
-2. **Hacia atrás el error sube un poco:** de 18 % a 21 % en Colombia, de 29 % a 33 % en Ecuador 15–44, y como mucho 2 puntos en los demás casos. En Colombia la razón de sexos sigue reduciendo mucho el error (36 → 21). En los demás países hacia atrás solo ayuda en Brasil 15–44.
+2. **Hacia atrás el error sube un poco:** de 18 % a 21 % en Colombia, de 29 % a 33 % en Ecuador 15–44, y como mucho 2 puntos en los demás casos. En Colombia la razón de sexos sigue reduciendo mucho el error (36 → 21). En los demás países hacia atrás solo ayuda en Brasil 15–44 (tabla 2).
 3. **La mejora en Ecuador hacia adelante desaparece.** Pasaba de 58 % a 48 % con la razón de sexos; fuera de muestra da 56 %, casi igual que sin pistas (57 %). Con el total nacional (ST) empeora aún más, de 33 % a 63 %. Los parámetros estimados con todos los años ya "sabían" que la violencia podía dar ese salto; los de 1990–2020 no.
 4. **La cobertura hacia atrás sigue siendo baja,** entre 0,66 y 0,92. En México y EE. UU. 15–44 mejora algo, porque ahora el intervalo incluye la incertidumbre de ρ_t.
 
@@ -511,7 +583,7 @@ Es como añadir una segunda caminata aleatoria que empieza en el último año co
 - **La mitad de los estados fuera:** *b* se calibra con media docena o más de estados de un país y se evalúa en el resto. Es una prueba más débil, porque las dos mitades comparten los años.
 - Además del bloque de 15 años, se usaron otros cortes, que ocultan entre 10 y 35 años.
 
-**Tabla 4. Cobertura según la distancia al primer año conocido.** Promedio de los países, cada uno corregido con los otros cuatro:
+**Tabla 5. Cobertura según la distancia al primer año conocido.** Promedio de los países, cada uno corregido con los otros cuatro:
 
 | Años de distancia | Países | Intervalo del modelo | Intervalo corregido |
 |---|---|---|---|
@@ -539,7 +611,7 @@ Es como añadir una segunda caminata aleatoria que empieza en el último año co
 
 Todo lo anterior mide el nivel. Aquí se compara el cambio de la proporción violenta entre dos años ocultos seguidos, observado y estimado, fuera de muestra.
 
-**Tabla 5. Cambios de un año a otro**
+**Tabla 6. Cambios de un año a otro**
 
 | Prueba | País | Edades | Correl. S | Correl. ST | Direc. S | Direc. ST | Tamaño S | Error "sin cambio" | Error S | Cobert. S |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -580,15 +652,15 @@ El azar de los conteos baja las correlaciones, sobre todo en Ecuador, donde la m
 
 ### Para el modelo de Colombia
 
-1. **El uso histórico de Colombia está en la zona donde el método funciona:** la violencia pesa 12–15 % de las muertes, y en la prueba hacia atrás el error baja de 35 % a 18 % (de 36 % a 21 % del todo fuera de muestra).
+1. **El uso histórico de Colombia está en la zona donde el método funciona:** la violencia pesa 12–15 % de las muertes, y en la prueba hacia atrás el error baja de 36 % a 21 %.
 2. **Antes de 1966 la violencia pesa menos, el 2–3 % de las muertes.** Ahí el método se parece a México o Brasil con todas las edades: la razón de sexos aporta poco, y el modelo depende de los anuarios. Coincide con la validación por departamento en Colombia: en 1946–65 el error es casi igual con y sin la razón de sexos.
 3. **Los intervalos de la reconstrucción hacia atrás son demasiado estrechos** y hay que ampliarlos. La función `intl_widen()` lo hace (sección 6.10); falta aplicarla en el script 65. Afecta a los años sin ningún dato de homicidios antes de la serie (1915–22), no a los huecos entre años conocidos.
-4. **El total nacional ayuda mucho,** como la OMS en 1966–77. Donde existe, conviene usarlo.
+4. **El total nacional ayuda,** como la OMS en 1966–77. En Colombia el error baja de 9 % a 7 % en años intermedios y de 21 % a 18 % hacia atrás, aunque esta segunda mejora no se distingue del azar. Donde existe, conviene usarlo.
 5. **Hacia atrás el modelo sobrestima** cuando no conoce el total nacional: un 29 % en Colombia en 1979–93. Conviene decirlo junto a cualquier cifra de años sin ese total.
 
 ### Para España
 
-En 1936–39 las muertes violentas estimadas son el 10,5 % de las muertes del país (20–27 % en las provincias del frente, 9 % en la mediana), y el estimador se usa sobre totales de cuatro años en provincias con unas 7.400 muertes al año. Son condiciones parecidas a las de Colombia, donde el estimador directo es tan bueno como el modelo de estados ocultos (tabla 2) y en el año más dinámico casi tan bueno como el mejor (sección 6.5). Las provincias con poca violencia son las menos confiables; para ellas se usó también el modelo de estados ocultos, que en España da 192.900 muertes violentas en 1936–39 frente a 193.500 del directo. Los detalles están en el [informe de España](reporte_prueba_ciega_estimador_espana.html).
+En 1936–39 las muertes violentas estimadas son el 10,5 % de las muertes del país (20–27 % en las provincias del frente, 9 % en la mediana), y el estimador se usa sobre totales de cuatro años en provincias con unas 7.400 muertes al año. Son condiciones parecidas a las de Colombia, donde el estimador directo es tan bueno como el modelo de estados ocultos (tabla 3) y en el año más dinámico casi tan bueno como el mejor (sección 6.5). Las provincias con poca violencia son las menos confiables; para ellas se usó también el modelo de estados ocultos, que en España da 192.900 muertes violentas en 1936–39 frente a 193.500 del directo. Los detalles están en el [informe de España](reporte_prueba_ciega_estimador_espana.html).
 
 ## 8. Qué falta
 
@@ -598,16 +670,15 @@ En 1936–39 las muertes violentas estimadas son el 10,5 % de las muertes del pa
 2. **Aplicar los intervalos corregidos al modelo de Colombia** (script 65), con *b* = 0,104.
 3. **Los saltos sin precedente** (Ecuador 2021–24) siguen sin resolverse: ni la estimación ni el intervalo los alcanzan.
 
-Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los intervalos, la prueba fuera de muestra, el cierre de la filtración de ρ_t y la evaluación de los cambios (28 de diciembre).
+Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los intervalos, la prueba fuera de muestra, el cierre de la filtración de ρ_t y la evaluación de los cambios (28 de diciembre); los tres métodos y el bloque común fuera de muestra, con la incertidumbre de las diferencias (29 de diciembre).
 
 ### Para convertir este informe en artículo
 
-1. **Poner como resultado principal la versión fuera de muestra** (tabla 3) y dejar la publicada en el anexo. Eso incluye rehacer en esa versión el bloque común 2011–18 (script 88) y la comparación de los tres métodos (script 86), que todavía usan parámetros de todos los datos.
-2. **Comparar con los métodos publicados más cercanos** en los mismos bloques, y hacer una búsqueda bibliográfica sistemática.
-3. **Dar la incertidumbre de las diferencias de error entre métodos,** remuestreando estados. Hoy solo la tiene la cobertura.
-4. **Decidir el alcance:** la calibración se apoya en cinco países. Un sexto con buenas estadísticas permitiría una prueba realmente nueva.
-5. **Probar un año con violencia y COVID a la vez** (Colombia 2020–21), que un revisor preguntará.
-6. **Redacción:** reducir a 4 o 5 figuras y tablas, describir las fuentes y publicar datos y código en un paquete reproducible.
+1. **Comparar con los métodos publicados más cercanos** en los mismos bloques, y hacer una búsqueda bibliográfica sistemática.
+2. **Rehacer fuera de muestra las secciones 6.2, 6.3 y 6.5** (en la 6.5 falta la regresión y el directo) **y las figuras** que aún usan parámetros de todos los datos.
+3. **Decidir el alcance:** la calibración se apoya en cinco países. Un sexto con buenas estadísticas permitiría una prueba realmente nueva.
+4. **Probar un año con violencia y COVID a la vez** (Colombia 2020–21), que un revisor preguntará.
+5. **Redacción:** reducir a 4 o 5 figuras y tablas, describir las fuentes y publicar datos y código en un paquete reproducible.
 
 ## Anexo: dónde está cada cosa
 
@@ -618,10 +689,81 @@ Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los
 | Validación por bloques | `code/72_intl_validation.R` → `output/tables/intl_validation_scores.csv`, `_scores_units.csv`, `_predictions.csv`, `_parameters.csv` |
 | Brasil, cuatro estados | `code/75_intl_brazil_top4_figure.R` |
 | Versión logit | `code/78_intl_compositional_test.R` → `output/tables/intl_compositional_scores.csv` |
-| Los tres métodos en los mismos bloques | `code/86_intl_three_methods.R` → `output/tables/intl_three_methods_scores.csv`, `_scores_unit_totals.csv` |
-| Bloque común 2011–18 | `code/88_intl_holdout_2015.R` → `output/tables/intl_holdout_2015_scores.csv` |
+| **Los tres métodos y el bloque común, fuera de muestra** | `code/125_intl_three_methods_out_of_sample.R` → `output/tables/intl_three_methods_oos_scores.csv`, `_differences.csv`, `_vs_published.csv`, `_predictions.csv`; `intl_holdout_2015_oos_scores.csv` |
+| Los tres métodos, versión anterior | `code/86_intl_three_methods.R` → `output/tables/intl_three_methods_scores.csv`, `_scores_unit_totals.csv` |
+| Bloque común 2011–18, versión anterior | `code/88_intl_holdout_2015.R` → `output/tables/intl_holdout_2015_scores.csv` |
 | Prueba fuera de muestra, cambios anuales y año más dinámico | `code/116_intl_out_of_sample.R` → `output/tables/intl_out_of_sample_scores.csv`, `_changes.csv`, `_dynamic_years.csv`, `_parameters.csv`, `_predictions.csv` |
 | Intervalos corregidos | `code/117_intl_interval_calibration.R` → `output/tables/intl_interval_calibration_coverage.csv`, `_distance.csv`, `_forms.csv`, `_parameters.csv`; función `intl_widen()` en `code/70` |
 | Mapas | `code/89_intl_maps.R` → `figures/09_international/maps/` |
 | Año más dinámico | `code/90_intl_dynamic_years.R` → `output/tables/intl_dynamic_years_scores.csv` |
 | Figuras | `figures/09_international/` |
+
+## Anexo: las tablas anteriores al 29 de diciembre
+
+Usaban los parámetros y ρ_t calculados con todos los años, también los ocultos (scripts 72, 86 y 88). Se conservan para comparar. Las cifras que más cambian son las de Ecuador hacia adelante: con el total nacional, el error de ST pasa de 33 % a 63 % con todas las edades y de 23 % a 40 % en 15–44. Además, el directo con tendencia (DN) usaba el total nacional aunque figuraba entre los métodos que no lo usan.
+
+**Tabla A1. Error por unidad y año (%), versión anterior**
+
+| País | Edades | Prueba | Violentas, % | Sin pistas | 1. Estados ocultos (S) | 3. Directo (D) | 3. Directo + tendencia (DN) | 1. Con total (ST) | 2. Regresión (B1) | 3. Directo con total (DT) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Colombia | todas | intermedios | 14,3 | 18 | **8** | 12 | 11 | **7** | **7** | 10 |
+| Colombia | todas | hacia atrás | 11,9 | 35 | **18** | 25 | **18** | 16 | **14** | 27 |
+| Brasil | todas | intermedios | 5,5 | 10 | **9** | 20 | 19 | **8** | 17 | 19 |
+| Brasil | todas | hacia atrás | 4,4 | 23 | **32** | 60 | 52 | **26** | **26** | 52 |
+| Brasil | 15–44 | intermedios | 25,2 | 8 | **6** | 14 | 13 | **6** | 11 | 13 |
+| Brasil | 15–44 | hacia atrás | 18,9 | 17 | **13** | 53 | 29 | **14** | 16 | 58 |
+| México | todas | intermedios | 3,8 | 17 | **15** | 41 | 41 | **12** | 19 | 41 |
+| México | todas | hacia atrás | 3,7 | 25 | **25** | 71 | 50 | **24** | 25 | 35 |
+| México | 15–44 | intermedios | 17,6 | 16 | **13** | 39 | 35 | **12** | 16 | 35 |
+| México | 15–44 | hacia atrás | 15,3 | 22 | **21** | 47 | 46 | **19** | 21 | 45 |
+| Ecuador | todas | intermedios | 4,5 | 21 | **21** | 86 | 82 | 20 | **16** | 71 |
+| Ecuador | todas | hacia atrás | 3,9 | 30 | **37** | 96 | 96 | 37 | **21** | 97 |
+| Ecuador | todas | hacia adelante | 6,2 | 58 | **48** | 97 | 97 | **33** | 44 | 93 |
+| Ecuador | 15–44 | intermedios | 17,9 | 21 | **19** | 65 | 61 | 18 | **15** | 58 |
+| Ecuador | 15–44 | hacia atrás | 15,3 | 29 | **29** | 92 | 89 | 27 | **24** | 93 |
+| Ecuador | 15–44 | hacia adelante | 30,4 | 50 | **38** | 66 | 71 | **23** | 34 | 60 |
+| EE. UU. | todas | intermedios | 0,9 | 9 | **9** | 98 | 98 | **8** | 11 | 96 |
+| EE. UU. | todas | hacia atrás | 1,0 | 18 | **17** | 971 | 100 | **13** | 16 | 41 |
+| EE. UU. | 15–44 | intermedios | 9,3 | 9 | **8** | 83 | 76 | **7** | 11 | 63 |
+| EE. UU. | 15–44 | hacia atrás | 9,3 | 15 | **19** | 98 | 97 | 17 | **15** | 97 |
+
+**Tabla A2. Error sobre el total del bloque por unidad (%), versión anterior**
+
+| País | Edades | Prueba | Sin pistas | 1. Estados ocultos (S) | 3. Directo (D) | 3. Directo + tendencia (DN) | 1. Con total (ST) | 2. Regresión (B1) | 3. Directo con total (DT) |
+|---|---|---|---|---|---|---|---|---|---|
+| Colombia | todas | intermedios | 20 | 7 | **6** | 8 | 6 | **4** | 7 |
+| Colombia | todas | hacia atrás | 36 | 15 | 15 | **10** | 12 | **9** | 13 |
+| Brasil | todas | intermedios | 10 | **7** | 14 | 13 | **6** | 13 | 12 |
+| Brasil | todas | hacia atrás | 20 | **32** | 37 | 41 | 23 | **20** | 35 |
+| Brasil | 15–44 | intermedios | 8 | **5** | 10 | 8 | **4** | 10 | 8 |
+| Brasil | 15–44 | hacia atrás | 13 | **6** | 36 | 16 | **9** | 10 | 36 |
+| México | todas | intermedios | 14 | **11** | 25 | 24 | **9** | 14 | 25 |
+| México | todas | hacia atrás | 26 | **22** | 56 | 33 | **23** | 30 | 29 |
+| México | 15–44 | intermedios | 11 | **9** | 23 | 20 | **8** | 13 | 19 |
+| México | 15–44 | hacia atrás | 22 | **23** | 40 | 40 | 22 | **16** | 42 |
+| Ecuador | todas | intermedios | 15 | **14** | 53 | 51 | **10** | **10** | 50 |
+| Ecuador | todas | hacia atrás | 15 | **38** | 80 | 74 | 24 | **18** | 88 |
+| Ecuador | todas | hacia adelante | 52 | **43** | 95 | 49 | **22** | 58 | 89 |
+| Ecuador | 15–44 | intermedios | 13 | **14** | 48 | 49 | 13 | **10** | 39 |
+| Ecuador | 15–44 | hacia atrás | 21 | **27** | 88 | 86 | 22 | **17** | 94 |
+| Ecuador | 15–44 | hacia adelante | 51 | 38 | 73 | **31** | **17** | 24 | 37 |
+| EE. UU. | todas | intermedios | 6 | **6** | 54 | 57 | **5** | 8 | 55 |
+| EE. UU. | todas | hacia atrás | 10 | **11** | 937 | 92 | **12** | 14 | 32 |
+| EE. UU. | 15–44 | intermedios | 6 | **6** | 48 | 39 | **5** | 10 | 36 |
+| EE. UU. | 15–44 | hacia atrás | 10 | **16** | 57 | 82 | 13 | **12** | 71 |
+
+![Los tres métodos en los mismos años ocultos, versión anterior](../figures/09_international/intl_three_methods.png)
+
+**Tabla A3. Bloque común 2011–2018, error por unidad y año (%), versión anterior**
+
+| País | Edades | Violentas, % | Sin pistas (N) | Razón de sexos (S) | Con total (ST) | Regresión (B1) | Directo (D) |
+|---|---|---|---|---|---|---|---|
+| Colombia | todas | 7 | 9 | 6 | 5 | 14 | 14 |
+| Brasil | todas | 6 | 12 | 8 | 6 | 15 | 14 |
+| Brasil | 15–44 | 30 | 10 | 7 | 5 | 12 | 9 |
+| México | todas | 5 | 18 | 15 | 15 | 19 | 47 |
+| México | 15–44 | 23 | 19 | 13 | 13 | 16 | 25 |
+| Ecuador | todas | 3 | 31 | 31 | 23 | 29 | 96 |
+| Ecuador | 15–44 | 13 | 28 | 25 | 21 | 25 | 71 |
+| EE. UU. | todas | 0,7 | 9 | 9 | 8 | 14 | 99 |
+| EE. UU. | 15–44 | 8 | 9 | 9 | 8 | 13 | 85 |
