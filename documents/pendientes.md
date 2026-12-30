@@ -18,7 +18,6 @@ Estado al 29 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - Poner al día las figuras de disponibilidad (script 32).
    - Comprobar si las muertes violentas y accidentales de 1945 de los dos Santanderes (537 y 312) están intercambiadas, como lo estaban las defunciones.
    - Falta el cuadro por departamento de 1950: `LD_70104_1950_EJ_2` trae cuadros de 1938 y 1939. Buscar el anuario de 1950 en la biblioteca del DANE, y otro ejemplar del de 1961 (falta la p. 109, homicidios del Tolima).
-4. **Homicidios y suicidios por edad y sexo, 1945-1949, todo el país.** Están en los anuarios `LD_70104_1945` a `1949_EJ_2` (causas 163 a 168; páginas del PDF 99-100, 107-108, 94-95, 95-96 y 99-100). Con ellos el script 127 puede reproducir 1945-1948 y las columnas netas de Romero-Prieto y Meisel-Roca.
 
 ## DANE (repositorio `dane_biblioteca`)
 

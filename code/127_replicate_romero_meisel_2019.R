@@ -1,7 +1,7 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 127. Replication of Romero-Prieto and Meisel-Roca (2019), Análisis
 #      demográfico de la Violencia en Colombia (Cuadernos de Historia
-#      Económica 50, Banco de la República): violent deaths 1949-1969, Cuadro 1
+#      Económica 50, Banco de la República): violent deaths 1945-1969, Cuadro 1
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Their violent deaths are homicides PLUS SUICIDES (section 2.3). Steps, with
 # the numbers of their equations:
@@ -16,7 +16,8 @@
 #   4. birth rate (eq. 5.1) and projection by single ages from 1938.5, closed
 #      population, 1.05 boys per girl (eq. 6)
 #   5. violent deaths = sum over ages of m(x) * share of violent deaths among
-#      the registered deaths of that age * projected population (eqs. 7 and 8)
+#      the registered deaths of that age * projected population (eqs. 7 and 8);
+#      net version: the share minus that of 1945-47, never below zero (eq. 9)
 #
 # What the paper leaves open, and the choice made here:
 #   - interpolation of the censuses: exponential between censuses ("exp") or a
@@ -28,10 +29,9 @@
 #   - ages of LAMBdA 1938-1949 are 10-year groups from 40 and 70+: split with
 #     a monotone spline and, over 70, with the distribution of 1950
 #
-# Not replicated: 1945-1948 and the columns "descontando el porcentaje de
-# 1945-47" (eq. 9), which need homicides and suicides by age for 1945-1947
-# (tables 34, 39 and 38 of the yearbooks; not transcribed). In 1949 and 1950
-# the national totals are observed and the ages are those of 1951.
+#   - the share of violent deaths of 1945-47 (eq. 9): the three years pooled,
+#     by sex and single age
+# In 1950 the national total is observed and the ages are those of 1951.
 #
 # input:  data_input/historical/ (lambda_*, census_tables/, dane_defunciones_*)
 #         data_input/reference/who_causes_age_colombia_1953-1977.csv
@@ -106,17 +106,25 @@ v_dane <- read_csv(paste0(hist, "dane_defunciones_causas_edad_1951_1952.csv"), s
          age = suppressWarnings(as.numeric(sub("[-+].*", "", edad))), age = ifelse(age == 2, 1, age)) |>
   summarise(v = sum(defunciones), .by = c(year, sex, age)) |>
   mutate(v = v * (1 + sum(v[is.na(age)]) / sum(v[!is.na(age)])), .by = c(year, sex)) |> filter(!is.na(age))
-# 1949 and 1950: national totals (yearbook 1951-1952, table 45); homicides by
-# sex from the departmental sums (1949) and from the shares of 1951 (1950)
-t51 <- v_dane |> filter(year == 1951)
-men <- sum(t51$v[t51$sex == "m"]) / sum(t51$v)
+# 1945-1949: script 128. 1950: national total (yearbook 1951-1952, table 45)
+# with the sex and ages of 1951
+v_1945 <- read_csv(paste0(hist, "dane_homicidios_suicidios_edad_1945_1949.csv"), show_col_types = FALSE) |>
+  mutate(year = anio, sex = ifelse(sexo == "hombres", "m", "f"),
+         age = case_when(edad %in% c("<1 mes", "1-11 meses") ~ 0, edad == "no especificada" ~ NA, edad == "2-4" ~ 1,
+                         TRUE ~ suppressWarnings(as.numeric(sub("[-+].*", "", edad))))) |>
+  summarise(v = sum(defunciones), .by = c(year, sex, age)) |>
+  mutate(v = v * (1 + sum(v[is.na(age)]) / sum(v[!is.na(age)])), .by = c(year, sex)) |> filter(!is.na(age)) |> arrange(year, sex, age)
 nat <- read_csv(paste0(hist, "dane_defunciones_causas_1949_1952_nacional.csv"), show_col_types = FALSE) |>
   filter(num_causa %in% c("40", "41"))
-v_early <- bind_rows(lapply(1949:1950, function(y) {
-  tot <- sum(nat[[paste0("d", y)]])
-  t51 |> mutate(year = y, v = v / sum(v) * tot * ifelse(sex[1] == "m", men, 1 - men), .by = sex)
-}))
-violent <- bind_rows(v_early, v_dane, v_who) |> arrange(year, sex, age)
+stopifnot(abs(sum(v_1945$v[v_1945$year == 1949]) - sum(nat$d1949)) < 0.5)
+v_1950 <- v_dane |> filter(year == 1951) |> mutate(year = 1950, v = v / sum(v) * sum(nat$d1950))
+violent <- bind_rows(v_1945, v_1950, v_dane, v_who) |> arrange(year, sex, age)
+# share of violent deaths of 1945-47 by single age
+share0 <- lapply(setNames(sexes, sexes), function(s) {
+  one <- function(y) { v <- violent |> filter(year == y, sex == s); d <- deaths[[s]][[as.character(y)]]
+    cbind(single(v$age, v$v), single(d$Age, d$Deaths)) }
+  z <- Reduce(`+`, lapply(1945:1947, one)); r <- z[, 1] / z[, 2]; r[!is.finite(r)] <- 0; pmin(r, 1)
+})
 
 # ---- 3. log-cubic model life table from HMD ---------------------------------
 data(HMD719)
@@ -187,7 +195,8 @@ run <- function(interp, k73) {
       R <- single(v$age[v$sex == s], v$v[v$sex == s]) / single(d$Age, d$Deaths)                # eq. 8
       R[!is.finite(R)] <- 0
       out[[length(out) + 1]] <- data.frame(year = y, sex = s, registered = sum(v$v[v$sex == s]),
-        replicated = sum(tab[[s]]$m * pmin(R, 1) * Z[[s]]), pop = N[[s]])                       # eq. 7
+        replicated = sum(tab[[s]]$m * pmin(R, 1) * Z[[s]]),
+        replicated_net = sum(tab[[s]]$m * pmax(pmin(R, 1) - share0[[s]], 0) * Z[[s]]), pop = N[[s]])                       # eqs. 7 and 9
     }
     b <- 1 / sapply(sexes, function(s) sum(tab[[s]]$Lx * exp(-(cumsum(r1[[s]]) - r1[[s]] / 2))))  # eq. 5.1
     chk[[length(chk) + 1]] <- data.frame(year = y, sex = sexes, e0 = sapply(tab, `[[`, "e0"), birth_rate = b, pop = N,
@@ -215,7 +224,8 @@ fit73 <- function(interp) {
 }
 
 rpm <- read_csv("data_input/reference/romero_meisel_2019_violent_deaths_1945_1969.csv", show_col_types = FALSE)
-paper <- rpm |> transmute(year, m = male_all, f = female_all) |> pivot_longer(-year, names_to = "sex", values_to = "paper")
+paper <- rpm |> transmute(year, m = male_all, f = female_all) |> pivot_longer(-year, names_to = "sex", values_to = "paper") |>
+  left_join(rpm |> transmute(year, m = male_net, f = female_net) |> pivot_longer(-year, names_to = "sex", values_to = "paper_net"), by = c("year", "sex"))
 paper_pop <- rpm |> transmute(year, paper_pop = total_all / rate_all_per_100k * 1e5)
 
 res <- list(); chk <- list()
@@ -228,20 +238,21 @@ res <- bind_rows(res) |> left_join(paper, by = c("year", "sex")) |> mutate(ratio
 chk <- bind_rows(chk)
 
 # ---- comparison --------------------------------------------------------------
-tot <- res |> summarise(across(c(registered, replicated, paper, pop), sum), .by = c(interp, year)) |>
+tot <- res |> summarise(across(c(registered, replicated, paper, replicated_net, paper_net, pop), sum), .by = c(interp, year)) |>
   left_join(paper_pop, by = "year") |> mutate(ratio = replicated / paper, pop_ratio = pop / paper_pop)
 cat("\nby year, both sexes:\n")
-print(tot |> transmute(interp, year, registered = round(registered), replicated = round(replicated), paper, ratio = round(ratio, 3), pop_ratio = round(pop_ratio, 3)) |> as.data.frame())
+print(tot |> transmute(interp, year, registered = round(registered), replicated = round(replicated), paper, ratio = round(ratio, 3), net = round(replicated_net), paper_net, pop_ratio = round(pop_ratio, 3)) |> as.data.frame())
 cat("\nreplicated / paper by year and sex:\n")
 print(res |> transmute(year, k = paste(interp, sex), ratio = round(ratio, 3)) |> pivot_wider(names_from = k, values_from = ratio) |> as.data.frame())
-per <- list("1949-58" = 1949:1958, "1949-66" = 1949:1966, "1951-69" = 1951:1969)
+per <- list("1949-58" = 1949:1958, "1949-66" = 1949:1966, "1945-48" = 1945:1948, "1945-69" = 1945:1969)
 cat("\nperiods:\n")
 print(bind_rows(lapply(names(per), function(p) tot |> filter(year %in% per[[p]]) |>
   mutate(tot_r = replicated, tot_p = paper) |> summarise(period = p, registered = round(sum(registered)), replicated = round(sum(replicated)), paper = sum(paper),
-            mean_abs_error_pct = round(100 * mean(abs(ratio - 1)), 1), ratio = round(sum(tot_r) / sum(tot_p), 3), .by = interp))) |> as.data.frame())
+            mean_abs_error_pct = round(100 * mean(abs(ratio - 1)), 1), ratio = round(sum(tot_r) / sum(tot_p), 3),
+            net = round(sum(replicated_net)), paper_net = sum(paper_net), .by = interp))) |> as.data.frame())
 cat("\nchecks (Gráfico 2: about 110 thousand male and 100 thousand female deaths a year):\n")
 print(chk |> filter(year %in% c(1938, 1945, 1951, 1958, 1964, 1969, 1973)) |>
         mutate(across(c(pop, deaths, reg), round), e0 = round(e0, 1), birth_rate = round(1000 * birth_rate, 1), coverage = round(reg / deaths, 2)) |> as.data.frame())
 
-write_csv(res |> mutate(across(c(registered, replicated, pop), \(x) round(x, 1)), ratio = round(ratio, 4)), "output/tables/replication_romero_meisel_2019.csv")
+write_csv(res |> mutate(across(c(registered, replicated, replicated_net, pop), \(x) round(x, 1)), ratio = round(ratio, 4)), "output/tables/replication_romero_meisel_2019.csv")
 write_csv(chk |> mutate(across(c(pop, deaths, reg), \(x) round(x)), e0 = round(e0, 2), birth_rate = round(birth_rate, 5)), "output/tables/replication_romero_meisel_2019_checks.csv")
