@@ -31,16 +31,21 @@
 #   other external  registered / the same completeness (ASSUMPTION: accidents
 #                   and suicide are missed like natural deaths; there is no
 #                   separate evidence)
-#   violent         registered (homicide, undetermined intent, legal
-#                   intervention) + conflict deaths missing from the registry
-#                   in 1985-2018 (MSE homicides not registered as violent +
-#                   enforced disappearances, 27). No completeness factor:
-#                   violent deaths are certified by legal medicine and the
-#                   natural-death factor does not apply to them
+#   violent         the rule of 48 (chosen on 2026-12-29, option C of 124;
+#                   documents/criterio_subregistro_violentas.md): registered
+#                   (homicide, undetermined intent, legal intervention) x the
+#                   national factor of under-registration of 67 (1950-1997,
+#                   1.03 to 1.12; 1 from 1998), or the conflict homicides of
+#                   the MSE where they are more, by sex and age, + enforced
+#                   disappearances (27, 1985-2018). The factor is smaller than
+#                   that of the natural deaths, because homicides are
+#                   registered better. Before 2026-12-29 there was no factor
 #   crisis          deaths the registry never saw, from external counts (47):
 #                   the police homicide count and the demographic estimate of
-#                   La Violencia (Romero-Prieto and Meisel-Roca 2019) as
-#                   floors of the violent deaths of 1950-1984, and the Armero
+#                   La Violencia (Romero-Prieto and Meisel-Roca 2019,
+#                   without the suicides it includes, since 2026-12-30) as
+#                   floors of the violent component above (they act in
+#                   1950-1968 and 1979-1981), and the Armero
 #                   disaster of 1985 (22,654 deaths, WPP / EM-DAT). Added as
 #                   counts, no completeness factor, also under five (IGME's
 #                   smooth curve does not carry a one-year disaster)
@@ -82,6 +87,7 @@
 #         figures/06_components/adjusted_variants.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 source("code/00_setup.R")
+source("code/48_violent_rule.R")
 
 years <- 1950:2023
 std_years <- 2010:2019   # WPP years that give the standard old-age pattern
@@ -97,6 +103,8 @@ c_al <- read_csv("output/tables/completeness_compared_annual.csv", show_col_type
   filter(method == "Adair-Lopez, modelo 1") |> select(year, sex, c_al = completeness)
 child <- read_csv("output/tables/igme_child_mortality_1950-2023.csv", show_col_types = FALSE)
 crisis <- read_csv("output/tables/crisis_deaths_1950-2023.csv", show_col_types = FALSE) |> select(year, sex, age, crisis)
+f_theta <- violent_factor_national()   # 67, by year
+cat(sprintf("violent deaths: theta %.2f, national factor %.3f to %.3f in 1950-1997\n", violent_theta(), min(f_theta$factor_theta[f_theta$year <= 1997]), max(f_theta$factor_theta)))
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # completeness variants ====
@@ -142,7 +150,8 @@ build <- function(cc, verbose = FALSE) {
     left_join(exp |> select(year, sex, age, wpp_total, expected, hom_excess, dsp), by = c("year", "sex", "age")) |>
     left_join(cc, by = c("year", "sex")) |>
     left_join(crisis, by = c("year", "sex", "age")) |>
-    mutate(nat_c = natural / c, oext_c = other_external / c, viol_adj = violent + hom_excess + dsp, x = age_mid(age))
+    left_join(f_theta, by = "year") |>
+    mutate(nat_c = natural / c, oext_c = other_external / c, viol_adj = violent_total(violent, factor_theta, hom_excess, dsp), x = age_mid(age))
 
   # natural mortality at 5-79: smooth surface (used below 65)
   nat <- map_dfr(c("m", "f"), \(s) {

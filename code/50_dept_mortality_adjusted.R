@@ -47,13 +47,16 @@
 #                   index is rescaled so that its population-weighted mean is
 #                   IGME's national rate
 #   other external  registered / completeness
-#   violent         registered homicide, undetermined intent and legal
-#                   intervention, plus the department's share of the
-#                   national MSE conflict deaths of 27 (hom_excess + dsp by
-#                   year, sex and age), ASSUMPTION: allocated to departments
-#                   in proportion to their registered violent deaths of the
-#                   year. The JEP-CEV-HRDAG replicates carry department and
-#                   would replace this key (R package verdata)
+#   violent         the rule of 48 with the factor of each department:
+#                   registered homicide, undetermined intent and legal
+#                   intervention x C^(-theta) until 1997, C being the
+#                   completeness of the unit of 67 the department belongs to,
+#                   or registered + excess conflict homicides of the MSE (51)
+#                   if more, by sex and age, + disappearances (51). What the
+#                   rule adds to the registered deaths is then scaled by one
+#                   factor a year so that the departments add up to what it
+#                   adds nationally (42); the registered deaths are not
+#                   scaled. Before 2026-12-29: registered + MSE, no factor
 #   crisis          Armero 1985 (47): 22,654 deaths by sex and age, of which
 #                   1,100 to Caldas (Chinchiná) and the rest to Tolima
 #                   (ASSUMPTION on the split). The police floor is zero from
@@ -70,6 +73,7 @@
 #         figures/07_departments/dept_sum_vs_national.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 source("code/00_setup.R")
+source("code/48_violent_rule.R")
 library(arrow)
 dir.create("figures/07_departments", showWarnings = FALSE)
 
@@ -169,7 +173,7 @@ cat("\nunder-five index (DANE departmental / national nmx, rescaled to IGME), ag
 # MSE conflict deaths by department (51): regional MSE x documented share, excess over the EEVV violent deaths
 # and disappearances calibrated to the national series of 27; zero outside 1985-2018 and under five
 mse_dept <- read_csv("output/tables/mse_departments_1985-2018.csv", show_col_types = FALSE, col_types = cols(cod = "c")) |>
-  select(cod, year, sex, age, mse = mse_added)
+  select(cod, year, sex, age, hx = hom_excess, dsp)
 armero_split <- c("73" = 1 - 1100 / 22654, "17" = 1100 / 22654)
 armero <- read_csv("output/tables/crisis_deaths_1950-2023.csv", show_col_types = FALSE) |>
   filter(year == 1985) |> select(year, sex, age, armero) |>
@@ -194,8 +198,18 @@ d <- comp |>
   left_join(cc |> select(cod, year, sex, c, c_model), by = c("cod", "year", "sex")) |>
   left_join(mse_dept, by = c("cod", "year", "sex", "age")) |>
   left_join(armero, by = c("cod", "year", "sex", "age")) |>
-  mutate(crisis = replace_na(crisis, 0), mse = replace_na(mse, 0), nat_c = natural / c, oext_c = other_external / c, viol_adj = violent + mse, x = age_mid(age))
-stopifnot(!anyNA(d$c), !anyNA(d$mse))
+  mutate(across(c(crisis, hx, dsp), function(v) replace_na(v, 0)), nat_c = natural / c, oext_c = other_external / c, x = age_mid(age),
+         factor_theta = violent_factor_dept(cod, year), viol_add = violent_total(violent, factor_theta, hx, dsp) - violent)
+# what the rule adds, calibrated to the national series of 42 by year
+nat_add <- read_csv("output/tables/mortality_adjusted_components_1950-2023.csv", show_col_types = FALSE) |>
+  left_join(read_csv("output/tables/deaths_components_registered_1950-2023.csv", show_col_types = FALSE) |> select(year, sex, age, v = violent), by = c("year", "sex", "age")) |>
+  summarise(nat_add = sum(mx_violent * pop - v), .by = year)
+k_viol <- d |> summarise(dept_add = sum(viol_add), .by = year) |> left_join(nat_add, by = "year") |> mutate(k_viol = if_else(dept_add > 0, nat_add / dept_add, 1))
+cat("\nviolent deaths added by the rule, sum of departments and national (42), and calibration factor:\n")
+print(k_viol |> mutate(across(c(dept_add, nat_add), round), k_viol = round(k_viol, 3)) |> as.data.frame())
+stopifnot(all(k_viol$k_viol > 0.8 & k_viol$k_viol < 1.2))
+d <- d |> left_join(k_viol |> select(year, k_viol), by = "year") |> mutate(viol_adj = violent + viol_add * k_viol)
+stopifnot(!anyNA(d$c), !anyNA(d$viol_adj), all(d$viol_adj >= d$violent - 1e-9))
 
 fit_unit <- function(dd) {   # dd: one department and sex, all years and ages
   s <- dd$sex[1]

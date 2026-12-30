@@ -19,18 +19,23 @@
 #                         cell, which is asserted below. 1970 and 1971 have
 #                         no cause detail anywhere and are interpolated
 #                         log-linearly by sex and age.
-#   violent, adjusted     1985-2018: registered + MSE conflict homicides not
-#                         registered as violent + enforced disappearances
-#                         (27). Other years: registered violent deaths scaled
-#                         by the all-cause factor expected / registered of
-#                         the same year, sex and age group (bounded to
-#                         [1, 2]), i.e. assuming violent deaths are missed
-#                         at the same rate as the rest; there is no
-#                         independent estimate for those years.
+#   violent, adjusted     the rule of 48, the same as 42, 50 and 53:
+#                         registered x the national factor of
+#                         under-registration of 67 (until 1997), or the MSE
+#                         conflict homicides if more, + enforced
+#                         disappearances (27, 1985-2018), + the floors of the
+#                         Policia and of Romero-Prieto and Meisel-Roca (47).
+#                         Until 2026-12-29 the years outside 1985-2018 were
+#                         scaled by the all-cause factor expected / registered,
+#                         as if violent deaths were missed like the rest. Only
+#                         violent_adj and what derives from it changed:
+#                         violent_reg, read by 36, 37 and 39, did not. Armero
+#                         is a disaster and stays in non-violent.
 #   non-violent           expected total - violent adjusted.
 #
-# quality flag per year: "MSE" (1985-2018), "scaled" (1953-1969, 1972-1984,
-# 2019-2023), "interpolated" (1970, 1971).
+# quality flag per year: "MSE" (1985-2018), "scaled" (1953-1969, 1972-1984),
+# "interpolated" (1970, 1971; also scaled), "registered" (2019-2023).
+# Run after 47 (and so after 67); the script reads violent_reg from the sources.
 #
 # output: output/tables/deaths_by_cause_sex_age_1953-2023.csv
 #           (year, sex, age, pop, total, violent_reg, violent_adj,
@@ -39,6 +44,7 @@
 #         figures/04_completeness/violent_share_series.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 source("code/00_setup.R")
+source("code/48_violent_rule.R")
 
 age_top <- 80
 mse_years <- 1985:2018
@@ -106,12 +112,12 @@ print(violent |> summarise(violent = round(sum(violent_reg)), quality = first(qu
 series <-
   exp |>
   left_join(violent, by = c("year", "sex", "age")) |>
-  mutate(factor = pmin(pmax(expected / registered, 1), 2),
-         factor = replace_na(factor, 1),
-         violent_adj = if_else(year %in% mse_years, violent_reg + hom_excess + dsp, violent_reg * factor),
+  left_join(violent_factor_national(), by = "year") |>
+  left_join(read_csv("output/tables/crisis_deaths_1950-2023.csv", show_col_types = FALSE) |> transmute(year, sex, age, floors = police + violencia), by = c("year", "sex", "age")) |>
+  mutate(violent_adj = violent_total(violent_reg, factor_theta, hom_excess, dsp) + floors,
          violent_adj = pmin(violent_adj, expected),
          nonviolent = expected - violent_adj,
-         quality = case_when(year %in% mse_years ~ "MSE", quality == "interpolated" ~ "interpolated", TRUE ~ "scaled")) |>
+         quality = case_when(year %in% mse_years ~ "MSE", quality == "interpolated" ~ "interpolated", year > 2018 ~ "registered", TRUE ~ "scaled")) |>
   transmute(year, sex, age, pop, total = expected, violent_reg, violent_adj, nonviolent,
             mx_total = total / pop, mx_violent = violent_adj / pop, mx_nonviolent = nonviolent / pop, quality) |>
   arrange(year, sex, age)
@@ -132,7 +138,7 @@ print(series |> filter(sex == "m", age >= 15, age < 45) |>
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 age_lab <- \(a) factor(a, c(0, 1, seq(5, age_top, 5)), c("0", "1-4", paste0(seq(5, age_top - 5, 5), "-", seq(9, age_top - 1, 5)), paste0(age_top, "+")))
 lab_sex <- \(s) factor(s, c("f", "m"), c("Mujeres", "Hombres"))
-qual_cols <- c("MSE" = "#9B2226", "scaled" = "#CA6702", "interpolated" = "grey60")
+qual_cols <- c("MSE" = "#9B2226", "scaled" = "#CA6702", "interpolated" = "grey60", "registered" = "#0A9396")
 
 series |>
   filter(sex == "m", age %in% seq(15, 55, 10)) |>
@@ -143,7 +149,7 @@ series |>
   geom_line(aes(y = adj, col = quality, group = 1), linewidth = 0.7) +
   facet_wrap(~age_lab, nrow = 1) +
   scale_y_log10() +
-  scale_color_manual(values = qual_cols, labels = c(MSE = "ajuste MSE", scaled = "escalado por completitud", interpolated = "interpolado")) +
+  scale_color_manual(values = qual_cols, labels = c(MSE = "ajuste MSE", scaled = "corregidas con theta y conteos externos", interpolated = "interpolado y corregido", registered = "registradas")) +
   labs(title = "Mortalidad violenta masculina por edad, Colombia 1953-2023 (por 100.000, población WPP)",
        subtitle = "Homicidio + intención no determinada (+ intervención legal desde 1979). Gris: registradas; color: ajustadas, según el tipo de ajuste del año",
        x = NULL, y = "Tasa por 100.000 (escala log)", col = NULL) +

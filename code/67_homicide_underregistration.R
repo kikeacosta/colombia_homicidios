@@ -1,19 +1,22 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 67. From registered to total homicides by department, 1950-2019:
-#     prototype, four scenarios
+#     the rule of the project (option C) and four scenarios
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# PROTOTYPE. 65 estimates homicides among REGISTERED deaths. This script
-# asks how many were not registered. The project has two conventions for
-# violent deaths: 42 applies no completeness factor to them ("certified by
-# legal medicine"), 30 applies the factor of all deaths. Both are put to a
-# test here and neither holds before 1998.
+# 65 estimates homicides among REGISTERED deaths. This script asks how many
+# were not registered. The two old conventions of the project (42: no
+# completeness factor, "certified by legal medicine"; 30: the factor of all
+# deaths) are put to a test here and neither holds before 1998. Since
+# 2026-12-29 the whole project follows one rule, option C (48), which uses the
+# theta and the completeness estimated here. Since 2026-12-30 this script
+# gives the totals of that rule by unit (hom_total_combined): THE REFERENCE.
+# The four scenarios of before are kept as comparisons.
 #
 # 1. test    the Policia counts homicides without depending on death
 #            registration. across departments, log(Policia / EEVV violent
 #            deaths) is regressed on -log(completeness of adult male deaths):
 #              slope 0  homicides are registered in full whatever the
-#                       completeness of the department (convention of 42)
-#              slope 1  homicides are missed like any other death (30)
+#                       completeness of the department (old 42)
+#              slope 1  homicides are missed like any other death (old 30)
 #            done for 1985-1997 and 1998-2002, with three completeness
 #            measures (GGB of 10, DDM of 18, Adair-Lopez non-violent of 33).
 #            the slope of 1985-1997 is theta, the elasticity used below.
@@ -23,7 +26,9 @@
 # 2. index   there is no completeness by department before 1985. an index is
 #            built for the 15 units of 65, 1950-1997:
 #              expected non-violent deaths of the unit = national adjusted
-#              non-violent rates by age and sex (42) x population of the
+#              non-violent rates by age and sex (42, total - violent - crisis;
+#              until 2026-12-30 the crisis deaths, Armero included, were left
+#              among the non-violent) x population of the
 #              unit by age and sex (censuses 1938, 1951, 1964 and DANE from
 #              1985; age shares interpolated; totals of 65)
 #              R = (registered non-violent / expected), relative to the same
@@ -41,10 +46,24 @@
 #            in the Caribbean, where dead children are under-reported.
 #            checked against the GGB of 1985-1995.
 #
-# 3. totals  total = registered x completeness^(-theta), up to 1997:
-#              low      theta = 0        (42: no correction)
+# 3. totals  combined (the rule of 48, by unit and year):
+#              1  registered (65) x completeness^(-theta) until 1997
+#              2  + what the conflict homicides of the MSE exceed that, by
+#                   department, sex and age (51, 1985-2018)
+#              3  + enforced disappearances (51, 1985-2018)
+#              4  where the units add up to less than the national count of
+#                   the Policia, or of Romero-Prieto and Meisel-Roca without
+#                   suicides, all are raised in proportion (1950-1984)
+#            it starts from the registered deaths of 65, not of 40, so the
+#            national sum equals 42 + 47 only in the years of step 4; the rest
+#            differs by the registered deaths (printed below). 53 is the
+#            series by present department, with its own registered deaths and
+#            the Policia of each department as another floor.
+#
+#            scenarios: total = registered x completeness^(-theta), to 1997:
+#              low      theta = 0        (no correction)
 #              central  theta estimated  (test above)
-#              high     theta = 1        (30: like any other death)
+#              high     theta = 1        (like any other death)
 #            from 1998 the three are the registered count: the test finds
 #            no relation with completeness after the 1998 certificate.
 #            a fourth scenario does not use the index: where the Policia
@@ -55,13 +74,14 @@
 #            statistics estimated by 65. it exists only for 1962-1997 (the
 #            years in which the model uses the Policia) and inherits the
 #            breaks of that series, such as the fall of 1969.
-#            not included: the conflict homicides and disappearances that
-#            the MSE estimates add nationally in 1985-2018 (42); they are not
-#            available by department.
+#            the scenarios leave out the conflict homicides and
+#            disappearances of the MSE; only the combined total has them.
 #
 # inputs   output/tables/homicide_backcast_dept_1915-2019.csv           (65)
 #          output/tables/homicide_backcast_police_bias.csv               (65)
 #          output/tables/mortality_adjusted_components_1950-2023.csv     (42)
+#          output/tables/mse_departments_1985-2018.csv                   (51)
+#          data_input/reference/romero_meisel_2019_... and suicides (48)
 #          output/tables/child_mortality_census1973_departments.csv      (43)
 #          output/tables/completeness_ggb.csv, completeness_ddm.csv,
 #          completeness_empirical_dept_1985-2023.csv             (10, 18, 33)
@@ -82,6 +102,7 @@
 rm(list = ls())
 gc()
 source("code/00_setup.R")
+source("code/48_violent_rule.R")
 library(arrow)
 
 dir.create("figures/08_backcast", showWarnings = FALSE, recursive = TRUE)
@@ -194,7 +215,7 @@ shares_y <- shares |>
 # national non-violent rates and completeness (42)
 m42 <- read_csv("output/tables/mortality_adjusted_components_1950-2023.csv", show_col_types = FALSE) |>
   filter(year %in% idx_years) |>
-  transmute(year, sex, age, pop_nat = pop, mx_nv = mx_total - mx_violent, completeness_natural)
+  transmute(year, sex, age, pop_nat = pop, mx_nv = mx_total - mx_violent - mx_crisis, completeness_natural)
 c_nat <- m42 |>
   summarise(c_nat = sum(mx_nv * pop_nat) / sum(mx_nv * pop_nat / completeness_natural), .by = year) # both sexes
 
@@ -308,7 +329,7 @@ bind_rows(theta_tab |> mutate(level = "department"), theta_units |> transmute(me
   write_csv("output/tables/homicide_underreg_theta.csv")
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 4. total homicides, four scenarios ====
+# 4. total homicides: the combined rule and the four scenarios ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 tot <- bc |>
   filter(year >= 1950) |>
@@ -328,13 +349,44 @@ tot <- bc |>
     across(starts_with("hom_total"), ~ 1e5 * .x / pop, .names = "rate_{sub('hom_', '', .col)}"),
     rate_reg = 1e5 * hom_reg / pop
   ) |>
-  select(-c_use, -police_bias_log)
+  select(-police_bias_log)
 stopifnot(!anyNA(tot$police_factor[tot$year >= 1962]))
+
+# the rule of 48. steps 2 and 3 by department, sex and age (51), with the
+# factor of the unit
+mse_u <- read_csv("output/tables/mse_departments_1985-2018.csv", show_col_types = FALSE, col_types = cols(cod = "c")) |>
+  mutate(unit = violent_unit_of(cod)) |>
+  left_join(tot |> transmute(unit, year, f = c_use^(-theta)), by = c("unit", "year")) |>
+  summarise(add_conflict = sum(pmax(violent * f, violent + hom_excess) - violent * f), add_disappeared = sum(dsp), .by = c(unit, year))
+stopifnot(!anyNA(mse_u))
+# step 4: the larger of the national counts
+floor_nat <- read_excel("data_input/historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx", sheet = 1) |>
+  filter(Jurisdiccion == "TOTAL") |> pivot_longer(-Jurisdiccion, names_to = "year", values_to = "pol") |> transmute(year = as.integer(year), pol) |>
+  full_join(violent_rm_floor() |> select(year, rm), by = "year") |> transmute(year, count = pmax(pol, rm, na.rm = TRUE))
+tot <- tot |>
+  left_join(mse_u, by = c("unit", "year")) |> left_join(floor_nat, by = "year") |>
+  mutate(across(c(add_conflict, add_disappeared, count), ~ replace_na(.x, 0)), before_floor = hom_total_central + add_conflict + add_disappeared) |>
+  mutate(floor_factor = pmax(count / sum(before_floor), 1), .by = year) |>
+  mutate(hom_total_combined = before_floor * floor_factor, rate_total_combined = 1e5 * hom_total_combined / pop) |>
+  select(-c_use, -count, -before_floor)
+stopifnot(!anyNA(tot$hom_total_combined), all(tot$hom_total_combined >= tot$hom_total_central - 1e-9), all(tot$floor_factor[tot$year >= 1985] == 1))
 write_csv(tot, "output/tables/homicide_total_dept_1950-2019.csv")
 nat <- tot |>
   summarise(pop = sum(pop), across(c(hom_reg, starts_with("hom_total")), sum), .by = year) |>
   mutate(across(starts_with("hom_total"), ~ .x / hom_reg, .names = "factor_{sub('hom_total_', '', .col)}"))
 write_csv(nat, "output/tables/homicide_total_national_1950-2019.csv")
+# against the national series of 42 + 47, same rule on the registered deaths of 40
+nat42 <- read_csv("output/tables/mortality_adjusted_components_1950-2023.csv", show_col_types = FALSE) |>
+  left_join(read_csv("output/tables/crisis_deaths_1950-2023.csv", show_col_types = FALSE) |> transmute(year, sex, age, extra = police + violencia), by = c("year", "sex", "age")) |>
+  summarise(n42 = sum(mx_violent * pop + extra), .by = year)
+cat("\n== combined rule: sum of the 15 units against the national series of 42 + 47 ==\n")
+cmp42 <- nat |> left_join(nat42, by = "year")
+print(as.data.frame(cmp42 |> mutate(per = cut(year, c(1949, 1961, 1968, 1977, 1984, 1997, 2019), c("1950-1961", "1962-1968", "1969-1977", "1978-1984", "1985-1997", "1998-2019"))) |>
+  summarise(registered = round(sum(hom_reg)), combined = round(sum(hom_total_combined)), national_42 = round(sum(n42)), ratio = round(sum(hom_total_combined) / sum(n42), 3),
+            min_year = round(min(hom_total_combined / n42), 3), max_year = round(max(hom_total_combined / n42), 3), .by = per)), row.names = FALSE)
+cat("\n== combined rule by unit: total over registered ==\n")
+print(as.data.frame(tot |> mutate(per = case_when(year <= 1968 ~ "1950-1968", year <= 1984 ~ "1969-1984", year <= 1997 ~ "1985-1997", TRUE ~ "1998-2019")) |>
+  summarise(x = round(sum(hom_total_combined) / sum(hom_reg), 2), .by = c(unit, per)) |> pivot_wider(names_from = per, values_from = x) |> arrange(-`1985-1997`)), row.names = FALSE)
 cat("\n== national totals by scenario ==\n")
 print(as.data.frame(nat |> filter(year %in% c(1950, 1955, 1958, 1960, 1965, 1970, 1975, 1980, 1985, 1990, 1995, 1997, 1998)) |>
   transmute(year, registered = round(hom_reg), central = round(hom_total_central), high = round(hom_total_high),
@@ -401,26 +453,27 @@ fig1 <- tst |>
   coord_cartesian(ylim = log(c(0.45, 3.2))) +
   facet_wrap(~per) +
   labs(title = "¿Se registran los homicidios cuando el registro general es malo?",
-       subtitle = "Cada punto es un departamento. Línea azul: relación observada. Líneas grises: lo que se vería bajo cada uno de los dos criterios del proyecto.",
+       subtitle = "Cada punto es un departamento. Línea azul: relación observada. Líneas grises: lo que se vería bajo cada uno de los dos criterios que tenía el proyecto.",
        x = "Completitud del registro de defunciones de hombres adultos (GGB)", y = "Homicidios según la Policía / según EEVV") +
   base
 ggsave("figures/08_backcast/underreg_theta.png", fig1, w = 10, h = 5, bg = "white", dpi = 160)
 
 # 5.2 totals: national and by unit
-esc_col <- c("Registrados (sin corrección)" = ink, "Central" = "#2a78d6", "Como cualquier defunción" = "#eb6834",
+esc_col <- c("Registrados (sin corrección)" = ink, "Regla del proyecto (opción C)" = "#4a3aa7", "Solo theta (central)" = "#2a78d6", "Como cualquier defunción" = "#eb6834",
              "Policía donde supera a las vitales (1962-1997)" = "#1baf7a")
 long <- function(d) d |>
-  pivot_longer(c(hom_total_low, hom_total_central, hom_total_high, hom_total_police), names_to = "esc", values_to = "hom") |>
+  pivot_longer(c(hom_total_low, hom_total_combined, hom_total_central, hom_total_high, hom_total_police), names_to = "esc", values_to = "hom") |>
   filter(!is.na(hom)) |>
-  mutate(esc = factor(esc, c("hom_total_low", "hom_total_central", "hom_total_high", "hom_total_police"), names(esc_col)), rate = 1e5 * hom / pop)
+  mutate(esc = factor(esc, c("hom_total_low", "hom_total_combined", "hom_total_central", "hom_total_high", "hom_total_police"), names(esc_col)), rate = 1e5 * hom / pop)
 fig2a <- ggplot(long(nat), aes(year, rate, colour = esc)) +
   geom_vline(xintercept = 1997.5, colour = "grey70", linewidth = 0.3, linetype = 3) +
   geom_line(linewidth = 0.55) +
   scale_colour_manual(values = esc_col) +
   scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, 0.05))) +
   labs(title = "Homicidios por 100.000 habitantes: registrados y totales según el criterio de subregistro",
-       subtitle = paste0("Suma de las 15 unidades. Central: elasticidad de ", format(round(theta, 2), decimal.mark = ","),
-                         " respecto de la completitud general. Desde 1998 (línea punteada) no se corrige.\n",
+       subtitle = paste0("Suma de las 15 unidades. Morado: theta hasta 1997, conflicto y desapariciones (1985-2018) y conteos nacionales externos (1950-1984).\n",
+                         "Azul: elasticidad de ", format(round(theta, 2), decimal.mark = ","),
+                         " respecto de la completitud general. Desde 1998 (línea punteada) theta no corrige.\n",
                          "Verde: los homicidios suben al nivel de la Policía donde esta supera a las estadísticas vitales de forma sostenida; solo existe desde 1962."),
        x = NULL, y = NULL) +
   base
@@ -430,7 +483,7 @@ fig2b <- ggplot(long(tot), aes(year, rate, colour = esc)) +
   scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, 0.05))) +
   facet_wrap(~unit_label, ncol = 5, scales = "free_y") +
   labs(x = NULL, y = NULL,
-       caption = "Prototipo. No incluye los homicidios del conflicto y las desapariciones que las estimaciones de sistemas múltiples añaden a nivel nacional en 1985-2018.") +
+       caption = "Solo la regla del proyecto incluye los homicidios del conflicto y las desapariciones de las estimaciones de sistemas múltiples (1985-2018).") +
   base
 ggsave("figures/08_backcast/underreg_totals.png", ggpubr::ggarrange(fig2a, fig2b, ncol = 1, heights = c(1, 1.5)), w = 12, h = 11, bg = "white", dpi = 160)
 
