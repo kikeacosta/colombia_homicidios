@@ -1,0 +1,55 @@
+year,age,cause,excess_female,excess_male
+1941,15-44,Avitaminosis y otras generales,252,549.5
+1941,15-44,Corazón y cerebrovasculares,1178,3271.25
+1941,15-44,Diarrea y enteritis,609,1204.25
+1941,15-44,Digestivas e hígado,719.5,1048.5
+1941,15-44,Mal definidas,408.5,1365.5
+1941,15-44,Nefritis,406.5,767
+1941,15-44,Otras no violentas,2680.75,3518
+1941,15-44,Respiratorias,1796,3017.5
+1941,15-44,Tuberculosis,510,973.75
+1941,45-59,Avitaminosis y otras generales,166.25,889.25
+1941,45-59,Corazón y cerebrovasculares,1306.5,4944.25
+1941,45-59,Diarrea y enteritis,692.25,1589.5
+1941,45-59,Digestivas e hígado,541.25,1231.25
+1941,45-59,Mal definidas,316.25,1633.25
+1941,45-59,Nefritis,538.75,1582
+1941,45-59,Otras no violentas,1099.5,2117.5
+1941,45-59,Respiratorias,1574.75,3487.25
+1941,45-59,Tuberculosis,66.25,79.25
+1941,60+,Avitaminosis y otras generales,266.75,734.5
+1941,60+,Corazón y cerebrovasculares,5296.25,11411.75
+1941,60+,Diarrea y enteritis,3121,3504.25
+1941,60+,Digestivas e hígado,899.75,1567.25
+1941,60+,Mal definidas,623.25,1348.5
+1941,60+,Nefritis,1381,2776.5
+1941,60+,Otras no violentas,7208.25,6246.5
+1941,60+,Respiratorias,4364,5785.75
+1941,60+,Tuberculosis,0.75,-179.75
+1946,15-44,Avitaminosis y otras generales,86.5,115
+1946,15-44,Corazón y cerebrovasculares,-199,122
+1946,15-44,Diarrea y enteritis,90.5,250.5
+1946,15-44,Digestivas e hígado,35.5,115.5
+1946,15-44,Mal definidas,152,270.5
+1946,15-44,Nefritis,37.5,70.5
+1946,15-44,Otras no violentas,107,196.5
+1946,15-44,Respiratorias,-102.5,173
+1946,15-44,Tuberculosis,-244.5,2.5
+1946,45-59,Avitaminosis y otras generales,72.5,398.5
+1946,45-59,Corazón y cerebrovasculares,10.5,1348.5
+1946,45-59,Diarrea y enteritis,160,506
+1946,45-59,Digestivas e hígado,184.5,453.5
+1946,45-59,Mal definidas,140,553
+1946,45-59,Nefritis,10,248
+1946,45-59,Otras no violentas,-105.5,154.5
+1946,45-59,Respiratorias,-46.5,368
+1946,45-59,Tuberculosis,-7.5,316
+1946,60+,Avitaminosis y otras generales,151,310
+1946,60+,Corazón y cerebrovasculares,1359.5,3278.5
+1946,60+,Diarrea y enteritis,959,1036.5
+1946,60+,Digestivas e hígado,445.5,713.5
+1946,60+,Mal definidas,344,538.5
+1946,60+,Nefritis,62,705.5
+1946,60+,Otras no violentas,747.5,1076.5
+1946,60+,Respiratorias,-247.5,372
+1946,60+,Tuberculosis,71,28.5
