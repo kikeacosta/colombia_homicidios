@@ -204,14 +204,14 @@ Todo esto se puede hacer con los datos disponibles. La comparación con los mét
 
 ## Qué está hecho
 
-El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). La cifra de 1943–1946 no cambió.
+El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). El mismo día, una referencia de 1947–1950 explicó el exceso de hombres de 1943–1946, y la violencia de esos años quedó en 29.000 (sección 6.11 del informe).
 
 | Periodo | Resultado |
 |---|---|
 | 1936–1939 | 181.000 muertes violentas (178.000–185.000; de 160.000 a 225.000 con otros errores); el 88 % estaba registrado como homicidio, guerra o ejecución |
 | 1940–1942 | 65.000 violentas (60.000–69.000; de 52.000 a 79.000 con otros supuestos) y unos 40.000 hombres de más por hambre |
-| 1943–1946 | 40.000–45.000 hombres de más en causas violentas o accidentales; no todo es violencia política |
-| Con la inscripción tardía (provisional) | Guerra, 220.000–260.000 (200.000–300.000 con todos los errores); posguerra (1940–1946), 27.000–56.000 |
+| 1943–1946 | 29.000 violentas (27.000–33.000), más de la mitad de la guerra e inscritas tarde, y unos 10.000 hombres de más por el hambre de 1946 |
+| Con la inscripción tardía (provisional) | Guerra, 220.000–260.000 (200.000–300.000 con todos los errores); posguerra (1940–1946), 29.000–59.000 |
 
 Los resultados más novedosos son la separación entre hambre y violencia en la posguerra, y la prueba ciega del método.
 
@@ -220,7 +220,6 @@ Los resultados más novedosos son la separación entre hambre y violencia en la 
 1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400.
 2. **Acotar más cuánto más mató el hambre a los hombres jóvenes** que a las mujeres. Medido en 1939–1940, subió su mortalidad 1,8 veces más (1,5–2,2). Para 1941–1942 hay que suponer que no cambió, y es lo que más mueve la cifra de 1940–1942.
 3. **Repartir por provincia la inscripción tardía.** La lista detallada de causas solo existe para el país entero.
-4. **Explicar el exceso de hombres de 1943–1946 que no está en causas violentas** (13.000–18.000).
 
 ## Mejoras posibles con los datos disponibles
 
