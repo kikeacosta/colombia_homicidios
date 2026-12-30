@@ -2,8 +2,9 @@
 # 123. Wider intervals for the departmental model (65): test of the correction
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # TEST. Reads the tables written by 65 and fits nothing: the estimates do not
-# change, only their limits. 65 does not use this yet; the change it needs is
-# at the end of this header.
+# change, only their limits. 65 applies the rule "all" since December 2026, in
+# run_model(). This script starts from the sd of the smoother, which 65 keeps in
+# sd_log_share_model, and stops if the sd of 65 is not the one of that rule.
 #
 # question   which years need the correction of 117 (variance + b^2 k, b = 0.104
 #            on the logit scale) and is that b right for this model?
@@ -48,23 +49,6 @@
 #              the start, and its uncertainty is not in the sd of 65
 #            - the limits are of each unit-year. they cannot be added up to
 #              national limits: the errors of the units are correlated
-#
-# the change in 65 ------
-# one place, run_model(): everything that writes an interval gets its sd from it.
-#   1. after source("code/00_setup.R"):
-#        source("code/70_intl_model_functions.R")
-#   2. in run_model(), add to the tibble it returns with smooth = TRUE:
-#        |>
-#          mutate(known = !is.na(dat$y_e) | (!is.na(dat$y_a) & coalesce(p_outlier, 0) <= 0.5), sd_eta_model = sd_eta) |>
-#          mutate(intl_distance(year, year[known]), .by = unit) |>
-#          mutate(k_count = 1 / (1 / kb + 1 / ka),
-#                 sd_eta = intl_widen(sd_eta, kb, ka, link = link, national = "known", between = TRUE))
-#   3. in the first clusterExport(), next to "run_model": "intl_distance",
-#      "intl_widen", "intl_widen_forms", "intl_widen_par"
-#   4. homicide_backcast_dept_1915-2019.csv: sd_log_share is now the corrected
-#      sd; add sd_log_share_model = sd_eta_model and years_to_count = k_count
-# run this test with the tables of 65 BEFORE the change: with it the intervals
-# would be widened twice, so the script stops if it finds sd_log_share_model
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 rm(list = ls()); suppressPackageStartupMessages(library(tidyverse))
 source("code/70_intl_model_functions.R")
@@ -77,7 +61,6 @@ b70 <- with(intl_widen_par, b[link == "logit" & national == "known"])
 # 1. known years and distances ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 est <- rd("homicide_backcast_dept_1915-2019.csv")
-if ("sd_log_share_model" %in% names(est)) stop("the tables of 65 already have the wider intervals")
 est <- est |>
   mutate(known = grepl("E", sources) | (grepl("A", sources) & coalesce(anuario_gross_error_prob, 0) <= 0.5))
 known <- est |> filter(known) |> summarise(years = list(year), .by = unit) |> deframe()
@@ -93,20 +76,27 @@ s_a_refit <- rd("homicide_backcast_age_refit_parameters.csv") |> filter(term == 
 p1 <- rd("homicide_backcast_age_validation_predictions.csv") |>
   filter(model == "SYC" | inputs == "N", !gross_error) |> # N exists only without ages
   left_join(s_a, by = "model") |> left_join(s_a_refit, by = c("block", "model")) |>
-  transmute(block, inputs, national, unit, year, deaths_reg, hom_obs, err = err_log, sd = sd_log_share, covered90,
+  transmute(block, inputs, national, unit, year, deaths_reg, hom_obs, err = err_log, sd = sd_log_share_model, sd65 = sd_log_share, covered90,
             s_a = ifelse(national == "refit", s_a_refit, s_a))
 # section 4 of 65: the variants that 5b does not have
 p2 <- rd("homicide_backcast_validation_predictions.csv") |>
   mutate(inputs = sub(":.*", "", variant)) |> filter(inputs %in% c("P", "T", "ST")) |>
   transmute(block, inputs, national = "known", unit, year, deaths_reg, hom_obs, err = qlogis(hom_pred / deaths_reg) - qlogis(hom_obs / deaths_reg),
-            sd = sd_log_share, covered90, s_a = s_a$s_a[s_a$model == "SYC"])
+            sd = sd_log_share_model, sd65 = sd_log_share, covered90, s_a = s_a$s_a[s_a$model == "SYC"])
 p <- bind_rows(p1, p2) |>
   mutate(y0 = as.integer(substr(block, 1, 4)), y1 = as.integer(substr(block, 6, 9)),
          noise = ifelse(y1 <= 1965, s_a, intl_s_e)^2 + 1 / hom_obs + 1 / (deaths_reg - hom_obs))
 dst <- p |> distinct(block, y0, y1, unit) |> pmap_dfr(function(block, y0, y1, unit) mutate(dist_of(unit, y0:y1, y0:y1), block = block))
 p <- p |> left_join(dst, by = c("block", "unit", "year")) |> mutate(k = 1 / (1 / kb + 1 / ka))
 half <- function(sd, noise) intl_z90 * sqrt(sd^2 + noise)
-stopifnot("the coverage of 65 is not reproduced" = all((abs(p$err) <= half(p$sd, p$noise)) == p$covered90),
+p$sd_all <- intl_widen(p$sd, p$kb, p$ka, form = "add_rw", b = b70, between = TRUE)
+# each run of 65 decides by itself which anuario cells are gross errors; here the
+# reading of the model with every source is used. a cell next to the block that is
+# read in two ways changes the distance: a few rows, all in 1946-1953
+other <- abs(p$sd_all / p$sd65 - 1) >= 1e-4
+cat("rows where 65 reads a neighbouring cell in another way:", sum(other), "of", nrow(p), "\n")
+stopifnot("the sd of 65 is not the one of the rule 'all'" = mean(other) < 0.005 & all(p$block[other] == "1946-1953"),
+          "the coverage of 65 is not reproduced" = all((abs(p$err) <= half(p$sd65, p$noise)) == p$covered90),
           "a hidden block without known years on one side" = all(is.finite(p$kb) & is.finite(p$ka)))
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -164,20 +154,21 @@ show(grid |> filter(national == "refit", inputs %in% c("S", "SP")) |> select(-sc
 app <- est |>
   left_join(map_dfr(names(known), \(u) dist_of(u, 1915:2019)), by = c("unit", "year")) |>
   mutate(k = ifelse(known, 0, 1 / (1 / kb + 1 / ka)), eta = qlogis(share_est),
-         sd_new = intl_widen(sd_log_share, kb, ka, link = "logit", national = "known", between = TRUE),
-         lo_check = plogis(eta - intl_z90 * sd_log_share) * deaths_adj,
+         sd_new = intl_widen(sd_log_share_model, kb, ka, link = "logit", national = "known", between = TRUE),
+         lo_old = plogis(eta - intl_z90 * sd_log_share_model) * deaths_adj, hi_old = plogis(eta + intl_z90 * sd_log_share_model) * deaths_adj,
          lo_new = plogis(eta - intl_z90 * sd_new) * deaths_adj, hi_new = plogis(eta + intl_z90 * sd_new) * deaths_adj)
-stopifnot("the limits of 65 are not reproduced" = max(abs(app$lo_check / app$hom_lo90 - 1)) < 1e-6,
-          "a known year changed" = all(app$sd_new[app$known] == app$sd_log_share[app$known]),
-          "a year without a count did not change" = all(app$sd_new[!app$known] > app$sd_log_share[!app$known]),
+stopifnot("the limits of 65 are not reproduced" = max(abs(app$lo_new / app$hom_lo90 - 1), abs(app$hi_new / app$hom_hi90 - 1)) < 1e-6,
+          "the distances of 65 are not reproduced" = max(abs(app$k - app$years_to_count)) < 1e-6,
+          "a known year changed" = all(app$sd_new[app$known] == app$sd_log_share_model[app$known]),
+          "a year without a count did not change" = all(app$sd_new[!app$known] > app$sd_log_share_model[!app$known]),
           "the estimate is outside its limits" = all(app$lo_new < app$hom_est & app$hi_new > app$hom_est))
-write_csv(app |> transmute(unit, year, sources, known, years_before = kb, years_after = ka, years_to_count = k, hom_est, hom_lo90, hom_hi90,
-                           hom_lo90_new = lo_new, hom_hi90_new = hi_new, sd_log_share, sd_log_share_new = sd_new) |>
+write_csv(app |> transmute(unit, year, sources, known, years_before = kb, years_after = ka, years_to_count = k, hom_est, hom_lo90 = lo_old, hom_hi90 = hi_old,
+                           hom_lo90_new = lo_new, hom_hi90_new = hi_new, sd_log_share = sd_log_share_model, sd_log_share_new = sd_new) |>
             mutate(across(where(is.double) & !year, ~ signif(.x, 6))), "output/tables/backcast_interval_test_application.csv")
 cat("\n== unit-years without a count, by period: sd and limits for an estimate of 100 homicides, before and after ==\n")
 show(app |> filter(!known) |>
        mutate(period = cut(year, c(1914, 1922, 1931, 1935, 1940, 1945, 1949, 1950, 1965, 1978, 2019),
                            c("1915-22", "1923-31", "1932-35", "1936-40", "1941-45", "1946-49", "1950", "1951-65", "1966-78", "1979-2019"))) |>
-       summarise(unit_years = n(), one_side = sum(!is.finite(kb)), k_max = max(k), sd_before = mean(sd_log_share), sd_after = mean(sd_new), .by = period) |>
+       summarise(unit_years = n(), one_side = sum(!is.finite(kb)), k_max = max(k), sd_before = mean(sd_log_share_model), sd_after = mean(sd_new), .by = period) |>
        mutate(before = sprintf("%.0f-%.0f", 100 * exp(-intl_z90 * sd_before), 100 * exp(intl_z90 * sd_before)),
               after = sprintf("%.0f-%.0f", 100 * exp(-intl_z90 * sd_after), 100 * exp(intl_z90 * sd_after))), 2)

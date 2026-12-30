@@ -3190,8 +3190,9 @@ escala logit y una ρ_t calculada con el total nacional, así que le
 corresponde <em>b</em> = 0,104. En esas condiciones, la cobertura de
 Colombia hacia atrás pasa de 0,72 a 0,92 con la corrección calibrada en
 los otros cuatro países. La función es <code>intl_widen()</code>, en
-<code>code/70</code>. <strong>No está aplicada en ningún resultado
-publicado.</strong></p>
+<code>code/70</code>. Desde el 29 de diciembre está aplicada en el
+script 65, en todos los años sin conteo de la unidad completa y no solo
+antes de la serie (script 123).</p>
 <h3 id="los-cambios-de-un-año-a-otro-script-116">6.11 Los cambios de un
 año a otro (script 116)</h3>
 <p>Todo lo anterior mide el nivel. Aquí se compara el cambio de la
@@ -3505,11 +3506,12 @@ muertes.</strong> Ahí el método se parece a México o Brasil con todas
 las edades: la razón de sexos aporta poco, y el modelo depende de los
 anuarios. Coincide con la validación por departamento en Colombia: en
 1946–65 el error es casi igual con y sin la razón de sexos.</li>
-<li><strong>Los intervalos de la reconstrucción hacia atrás son
-demasiado estrechos</strong> y hay que ampliarlos. La función
-<code>intl_widen()</code> lo hace (sección 6.10); falta aplicarla en el
-script 65. Afecta a los años sin ningún dato de homicidios antes de la
-serie (1915–22), no a los huecos entre años conocidos.</li>
+<li><strong>Los intervalos de la reconstrucción eran demasiado
+estrechos,</strong> y desde el 29 de diciembre están ampliados con
+<code>intl_widen()</code> (sección 6.10). En los bloques ocultos del
+modelo de Colombia la corrección también hace falta entre años
+conocidos, al contrario que en los países: en 1979–84 la cobertura pasa
+de 80 % a 93 %. En 1946–53 sigue en 73 %.</li>
 <li><strong>El total nacional ayuda,</strong> como la OMS en 1966–77. En
 Colombia el error baja de 9 % a 7 % en años intermedios y de 21 % a 18 %
 hacia atrás, aunque esta segunda mejora no se distingue del azar. Donde
@@ -3538,8 +3540,6 @@ violencia el cambio lento de la razón de sexos no violenta, y
 sobrestima. Darle una tendencia, por ejemplo con la estructura por edad,
 es la mejora con más ganancia esperada. La corrección de los intervalos
 solo reconoce ese error, no lo quita.</li>
-<li><strong>Aplicar los intervalos corregidos al modelo de
-Colombia</strong> (script 65), con <em>b</em> = 0,104.</li>
 <li><strong>Los saltos sin precedente</strong> (Ecuador 2021–24) siguen
 sin resolverse: ni la estimación ni el intervalo los alcanzan.</li>
 </ol>
@@ -3547,7 +3547,8 @@ sin resolverse: ni la estimación ni el intervalo los alcanzan.</li>
 calibración de los intervalos, la prueba fuera de muestra, el cierre de
 la filtración de ρ_t y la evaluación de los cambios (28 de diciembre);
 los tres métodos y el bloque común fuera de muestra, con la
-incertidumbre de las diferencias (29 de diciembre).</p>
+incertidumbre de las diferencias, y los intervalos corregidos en el
+modelo de Colombia (29 de diciembre).</p>
 <h3 id="para-convertir-este-informe-en-artículo">Para convertir este
 informe en artículo</h3>
 <ol type="1">

@@ -605,7 +605,7 @@ Es como añadir una segunda caminata aleatoria que empieza en el último año co
 
 ![Colombia hacia atrás, con los dos intervalos](../figures/09_international/intl_interval_calibration_colombia.png)
 
-**Para el modelo de Colombia.** El script 65 usa la escala logit y una ρ_t calculada con el total nacional, así que le corresponde *b* = 0,104. En esas condiciones, la cobertura de Colombia hacia atrás pasa de 0,72 a 0,92 con la corrección calibrada en los otros cuatro países. La función es `intl_widen()`, en `code/70`. **No está aplicada en ningún resultado publicado.**
+**Para el modelo de Colombia.** El script 65 usa la escala logit y una ρ_t calculada con el total nacional, así que le corresponde *b* = 0,104. En esas condiciones, la cobertura de Colombia hacia atrás pasa de 0,72 a 0,92 con la corrección calibrada en los otros cuatro países. La función es `intl_widen()`, en `code/70`. Desde el 29 de diciembre está aplicada en el script 65, en todos los años sin conteo de la unidad completa y no solo antes de la serie (script 123).
 
 ### 6.11 Los cambios de un año a otro (script 116)
 
@@ -654,7 +654,7 @@ El azar de los conteos baja las correlaciones, sobre todo en Ecuador, donde la m
 
 1. **El uso histórico de Colombia está en la zona donde el método funciona:** la violencia pesa 12–15 % de las muertes, y en la prueba hacia atrás el error baja de 36 % a 21 %.
 2. **Antes de 1966 la violencia pesa menos, el 2–3 % de las muertes.** Ahí el método se parece a México o Brasil con todas las edades: la razón de sexos aporta poco, y el modelo depende de los anuarios. Coincide con la validación por departamento en Colombia: en 1946–65 el error es casi igual con y sin la razón de sexos.
-3. **Los intervalos de la reconstrucción hacia atrás son demasiado estrechos** y hay que ampliarlos. La función `intl_widen()` lo hace (sección 6.10); falta aplicarla en el script 65. Afecta a los años sin ningún dato de homicidios antes de la serie (1915–22), no a los huecos entre años conocidos.
+3. **Los intervalos de la reconstrucción eran demasiado estrechos,** y desde el 29 de diciembre están ampliados con `intl_widen()` (sección 6.10). En los bloques ocultos del modelo de Colombia la corrección también hace falta entre años conocidos, al contrario que en los países: en 1979–84 la cobertura pasa de 80 % a 93 %. En 1946–53 sigue en 73 %.
 4. **El total nacional ayuda,** como la OMS en 1966–77. En Colombia el error baja de 9 % a 7 % en años intermedios y de 21 % a 18 % hacia atrás, aunque esta segunda mejora no se distingue del azar. Donde existe, conviene usarlo.
 5. **Hacia atrás el modelo sobrestima** cuando no conoce el total nacional: un 29 % en Colombia en 1979–93. Conviene decirlo junto a cualquier cifra de años sin ese total.
 
@@ -667,10 +667,9 @@ En 1936–39 las muertes violentas estimadas son el 10,5 % de las muertes del pa
 ### Para el método
 
 1. **Quitar el sesgo hacia atrás.** El modelo confunde con violencia el cambio lento de la razón de sexos no violenta, y sobrestima. Darle una tendencia, por ejemplo con la estructura por edad, es la mejora con más ganancia esperada. La corrección de los intervalos solo reconoce ese error, no lo quita.
-2. **Aplicar los intervalos corregidos al modelo de Colombia** (script 65), con *b* = 0,104.
-3. **Los saltos sin precedente** (Ecuador 2021–24) siguen sin resolverse: ni la estimación ni el intervalo los alcanzan.
+2. **Los saltos sin precedente** (Ecuador 2021–24) siguen sin resolverse: ni la estimación ni el intervalo los alcanzan.
 
-Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los intervalos, la prueba fuera de muestra, el cierre de la filtración de ρ_t y la evaluación de los cambios (28 de diciembre); los tres métodos y el bloque común fuera de muestra, con la incertidumbre de las diferencias (29 de diciembre).
+Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los intervalos, la prueba fuera de muestra, el cierre de la filtración de ρ_t y la evaluación de los cambios (28 de diciembre); los tres métodos y el bloque común fuera de muestra, con la incertidumbre de las diferencias, y los intervalos corregidos en el modelo de Colombia (29 de diciembre).
 
 ### Para convertir este informe en artículo
 
