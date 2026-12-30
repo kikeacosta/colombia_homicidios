@@ -37,6 +37,7 @@ el proyecto `dane_biblioteca`, en `D:\data\colombia\dane_pdfs` y en las releases
 | `historical/dane_defunciones_causas_1949_1952_nacional.csv` | defunciones por 44 causas, total nacional sin sexo ni edad, 1949-1952 | anuario `LD_70104_1951_1952_EJ_2`, p. 67 del PDF; lo usa y comprueba `code/40`; ver sus notas |
 | `historical/dane_homicidios_1950_1961_nuevos.csv` (y `_support`) | homicidios: Colombia 1950 (3.227, impreso), Valle del Cauca 1959 (995) y Tolima 1961 (420), estos dos **deducidos por diferencia** | anuarios `LD_70104_1951_1952_EJ_2`, `LD_70104_1959_EJ_2` y OMS; script `code/121`; ver sus notas |
 | `historical/dane_defunciones_causas_edad_1951_1952.csv` (y `_support`) | defunciones por causa (44 causas), sexo y edad, total nacional, 1951 y 1952; dos erratas corregidas y algunas celdas dudosas de mujeres de 1952 | anuario `LD_70104_1951_1952_EJ_2`, cuadros 50 y 51 (pp. 78-89 del PDF); script `code/122`; ver sus notas |
+| `historical/dane_homicidios_suicidios_edad_1945_1949.csv` (y `_support`) | suicidios (causas 163-164) y homicidios (165-168) por sexo y edad, total nacional, 1945-1949; dos diferencias con los totales impresos en 1947 y suicidios por sumersión inverosímiles en 1948 | anuarios generales del DANE 1945 a 1949, cuadro «Defunciones, por causas, sexo, edad y asistencia médica»; script `code/128`; ver sus notas |
 | `historical/census_tables/` | tablas de los censos 1938, 1951, 1964 y 1973 | `dane_pdfs/censos/1938/LD_771_1938_V_1.pdf`, `1951/LD_771_1951.pdf`, `1964/LD_771_1964.pdf`, `1973/LB_771_1973.pdf`; muestra de 1973: `1973/LD_1007_1973_EJ_4.pdf` |
 | `historical/dane_conciliacion_1985_2005_*.csv` | tablas de vida 1985, 1993, 2005 y quinquenales, e0, mortalidad infantil, factores de ajuste y omisión de defunciones | `dane_pdfs/censos/5Mortalidad85_05.pdf` (cuadros 3.3, 3.13, 3.14 y anexos 1 a 4; scripts `code/historical/31a-d`) |
 | `historical/lambda_Col_*.txt` | defunciones, población y tablas de vida | LAMBdA (documentación en `reference/LAMBdA_documentation.pdf`) |
@@ -179,8 +180,10 @@ taken from the R package `u5mr` 0.1.1 (archived on CRAN) and read by
 Romero-Prieto and Meisel-Roca (2019, *Análisis demográfico de la Violencia
 en Colombia*, Cuadernos de Historia Económica 50, Banco de la República,
 Cuadro 1), transcribed by hand: all violent deaths and the variant net of
-the 1945-1947 level, with rates per 100,000; read by
-`code/47_crisis_deaths.R` as a floor of the registered violent deaths.
+the 1945-1947 level, with rates per 100,000. Their violent deaths are
+homicides **plus suicides** (section 2.3 of the paper), not homicides alone;
+read by `code/47_crisis_deaths.R` as a floor of the registered violent deaths
+and replicated by `code/127_replicate_romero_meisel_2019.R`.
 `historical/census_tables/`: population tables extracted from the 1938, 1951,
 1964 and 1973 census summary PDFs by `code/historical/23_census_tables_ocr.R`
 (national single ages by sex 1938, 1964 and 1973; 5-year ages by sex and

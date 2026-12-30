@@ -6,6 +6,7 @@ Estado al 30 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 1. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
 2. **Artículo de la validación en América:** lo que falta está en la sección 8 del [informe](reporte_validacion_internacional.md).
+3. **El piso de La Violencia del script 47 incluye suicidios.** El Cuadro 1 de Romero-Prieto y Meisel-Roca (2019) suma homicidios y suicidios, y el 47 lo compara con los homicidios solos. De las ~25.200 muertes que añade en 1950-1967, unas 8.900 vienen de esa diferencia; con homicidios solos serían ~16.300 (suponiendo la misma proporción de suicidios que en el registro). Los suicidios ya se corrigen aparte en el 42. Revisar también el script 124 (opción C), que lee la misma columna, y la frase del 47 que dice que el cuadro concuerda con la cobertura adulta.
 
 ## Datos
 
@@ -24,7 +25,7 @@ Estado al 30 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 Estado al 28 de diciembre de 2026. Los índices de todos los PDF descargados están catalogados.
 
 1. **Descargar los PDF que faltan (unos 170).** El servidor de la biblioteca del DANE corta la conexión desde los scripts. El boletín 183 se pudo bajar a mano desde el navegador. Conviene empezar por el boletín 17 de 1952 (`BOL_17_1952-43.PDF`): trae las defunciones municipales de 1951 de Antioquia, Atlántico, Bolívar, Boyacá y Caldas, que faltan en `dane_defunciones_municipales_1951_1953.csv`.
-2. **Muertes violentas de 1943-1945 (`col_gap_analysis_1920_1985_department_homicides_clean_v02.csv`).** Los anuarios de 1943 y 1944 confirman que no son homicidios solos (es el capítulo XVII completo). Además, 1944 incluye 2.855 menores de un mes, sobre todo en Caldas (940), Nariño (472) y Valle (349), que parecen mal clasificados; sin ellos el total baja de 7.478 a 4.623 (4.564 en 1943). Decidir si se corrige la serie. Ver `dane_defunciones_1943_1944_support/implausible_values.csv`. Desde el 28 de diciembre los scripts 53 y 60 ya no las usan como homicidios.
+2. **Muertes violentas de 1943-1945 (`col_gap_analysis_1920_1985_department_homicides_clean_v02.csv`).** Los anuarios de 1943 y 1944 confirman que no son homicidios solos (es el capítulo XVII completo). Además, 1944 incluye 2.855 menores de un mes, sobre todo en Caldas (940), Nariño (472) y Valle (349), que parecen mal clasificados; sin ellos el total baja de 7.478 a 4.623 (4.564 en 1943). Decidir si se corrige la serie. Ver `dane_defunciones_1943_1944_support/implausible_values.csv`. Desde el 28 de diciembre los scripts 53 y 60 ya no las usan como homicidios.
 3. **Series departamentales de 1915-1931.** Decidir si se cambian con lo que muestran los anuarios:
    - `department_homicides_clean_v02`: faltan 1915 (34 homicidios en cuatro departamentos), Nariño 1927 (12) y las mujeres de Magdalena 1924 y Nariño 1929, que son cero. Las cifras están en `dane_muertes_violentas_1915_1930_departamento_sexo.csv`.
    - `department_deaths_clean_v06`: Bolívar 1931 tiene 5.000 muertes, probable estimación. El anuario de ese año da 3.545, pero es una copia exacta de 1930, así que no sirve para corregirla.
