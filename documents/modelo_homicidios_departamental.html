@@ -165,7 +165,6 @@ width: 0.8em;
 margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
-.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
   <style>
 img { max-width: 100%; height: auto; }
@@ -227,7 +226,7 @@ las defunciones masculinas crecen más que las femeninas y la razón entre
 unas y otras sube, aunque nadie haya anotado la causa de muerte.</p>
 <p>Esto se puede escribir como una identidad contable. Las defunciones
 de cada sexo son la suma de las no violentas y las violentas:</p>
-<p><span class="math display"><em>D</em><sub><em>M</em></sub> = <em>N</em><sub><em>M</em></sub> + <em>π</em><em>H</em>      <em>D</em><sub><em>F</em></sub> = <em>N</em><sub><em>F</em></sub> + (1−<em>π</em>) <em>H</em></span></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>M</mi></msub><mo>=</mo><msub><mi>N</mi><mi>M</mi></msub><mo>+</mo><mi>π</mi><mi>H</mi><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><msub><mi>D</mi><mi>F</mi></msub><mo>=</mo><msub><mi>N</mi><mi>F</mi></msub><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>H</mi></mrow><annotation encoding="application/x-tex">D_M = N_M + \pi H \qquad\qquad D_F = N_F + (1-\pi)\,H</annotation></semantics></math></p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -241,46 +240,48 @@ de cada sexo son la suma de las no violentas y las violentas:</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td><span class="math inline"><em>D</em><sub><em>M</em></sub></span>,
-<span class="math inline"><em>D</em><sub><em>F</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>M</mi></msub><annotation encoding="application/x-tex">D_M</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>F</mi></msub><annotation encoding="application/x-tex">D_F</annotation></semantics></math></td>
 <td>defunciones registradas de hombres (masculinas) y de mujeres
 (femeninas), por todas las causas</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>N</em><sub><em>M</em></sub></span>,
-<span class="math inline"><em>N</em><sub><em>F</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>M</mi></msub><annotation encoding="application/x-tex">N_M</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>F</mi></msub><annotation encoding="application/x-tex">N_F</annotation></semantics></math></td>
 <td>defunciones no violentas de hombres y de mujeres</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>H</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math></td>
 <td>homicidios</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>π</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math></td>
 <td>proporción de los homicidios cuyas víctimas son hombres. Se fija en
 0,90; en los datos va de 0,87 a 0,92</td>
 </tr>
 </tbody>
 </table>
-<p>La razón de sexos de las defunciones es <span class="math inline"><em>R</em> = <em>D</em><sub><em>M</em></sub>/<em>D</em><sub><em>F</em></sub></span>.
+<p>La razón de sexos de las defunciones es
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msub><mi>D</mi><mi>M</mi></msub><mi>/</mi><msub><mi>D</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">R = D_M / D_F</annotation></semantics></math>.
 Para ver cómo depende de los homicidios conviene definir dos
 cantidades:</p>
 <ul>
-<li><span class="math inline"><em>ρ</em> = <em>N</em><sub><em>M</em></sub>/<em>N</em><sub><em>F</em></sub></span>,
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><msub><mi>N</mi><mi>M</mi></msub><mi>/</mi><msub><mi>N</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">\rho = N_M / N_F</annotation></semantics></math>,
 la <strong>razón de sexos no violenta</strong>: la que habría si no
 hubiera homicidios.</li>
-<li><span class="math inline"><em>h</em> = <em>H</em>/(<em>D</em><sub><em>M</em></sub>+<em>D</em><sub><em>F</em></sub>)</span>,
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mi>H</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>D</mi><mi>M</mi></msub><mo>+</mo><msub><mi>D</mi><mi>F</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">h = H / (D_M + D_F)</annotation></semantics></math>,
 la <strong>proporción de homicidios</strong> dentro de todas las
 defunciones.</li>
 </ul>
 <p>Con ellas, la identidad de arriba se convierte en:</p>
-<p><span class="math display">$$R \;=\; \frac{(1-h)\,\rho \;+\;
-h\,\pi\,(1+\rho)}{(1-h) \;+\; h\,(1-\pi)\,(1+\rho)}$$</span></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mspace width="0.278em"></mspace><mo>=</mo><mspace width="0.278em"></mspace><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>ρ</mi><mspace width="0.278em"></mspace><mo>+</mo><mspace width="0.278em"></mspace><mi>h</mi><mspace width="0.167em"></mspace><mi>π</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ρ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.278em"></mspace><mo>+</mo><mspace width="0.278em"></mspace><mi>h</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ρ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">R \;=\; \frac{(1-h)\,\rho \;+\; h\,\pi\,(1+\rho)}{(1-h) \;+\; h\,(1-\pi)\,(1+\rho)}</annotation></semantics></math></p>
 <p>Esta fórmula no es un supuesto estadístico: es aritmética. Dice
 cuánto vale la razón de sexos observada si se conocen la razón no
 violenta y la proporción de homicidios. El modelo la usa al revés:
-observa <span class="math inline"><em>R</em></span> y trata de deducir
-<span class="math inline"><em>h</em></span>.</p>
+observa
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+y trata de deducir
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>.</p>
 <p><strong>Ejemplo.</strong> Con una razón no violenta de 1,05:</p>
 <table>
 <thead>
@@ -469,9 +470,11 @@ un vehículo con un GPS impreciso: se sabe que el vehículo no salta de un
 sitio a otro, y cada lectura del GPS corrige un poco la posición
 estimada.</p>
 <h2 id="las-cantidades-ocultas">4.2 Las cantidades ocultas</h2>
-<p>Para cada unidad <span class="math inline"><em>d</em></span> y cada
-año <span class="math inline"><em>t</em></span> el modelo lleva seis
-estados. Los cuatro primeros son:</p>
+<p>Para cada unidad
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+y cada año
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+el modelo lleva seis estados. Los cuatro primeros son:</p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -485,24 +488,25 @@ estados. Los cuatro primeros son:</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td><span class="math inline"><em>η</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">\eta_{d,t}</annotation></semantics></math></td>
 <td>logit de la proporción de homicidios en las defunciones registradas:
-<span class="math inline"><em>η</em> = log (<em>h</em>/(1−<em>h</em>))</span>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi><mo>=</mo><mo>log</mo><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mi>h</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\eta = \log\big(h/(1-h)\big)</annotation></semantics></math>,
 el logaritmo de los homicidios sobre las demás defunciones. Es lo que se
 quiere estimar</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>u</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">u_{d,t}</annotation></semantics></math></td>
 <td>cuánto se aparta la razón de sexos no violenta de la unidad de la
 nacional, en logaritmos</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>u</em><sub><em>d</em>, <em>t</em></sub><sup><em>y</em></sup></span></td>
-<td>lo mismo que <span class="math inline"><em>u</em></span>, para las
-defunciones de 15 a 44 años</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>y</mi></msubsup><annotation encoding="application/x-tex">u^{y}_{d,t}</annotation></semantics></math></td>
+<td>lo mismo que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>,
+para las defunciones de 15 a 44 años</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>β</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">\beta_{d,t}</annotation></semantics></math></td>
 <td>sesgo de la Policía: cuánto se aparta el logit de la proporción que
 da la Policía del que dan las estadísticas vitales</td>
 </tr>
@@ -512,42 +516,60 @@ da la Policía del que dan las estadísticas vitales</td>
 de 10 %” cuando la proporción es pequeña, sea cual sea el nivel, y
 porque la proporción queda siempre entre 0 y 1. Cuando los homicidios
 son unos pocos por ciento de las defunciones, el logit es casi igual al
-logaritmo de la proporción, <span class="math inline">log <em>h</em></span>, que era la escala de la
-primera versión del modelo. Se cambió al logit después de probar las dos
-en Colombia y en otros cuatro países (script 78, y el <a href="reporte_validacion_internacional.html">informe de la validación
-internacional</a>): el error es el mismo y los intervalos cubren mejor.
-En Colombia las estimaciones cambiaron menos de 1 %.</p>
+logaritmo de la proporción,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">\log h</annotation></semantics></math>,
+que era la escala de la primera versión del modelo. Se cambió al logit
+después de probar las dos en Colombia y en otros cuatro países (script
+78, y el <a href="reporte_validacion_internacional.html">informe de la
+validación internacional</a>): el error es el mismo y los intervalos
+cubren mejor. En Colombia las estimaciones cambiaron menos de 1 %.</p>
 <p>Los cuatro evolucionan como una <strong>caminata aleatoria</strong>:
 el valor de un año es el del año anterior más un cambio pequeño e
 impredecible.</p>
-<p><span class="math display"><em>η</em><sub><em>d</em>, <em>t</em></sub> = <em>η</em><sub><em>d</em>, <em>t</em> − 1</sub> + <em>ε</em><sub><em>d</em>, <em>t</em></sub><sup><em>η</em></sup>   <em>u</em><sub><em>d</em>, <em>t</em></sub> = <em>u</em><sub><em>d</em>, <em>t</em> − 1</sub> + <em>ε</em><sub><em>d</em>, <em>t</em></sub><sup><em>u</em></sup>   <em>β</em><sub><em>d</em>, <em>t</em></sub> = <em>β</em><sub><em>d</em>, <em>t</em> − 1</sub> + <em>ε</em><sub><em>d</em>, <em>t</em></sub><sup><em>β</em></sup></span></p>
-<p>Cada <span class="math inline"><em>ε</em></span> es un número al azar
-con media cero y una desviación estándar propia: <span class="math inline"><em>σ</em><sub><em>η</em></sub></span>, <span class="math inline"><em>σ</em><sub><em>u</em></sub></span> y <span class="math inline"><em>σ</em><sub><em>β</em></sub></span>. Esas
-desviaciones dicen cuánto puede moverse cada estado en un año. Por
-ejemplo, <span class="math inline"><em>σ</em><sub><em>η</em></sub> = 0, 20</span>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msubsup><mi>ε</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>η</mi></msubsup><mspace width="2.0em"></mspace><msub><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msubsup><mi>ε</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>u</mi></msubsup><mspace width="2.0em"></mspace><msub><mi>β</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>β</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msubsup><mi>ε</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>β</mi></msubsup></mrow><annotation encoding="application/x-tex">\eta_{d,t} = \eta_{d,t-1} + \varepsilon^{\eta}_{d,t} \qquad
+u_{d,t} = u_{d,t-1} + \varepsilon^{u}_{d,t} \qquad
+\beta_{d,t} = \beta_{d,t-1} + \varepsilon^{\beta}_{d,t}</annotation></semantics></math></p>
+<p>Cada
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+es un número al azar con media cero y una desviación estándar propia:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>η</mi></msub><annotation encoding="application/x-tex">\sigma_\eta</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>u</mi></msub><annotation encoding="application/x-tex">\sigma_u</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>β</mi></msub><annotation encoding="application/x-tex">\sigma_\beta</annotation></semantics></math>.
+Esas desviaciones dicen cuánto puede moverse cada estado en un año. Por
+ejemplo,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>η</mi></msub><mo>=</mo><mn>0</mn><mo>,</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\sigma_\eta = 0{,}20</annotation></semantics></math>
 significa que la proporción de homicidios cambia típicamente un 20 % de
 un año al siguiente. El modelo las estima a partir de los datos.</p>
 <p>La razón de sexos no violenta de la unidad se arma con dos
 piezas:</p>
-<p><span class="math display">log <em>ρ</em><sub><em>d</em>, <em>t</em></sub> = <em>ρ</em><sub><em>t</em></sub><sup>nac</sup> + <em>u</em><sub><em>d</em>, <em>t</em></sub></span></p>
-<p><span class="math inline"><em>ρ</em><sub><em>t</em></sub><sup>nac</sup></span>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><msub><mi>ρ</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msubsup><mi>ρ</mi><mi>t</mi><mtext mathvariant="normal">nac</mtext></msubsup><mo>+</mo><msub><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\log \rho_{d,t} = \rho^{\text{nac}}_t + u_{d,t}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>ρ</mi><mi>t</mi><mtext mathvariant="normal">nac</mtext></msubsup><annotation encoding="application/x-tex">\rho^{\text{nac}}_t</annotation></semantics></math>
 es el logaritmo de la razón de sexos no violenta del país en el año
-<span class="math inline"><em>t</em></span>. No es un estado: se calcula
-antes, a partir de las defunciones nacionales por sexo y de la
-proporción nacional de muertes violentas (anuarios, OMS y EEVV según el
-año). Recoge la tendencia común a todo el país, que es fuerte: la razón
-de sexos de las defunciones pasa de 1,04 en los años veinte a 1,29 en
-los ochenta por razones ajenas a la violencia. Al estado <span class="math inline"><em>u</em></span> le queda solo lo propio de cada
-unidad. Para las muertes de 15 a 44 años hay otra serie nacional,
-calculada igual con las muertes y las víctimas de esas edades, y otro
-desvío propio, <span class="math inline"><em>u</em><sup><em>y</em></sup></span>. Los cambios
-anuales de <span class="math inline"><em>u</em></span> y de <span class="math inline"><em>u</em><sup><em>y</em></sup></span> están
-correlacionados: lo que altera una razón no violenta suele alterar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+No es un estado: se calcula antes, a partir de las defunciones
+nacionales por sexo y de la proporción nacional de muertes violentas
+(anuarios, OMS y EEVV según el año). Recoge la tendencia común a todo el
+país, que es fuerte: la razón de sexos de las defunciones pasa de 1,04
+en los años veinte a 1,29 en los ochenta por razones ajenas a la
+violencia. Al estado
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+le queda solo lo propio de cada unidad. Para las muertes de 15 a 44 años
+hay otra serie nacional, calculada igual con las muertes y las víctimas
+de esas edades, y otro desvío propio,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>y</mi></msup><annotation encoding="application/x-tex">u^{y}</annotation></semantics></math>.
+Los cambios anuales de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+y de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>y</mi></msup><annotation encoding="application/x-tex">u^{y}</annotation></semantics></math>
+están correlacionados: lo que altera una razón no violenta suele alterar
 también la otra.</p>
 <p><strong>Los otros dos estados describen a las víctimas de cada
 unidad:</strong> cuánto se apartan de las nacionales la parte que tenía
-de 15 a 44 años (<span class="math inline"><em>a</em><sub><em>d</em>, <em>t</em></sub></span>,
-en logaritmos) y la proporción de hombres (<span class="math inline"><em>m</em><sub><em>d</em>, <em>t</em></sub></span>,
+de 15 a 44 años
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">a_{d,t}</annotation></semantics></math>,
+en logaritmos) y la proporción de hombres
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">m_{d,t}</annotation></semantics></math>,
 en escala logit). Hacen falta para pasar de los homicidios de todas las
 edades a los de 15 a 44 años. No son caminatas aleatorias: oscilan
 alrededor de cero, el valor nacional. Su tamaño y su persistencia no se
@@ -555,83 +577,104 @@ estiman con el modelo; se midieron en los microdatos de 1980-2019
 (sección 4.6).</p>
 <h2 id="cómo-se-relaciona-cada-fuente-con-lo-oculto">4.3 Cómo se
 relaciona cada fuente con lo oculto</h2>
-<p>En lo que sigue, <span class="math inline"><em>D</em><sub><em>d</em>, <em>t</em></sub></span>
-son las defunciones registradas de la unidad en el año, y cada <span class="math inline"><em>e</em></span> es el error de medición de esa
-fuente.</p>
-<p><strong>Anuarios.</strong> Si <span class="math inline"><em>A</em><sub><em>d</em>, <em>t</em></sub></span>
+<p>En lo que sigue,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">D_{d,t}</annotation></semantics></math>
+son las defunciones registradas de la unidad en el año, y cada
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+es el error de medición de esa fuente.</p>
+<p><strong>Anuarios.</strong> Si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">A_{d,t}</annotation></semantics></math>
 es el número de homicidios que publica el anuario:</p>
-<p><span class="math display">$$\operatorname{logit}\!\left(\frac{A_{d,t}}{D_{d,t}}\right)
-= \eta_{d,t} + e^{A}_{d,t}$$</span></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>logit</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>A</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><msub><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><msubsup><mi>e</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>A</mi></msubsup></mrow><annotation encoding="application/x-tex">\operatorname{logit}\!\left(\frac{A_{d,t}}{D_{d,t}}\right) = \eta_{d,t} + e^{A}_{d,t}</annotation></semantics></math></p>
 <p>El anuario mide directamente la proporción de homicidios, con un
-error de desviación estándar <span class="math inline"><em>σ</em><sub><em>A</em></sub></span>.</p>
-<p><strong>EEVV.</strong> Igual, con las muertes violentas <span class="math inline"><em>E</em><sub><em>d</em>, <em>t</em></sub></span>
+error de desviación estándar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>A</mi></msub><annotation encoding="application/x-tex">\sigma_A</annotation></semantics></math>.</p>
+<p><strong>EEVV.</strong> Igual, con las muertes violentas
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">E_{d,t}</annotation></semantics></math>
 de los microdatos:</p>
-<p><span class="math display">$$\operatorname{logit}\!\left(\frac{E_{d,t}}{D_{d,t}}\right)
-= \eta_{d,t} + e^{E}_{d,t}$$</span></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>logit</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>E</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><msub><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><msubsup><mi>e</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>E</mi></msubsup></mrow><annotation encoding="application/x-tex">\operatorname{logit}\!\left(\frac{E_{d,t}}{D_{d,t}}\right) = \eta_{d,t} + e^{E}_{d,t}</annotation></semantics></math></p>
 <p>Aquí el error se fija en un valor muy pequeño (0,03): las EEVV
 <em>son</em> la definición de lo que se quiere medir, así que la
 estimación en esos años coincide casi exactamente con el dato.</p>
-<p><strong>Policía.</strong> Con <span class="math inline"><em>P</em><sub><em>d</em>, <em>t</em></sub></span>
+<p><strong>Policía.</strong> Con
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">P_{d,t}</annotation></semantics></math>
 homicidios de la Policía:</p>
-<p><span class="math display">$$\operatorname{logit}\!\left(\frac{P_{d,t}}{D_{d,t}}\right)
-= \eta_{d,t} + \beta_{d,t} + e^{P}_{d,t}$$</span></p>
-<p>La Policía mide la misma proporción, desplazada por su sesgo <span class="math inline"><em>β</em></span>. El sesgo se aprende en los años
-en que la Policía coincide con los anuarios (1962-1965) o con EEVV
-(1979-1997), y se proyecta a los años intermedios.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>logit</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>P</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><msub><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><msub><mi>β</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>+</mo><msubsup><mi>e</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>P</mi></msubsup></mrow><annotation encoding="application/x-tex">\operatorname{logit}\!\left(\frac{P_{d,t}}{D_{d,t}}\right) = \eta_{d,t} + \beta_{d,t} + e^{P}_{d,t}</annotation></semantics></math></p>
+<p>La Policía mide la misma proporción, desplazada por su sesgo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>.
+El sesgo se aprende en los años en que la Policía coincide con los
+anuarios (1962-1965) o con EEVV (1979-1997), y se proyecta a los años
+intermedios.</p>
 <p><strong>Razón de sexos.</strong> Es la identidad contable de la
 sección 2, escrita con los estados:</p>
-<p><span class="math display">$$\log\!\left(\frac{D_{M,d,t}}{D_{F,d,t}}\right) =
-g\!\left(\rho^{\text{nac}}_t + u_{d,t},\; \eta_{d,t}\right) +
-e^{R}_{d,t}$$</span></p>
-<p><span class="math inline"><em>g</em></span> es el logaritmo de la
-fórmula de <span class="math inline"><em>R</em></span> de la sección 2,
-con <span class="math inline"><em>ρ</em> = exp (<em>ρ</em><sub><em>t</em></sub><sup>nac</sup>+<em>u</em><sub><em>d</em>, <em>t</em></sub>)</span>
-y <span class="math inline"><em>h</em> = logit<sup>−1</sup>(<em>η</em><sub><em>d</em>, <em>t</em></sub>) = 1/(1+<em>e</em><sup>−<em>η</em><sub><em>d</em>, <em>t</em></sub></sup>)</span>.
-La proporción de hombres entre las víctimas, <span class="math inline"><em>π</em> = 0, 90</span>, se desplaza en cada
-unidad según el estado <span class="math inline"><em>m</em><sub><em>d</em>, <em>t</em></sub></span>.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>D</mi><mrow><mi>M</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><msub><mi>D</mi><mrow><mi>F</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>g</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>ρ</mi><mi>t</mi><mtext mathvariant="normal">nac</mtext></msubsup><mo>+</mo><msub><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>,</mo><mspace width="0.278em"></mspace><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msubsup><mi>e</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>R</mi></msubsup></mrow><annotation encoding="application/x-tex">\log\!\left(\frac{D_{M,d,t}}{D_{F,d,t}}\right) = g\!\left(\rho^{\text{nac}}_t + u_{d,t},\; \eta_{d,t}\right) + e^{R}_{d,t}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+es el logaritmo de la fórmula de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+de la sección 2, con
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mo>exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>ρ</mi><mi>t</mi><mtext mathvariant="normal">nac</mtext></msubsup><mo>+</mo><msub><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho = \exp(\rho^{\text{nac}}_t + u_{d,t})</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><msup><mo>logit</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">h = \operatorname{logit}^{-1}(\eta_{d,t}) = 1/(1 + e^{-\eta_{d,t}})</annotation></semantics></math>.
+La proporción de hombres entre las víctimas,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">\pi = 0{,}90</annotation></semantics></math>,
+se desplaza en cada unidad según el estado
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">m_{d,t}</annotation></semantics></math>.</p>
 <p><strong>Razón de sexos de 15 a 44 años.</strong> Es la misma
 identidad, escrita solo para esas muertes:</p>
-<p><span class="math display">$$\log\!\left(\frac{D^{y}_{M,d,t}}{D^{y}_{F,d,t}}\right)
-= g\!\left(\rho^{y,\text{nac}}_t + u^{y}_{d,t},\;
-\operatorname{logit}(k_{d,t}\, h_{d,t})\right) + e^{Y}_{d,t}
-\qquad k_{d,t} = \alpha_t\, e^{a_{d,t}}\,
-\frac{D_{d,t}}{D^{y}_{d,t}}$$</span></p>
-<p>El factor <span class="math inline"><em>k</em><sub><em>d</em>, <em>t</em></sub></span>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msubsup><mi>D</mi><mrow><mi>M</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>y</mi></msubsup><msubsup><mi>D</mi><mrow><mi>F</mi><mo>,</mo><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>y</mi></msubsup></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>g</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>ρ</mi><mi>t</mi><mrow><mi>y</mi><mo>,</mo><mtext mathvariant="normal">nac</mtext></mrow></msubsup><mo>+</mo><msubsup><mi>u</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>y</mi></msubsup><mo>,</mo><mspace width="0.278em"></mspace><mo>logit</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>k</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>h</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msubsup><mi>e</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>Y</mi></msubsup><mspace width="2.0em"></mspace><msub><mi>k</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>α</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><msub><mi>a</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub></msup><mspace width="0.167em"></mspace><mfrac><msub><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><msubsup><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>y</mi></msubsup></mfrac></mrow><annotation encoding="application/x-tex">\log\!\left(\frac{D^{y}_{M,d,t}}{D^{y}_{F,d,t}}\right) = g\!\left(\rho^{y,\text{nac}}_t + u^{y}_{d,t},\; \operatorname{logit}(k_{d,t}\, h_{d,t})\right) + e^{Y}_{d,t}
+\qquad k_{d,t} = \alpha_t\, e^{a_{d,t}}\, \frac{D_{d,t}}{D^{y}_{d,t}}</annotation></semantics></math></p>
+<p>El factor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">k_{d,t}</annotation></semantics></math>
 convierte la proporción de homicidios en todas las muertes en la que
-tienen entre las de 15 a 44 años. <span class="math inline"><em>α</em><sub><em>t</em></sub></span> es la parte
-de las víctimas del país que tenía esas edades en el año, y <span class="math inline"><em>D</em><sub><em>d</em>, <em>t</em></sub>/<em>D</em><sub><em>d</em>, <em>t</em></sub><sup><em>y</em></sup></span>,
+tienen entre las de 15 a 44 años.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>α</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\alpha_t</annotation></semantics></math>
+es la parte de las víctimas del país que tenía esas edades en el año, y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mi>/</mi><msubsup><mi>D</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mi>y</mi></msubsup></mrow><annotation encoding="application/x-tex">D_{d,t}/D^{y}_{d,t}</annotation></semantics></math>,
 cuántas muertes hay en total por cada una de esas edades. Aquí la
 proporción de hombres es la nacional de las víctimas de 15 a 44 años,
-desplazada también según <span class="math inline"><em>m</em><sub><em>d</em>, <em>t</em></sub></span>.</p>
+desplazada también según
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">m_{d,t}</annotation></semantics></math>.</p>
 <p><strong>Las dos razones no son independientes.</strong> Las muertes
 de 15 a 44 años están dentro de las de todas las edades, así que sus
-errores de muestreo tienen covarianza <span class="math inline">1/<em>D</em><sub><em>M</em></sub> + 1/<em>D</em><sub><em>F</em></sub></span>.
+errores de muestreo tienen covarianza
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msub><mi>D</mi><mi>M</mi></msub><mo>+</mo><mn>1</mn><mi>/</mi><msub><mi>D</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">1/D_M + 1/D_F</annotation></semantics></math>.
 El modelo las lee juntas, con esa covarianza. Sin ella contaría dos
 veces parte de la misma información y sus intervalos saldrían demasiado
 estrechos.</p>
 <p>Estas dos son las relaciones del modelo que no son una simple
 suma.</p>
-<p><strong>Total nacional de la OMS.</strong> Si <span class="math inline"><em>V</em><sub><em>t</em></sub></span> son las
-muertes violentas del país según la OMS y <span class="math inline"><em>D</em><sub><em>t</em></sub></span> las
-defunciones nacionales:</p>
-<p><span class="math display">$$\operatorname{logit}\!\left(\frac{V_t}{D_t}\right)
-= \operatorname{logit}\!\left(\sum_{d} w_{d,t}\,
-\operatorname{logit}^{-1}(\eta_{d,t})\right) + e^{V}_t$$</span></p>
-<p><span class="math inline"><em>w</em><sub><em>d</em>, <em>t</em></sub></span>
+<p><strong>Total nacional de la OMS.</strong> Si
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>t</mi></msub><annotation encoding="application/x-tex">V_t</annotation></semantics></math>
+son las muertes violentas del país según la OMS y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>t</mi></msub><annotation encoding="application/x-tex">D_t</annotation></semantics></math>
+las defunciones nacionales:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>logit</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>V</mi><mi>t</mi></msub><msub><mi>D</mi><mi>t</mi></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>logit</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><munder><mo>∑</mo><mi>d</mi></munder><msub><mi>w</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mspace width="0.167em"></mspace><msup><mo>logit</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msubsup><mi>e</mi><mi>t</mi><mi>V</mi></msubsup></mrow><annotation encoding="application/x-tex">\operatorname{logit}\!\left(\frac{V_t}{D_t}\right) = \operatorname{logit}\!\left(\sum_{d} w_{d,t}\, \operatorname{logit}^{-1}(\eta_{d,t})\right) + e^{V}_t</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">w_{d,t}</annotation></semantics></math>
 es el peso de la unidad en las defunciones del país. La ecuación dice
 que la proporción nacional es el promedio ponderado de las proporciones
 de las unidades. Es lo único que liga unas unidades con otras, y solo se
 usa en 1966-1977: en 1953-1965 la serie de la OMS es la suma de los
 mismos anuarios que ya están en el modelo.</p>
 <p><strong>El tamaño de los errores.</strong> Cada error tiene dos
-partes. Una es propia de la fuente (<span class="math inline"><em>σ</em><sub><em>A</em></sub></span> para los
-anuarios, <span class="math inline"><em>σ</em><sub><em>P</em></sub></span> para la
-Policía, <span class="math inline"><em>σ</em><sub><em>R</em></sub></span> y <span class="math inline"><em>σ</em><sub><em>R</em><sup><em>y</em></sup></sub></span>
+partes. Una es propia de la fuente
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>A</mi></msub><annotation encoding="application/x-tex">\sigma_A</annotation></semantics></math>
+para los anuarios,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>P</mi></msub><annotation encoding="application/x-tex">\sigma_P</annotation></semantics></math>
+para la Policía,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\sigma_R</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><msup><mi>R</mi><mi>y</mi></msup></msub><annotation encoding="application/x-tex">\sigma_{R^y}</annotation></semantics></math>
 para las dos razones de sexos) y el modelo la estima. La otra es el azar
 de contar pocos casos: con 20 homicidios, uno más o uno menos cambia el
 resultado un 5 %; con 2.000, no se nota. Esa segunda parte se calcula
-con el propio conteo (vale <span class="math inline">1/<em>A</em> + 1/(<em>D</em>−<em>A</em>)</span> para
-un conteo <span class="math inline"><em>A</em></span> entre <span class="math inline"><em>D</em></span> defunciones, y <span class="math inline">1/<em>D</em><sub><em>M</em></sub> + 1/<em>D</em><sub><em>F</em></sub></span>
+con el propio conteo (vale
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>A</mi><mo>+</mo><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>D</mi><mo>−</mo><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/A + 1/(D-A)</annotation></semantics></math>
+para un conteo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+entre
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+defunciones, y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msub><mi>D</mi><mi>M</mi></msub><mo>+</mo><mn>1</mn><mi>/</mi><msub><mi>D</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">1/D_M + 1/D_F</annotation></semantics></math>
 para la razón de sexos, con las muertes de cada grupo de edad), de modo
 que las unidades pequeñas pesan menos.</p>
 <h2 id="celdas-erróneas-en-los-anuarios">4.4 Celdas erróneas en los
@@ -660,13 +703,15 @@ primera versión.</p>
 <tbody>
 <tr class="odd">
 <td>Regular</td>
-<td>la celda mide bien, con el error normal <span class="math inline"><em>σ</em><sub><em>A</em></sub></span></td>
+<td>la celda mide bien, con el error normal
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>A</mi></msub><annotation encoding="application/x-tex">\sigma_A</annotation></semantics></math></td>
 <td>95,9 %</td>
 </tr>
 <tr class="even">
 <td>Error grosero</td>
 <td>la celda está mal: su error es mucho mayor (desviación estándar
-adicional de 1,5 en la escala de <span class="math inline"><em>η</em></span>)</td>
+adicional de 1,5 en la escala de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>)</td>
 <td>3,5 %</td>
 </tr>
 <tr class="odd">
@@ -779,19 +824,29 @@ revisa cada estimación con lo que se supo después. Así un año sin datos
 queda informado por los años anteriores y por los posteriores.</li>
 </ol>
 <p>Se le dice filtro de Kalman <em>extendido</em> porque la relación de
-las razones de sexos (<span class="math inline"><em>g</em></span>) no es
-una suma simple y hay que aproximarla en cada paso por una recta.</p>
+las razones de sexos
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>)
+no es una suma simple y hay que aproximarla en cada paso por una
+recta.</p>
 <p>Las 15 unidades se estiman a la vez, porque el total de la OMS las
 liga. Son 90 estados por año (seis por unidad).</p>
-<p>Las desviaciones estándar, la correlación entre los cambios de <span class="math inline"><em>u</em></span> y <span class="math inline"><em>u</em><sup><em>y</em></sup></span> y las dos
-probabilidades se eligen por <strong>máxima verosimilitud</strong>: se
-toman los valores con los que los datos observados resultan más
-probables. Con esos valores fijos se hacen las dos pasadas.</p>
+<p>Las desviaciones estándar, la correlación entre los cambios de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>y</mi></msup><annotation encoding="application/x-tex">u^{y}</annotation></semantics></math>
+y las dos probabilidades se eligen por <strong>máxima
+verosimilitud</strong>: se toman los valores con los que los datos
+observados resultan más probables. Con esos valores fijos se hacen las
+dos pasadas.</p>
 <h2 id="los-parámetros-estimados">4.6 Los parámetros estimados</h2>
-<p>Las desviaciones de <span class="math inline"><em>η</em></span>, de
-<span class="math inline"><em>u</em></span>, de <span class="math inline"><em>u</em><sup><em>y</em></sup></span> y de las
-razones de sexos tienen un valor antes de 1979 y otro desde 1979, porque
-con los microdatos de EEVV el comportamiento cambia.</p>
+<p>Las desviaciones de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>,
+de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>,
+de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>y</mi></msup><annotation encoding="application/x-tex">u^{y}</annotation></semantics></math>
+y de las razones de sexos tienen un valor antes de 1979 y otro desde
+1979, porque con los microdatos de EEVV el comportamiento cambia.</p>
 <table>
 <colgroup>
 <col style="width: 33%" />
@@ -807,81 +862,85 @@ con los microdatos de EEVV el comportamiento cambia.</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em><sub><em>η</em></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>η</mi></msub><annotation encoding="application/x-tex">\sigma_\eta</annotation></semantics></math>,
 antes de 1979</td>
 <td>0,214</td>
 <td>la proporción de homicidios cambia típicamente 21 % por año</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>σ</em><sub><em>η</em></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>η</mi></msub><annotation encoding="application/x-tex">\sigma_\eta</annotation></semantics></math>,
 desde 1979</td>
 <td>0,160</td>
 <td>16 % por año</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em><sub><em>u</em></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>u</mi></msub><annotation encoding="application/x-tex">\sigma_u</annotation></semantics></math>,
 antes de 1979</td>
 <td>0,012</td>
 <td>la razón de sexos no violenta de una unidad deriva cerca de 1 % por
 año respecto de la nacional</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>σ</em><sub><em>u</em></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>u</mi></msub><annotation encoding="application/x-tex">\sigma_u</annotation></semantics></math>,
 desde 1979</td>
 <td>0,008</td>
 <td>algo menos</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em><sub><em>u</em><sup><em>y</em></sup></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><msup><mi>u</mi><mi>y</mi></msup></msub><annotation encoding="application/x-tex">\sigma_{u^y}</annotation></semantics></math>,
 antes de 1979</td>
 <td>0,026</td>
 <td>la de 15 a 44 años deriva cerca de 3 % por año</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>σ</em><sub><em>u</em><sup><em>y</em></sup></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><msup><mi>u</mi><mi>y</mi></msup></msub><annotation encoding="application/x-tex">\sigma_{u^y}</annotation></semantics></math>,
 desde 1979</td>
 <td>0,025</td>
 <td>algo menos</td>
 </tr>
 <tr class="odd">
-<td>Correlación entre los cambios de <span class="math inline"><em>u</em></span> y <span class="math inline"><em>u</em><sup><em>y</em></sup></span></td>
+<td>Correlación entre los cambios de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>y</mi></msup><annotation encoding="application/x-tex">u^{y}</annotation></semantics></math></td>
 <td>0,72</td>
 <td>las dos razones no violentas se mueven en buena parte juntas</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>σ</em><sub><em>R</em></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\sigma_R</annotation></semantics></math>,
 antes de 1979</td>
 <td>0,018</td>
 <td>la razón de sexos de todas las edades tiene un ruido propio de 2 %
 que la violencia no explica</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em><sub><em>R</em><sup><em>y</em></sup></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><msup><mi>R</mi><mi>y</mi></msup></msub><annotation encoding="application/x-tex">\sigma_{R^y}</annotation></semantics></math>,
 antes de 1979</td>
 <td>0,018</td>
 <td>lo mismo para la de 15 a 44 años</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>σ</em><sub><em>R</em></sub></span> y
-<span class="math inline"><em>σ</em><sub><em>R</em><sup><em>y</em></sup></sub></span>,
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\sigma_R</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><msup><mi>R</mi><mi>y</mi></msup></msub><annotation encoding="application/x-tex">\sigma_{R^y}</annotation></semantics></math>,
 desde 1979</td>
 <td>menos de 0,0001</td>
 <td>prácticamente ninguno: con buenos datos la identidad contable se
 cumple casi exacta</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em><sub><em>A</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>A</mi></msub><annotation encoding="application/x-tex">\sigma_A</annotation></semantics></math></td>
 <td>0,068</td>
 <td>una celda regular de anuario se aparta 7 % del valor estimado</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>σ</em><sub><em>P</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>P</mi></msub><annotation encoding="application/x-tex">\sigma_P</annotation></semantics></math></td>
 <td>0,068</td>
 <td>ruido de la Policía de un año a otro, una vez descontado su
 sesgo</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em><sub><em>β</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>β</mi></msub><annotation encoding="application/x-tex">\sigma_\beta</annotation></semantics></math></td>
 <td>0,122</td>
 <td>el sesgo de la Policía cambia hasta 12 % por año: es inestable</td>
 </tr>
@@ -897,9 +956,10 @@ sesgo</td>
 </tr>
 </tbody>
 </table>
-<p>Valores fijados, no estimados: <span class="math inline"><em>π</em> = 0, 90</span> en todas las edades; error
-de EEVV 0,03; error del total nacional 0,05; desviación adicional de un
-error grosero 1,5 y de un salto 1,0.</p>
+<p>Valores fijados, no estimados:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">\pi = 0{,}90</annotation></semantics></math>
+en todas las edades; error de EEVV 0,03; error del total nacional 0,05;
+desviación adicional de un error grosero 1,5 y de un salto 1,0.</p>
 <p><strong>Víctimas de cada unidad, medidas en los microdatos de
 1980-2019.</strong> La parte de 15 a 44 años se aparta de la nacional 8
 % (desviación estándar), y la proporción de hombres, 0,20 en escala
@@ -922,7 +982,8 @@ errata.</p>
 <h2 id="qué-produce">4.7 Qué produce</h2>
 <p>Para cada unidad y año:</p>
 <ul>
-<li>la proporción estimada de homicidios, <span class="math inline">logit<sup>−1</sup>(<em>η</em><sub><em>d</em>, <em>t</em></sub>)</span>,
+<li>la proporción estimada de homicidios,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>logit</mo><mrow><mo>−</mo><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>η</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{logit}^{-1}(\eta_{d,t})</annotation></semantics></math>,
 con su intervalo de 90 %;</li>
 <li>el número de homicidios registrados, que es esa proporción por las
 defunciones registradas;</li>
@@ -940,7 +1001,8 @@ interpolada.</li>
 <tr class="header">
 <th>Periodo</th>
 <th>Fuentes de homicidio</th>
-<th>Desviación estándar típica de <span class="math inline"><em>η</em></span></th>
+<th>Desviación estándar típica de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math></th>
 </tr>
 </thead>
 <tbody>
@@ -981,15 +1043,20 @@ interpolada.</li>
 <p><strong>Los intervalos están ampliados en los años sin
 conteo.</strong> El modelo da por conocida la velocidad a la que cambian
 los homicidios, y por eso confía demasiado en lo que estima lejos de un
-dato. Desde el 29 de diciembre se suma a la varianza de <span class="math inline"><em>η</em></span> una parte que crece con la
-distancia a los años con conteo de la misma unidad:</p>
-<p><span class="math display">$$\text{varianza ampliada} =
-\text{varianza del modelo} + b^2\, k \qquad\qquad \frac{1}{k} =
-\frac{1}{k_{\text{antes}}} + \frac{1}{k_{\text{después}}}$$</span></p>
+dato. Desde el 29 de diciembre se suma a la varianza de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
+una parte que crece con la distancia a los años con conteo de la misma
+unidad:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">varianza ampliada</mtext><mo>=</mo><mtext mathvariant="normal">varianza del modelo</mtext><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi>k</mi><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mfrac><mn>1</mn><mi>k</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><msub><mi>k</mi><mtext mathvariant="normal">antes</mtext></msub></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mi>k</mi><mtext mathvariant="normal">después</mtext></msub></mfrac></mrow><annotation encoding="application/x-tex">\text{varianza ampliada} = \text{varianza del modelo} + b^2\, k \qquad\qquad \frac{1}{k} = \frac{1}{k_{\text{antes}}} + \frac{1}{k_{\text{después}}}</annotation></semantics></math></p>
 <ul>
-<li><span class="math inline"><em>k</em><sub>antes</sub></span> y <span class="math inline"><em>k</em><sub>después</sub></span> son los años que
-faltan hasta el conteo anterior y el siguiente. El valor <span class="math inline"><em>b</em> = 0, 104</span> viene de la <a href="reporte_validacion_internacional.md">validación en cinco
-países</a> (sección 6.10), no de estos datos.</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mtext mathvariant="normal">antes</mtext></msub><annotation encoding="application/x-tex">k_{\text{antes}}</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mtext mathvariant="normal">después</mtext></msub><annotation encoding="application/x-tex">k_{\text{después}}</annotation></semantics></math>
+son los años que faltan hasta el conteo anterior y el siguiente. El
+valor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>104</mn></mrow><annotation encoding="application/x-tex">b = 0{,}104</annotation></semantics></math>
+viene de la <a href="reporte_validacion_internacional.md">validación en
+cinco países</a> (sección 6.10), no de estos datos.</li>
 <li><strong>Se aplica a 551 de las 1.575 unidades-año:</strong> todas
 las que no tienen un conteo de la unidad completa. Incluye las que solo
 tienen Policía, total nacional o el conteo de una parte (Bogotá,
@@ -1882,7 +1949,9 @@ algo que se sabe falso.</p>
 <td>de −4 % (Cauca) a +5 % (Santander)</td>
 </tr>
 <tr class="odd">
-<td>Desviación estándar típica de <span class="math inline"><em>η</em></span>, 1966-1978</td>
+<td>Desviación estándar típica de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>,
+1966-1978</td>
 <td>0,240</td>
 <td>0,227</td>
 </tr>
@@ -1996,7 +2065,7 @@ de depender de la completitud general.</li>
 <figcaption aria-hidden="true">Prueba contra la Policía</figcaption>
 </figure>
 <h2 id="la-corrección">La corrección</h2>
-<p><span class="math display"><em>T</em><sub><em>d</em>, <em>t</em></sub> = <em>H</em><sub><em>d</em>, <em>t</em></sub> × <em>C</em><sub><em>d</em>, <em>t</em></sub><sup>−<em>θ</em></sup></span></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>H</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>×</mo><msubsup><mi>C</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow><mrow><mo>−</mo><mi>θ</mi></mrow></msubsup></mrow><annotation encoding="application/x-tex">T_{d,t} = H_{d,t} \times C_{d,t}^{-\theta}</annotation></semantics></math></p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -2010,28 +2079,30 @@ de depender de la completitud general.</li>
 </thead>
 <tbody>
 <tr class="odd">
-<td><span class="math inline"><em>T</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">T_{d,t}</annotation></semantics></math></td>
 <td>homicidios totales de la unidad en el año</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>H</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">H_{d,t}</annotation></semantics></math></td>
 <td>homicidios registrados, estimados por el modelo de la sección 4</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>C</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">C_{d,t}</annotation></semantics></math></td>
 <td>completitud del registro de defunciones no violentas de la unidad:
 fracción de esas muertes que llega a registrarse (entre 0 y 1)</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>θ</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math></td>
 <td>elasticidad: qué tanto del subregistro general afecta también a los
 homicidios</td>
 </tr>
 </tbody>
 </table>
-<p>Con <span class="math inline"><em>θ</em> = 0</span> los homicidios no
-se corrigen; con <span class="math inline"><em>θ</em> = 1</span> se
-corrigen igual que las demás muertes. Hay tres escenarios con esta
+<p>Con
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\theta = 0</annotation></semantics></math>
+los homicidios no se corrigen; con
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\theta = 1</annotation></semantics></math>
+se corrigen igual que las demás muertes. Hay tres escenarios con esta
 fórmula (más abajo hay un cuarto, que no usa el índice). Ninguno incluye
 el conflicto ni las desapariciones:</p>
 <table>
@@ -2045,7 +2116,7 @@ el conflicto ni las desapariciones:</p>
 <thead>
 <tr class="header">
 <th>Escenario</th>
-<th><span class="math inline"><em>θ</em></span></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math></th>
 <th>Factor nacional, 1950-1997</th>
 <th>Bolívar + Córdoba + Sucre</th>
 <th>Magdalena + Cesar</th>
@@ -2077,8 +2148,9 @@ el conflicto ni las desapariciones:</p>
 </table>
 <p>Desde 1998 estos escenarios son el conteo registrado; la opción C no,
 porque suma el conflicto y las desapariciones hasta 2018.</p>
-<p>La completitud <span class="math inline"><em>C</em></span> por
-departamento no existía antes de 1985. Se construyó un índice para
+<p>La completitud
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+por departamento no existía antes de 1985. Se construyó un índice para
 1950-1997 comparando las defunciones no violentas registradas en cada
 unidad con las que cabría esperar dadas las tasas nacionales ajustadas
 (script 42), la estructura por edad de los censos de 1938, 1951 y 1964,
@@ -2104,8 +2176,8 @@ cuarto no lo usa: toma directamente la diferencia entre las dos fuentes.
 Donde la Policía cuenta más homicidios que las estadísticas vitales de
 forma sostenida, los homicidios suben al nivel de la Policía; donde
 cuenta menos, no se corrige.</p>
-<p><span class="math display"><em>T</em><sub><em>d</em>, <em>t</em></sub> = <em>H</em><sub><em>d</em>, <em>t</em></sub> × exp  (max (<em>β</em><sub><em>d</em>, <em>t</em></sub>, 0))</span></p>
-<p><span class="math inline"><em>β</em><sub><em>d</em>, <em>t</em></sub></span>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>=</mo><msub><mi>H</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>×</mo><mo>exp</mo><mspace width="-0.167em"></mspace><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mo>max</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>β</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>,</mo><mspace width="0.167em"></mspace><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_{d,t} = H_{d,t} \times \exp\!\big(\max(\beta_{d,t},\, 0)\big)</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">\beta_{d,t}</annotation></semantics></math>
 es el logaritmo de la razón entre la Policía y las estadísticas vitales,
 ya suavizado, que sale del estado del mismo nombre del modelo de la
 sección 4 (convertido de la escala logit a una razón de conteos). Usar
@@ -2196,26 +2268,28 @@ equivalentes; el actual es más simple.</p>
 de cada unidad entre sus municipios para 1958-1960, los únicos años de
 ese periodo con defunciones municipales por sexo, con los tres años
 juntos.</p>
-<p>Para cada municipio <span class="math inline"><em>i</em></span> se
-calcula el exceso de muertes masculinas sobre lo que daría la razón de
-sexos no violenta:</p>
-<p><span class="math display">$$\text{exceso}_i = \frac{A_{M,i} -
-\rho_i\, A_{F,i}}{\pi - \rho_i\,(1-\pi)}$$</span></p>
-<p><span class="math inline"><em>A</em><sub><em>M</em>, <em>i</em></sub></span> y
-<span class="math inline"><em>A</em><sub><em>F</em>, <em>i</em></sub></span>
+<p>Para cada municipio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+se calcula el exceso de muertes masculinas sobre lo que daría la razón
+de sexos no violenta:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">exceso</mtext><mi>i</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>A</mi><mrow><mi>M</mi><mo>,</mo><mi>i</mi></mrow></msub><mo>−</mo><msub><mi>ρ</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>A</mi><mrow><mi>F</mi><mo>,</mo><mi>i</mi></mrow></msub></mrow><mrow><mi>π</mi><mo>−</mo><msub><mi>ρ</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{exceso}_i = \frac{A_{M,i} - \rho_i\, A_{F,i}}{\pi - \rho_i\,(1-\pi)}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>M</mi><mo>,</mo><mi>i</mi></mrow></msub><annotation encoding="application/x-tex">A_{M,i}</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mrow><mi>F</mi><mo>,</mo><mi>i</mi></mrow></msub><annotation encoding="application/x-tex">A_{F,i}</annotation></semantics></math>
 son las defunciones de hombres y mujeres de un año de edad o más (las de
 menores de un año se descuentan porque no llevan señal de homicidio).
-<span class="math inline"><em>ρ</em><sub><em>i</em></sub></span> es la
-razón de sexos no violenta esperada en el municipio. Es la misma
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\rho_i</annotation></semantics></math>
+es la razón de sexos no violenta esperada en el municipio. Es la misma
 identidad contable de la sección 2, despejada para los homicidios.</p>
 <p>Ese exceso es muy ruidoso en municipios pequeños, así que se combina
 con un reparto simple por población:</p>
-<p><span class="math display">estimación<sub><em>i</em></sub> = reparto<sub><em>i</em></sub> + <em>w</em><sub><em>i</em></sub> × (exceso<sub><em>i</em></sub>−reparto<sub><em>i</em></sub>)</span></p>
-<p>El peso <span class="math inline"><em>w</em><sub><em>i</em></sub></span> va de 0 a 1 y
-es mayor cuanto más grande es el municipio y más violenta su unidad. En
-promedio es 0,42 en Tolima, 0,31 en Valle, 0,28 en Caldas y menos de
-0,15 en el resto. Al corregir Valle 1959, los homicidios que se reparten
-allí suben de 2.386 a 3.329.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">estimación</mtext><mi>i</mi></msub><mo>=</mo><msub><mtext mathvariant="normal">reparto</mtext><mi>i</mi></msub><mo>+</mo><msub><mi>w</mi><mi>i</mi></msub><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mtext mathvariant="normal">exceso</mtext><mi>i</mi></msub><mo>−</mo><msub><mtext mathvariant="normal">reparto</mtext><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\text{estimación}_i = \text{reparto}_i + w_i \times (\text{exceso}_i - \text{reparto}_i)</annotation></semantics></math></p>
+<p>El peso
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>i</mi></msub><annotation encoding="application/x-tex">w_i</annotation></semantics></math>
+va de 0 a 1 y es mayor cuanto más grande es el municipio y más violenta
+su unidad. En promedio es 0,42 en Tolima, 0,31 en Valle, 0,28 en Caldas
+y menos de 0,15 en el resto. Al corregir Valle 1959, los homicidios que
+se reparten allí suben de 2.386 a 3.329.</p>
 <p>Como no hay dato de la época para validarlo, el método se calibró en
 EEVV, reduciendo artificialmente los homicidios modernos al nivel de
 1958-1960. En esas condiciones, la proporción de homicidios asignada al
@@ -2360,105 +2434,125 @@ escenarios</td>
 </thead>
 <tbody>
 <tr class="odd">
-<td><span class="math inline"><em>d</em></span>, <span class="math inline"><em>t</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math></td>
 <td>unidad territorial y año</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>D</em></span>, <span class="math inline"><em>D</em><sub><em>M</em></sub></span>, <span class="math inline"><em>D</em><sub><em>F</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>M</mi></msub><annotation encoding="application/x-tex">D_M</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>F</mi></msub><annotation encoding="application/x-tex">D_F</annotation></semantics></math></td>
 <td>defunciones registradas: total, de hombres y de mujeres</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>N</em><sub><em>M</em></sub></span>,
-<span class="math inline"><em>N</em><sub><em>F</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>M</mi></msub><annotation encoding="application/x-tex">N_M</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>N</mi><mi>F</mi></msub><annotation encoding="application/x-tex">N_F</annotation></semantics></math></td>
 <td>defunciones no violentas de hombres y de mujeres</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>H</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math></td>
 <td>homicidios registrados</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>h</em></span></td>
-<td>proporción de homicidios en las defunciones, <span class="math inline"><em>H</em>/<em>D</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math></td>
+<td>proporción de homicidios en las defunciones,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>/</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">H / D</annotation></semantics></math></td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>π</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math></td>
 <td>proporción de víctimas de homicidio que son hombres (0,90)</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>R</em></span></td>
-<td>razón de sexos de las defunciones, <span class="math inline"><em>D</em><sub><em>M</em></sub>/<em>D</em><sub><em>F</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math></td>
+<td>razón de sexos de las defunciones,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>M</mi></msub><mi>/</mi><msub><mi>D</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">D_M / D_F</annotation></semantics></math></td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>ρ</em></span></td>
-<td>razón de sexos no violenta, <span class="math inline"><em>N</em><sub><em>M</em></sub>/<em>N</em><sub><em>F</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math></td>
+<td>razón de sexos no violenta,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>M</mi></msub><mi>/</mi><msub><mi>N</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">N_M / N_F</annotation></semantics></math></td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>ρ</em><sub><em>t</em></sub><sup>nac</sup></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>ρ</mi><mi>t</mi><mtext mathvariant="normal">nac</mtext></msubsup><annotation encoding="application/x-tex">\rho^{\text{nac}}_t</annotation></semantics></math></td>
 <td>logaritmo de la razón de sexos no violenta del país</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>η</em></span></td>
-<td>estado: <span class="math inline">logit <em>h</em> = log (<em>h</em>/(1−<em>h</em>))</span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math></td>
+<td>estado:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>logit</mo><mi>h</mi><mo>=</mo><mo>log</mo><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mi>h</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{logit} h = \log\big(h/(1-h)\big)</annotation></semantics></math></td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>u</em></span></td>
-<td>estado: desvío de la unidad respecto de <span class="math inline"><em>ρ</em><sub><em>t</em></sub><sup>nac</sup></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math></td>
+<td>estado: desvío de la unidad respecto de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>ρ</mi><mi>t</mi><mtext mathvariant="normal">nac</mtext></msubsup><annotation encoding="application/x-tex">\rho^{\text{nac}}_t</annotation></semantics></math></td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>D</em><sup><em>y</em></sup></span>,
-<span class="math inline"><em>ρ</em><sup><em>y</em></sup></span>, <span class="math inline"><em>u</em><sup><em>y</em></sup></span></td>
-<td>lo mismo que <span class="math inline"><em>D</em></span>, <span class="math inline"><em>ρ</em></span> y <span class="math inline"><em>u</em></span>, solo con las defunciones de 15 a
-44 años</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>D</mi><mi>y</mi></msup><annotation encoding="application/x-tex">D^{y}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ρ</mi><mi>y</mi></msup><annotation encoding="application/x-tex">\rho^{y}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>u</mi><mi>y</mi></msup><annotation encoding="application/x-tex">u^{y}</annotation></semantics></math></td>
+<td>lo mismo que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>,
+solo con las defunciones de 15 a 44 años</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>a</em></span>, <span class="math inline"><em>m</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math></td>
 <td>estados: diferencia entre las víctimas de la unidad y las del país,
 en la parte de 15 a 44 años y en la proporción de hombres</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>α</em><sub><em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>α</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\alpha_t</annotation></semantics></math></td>
 <td>parte de las víctimas del país que tenía de 15 a 44 años</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>k</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math></td>
 <td>factor que pasa la proporción de homicidios de todas las edades a la
 de 15 a 44 años</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>β</em></span></td>
-<td>estado: sesgo de la Policía, en la escala de <span class="math inline"><em>η</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+<td>estado: sesgo de la Policía, en la escala de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math></td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>g</em></span></td>
-<td>función que da el logaritmo de una razón de sexos a partir de <span class="math inline">log <em>ρ</em></span> y <span class="math inline"><em>η</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math></td>
+<td>función que da el logaritmo de una razón de sexos a partir de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mi>ρ</mi></mrow><annotation encoding="application/x-tex">\log \rho</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math></td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>A</em></span>, <span class="math inline"><em>E</em></span>, <span class="math inline"><em>P</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math></td>
 <td>homicidios según los anuarios, EEVV y la Policía</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>V</em><sub><em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>t</mi></msub><annotation encoding="application/x-tex">V_t</annotation></semantics></math></td>
 <td>muertes violentas del país según la OMS (1950: anuario)</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>w</em><sub><em>d</em>, <em>t</em></sub></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mrow><mi>d</mi><mo>,</mo><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">w_{d,t}</annotation></semantics></math></td>
 <td>peso de la unidad en las defunciones del país</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>σ</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></td>
 <td>desviación estándar de un cambio anual o de un error de
 medición</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>C</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math></td>
 <td>completitud del registro de defunciones no violentas</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline"><em>θ</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math></td>
 <td>elasticidad del subregistro de homicidios respecto del general</td>
 </tr>
 <tr class="even">
-<td><span class="math inline"><em>T</em></span></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math></td>
 <td>homicidios totales</td>
 </tr>
 </tbody>
