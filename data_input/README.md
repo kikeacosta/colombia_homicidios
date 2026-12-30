@@ -179,8 +179,10 @@ taken from the R package `u5mr` 0.1.1 (archived on CRAN) and read by
 Romero-Prieto and Meisel-Roca (2019, *Análisis demográfico de la Violencia
 en Colombia*, Cuadernos de Historia Económica 50, Banco de la República,
 Cuadro 1), transcribed by hand: all violent deaths and the variant net of
-the 1945-1947 level, with rates per 100,000; read by
-`code/47_crisis_deaths.R` as a floor of the registered violent deaths.
+the 1945-1947 level, with rates per 100,000. Their violent deaths are
+homicides **plus suicides** (section 2.3 of the paper), not homicides alone;
+read by `code/47_crisis_deaths.R` as a floor of the registered violent deaths
+and replicated by `code/127_replicate_romero_meisel_2019.R`.
 `historical/census_tables/`: population tables extracted from the 1938, 1951,
 1964 and 1973 census summary PDFs by `code/historical/23_census_tables_ocr.R`
 (national single ages by sex 1938, 1964 and 1973; 5-year ages by sex and
