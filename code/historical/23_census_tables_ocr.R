@@ -393,6 +393,16 @@ for (cc in cols) {
   chk(sum(hd[[cc]][hd$unit_type == "comisaría"], na.rm = TRUE) == hd[[cc]][hd$section == "Total comisarías"], paste("1951", cc, "comisarías = total comisarías"))
   chk(sum(hd[[cc]][hd$section %in% c("Total departamentos", "Total intendencias", "Total comisarías")]) == hd[[cc]][hd$section == "Total nacional"], paste("1951", cc, "three groups = total nacional"))
 }
+# every age: the sections add to the country. it was missing until 2026-12-30, when the
+# rows of Valle del Cauca from 50-54 were found one or more places out of line (the row
+# and header identities held, thanks to negative cells); see corrections_1951.csv
+by_age <- res51 |> left_join(sections, by = "section") |> filter(age != "total")
+chk(all(as.matrix(by_age[cols]) >= 0, na.rm = TRUE), "1951 no negative cell")
+for (cc in cols) {
+  s_age <- tapply(ifelse(by_age$unit_type == "total", 0, coalesce(by_age[[cc]], 0)), by_age$age, sum)
+  n_age <- by_age |> filter(section == "Total nacional")
+  chk(all(s_age[n_age$age] == n_age[[cc]]), paste("1951", cc, "sections = total nacional at every age"))
+}
 c51 <- res51 |> left_join(sections, by = "section") |>
   pivot_longer(all_of(cols), names_to = c("sex", "census_year"), names_pattern = "([thf])(19..)", values_to = "pop") |>
   mutate(sex = c(t = "total", h = "male", f = "female")[sex], census_year = as.integer(census_year)) |>

@@ -744,8 +744,8 @@ tres escenarios con esta fórmula (más abajo hay un cuarto, que no usa el índi
 | Escenario | $\theta$ | Factor nacional, 1950-1997 | Bolívar + Córdoba + Sucre | Magdalena + Cesar |
 |---|---|---|---|---|
 | Sin corrección | 0 | 1,00 | 1,00 | 1,00 |
-| Central (paso 1 de la opción C) | 0,41 | 1,03 a 1,12 | 1,40 | 1,38 |
-| Como cualquier defunción | 1 | 1,08 a 1,35 | 2,28 | 2,22 |
+| Central (paso 1 de la opción C) | 0,41 | 1,03 a 1,09 | 1,40 | 1,38 |
+| Como cualquier defunción | 1 | 1,08 a 1,27 | 2,28 | 2,23 |
 
 Desde 1998 estos escenarios son el conteo registrado; la opción C no, porque suma el conflicto y las desapariciones hasta 2018.
 
@@ -756,8 +756,8 @@ cada unidad según las tablas de vida de DANE de 1985-1990.
 
 Dos señales respaldan el escenario central:
 
-- La pendiente de la prueba es parecida en otros periodos: 0,37 en 1962-1965 y 0,46 en 1979-1984, aunque con
-  errores estándar grandes (0,21 a 0,23).
+- La pendiente de la prueba es parecida en otros periodos: 0,36 en 1962-1965 y 0,46 en 1979-1984, aunque con
+  errores estándar grandes (0,21 a 0,22).
 - En las cinco unidades con completitud menor de 0,7, los homicidios registrados saltan 51 % entre 1995-1997 y
   1998-2000. Con el escenario central el salto es de 11 %, y con el escenario alto la serie cae 29 %. En las otras
   diez unidades el salto es de 27 % en los registrados y de 23 % en el central. El central corrige quizá algo de más, pero queda mucho

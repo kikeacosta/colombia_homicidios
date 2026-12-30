@@ -7,6 +7,8 @@ Estado al 30 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 1. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
 2. **Artículo de la validación en América:** lo que falta está en la sección 8 del [informe](reporte_validacion_internacional.md).
 3. **La completitud del script 42 puede ser alta en 1958-1985.** Al estimar la cobertura de los censos (script 131), la de 1969-1977 a los 10-49 años sale en 0,78 en hombres y 0,75 en mujeres, frente a 0,92 y 0,94 en el 42. Ninguna variante pasa de 0,82. Si es así, faltan muertes no violentas en esos años (18 % en hombres y 26 % en mujeres a esas edades) y las violentas corregidas con theta 0,41 subirían un 7 % y un 10 %. No cambiar el 42 todavía: WPP 2024 y el método empírico dan valores altos, y falta una prueba de mortalidad adulta que no use ni el registro ni la cobertura de los censos, como la orfandad materna.
+4. **La mortalidad nacional de 1-4 años de 1951-1964 es un mínimo.** En el script 42 es casi siempre igual a la registrada, pero Bolívar y Magdalena registran cerca de la mitad de lo esperable. Las unidades del script 133 suman 7 % más que la nacional en menores de 5. Decidir si se sube la nacional.
+5. **Ajuste departamental de 1965-1984.** Falta para unir el script 133 (1951-1964) con el 50 (1985-2023).
 
 ## Datos
 

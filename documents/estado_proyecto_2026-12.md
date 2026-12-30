@@ -48,9 +48,59 @@ header-includes: |
 
 ## Mejoras posibles con los datos disponibles
 
-1. **Llevar el ajuste departamental hacia atrás, de 1985 a 1951–1964.** Ya hay población por edad y departamento de los censos de 1951, 1964 y 1973 (este último, de la muestra de avance), y defunciones por edad de 1957 (en parte estimado) a 1978. Es la pieza que falta justo donde más se necesita. Límite: no hay muertes por edad y departamento de 1951–1956, y la migración interna afecta el método. Para la migración ya hay cuadros de 1951, 1964 y 1973.
+1. **Unir el ajuste departamental de 1951–1964 con el de 1985–2023.** El primero ya está (sección siguiente); faltan 1965–1984. Hay defunciones por edad hasta 1978 y el censo de 1973.
 2. **Usar la población reconstruida como denominador de las tasas de homicidio.** Los censos omiten entre 4 % y 12 % de la población y hoy no se corrige.
 3. **Usar la mortalidad por causa de LAMBdA (1953–2009)** como contraste en los años sin datos de la OMS.
+
+## Ajuste departamental de 1951–1964 (30 de diciembre, script 133)
+
+Mortalidad por sexo, edad y componente para 15 unidades (los departamentos con sus límites de entonces y los Territorios), con el mismo esquema que el ajuste de 1985–2023.
+
+**De dónde sale la completitud de cada unidad.** Es el promedio de dos medidas, ambas relativas al país:
+
+- el índice del script 67: muertes registradas frente a las esperables;
+- el balance de crecimiento entre los censos de 1951 y 1964, corregido por la migración que muestran los cuadros de lugar de nacimiento.
+
+El nivel nacional es el del script 42. Las dos medidas ordenan parecido a las unidades (correlación de 0,59; 0,71 sin los Territorios), pero discrepan más de lo que explican sus errores conocidos. Por eso pesan igual, y la mitad de la discrepancia se toma como error.
+
+| Unidad | Completitud a los 5 años o más, 1951–1964 | Esperanza de vida 1961, hombres | Mujeres |
+|---|---|---|---|
+| Bolívar + Córdoba + Sucre | 0,47 | 56,7 (54,9–60,3) | 58,5 (56,6–62,4) |
+| Magdalena + Cesar | 0,53 | 56,1 (54,1–59,6) | 58,6 (56,3–62,3) |
+| Territorios | 0,58 | 51,1 (48,7–54,3) | 54,6 (52,0–58,2) |
+| Tolima | 0,73 | 50,4 (48,2–53,0) | 53,4 (50,8–56,4) |
+| Cauca | 0,74 | 47,3 (44,6–49,9) | 49,4 (46,0–52,3) |
+| Nariño | 0,77 | 50,8 (48,0–53,1) | 52,1 (49,3–54,7) |
+| Boyacá | 0,80 | 55,4 (53,0–57,2) | 57,8 (55,3–59,9) |
+| Huila | 0,81 | 53,1 (50,9–55,1) | 55,0 (52,6–57,5) |
+| Antioquia | 0,89 | 55,0 (52,9–55,7) | 58,8 (56,7–59,5) |
+| Atlántico | 0,91 | 60,7 (58,6–62,3) | 63,6 (61,5–65,2) |
+| Santander | 0,92 | 52,7 (50,5–53,1) | 57,5 (55,4–58,0) |
+| Caldas + Quindío + Risaralda | 0,93 | 51,1 (49,2–51,3) | 55,0 (52,7–55,4) |
+| Valle del Cauca | 0,97 | 52,8 (51,3–52,8) | 58,3 (56,3–58,3) |
+| Norte de Santander | 0,98 | 53,2 (50,7–53,2) | 57,6 (55,0–57,8) |
+| Cundinamarca + Bogotá | 0,99 | 56,8 (55,1–56,9) | 60,0 (58,3–60,0) |
+
+Entre paréntesis, el intervalo de 90 %. No incluye la incertidumbre del nivel nacional, de los censos ni de las muertes violentas.
+
+![Completitud por unidad](../figures/07_departments/dept_1951-1964_completeness.png)
+
+![Esperanza de vida por unidad](../figures/07_departments/dept_1951-1964_e0.png)
+
+**Qué se comprobó**
+
+- **Suma frente a la serie nacional:** las muertes naturales a los 5 años o más quedan entre 0,97 y 1,01 de la nacional, y las violentas coinciden. El total queda entre 1 % y 6 % por encima, por los menores de 5.
+- **Menores de 5:** el registro de cada unidad, medido aparte, ordena a las unidades casi igual que la completitud a los 5 años o más: Bolívar, Magdalena y los Territorios al final.
+- **Cambiar de medida:** usar solo el índice o solo el balance mueve la esperanza de vida 0,8 o 0,9 años (mediana), pero hasta 5 años en los Territorios.
+
+**Límites**
+
+- **1951–1956 no tienen edades por departamento.** Se conoce el total por sexo; el reparto por edad es estimado.
+- **Los Territorios son la unidad menos segura:** el índice da 0,48 y el balance 1,00 respecto del país.
+- **La serie nacional es baja a los 1–4 años.** Ahí el script 42 usa como mínimo lo registrado, y casi siempre se queda en él. No puede ser completa si Bolívar o Magdalena registran la mitad. Por eso no se forzó la suma a esa edad.
+- **La cobertura distinta de los censos por unidad no se corrige**, y la completitud nacional puede ser alta desde 1958 (ver [pendientes](pendientes.md)).
+
+**Error encontrado en el camino.** El censo de 1951 tenía mal leídas varias filas de Valle del Cauca. Corregirlo baja sus muertes violentas de 1950–1968 de 20.490 a 18.791 y sube las demás unidades entre 1 % y 3 %; los totales nacionales no cambian.
 
 # 3. Componente 2: homicidios de Colombia
 
@@ -246,7 +296,7 @@ También hay que leer en original a Díez Nicolás (1985), Ortega y Silvestre (2
 | 4 | ~~Corregir los intervalos del modelo 65 y hacer la validación fuera de muestra~~ | Hecho | Terminado el 29 de diciembre |
 | 5 | ~~Actualizar la base de mortalidad (scripts 60, 61 y 53)~~ | Hecho | Terminado el 28 de diciembre |
 | 6 | ~~Estimar el efecto del hambre en España con la tabla de 1933–1940~~ | Hecho | Terminado el 28 de diciembre; la incertidumbre de 1940–1942 sigue dependiendo de ese efecto |
-| 7 | Extender el ajuste departamental antes de 1985 | Alto | Permite pasar de homicidios registrados a totales |
+| 7 | Extender el ajuste departamental a 1965–1984 (1951–1964 ya está) | Alto | Permite pasar de homicidios registrados a totales |
 | 8 | Buscar homicidios de 1950 y 1966–1978 | Incierto | Resultado no garantizado, pero sin sustituto |
 
 **Primera publicación.** Recomiendo empezar por el artículo de método y validación en América. Es el componente que menos depende de datos por buscar, y da respaldo a los de España y Colombia. España sería el segundo, después de cotejar las cifras con el libro de Salas.
