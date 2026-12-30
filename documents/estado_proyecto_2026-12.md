@@ -15,7 +15,7 @@ header-includes: |
 - **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y a la reconstrucción demográfica le falta el ajuste departamental antes de 1985.
 - **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad. De ellas, solo las defunciones por edad entran en un modelo, el departamental de homicidios. Tampoco buena parte de lo nuevo de España.
 - **El modelo de homicidios de Colombia ya usa la razón de sexos de las muertes de 15–44 años,** desde el 29 de diciembre. Al ocultarle los homicidios, el error mediano baja de 21 % a 18 % en 1954–1965 y de 20 % a 15 % en 1979–1984 (sección 3.2). También lee los homicidios transcritos en diciembre.
-- **En España, la cifra de la guerra bajó al corregir la inscripción tardía:** de 280.000–300.000 a 235.000–265.000 muertes violentas. Queda sin explicar la diferencia con Salas (sección 5).
+- **En España, la cifra de la guerra bajó con dos correcciones:** la inscripción tardía la llevó de 280.000–300.000 a 235.000–265.000 muertes violentas, y descontar el hambre de 1936–1939, a 225.000–255.000. Queda sin explicar la diferencia con Salas (sección 5).
 - **Lo más valioso por buscar:** homicidios por departamento de 1966–1978, los años de anuarios que faltan antes de 1951, y los microdatos censales de 1973 a 2005.
 
 | Componente | Estado | Lo que más falta |
@@ -154,14 +154,14 @@ Todo esto se puede hacer con los datos disponibles. La comparación con los mét
 
 ## Qué está hecho
 
-El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). Las cifras de 1936–1939 y 1943–1946 no cambiaron.
+El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). La cifra de 1943–1946 no cambió.
 
 | Periodo | Resultado |
 |---|---|
-| 1936–1939 | 193.000 muertes violentas (160.000–240.000); el 82 % estaba registrado como tal |
+| 1936–1939 | 181.000 muertes violentas (178.000–185.000; de 160.000 a 225.000 con otros errores); el 88 % estaba registrado como homicidio, guerra o ejecución |
 | 1940–1942 | 65.000 violentas (60.000–69.000; de 52.000 a 79.000 con otros supuestos) y unos 40.000 hombres de más por hambre |
 | 1943–1946 | 40.000–45.000 hombres de más en causas violentas o accidentales; no todo es violencia política |
-| Con la inscripción tardía (provisional) | Guerra, 235.000–265.000; posguerra (1940–1946), 27.000–56.000 |
+| Con la inscripción tardía (provisional) | Guerra, 225.000–255.000; posguerra (1940–1946), 27.000–56.000 |
 
 Los resultados más novedosos son la separación entre hambre y violencia en la posguerra, y la prueba ciega del método.
 

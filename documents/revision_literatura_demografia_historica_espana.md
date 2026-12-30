@@ -6,6 +6,8 @@
 
 *Sobre la evidencia.* Cada afirmación lleva su base: **TC** si se apoya en una fuente leída en texto completo, **SEC** si se apoya en un resumen, un fragmento de buscador, la prensa o una cita de segunda mano. Las notas de base son cinco cuadernos de búsqueda de diciembre de 2026. Varias sesiones se cortaron por límite de uso, y no se pudieron leer en el original obras clave: Salas Larrazábal (1977), Díez Nicolás (1985), Ortega y Silvestre (2006) y el texto completo de Del Arco Blanco (2021).
 
+*Nota del 30 de diciembre de 2026: después de esta revisión, el informe descontó el hambre y la enfermedad de 1936–39 (sección 4.5). La violencia de esos años pasa de 193.000 a 181.000, la de la guerra de 235.000–265.000 a 225.000–255.000, y el 82 % inscrito como violento, al 88 %. Los veredictos no cambian. El texto que sigue conserva las cifras que se revisaron.*
+
 ## Veredicto por afirmación: ocho se confirman, nueve complementan, tres chocan y dos quedan sin verificar
 
 La tabla resume el veredicto. "Se confirma" quiere decir que la literatura dice lo mismo. "Complementa" quiere decir que la literatura no lo dice, pero es coherente con ello y el análisis añade algo. "Choca" quiere decir que la literatura contradice la afirmación o su interpretación. "Sin evidencia" quiere decir que no se encontró nada para contrastarla.
