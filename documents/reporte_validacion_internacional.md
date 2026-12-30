@@ -102,7 +102,7 @@ Las dos siguen **caminatas aleatorias**: el valor de este año es el del año pa
 
 **Cómo usa la razón de sexos en los años ocultos.** Ahí solo queda la segunda observación. Si la razón de sexos de una unidad sube, el modelo tiene que decidir si fue la violencia (η) o la mortalidad no violenta (u). Lo decide con las velocidades que aprendió en los años conocidos: como u cambia despacio y η rápido, **un salto de la razón de sexos se atribuye sobre todo a la violencia, y una deriva lenta a la mortalidad no violenta**.
 
-**Un ejemplo.** En el bloque oculto de 1985–97, la razón de sexos de Antioquia sube con fuerza hacia 1991. Sin ella, el modelo solo ve 1984 y 1998, y traza una línea suave entre los dos: en 1991 estima 5.478 muertes violentas. Con ella, interpreta la subida como violencia y estima 12.158. Se registraron 12.237.
+**Un ejemplo.** En el bloque oculto de 1985–97, la razón de sexos de Antioquia sube con fuerza hacia 1991. Sin ella, el modelo solo ve 1984 y 1998, y traza una línea suave entre los dos: en 1991 estima 5.490 muertes violentas. Con ella, interpreta la subida como violencia y estima 12.184. Se registraron 12.237.
 
 **Cómo se estima.** Por máxima verosimilitud con un filtro de Kalman extendido y su suavizador, unidad por unidad. El filtro recorre los años hacia adelante combinando, en cada año, lo que esperaba con lo que observa, cada cosa ponderada por su incertidumbre. El suavizador vuelve hacia atrás para que cada año aproveche también la información de los años siguientes. Los tres parámetros de ruido son comunes a todas las unidades de un país.
 
@@ -188,7 +188,7 @@ En cada celda (unidad × año oculto):
 
 y luego se toma la **mediana** de las celdas. Un error de 8 % quiere decir que en la mitad de las celdas el error fue menor que 8 %.
 
-**Ejemplo: de dónde sale el 18 % de Colombia "sin pistas"** (primera celda de errores de la tabla 1). Los valores de Antioquia son de la versión anterior, con los parámetros de todos los años; fuera de muestra el resultado de "sin pistas" es también 18 %.
+**Ejemplo: de dónde sale el 18 % de Colombia "sin pistas"** (primera celda de errores de la tabla 1). Todo fuera de muestra (script 125).
 
 1. **Se oculta un bloque.** En el bloque 1985–97 se borran las muertes violentas de los 15 departamentos: 15 × 13 = 195 celdas.
 2. **Cada método las estima.** "Sin pistas" solo sabe lo que pasó hasta 1984 y desde 1998.
@@ -196,11 +196,11 @@ y luego se toma la **mediana** de las celdas. Un error de 8 % quiere decir que e
 
 | Año | Observado | Sin pistas | Error | Con razón de sexos | Error |
 |---|---|---|---|---|---|
-| 1985 | 3.457 | 2.997 | 13 % | 3.774 | 9 % |
-| 1988 | 6.936 | 3.836 | 45 % | 7.026 | 1 % |
-| 1991 | 12.237 | 5.478 | 55 % | 12.158 | 1 % |
-| 1994 | 9.435 | 6.109 | 35 % | 10.035 | 6 % |
-| 1997 | 8.390 | 7.162 | 15 % | 8.744 | 4 % |
+| 1985 | 3.457 | 3.002 | 13 % | 3.682 | 6 % |
+| 1988 | 6.936 | 3.843 | 45 % | 6.972 | 1 % |
+| 1991 | 12.237 | 5.490 | 55 % | 12.184 | 0 % |
+| 1994 | 9.435 | 6.124 | 35 % | 10.137 | 7 % |
+| 1997 | 8.390 | 7.181 | 14 % | 8.703 | 4 % |
 
    Sin pistas, el modelo no puede saber que en medio del bloque hubo un pico, y se queda corto a la mitad del camino. Con la razón de sexos lo ve.
 4. **Se toma la mediana de las celdas del bloque.** Con los 15 departamentos, la mediana de las 195 celdas de 1985–97 es 20 %. Va de 8 % en Magdalena + Cesar a 35 % en Antioquia.
@@ -402,9 +402,9 @@ Diferencias, en puntos (intervalo del 95 %):
 | Promedio de países | todas | **−1,8** (−3,8 a −0,3) | **40,0** (35,9 a 44,4) | **34,7** (30,9 a 37,5) | **6,8** (4,2 a 9,8) | **34,5** (29,6 a 37,9) |
 | Promedio de países | 15–44 | **−2,6** (−4,8 a −0,8) | **34,1** (27,7 a 39,4) | **28,7** (22,8 a 37,0) | **4,9** (2,8 a 7,4) | **29,4** (23,9 a 36,0) |
 
-![Observado y estimado en 2015](../figures/09_international/intl_holdout_2015.png)
+![Observado y estimado en 2015](../figures/09_international/intl_holdout_2015_oos.png)
 
-*La figura muestra, por estado, lo observado y lo estimado en 2015, un año en medio del bloque. Es de la versión anterior (script 88). Fuera de muestra, el error de S en ese año sube sobre todo en México (de 21 % a 28 %) y en Brasil (de 9 % a 12 %), con todas las edades.*
+*La figura muestra, por estado, lo observado y lo estimado en 2015, un año en medio del bloque, con todas las edades y fuera de muestra (script 125). Frente a la versión anterior (script 88), el error de S en ese año sube sobre todo en México (de 21 % a 28 %) y en Brasil (de 9 % a 12 %).*
 
 **Lo que muestra:**
 1. **La razón de sexos reduce el error con claridad solo en Brasil y México 15–44.** En Colombia baja de 9 % a 7 %, pero con 15 departamentos la diferencia no se distingue del azar. En esos años la violencia en Colombia ya era el 7 % de las muertes, la mitad que antes, y la interpolación funciona bien.
