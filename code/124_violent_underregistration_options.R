@@ -2,18 +2,22 @@
 # 124. One rule for the under-registration of violent deaths: comparison of
 #      the options, 1950-2023
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 42 and 67 take violent deaths from registered to total with different rules.
-# This script changes neither: it reads their tables, splits the difference
-# between the two national series into its parts, collects the evidence on each
-# rule and computes what each option would do to the violent deaths, the rates
-# and the life expectancy. It can be run again after 42, 47, 65 or 67 change.
+# Until 2026-12-29, 42 and 67 took violent deaths from registered to total with
+# different rules. This script splits the difference between the two national
+# series into its parts, collects the evidence on each rule and computes what
+# each option does to the violent deaths, the rates and the life expectancy.
+# The user chose "combinada" (option C) that day and 30, 42, 47, 50 and 53
+# apply it through 48. The previous rule (actual_42) is therefore rebuilt here
+# from the registered deaths, the MSE and the external counts, and the script
+# stops if 42 and 47 do not give back "combinada". Run it after 42.
 #
 # options (V = registered violent deaths of 40: homicide, undetermined intent
 # and legal intervention, by year, sex and age; f = national factor of 67,
 # sum(H C^-theta) / sum(H) over the 15 units, 1 from 1998)
 #   registro    V, nothing added (reference)
-#   actual_42   V + MSE homicides above V + disappearances (1985-2018) + the
-#               floors of 47 (Policia; Romero-Prieto and Meisel-Roca, RM)
+#   actual_42   (the rule before 2026-12-29) V + MSE homicides above V + disappearances (1985-2018) + the
+#               floors of 47 (Policia; Romero-Prieto and Meisel-Roca, RM,
+#               here without the suicides of their figure in every option)
 #   regla_67    V x f and nothing else
 #   combinada   max(V x f, MSE homicides) by year, sex and age +
 #               disappearances, and the floors of 47 as floors of the result:
@@ -46,6 +50,7 @@
 #          figures/06_components/violent_underreg_options.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 rm(list = ls())
+source("code/48_violent_rule.R")
 source("code/00_setup.R")
 set.seed(124)
 tb <- function(f, ...) read_csv(file.path("output/tables", f), show_col_types = FALSE, ...)
@@ -59,17 +64,19 @@ a42 <- tb("mortality_adjusted_components_1950-2023.csv")
 d <- a42 |> select(year, sex, age, pop, mx_natural, mx_other_external, mx_violent, mx_crisis, mx_total) |>
   left_join(tb("deaths_components_registered_1950-2023.csv") |> select(year, sex, age, v = violent), by = c("year", "sex", "age")) |>
   left_join(tb("deaths_expected_wpp_mse_1950-2023.csv") |> select(year, sex, age, mse_hom, hom_excess, dsp), by = c("year", "sex", "age")) |>
-  left_join(tb("crisis_deaths_1950-2023.csv") |> select(year, sex, age, police, violencia, armero, crisis), by = c("year", "sex", "age"))
-stopifnot(!anyNA(d), max(abs(d$mx_violent * d$pop - (d$v + d$hom_excess + d$dsp))) < 1e-6 * max(d$pop),
-          max(abs(d$crisis - d$police - d$violencia - d$armero)) < 1e-6)
+  left_join(tb("crisis_deaths_1950-2023.csv") |> transmute(year, sex, age, extra47 = police + violencia, armero, crisis), by = c("year", "sex", "age"))
+stopifnot(!anyNA(d), max(abs(d$crisis - d$extra47 - d$armero)) < 1e-6)
 u67 <- tb("homicide_total_dept_1950-2019.csv")
 n67 <- tb("homicide_total_national_1950-2019.csv")
 f_pol <- list.files("data_input/historical", pattern = "^Homicidio 1962-2002.*xlsx$", full.names = TRUE)
 pol_raw <- read_excel(f_pol[1], sheet = 1) |> pivot_longer(-Jurisdiccion, names_to = "year", values_to = "n") |> mutate(year = as.integer(year))
 floors <- tibble(year = 1950:2023) |>
   left_join(pol_raw |> filter(Jurisdiccion == "TOTAL") |> select(year, pol = n), by = "year") |>
-  left_join(read_csv("data_input/reference/romero_meisel_2019_violent_deaths_1945_1969.csv", show_col_types = FALSE) |> select(year, rm = total_all), by = "year") |>
+  left_join(violent_rm_floor() |> select(year, rm), by = "year") |>
   mutate(across(c(pol, rm), ~ replace_na(.x, 0)))
+# the floors as 47 applied them under the previous rule (over V + MSE)
+d <- d |> left_join(floors, by = "year") |> mutate(t0 = sum(v + hom_excess + dsp), police = pmax(pol - t0, 0) * v / sum(v), violencia = pmax(rm - pmax(t0, pol), 0) * v / sum(v), .by = year) |>
+  select(-pol, -rm, -t0)
 
 # ---- theta: estimate of 67 and its error -------------------------------------
 # 67 averages three slopes, one per completeness measure, on the same 23
@@ -158,9 +165,10 @@ opts <- list(
     mutate(extra = police + violencia) |> select(-police, -violencia),
   combinada_t_lo = option(theta_lo), combinada_t_hi = option(theta_hi), combinada_sin_rm = option(theta67, floor_rm = FALSE),
   theta_1 = option(1, "none", FALSE, FALSE), combinada_theta_1 = option(1))
-# the option of the current rule has to give back 42 + 47
-chk <- opts$actual_42 |> left_join(d, by = c("year", "sex", "age"))
-stopifnot(max(abs(chk$base - (chk$v + chk$hom_excess + chk$dsp))) < 1e-6, max(abs(chk$extra - chk$police - chk$violencia)) < 1e-6)
+# the option chosen has to give back 42 + 47, cell by cell
+chk <- opts$combinada |> left_join(d, by = c("year", "sex", "age"))
+stopifnot(max(abs(chk$base - chk$mx_violent * chk$pop)) < 1e-6 * max(chk$pop), max(abs(chk$extra - chk$extra47)) < 1e-6)
+cat("\n42 and 47 apply option C: violent and crisis deaths equal by year, sex and age\n")
 
 src42 <- parse("code/42_mortality_components_adjusted.R")   # the life table of 42, not a copy
 for (e in src42) if (is.call(e) && identical(e[[1]], as.name("<-")) && identical(e[[2]], as.name("lifetable"))) eval(e)
@@ -173,7 +181,7 @@ annual <- imap_dfr(opts, function(o, nm) {
     left_join(e0_of(x), by = "year") |> mutate(opcion = nm, .before = 1)
 })
 s42 <- tb("mortality_adjusted_summary.csv") |> filter(series == "Ajustada por componentes") |> select(year, sex, e0) |> pivot_wider(names_from = sex, values_from = e0)
-z <- annual |> filter(opcion == "actual_42") |> left_join(s42, by = "year")
+z <- annual |> filter(opcion == "combinada") |> left_join(s42, by = "year")
 stopifnot(max(abs(z$e0_m - z$m), abs(z$e0_f - z$f)) < 1e-6)
 agg <- function(x) x |> summarise(across(c(muertes, hombres, mujeres, pop, pop_m, pop_f), sum), across(c(e0_m, e0_f), mean), .by = c(opcion, periodo)) |>
   mutate(tasa = 1e5 * muertes / pop, tasa_m = 1e5 * hombres / pop_m, tasa_f = 1e5 * mujeres / pop_f)
@@ -263,6 +271,16 @@ units <- u67 |> filter(year %in% 1985:1997) |> select(unit, unit_label, year, co
   mutate(x_actual = actual / registradas, x_serie_53 = serie_53 / registradas, x_67 = regla_67 / registradas, x_combinada = combinada / registradas) |> arrange(completitud)
 show("1985-1997 by unit: total over registered", units |> select(unit_label, completitud, registradas, starts_with("x_")))
 
+# how much each unit depends on theta and on the version of the completeness index
+alt <- tb("homicide_underreg_completeness_index.csv") |> filter(year %in% 1985:1997) |>
+  select(unit, year, ci = completeness_index, ci_n = completeness_index_no_level, ci_c = completeness_index_level_census1973) |>
+  left_join(s53, by = c("unit", "year")) |> left_join(m51, by = c("unit", "year"))
+cx <- function(x, ci, th) sum(pmax(x$registradas * ci^(-th), x$registradas + x$hx) + x$dsp) / sum(x$registradas)
+rob <- alt |> group_by(unit) |> group_modify(~ tibble(c_central = cx(.x, .x$ci, theta67), c_theta_lo = cx(.x, .x$ci, theta_lo), c_theta_hi = cx(.x, .x$ci, theta_hi),
+                                                       c_indice_sin_nivel = cx(.x, .x$ci_n, theta67), c_indice_censo1973 = cx(.x, .x$ci_c, theta67))) |> ungroup() |>
+  left_join(distinct(units, unit, unit_label), by = "unit") |> arrange(-c_central)
+show("option C by unit, 1985-1997, over registered: theta interval and versions of the index", rob |> select(unit_label, starts_with("c_")))
+
 # ---- evidence table (long) ---------------------------------------------------
 ev <- bind_rows(
   dec_t |> pivot_longer(-periodo, names_to = "medida", values_to = "valor") |> mutate(bloque = "descomposicion 42 y 67", item = "nacional"),
@@ -272,11 +290,12 @@ ev <- bind_rows(
   rmc |> transmute(periodo = as.character(year), inv_c, rm_v) |> pivot_longer(-periodo, names_to = "medida", values_to = "valor") |> mutate(bloque = "Romero-Meisel y completitud", item = "nacional"),
   intent |> pivot_longer(-periodo, names_to = "medida", values_to = "valor") |> mutate(bloque = "intencion en EEVV (%)", item = "nacional"),
   mse_n |> pivot_longer(-periodo, names_to = "medida", values_to = "valor") |> mutate(bloque = "MSE", item = "nacional"),
-  units |> select(-unit) |> pivot_longer(-unit_label, names_to = "medida", values_to = "valor") |> rename(item = unit_label) |> mutate(bloque = "unidades", periodo = "1985-1997"))
+  units |> select(-unit) |> pivot_longer(-unit_label, names_to = "medida", values_to = "valor") |> rename(item = unit_label) |> mutate(bloque = "unidades", periodo = "1985-1997"),
+  rob |> select(-unit) |> pivot_longer(-unit_label, names_to = "medida", values_to = "valor") |> rename(item = unit_label) |> mutate(bloque = "robustez de C por unidad", periodo = "1985-1997"))
 write_csv(ev |> filter(!is.na(valor)) |> transmute(bloque, periodo, item, medida, valor = round(valor, 4)), "output/tables/violent_underreg_evidence.csv")
 
 # ---- figure ------------------------------------------------------------------
-lab <- c(registro = "Solo lo registrado", actual_42 = "A. Regla actual del 42", regla_67 = "B. Regla del 67 en todo", combinada = "C. Combinada")
+lab <- c(registro = "Solo lo registrado", actual_42 = "A. Regla anterior del 42", regla_67 = "B. Regla del 67 en todo", combinada = "C. Combinada")
 cols <- setNames(c("#8a8983", "#257de0", "#f47230", "#00b894"), lab)
 p_dat <- by_year |> filter(opcion %in% names(lab)) |> mutate(year = as.integer(periodo), op = factor(lab[opcion], lab))
 base <- theme_minimal(base_size = 11) + theme(panel.grid.minor = element_blank(), panel.grid.major = element_line(colour = "grey92", linewidth = 0.3), legend.position = "top",
@@ -286,6 +305,6 @@ p1 <- ggplot(p_dat, aes(year, tasa, colour = op, linetype = op)) + geom_line(lin
   labs(title = "a. Muertes violentas por 100.000 habitantes", subtitle = "Donde la línea verde punteada va sobre la azul, las opciones A y C dan lo mismo", x = NULL, y = NULL) + base
 p2 <- p_dat |> filter(opcion != "actual_42") |> ggplot(aes(year, cambio_e0_m, colour = op)) + geom_hline(yintercept = 0, colour = "#257de0", linewidth = 0.5) +
   geom_line(linewidth = 0.8) + scale_colour_manual(values = cols, guide = "none") + scale_x_continuous(breaks = seq(1950, 2020, 10)) + scale_y_continuous(labels = scales::label_number(decimal.mark = ",")) +
-  labs(title = "b. Esperanza de vida de los hombres: diferencia con la regla actual, en años", subtitle = "Cero (línea azul) es la regla actual del 42; por encima, vida más larga porque se cuentan menos muertes", x = NULL, y = NULL) + base
+  labs(title = "b. Esperanza de vida de los hombres: diferencia con la regla anterior, en años", subtitle = "Cero (línea azul) es la regla anterior del 42; por encima, vida más larga porque se cuentan menos muertes", x = NULL, y = NULL) + base
 ggsave("figures/06_components/violent_underreg_options.png", ggpubr::ggarrange(p1, p2, ncol = 1, heights = c(1.25, 1)), width = 10, height = 8.5, dpi = 150, bg = "white")
 cat("\nwritten: output/tables/violent_underreg_options.csv, violent_underreg_evidence.csv, figures/06_components/violent_underreg_options.png\n")

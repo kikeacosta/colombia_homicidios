@@ -63,19 +63,24 @@
 #     of 1962-1965; before 1956 Bogotá's homicides (1936-1939) go to
 #     Cundinamarca, where its deaths are
 #
+# under-registration   the rule of 48: the registered or imputed violent
+#               deaths of 1950-1997 x C^(-theta), C being the completeness of
+#               the unit of 67 the department belongs to (column factor_theta).
+#               Before 1950 there is no completeness by unit: factor 1.
+#               Added on 2026-12-29 (documents/criterio_subregistro_violentas.md)
 # external level
 #   police      Policía Nacional homicides 1962-2002 by jurisdiction, mapped
 #               to departments (the metropolitan areas to Bogotá, Valle and
 #               Antioquia, Urabá to Antioquia, intendencias and comisarías to
 #               TN); a floor of the registered (or imputed) violent deaths
-#   MSE         conflict deaths missing from the violent component by
-#               department 1985-2018 (51), added
+#   MSE         conflict homicides by department 1985-2018 (51), as a floor of
+#               the corrected deaths, and disappearances, added
 #   national    1950-2023 the departments are calibrated to the national
 #               adjusted violent deaths of 42 plus the police and La
 #               Violencia extras of 47 (the national series carries the
 #               floors by Romero-Prieto and Meisel-Roca, who give no
 #               departmental counts): level = national x department share,
-#               share = max(registered or imputed + MSE, police). Before 1950
+#               share = max(rule of 48, police). Before 1950
 #               there is no national series: the departmental sum is the
 #               level, from the registry alone
 #
@@ -86,6 +91,7 @@
 #         figures/07_departments/dept_violent_causegap_fit.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 source("code/00_setup.R")
+source("code/48_violent_rule.R")
 library(splines)
 dir.create("figures/07_departments", showWarnings = FALSE)
 
@@ -316,12 +322,13 @@ police <- read_excel("data_input/historical/Homicidio 1962-2002 por depto de Pol
 police <- police |> mutate(cod = if_else(year < 1985 & cod %in% territories & !(cod == "18" & year >= 1982), "TN", cod)) |>
   summarise(police = sum(police), .by = c(cod, year))
 mse <- read_csv("output/tables/mse_departments_1985-2018.csv", show_col_types = FALSE, col_types = cols(cod = "c")) |>
-  summarise(mse = sum(mse_added), .by = c(cod, year))
+  summarise(mse = sum(mse_added), hx = sum(hom_excess), dsp = sum(dsp), .by = c(cod, year))
 series <- panel |>
   left_join(police, by = c("cod", "year")) |> left_join(mse, by = c("cod", "year")) |>
-  mutate(mse = replace_na(mse, 0), base = pmax(v_use + mse, police, na.rm = TRUE),
-         floor_police = !is.na(police) & !is.na(v_use) & police > v_use + mse)
-# national: adjusted violent deaths (42, with the MSE) plus the police and La Violencia extras (47)
+  mutate(across(c(mse, hx, dsp), ~ replace_na(.x, 0)), factor_theta = violent_factor_dept(cod, year), v_rule = violent_total(v_use, factor_theta, hx, dsp),
+         base = pmax(v_rule, police, na.rm = TRUE),
+         floor_police = !is.na(police) & !is.na(v_rule) & police > v_rule)
+# national: adjusted violent deaths (42, rule of 48) plus the police and La Violencia extras (47)
 nat <- read_csv("output/tables/mortality_adjusted_components_1950-2023.csv", show_col_types = FALSE) |>
   summarise(nat_violent = sum(mx_violent * pop), .by = year) |>
   left_join(read_csv("output/tables/crisis_deaths_1950-2023.csv", show_col_types = FALSE) |> summarise(nat_extra = sum(police + violencia), .by = year), by = "year") |>
@@ -336,10 +343,10 @@ series <- series |> left_join(nat, by = "year") |>
                             calibrated ~ paste0(method_v, ", calibrado al nacional"),
                             TRUE ~ method_v)) |>
   select(cod, unit, year, deaths = d, deaths_m = d_m, deaths_f = d_f, violent_registered = v, violent_imputed = v_imp, violent_used = v_use, external_ceiling,
-         police, mse, base, national_total = nat_total, level, calibrated, method) |>
+         police, mse, factor_theta, base, national_total = nat_total, level, calibrated, method) |>
   arrange(cod, year)
 # annual national ratio before calibration: how far the departments' sum is from the national series
-cat("\nsum of the departments' base (registered or imputed + MSE, police floor) / national series, selected years:\n")
+cat("\nsum of the departments' base (rule of 48, police floor) / national series, selected years:\n")
 print(series |> filter(calibrated) |> summarise(n_units = sum(!is.na(base)), sum_base = round(sum(base, na.rm = TRUE)), national = round(first(national_total)), ratio = round(sum_base / national, 2), .by = year) |>
         filter(year %in% c(1950, 1955, 1958, 1962, 1965, 1970, 1975, 1979, 1980, 1985, 1990, 2000, 2010, 2020, 2023)) |> as.data.frame())
 write_csv(series, "output/tables/dept_violent_deaths_series_1923-2023.csv")

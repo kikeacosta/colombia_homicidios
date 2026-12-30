@@ -7,8 +7,9 @@
 # columns are read from the outputs of
 #   42_mortality_components_adjusted.R   national 1950-2023 (WPP population)
 #   50_dept_mortality_adjusted.R         departmental 1985-2023 (DANE population)
-# with the components natural, other external, violent (incl. the MSE conflict
-# shortfall 1985-2018, 27/51) and crisis (47), and the registered deaths of
+# with the components natural, other external, violent (rule of 48 since
+# 2026-12-29: registered x the factor of under-registration of 67 until 1997,
+# or the MSE conflict homicides if more, + disappearances, 27/51) and crisis (47), and the registered deaths of
 # phase 2 next to them. See output/mortalidad_colombia/diccionario_ajustada.md.
 #
 # Run from the project root:  Rscript code/62_build_mortality_database_adjusted.R
@@ -30,6 +31,7 @@
 #           verification_ajustada.csv (+ _detalle, _cobertura, _razon_anual)
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 suppressMessages(library(data.table))
+source("code/48_violent_rule.R")
 setDTthreads(0)
 stopifnot(file.exists("code/42_mortality_components_adjusted.R"))   # project root
 out_dir <- "output/mortalidad_colombia"
@@ -154,6 +156,7 @@ long[, fuente_id := "proyecto"]
 long[, calidad := fcase(
   causa == "violenta" & anio %in% mse_years, "MSE",
   causa == "violenta" & (anio == 1950 | q30 %in% "interpolated"), "interpolada",
+  causa == "violenta" & anio <= 1997, "escalada",
   causa == "violenta", "observada",
   causa == "natural" & method_natural == "corregida, anual", "escalada",
   causa == "natural", "modelada",
@@ -166,21 +169,21 @@ long[, metodo := fcase(
   causa == "todas", paste0("suma de componentes; natural: ", method_natural, "; completitud: ", metodo_comp, "; menores de 5 años: tasa total UN IGME + crisis"),
   causa == "natural", paste0(method_natural, "; completitud: ", metodo_comp),
   causa == "otras_externas", paste0("registradas / completitud natural (supuesto); completitud: ", metodo_comp),
-  causa == "violenta", fifelse(anio %in% mse_years, "registradas (homicidio + intención no determinada + intervención legal) + déficit MSE; sin factor de completitud",
-                                "registradas (violentas, dx_v); sin factor de completitud"),
-  causa == "crisis", "pisos Policía Nacional / La Violencia (Romero-Prieto y Meisel-Roca 2019) sobre las violentas registradas + Armero 1985; sin factor de completitud")]
+  causa == "violenta", fifelse(anio %in% mse_years, "regla de code/48: máximo por sexo y edad entre registradas x factor nacional de subregistro (theta 0,41 de 67; factor 1 desde 1998) y homicidios del conflicto de la MSE, más desapariciones",
+                                fifelse(anio <= 1997, "regla de code/48: registradas x factor nacional de subregistro (theta 0,41 de 67)", "registradas (violentas, dx_v); factor 1 desde 1998")),
+  causa == "crisis", "pisos Policía Nacional / La Violencia (Romero-Prieto y Meisel-Roca 2019, sin suicidios) sobre el componente violenta (regla de code/48) + Armero 1985")]
 long[nivel == "departamental" & causa == "violenta" & anio %in% mse_years,
-     metodo := "registradas (homicidio + intención no determinada + intervención legal) + parte departamental del déficit MSE nacional (reparto proporcional a las violentas registradas / MSE regional x participación documentada, 51); sin factor de completitud"]
+     metodo := "regla de code/48 por departamento: máximo por sexo y edad entre registradas x completitud^(-theta) de su unidad (67; factor 1 desde 1998) y registradas + exceso de homicidios de la MSE (51), más desapariciones (51); lo añadido se calibra por año al nacional"]
 long[nivel == "departamental" & causa == "crisis", metodo := "Armero 1985 (22 654 muertes: 1 100 a Caldas, el resto a Tolima; supuesto); sin otras muertes de crisis desde 1985"]
 long[nivel == "departamental" & causa == "todas" , metodo := sub("menores de 5 años: tasa total UN IGME + crisis", "menores de 5 años: tasa total UN IGME x índice DANE departamental + crisis", metodo, fixed = TRUE)]
 
-def_violenta <- "homicidio + intención no determinada + intervención legal (CIE-9 E960-E978; CIE-10 X85-Y09, Y10-Y34 intención no determinada, Y35-Y36 intervención legal; antes de 1979 las violentas de la OMS: A149 'homicidio y operaciones de guerra' en CIE-7, A148+A149 en CIE-8) registradas, más el déficit del conflicto armado de la MSE en 1985-2018 (homicidios no registrados como violentos + desapariciones forzadas), sin factor de completitud; NO es la categoría CIE de homicidio"
+def_violenta <- "homicidio + intención no determinada + intervención legal (CIE-9 E960-E978; CIE-10 X85-Y09, Y10-Y34 intención no determinada, Y35-Y36 intervención legal; antes de 1979 las violentas de la OMS: A149 'homicidio y operaciones de guerra' en CIE-7, A148+A149 en CIE-8) registradas, corregidas por subregistro hasta 1997 (factor menor que el de las muertes naturales), o los homicidios del conflicto de la MSE donde son más (1985-2018), más las desapariciones forzadas; regla de code/48; NO es la categoría CIE de homicidio"
 nota_base <- c(
   todas = "todas = natural + otras_externas + violenta + crisis. def_ajustadas = tasa_ajustada x poblacion; total = hombres + mujeres",
   natural = "causas no externas, incluidas las mal definidas (supuesto: son naturales); registradas / completitud, suavizadas (5-79) o modelo relacional (80+); menores de 5 años: UN IGME todas las causas menos otras externas y violentas",
   otras_externas = "accidentes, suicidio y demás causas externas excepto las violentas; registradas / la misma completitud de las naturales (supuesto sin evidencia propia)",
   violenta = paste0("violenta = ", def_violenta),
-  crisis = "muertes que el registro nunca vio, de conteos externos (47): piso Policía Nacional 1963-1968 y 1978-1984, La Violencia 1950-1969 (Romero-Prieto y Meisel-Roca 2019) y Armero 1985; repartidas con el patrón de edad de las violentas registradas; sin factor de completitud")
+  crisis = "muertes que el registro nunca vio, de conteos externos (47): pisos sobre las violentas ya corregidas: Policía Nacional (desde 1962) y La Violencia 1950-1963 (Romero-Prieto y Meisel-Roca 2019, sin los suicidios que incluye su cifra), y Armero 1985; repartidas con el patrón de edad de las violentas registradas")
 long[, nota := nota_base[causa]]
 long[nivel == "nacional", nota := paste0(nota, ". Población WPP 2024")]
 long[nivel == "departamental", nota := paste0(nota, ". Población DANE (retroproyección 1985-2017, proyecciones del censo 2018); Amazonía agrupada ('9X')")]
@@ -198,7 +201,7 @@ long[!is.na(def_registradas) & causa == "todas", nota := paste0(nota, ". def_reg
 arch <- c(todas = "code/42_mortality_components_adjusted.R; code/50_dept_mortality_adjusted.R",
           natural = "code/42_mortality_components_adjusted.R; code/50_dept_mortality_adjusted.R",
           otras_externas = "code/42_mortality_components_adjusted.R; code/50_dept_mortality_adjusted.R",
-          violenta = "code/42_mortality_components_adjusted.R (+ code/27, code/51 MSE; code/30 para def_registradas)",
+          violenta = "code/42_mortality_components_adjusted.R (+ code/48 regla, code/67 factor, code/27, code/51 MSE; code/30 para def_registradas)",
           crisis = "code/42_mortality_components_adjusted.R (+ code/47_crisis_deaths.R)")
 long[, archivo := fifelse(nivel == "nacional", sub("; code/50_dept_mortality_adjusted.R", "", arch[causa], fixed = TRUE),
                           sub("code/42_mortality_components_adjusted.R; ", "", arch[causa], fixed = TRUE))]
@@ -359,13 +362,14 @@ m8 <- v8[anio %in% mse_years]
 add("8a violenta (42) vs violent_adj de deaths_by_cause (30), años MSE 1985-2018", nrow(m8), sum(abs(m8$rel_mse) > 1e-6),
     sprintf("dif. relativa min %s, max %s", f3(min(m8$rel_mse)), f3(max(m8$rel_mse))))
 o8 <- v8[!anio %in% mse_years & anio >= 1953]
-add("8b violenta (42, registradas sin escalar) vs violent_reg de deaths_by_cause, años sin MSE 1953-1984 y 2019-2023", nrow(o8), sum(abs(o8$rel_reg_viol) > 0.001),
+add("8b violenta (42, regla de 48) vs violent_reg de deaths_by_cause, años sin MSE 1953-1984 y 2019-2023 (la diferencia incluye el factor de subregistro)", nrow(o8), sum(abs(o8$rel_reg_viol) > 0.001),
     sprintf("dif. relativa min %s, max %s (1970-1971 interpoladas en 30)", f3(min(o8$rel_reg_viol)), f3(max(o8$rel_reg_viol))))
-add("8c violenta + crisis vs violent_adj de 30 (años sin MSE 1953-1984), donde 30 escala por completitud", nrow(o8[anio <= 1984]), sum(abs(o8[anio <= 1984]$rel_mas_crisis) > 0.05),
-    sprintf("dif. relativa min %s, max %s; n_failing = años con |dif| > 5%%. 30 reescala todas las violentas con el factor todas-las-causas (1 a 2); 42 las deja registradas y añade pisos externos (crisis)",
+add("8c violenta + crisis vs violent_adj de 30 (años sin MSE 1953-1984), la misma regla (48) en los dos", nrow(o8[anio <= 1984]), sum(abs(o8[anio <= 1984]$rel_mas_crisis) > 0.05),
+    sprintf("dif. relativa min %s, max %s; n_failing = años con |dif| > 5%%. Queda la diferencia entre las registradas de 40 (base de 42) y las de 30",
             f3(min(o8[anio <= 1984]$rel_mas_crisis)), f3(max(o8[anio <= 1984]$rel_mas_crisis))))
-add("8d violenta (42) vs violent_reg40 (script 40, registradas), todos los años sin MSE", nrow(v8[!anio %in% mse_years]), sum(abs(v8[!anio %in% mse_years]$rel_reg40) > 1e-6, na.rm = TRUE),
-    sprintf("dif. relativa min %s, max %s", f3(min(v8[!anio %in% mse_years]$rel_reg40, na.rm = TRUE)), f3(max(v8[!anio %in% mse_years]$rel_reg40, na.rm = TRUE))))
+f48 <- as.data.table(violent_factor_national()); setnames(f48, "year", "anio"); v8 <- merge(v8, f48, by = "anio", all.x = TRUE)
+add("8d violenta (42) = violent_reg40 (script 40, registradas) x factor de 48, todos los años sin MSE", nrow(v8[!anio %in% mse_years]), v8[!anio %in% mse_years, sum(abs(violenta / (viol_reg40 * factor_theta) - 1) > 1e-6)],
+    sprintf("factor aplicado (violenta / registradas - 1): min %s, max %s", f3(min(v8[!anio %in% mse_years]$rel_reg40, na.rm = TRUE)), f3(max(v8[!anio %in% mse_years]$rel_reg40, na.rm = TRUE))))
 
 # 9 MSE departments sum to the national MSE added in the violent component
 mse_nat <- final[nivel == "nacional" & causa == "violenta" & anio %in% mse_years & sexo != "total", .(nac = sum(def_ajustadas)), by = .(anio, sexo)]
