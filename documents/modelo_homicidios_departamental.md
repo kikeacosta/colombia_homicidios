@@ -1,6 +1,6 @@
 ---
 title: "Modelo de homicidios por departamento, 1915-2019: qué es y cómo funciona"
-date: 2026-12-29
+date: 2026-12-30
 lang: es
 maxwidth: 62em
 header-includes: |
@@ -31,8 +31,8 @@ se apoyan en él: `code/67_homicide_underregistration.R` (de homicidios registra
   1979-1984 respecto del modelo anterior.
 - **El mismo día se añadieron homicidios recién transcritos y se corrigieron dos errores de los datos** (sección 3). Los totales
   por periodo casi no cambian desde 1923; cambian Valle en 1959, Cundinamarca con Bogotá y los Santanderes en 1945 y 1974-1975.
-- El modelo estima homicidios **registrados**. Un segundo paso los convierte en homicidios totales bajo tres
-  supuestos de subregistro, más un cuarto escenario que usa directamente la diferencia con la Policía.
+- El modelo estima homicidios **registrados**. Un segundo paso los convierte en homicidios **totales** con la
+  regla de subregistro del proyecto (la opción C, sección 6). Se dan además cuatro escenarios para comparar.
 
 # 2. La idea de partida: por qué la razón de sexos habla de homicidios
 
@@ -685,7 +685,34 @@ Ninguna estimación por unidad y año cambia más de 0,8 % por esa causa.
 # 6. De homicidios registrados a totales
 
 El modelo estima homicidios entre las defunciones registradas. Cuántos no se registraron lo aborda
-`code/67_homicide_underregistration.R`.
+`code/67_homicide_underregistration.R`. Desde el 30 de diciembre hay **una sola regla en todo el proyecto**, la opción C, y sus
+totales son los de referencia. Los escenarios de esta sección explican de dónde sale una de sus partes y sirven para comparar.
+
+## La regla del proyecto: la opción C
+
+Está escrita en `code/48_violent_rule.R` y explicada paso a paso en el
+[informe del criterio de subregistro](criterio_subregistro_violentas.md) (sección 8). En resumen:
+
+1. Hasta 1997, los homicidios registrados de cada unidad se corrigen según la calidad de su registro (el escenario central de abajo).
+2. En 1985-2018 se comparan con los homicidios del conflicto estimados por sistemas múltiples, y se toma el mayor de los dos.
+3. En los mismos años se suman las desapariciones forzadas.
+4. Si el total del país queda por debajo del de la Policía o del de Romero-Prieto y Meisel-Roca (sin suicidios), sube hasta ese total.
+   Esto solo ocurre antes de 1985.
+
+| Periodo | Registrados (modelo 65) | Totales con la opción C | Factor |
+|---|---|---|---|
+| 1950-1961 | 55.341 | 69.970 | 1,26 |
+| 1962-1968 | 32.961 | 43.094 | 1,31 |
+| 1969-1977 | 52.660 | 54.604 | 1,04 |
+| 1978-1984 | 63.309 | 68.100 | 1,08 |
+| 1985-1997 | 317.379 | 367.630 | 1,16 |
+| 1998-2019 | 475.585 | 588.362 | 1,24 |
+
+- **La corrección es muy desigual.** En 1985-1997 va de 1,03 en Cundinamarca + Bogotá a 1,70 en Bolívar + Córdoba + Sucre, 1,68 en
+  Magdalena + Cesar y 1,65 en los Territorios.
+- **Antes de 1969 el total del país lo fija un conteo externo.** Se reparte entre las unidades subiendo todas en la misma proporción,
+  así que en esos años la opción C dice más del país que de cada unidad.
+- **La caída del factor de 1968 a 1969 es en buena parte un artefacto:** en 1964-1968 el total sale de la Policía, y en 1969 deja de hacerlo.
 
 ## La prueba
 
@@ -712,15 +739,15 @@ $$T_{d,t} = H_{d,t} \times C_{d,t}^{-\theta}$$
 | $\theta$ | elasticidad: qué tanto del subregistro general afecta también a los homicidios |
 
 Con $\theta = 0$ los homicidios no se corrigen; con $\theta = 1$ se corrigen igual que las demás muertes. Hay
-tres escenarios con esta fórmula (más abajo hay un cuarto, que no usa el índice):
+tres escenarios con esta fórmula (más abajo hay un cuarto, que no usa el índice). Ninguno incluye el conflicto ni las desapariciones:
 
 | Escenario | $\theta$ | Factor nacional, 1950-1997 | Bolívar + Córdoba + Sucre | Magdalena + Cesar |
 |---|---|---|---|---|
-| Sin corrección (criterio del script 42) | 0 | 1,00 | 1,00 | 1,00 |
-| Central | 0,41 | 1,03 a 1,11 | 1,40 | 1,38 |
-| Como cualquier defunción (criterio del script 30) | 1 | 1,08 a 1,35 | 2,28 | 2,23 |
+| Sin corrección | 0 | 1,00 | 1,00 | 1,00 |
+| Central (paso 1 de la opción C) | 0,41 | 1,03 a 1,12 | 1,40 | 1,38 |
+| Como cualquier defunción | 1 | 1,08 a 1,35 | 2,28 | 2,22 |
 
-Desde 1998 todos los escenarios son el conteo registrado.
+Desde 1998 estos escenarios son el conteo registrado; la opción C no, porque suma el conflicto y las desapariciones hasta 2018.
 
 La completitud $C$ por departamento no existía antes de 1985. Se construyó un índice para 1950-1997 comparando
 las defunciones no violentas registradas en cada unidad con las que cabría esperar dadas las tasas nacionales
@@ -732,8 +759,9 @@ Dos señales respaldan el escenario central:
 - La pendiente de la prueba es parecida en otros periodos: 0,37 en 1962-1965 y 0,46 en 1979-1984, aunque con
   errores estándar grandes (0,21 a 0,23).
 - En las cinco unidades con completitud menor de 0,7, los homicidios registrados saltan 51 % entre 1995-1997 y
-  1998-2000. Con el escenario central el salto es de 10 %, parecido al del resto del país; con el escenario
-  alto la serie cae 29 %.
+  1998-2000. Con el escenario central el salto es de 11 %, y con el escenario alto la serie cae 29 %. En las otras
+  diez unidades el salto es de 27 % en los registrados y de 23 % en el central. El central corrige quizá algo de más, pero queda mucho
+  más cerca que el alto. Son medianas entre unidades.
 
 ## Un cuarto escenario: la Policía donde supera a las estadísticas vitales
 
@@ -767,7 +795,7 @@ Este escenario solo existe para 1962-1997, los años en que el modelo usa la Pol
   1969 y queda entre 1,06 y 1,08 en 1970-1972. Esa caída está en la serie policial y no en la de la OMS, así que el escalón de
   1969 es en buena parte un artefacto.
 - **Empalma peor en 1998.** En las unidades con completitud menor de 0,7 deja un salto de 33 % entre
-  1995-1997 y 1998-2000, frente a 10 % del escenario central.
+  1995-1997 y 1998-2000, frente a 11 % del escenario central.
 - **No cubre antes de 1962**, que es cuando el registro era peor.
 
 Sirve como contraste independiente del escenario central más que como reemplazo: confirma su tamaño donde se
@@ -826,13 +854,13 @@ municipio equivocado baja de 20,5 % a 18,6 %.
   podido contrastar en Santander, Norte de Santander (1974-1975) y, en parte, en Bogotá (1966-1971). Los intervalos de ese
   tramo ya están ampliados. En 1979-1984, cuando el modelo tampoco ve las estadísticas vitales y sí la Policía, los de 90 % cubren 87 %.
 - **Las tasas usan población de censos sin corregir por omisión**, que va de 4 % a 12 % según el censo.
-- **La serie de totales empieza en 1950** y no incluye los homicidios del conflicto ni las desapariciones que
-  las estimaciones de sistemas múltiples añaden a nivel nacional en 1985-2018.
+- **La serie de totales empieza en 1950.** El conflicto y las desapariciones solo están en 1985-2018, los años de las estimaciones de
+  sistemas múltiples, y solo en la opción C.
 - **El índice de completitud anterior a 1985 es una aproximación.** Ordena bien las unidades frente al método
   de balance de crecimiento de 1985-1995 (correlación 0,87), pero da valores más altos (0,79 frente a 0,71 en
   promedio).
-- **Hay dos criterios en el proyecto para el subregistro de muertes violentas.** El script 42 no las corrige;
-  el script 67 usa $\theta = 0{,}41$ antes de 1998, lo que añade entre 3 % y 11 % a los registrados del país.
+- **Los totales no tienen intervalo.** Los de la sección 5 son de los homicidios registrados y no incluyen la incertidumbre de la
+  corrección por subregistro.
 
 # 9. Dónde está cada cosa
 
@@ -849,7 +877,7 @@ municipio equivocado baja de 20,5 % a 18,6 %.
 | Comparación con y sin edad | `code/115_backcast_age_comparison.R`, `output/tables/backcast_age_scores_block.csv` y `backcast_age_scores_unit.csv` |
 | Víctimas por unidad, para las diferencias entre unidades | `output/tables/homicide_victims_unit_1979-2019.csv` |
 | Estimaciones de las cuatro versiones | `output/tables/homicide_backcast_age_dept_1915-2019.csv` |
-| Homicidios totales por escenario | `output/tables/homicide_total_dept_1950-2019.csv` |
+| Homicidios totales: opción C (`hom_total_combined`) y escenarios | `output/tables/homicide_total_dept_1950-2019.csv` |
 | Índice de completitud | `output/tables/homicide_underreg_completeness_index.csv` |
 | Escenario Policía frente al central, por unidad | `output/tables/homicide_underreg_police_scenario.csv` |
 | Reparto municipal | `output/tables/homicide_munic_1958-1960.csv` |

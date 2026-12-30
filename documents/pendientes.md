@@ -6,7 +6,6 @@ Estado al 30 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 
 1. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
 2. **Artículo de la validación en América:** lo que falta está en la sección 8 del [informe](reporte_validacion_internacional.md).
-3. **El piso de La Violencia del script 47 incluye suicidios.** El Cuadro 1 de Romero-Prieto y Meisel-Roca (2019) suma homicidios y suicidios, y el 47 lo compara con los homicidios solos. De las ~25.200 muertes que añade en 1950-1967, unas 8.900 vienen de esa diferencia; con homicidios solos serían ~16.300 (suponiendo la misma proporción de suicidios que en el registro). Los suicidios ya se corrigen aparte en el 42. Revisar también el script 124 (opción C), que lee la misma columna, y la frase del 47 que dice que el cuadro concuerda con la cobertura adulta.
 
 ## Datos
 

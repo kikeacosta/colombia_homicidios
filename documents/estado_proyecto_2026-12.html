@@ -186,8 +186,8 @@ se puede mejorar</h1>
 <li><strong>Los cuatro componentes tienen resultados completos, pero
 solo dos están cerca de poder publicarse:</strong> la validación del
 método en América y el análisis de España. Los homicidios de Colombia
-siguen en prototipo, y la reconstrucción demográfica necesita unificar
-criterios.</li>
+siguen en prototipo, y a la reconstrucción demográfica le falta el
+ajuste departamental antes de 1985.</li>
 <li><strong>Hay más datos transcritos que datos usados.</strong> Las
 defunciones de Colombia por departamento, sexo y edad de 1923–1931,
 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de
@@ -225,8 +225,7 @@ departamento de 1966–1978, los años de anuarios que faltan antes de
 <td>1. Reconstrucción demográfica de Colombia</td>
 <td>Completa a nivel nacional (1950–2023); por departamento solo desde
 1985</td>
-<td>Ajuste departamental antes de 1985; un solo criterio de
-subregistro</td>
+<td>Ajuste departamental antes de 1985</td>
 </tr>
 <tr class="even">
 <td>2. Homicidios de Colombia, 1915–2019</td>
@@ -273,13 +272,19 @@ departamentales (Bogotá, Santander, Norte de Santander, Risaralda y
 Valle) y las muertes municipales de 1951–1953 y 1961–1967.</li>
 <li><strong>Serie nacional ajustada 1950–2023</strong> por sexo, edad y
 componente (natural, otras externas, violenta, crisis). La esperanza de
-vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2;
+vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,1;
 Naciones Unidas (WPP 2024) da 62,4. Desde el 29 de diciembre, 1950–1952
 usa las causas de muerte impresas en el anuario (3.227, 3.608 y 4.670
 homicidios) y no una interpolación (4.032, 4.099 y 3.853). La edad y el
 sexo son los observados en 1951 y 1952; 1950 toma los de 1951, porque
 solo tiene el total impreso; la esperanza de vida cambia 0,2 años o
 menos.</li>
+<li><strong>Un solo criterio para el subregistro de muertes
+violentas</strong> (opción C, 30 de diciembre), en la serie nacional y
+por departamento. Detalle en el <a href="criterio_subregistro_violentas.md">informe del criterio</a>.
+Cambia las muertes violentas nacionales: 1950–1961 −4,9 % y 1962–1968
+−10,8 %, porque la cifra externa incluía suicidios que ya se contaban
+aparte; 1970–1978 +3 % y 1985–1997 +5 %.</li>
 <li><strong>Serie ajustada por departamento 1985–2023</strong>, en 29
 unidades.</li>
 <li><strong>Completitud del registro</strong> con varios métodos.
@@ -300,12 +305,6 @@ allí faltaban muertes por registrar.</li>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Escoger un solo criterio para el subregistro de muertes
-violentas</td>
-<td>Los scripts 42 y 67 usan reglas distintas y difieren entre 3 % y 12
-%</td>
-</tr>
-<tr class="even">
 <td>Revisar el script 53</td>
 <td>Está marcado como primera versión. En los 11 casos de 1966–1975
 (departamento y año) en que ya hay muertes violentas registradas, lo que

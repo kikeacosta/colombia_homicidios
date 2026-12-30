@@ -12,7 +12,7 @@ header-includes: |
 
 # 1. En breve
 
-- **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y la reconstrucción demográfica necesita unificar criterios.
+- **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y a la reconstrucción demográfica le falta el ajuste departamental antes de 1985.
 - **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad. De ellas, solo las defunciones por edad entran en un modelo, el departamental de homicidios. Tampoco buena parte de lo nuevo de España.
 - **El modelo de homicidios de Colombia ya usa la razón de sexos de las muertes de 15–44 años,** desde el 29 de diciembre. Al ocultarle los homicidios, el error mediano baja de 21 % a 18 % en 1954–1965 y de 20 % a 15 % en 1979–1984 (sección 3.2). También lee los homicidios transcritos en diciembre.
 - **En España, la cifra de la guerra bajó al corregir la inscripción tardía:** de 280.000–300.000 a 235.000–265.000 muertes violentas. Queda sin explicar la diferencia con Salas (sección 5).
@@ -20,7 +20,7 @@ header-includes: |
 
 | Componente | Estado | Lo que más falta |
 |---|---|---|
-| 1. Reconstrucción demográfica de Colombia | Completa a nivel nacional (1950–2023); por departamento solo desde 1985 | Ajuste departamental antes de 1985; un solo criterio de subregistro |
+| 1. Reconstrucción demográfica de Colombia | Completa a nivel nacional (1950–2023); por departamento solo desde 1985 | Ajuste departamental antes de 1985 |
 | 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Resolver 1966–1978; 1950 por departamento |
 | 3. Validación en América | Terminada en lo esencial, ya fuera de muestra | Comparar con métodos publicados; quitar el sesgo hacia atrás |
 | 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Explicar la diferencia con Salas; repartir por provincia la inscripción tardía |
@@ -33,7 +33,8 @@ header-includes: |
 ## Qué está hecho
 
 - **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1957–1964 (1957 por departamento, en parte estimado), los homicidios de 1915–1930, los de Bogotá de 1934–1961, el total nacional de 1950, los de Valle 1959 y Tolima 1961, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
-- **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,2; Naciones Unidas (WPP 2024) da 62,4. Desde el 29 de diciembre, 1950–1952 usa las causas de muerte impresas en el anuario (3.227, 3.608 y 4.670 homicidios) y no una interpolación (4.032, 4.099 y 3.853). La edad y el sexo son los observados en 1951 y 1952; 1950 toma los de 1951, porque solo tiene el total impreso; la esperanza de vida cambia 0,2 años o menos.
+- **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,1; Naciones Unidas (WPP 2024) da 62,4. Desde el 29 de diciembre, 1950–1952 usa las causas de muerte impresas en el anuario (3.227, 3.608 y 4.670 homicidios) y no una interpolación (4.032, 4.099 y 3.853). La edad y el sexo son los observados en 1951 y 1952; 1950 toma los de 1951, porque solo tiene el total impreso; la esperanza de vida cambia 0,2 años o menos.
+- **Un solo criterio para el subregistro de muertes violentas** (opción C, 30 de diciembre), en la serie nacional y por departamento. Detalle en el [informe del criterio](criterio_subregistro_violentas.md). Cambia las muertes violentas nacionales: 1950–1961 −4,9 % y 1962–1968 −10,8 %, porque la cifra externa incluía suicidios que ya se contaban aparte; 1970–1978 +3 % y 1985–1997 +5 %.
 - **Serie ajustada por departamento 1985–2023**, en 29 unidades.
 - **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
 
@@ -41,7 +42,6 @@ header-includes: |
 
 | Pendiente | Por qué importa |
 |---|---|
-| Escoger un solo criterio para el subregistro de muertes violentas | Los scripts 42 y 67 usan reglas distintas y difieren entre 3 % y 12 % |
 | Revisar el script 53 | Está marcado como primera versión. En los 11 casos de 1966–1975 (departamento y año) en que ya hay muertes violentas registradas, lo que estimaba con la razón de sexos quedaba un 21 % por debajo en conjunto (3.523 frente a 4.441). Desde el 28 de diciembre usa las registradas. También corrige Valle 1959, que tenía 52 homicidios por una errata del anuario y son 995 |
 
 > **1941–1945, corregido.** En 1943–1945 el anuario suma homicidios, suicidios y accidentes (4.577, 7.478 y 5.214), y el script 53 los tomaba como muertes violentas. Desde el 28 de diciembre los estima, y usa la cifra del anuario solo como tope. La primera estimación seguía siendo alta (2.074 en 1945, frente a 1.184 registradas en 1946), porque la tendencia del modelo era demasiado suave y adelantaba el salto de 1949. Desde el 29 de diciembre cada departamento se ajusta a sus propios años registrados más cercanos: 1941–1945 queda en 1.271, 1.323, 1.387, 1.348 y 1.240. Ocultando años con registro, el error mediano por departamento baja en los siete periodos probados (de 37–47 % a 17–21 % en 1951–1965). Antes de 1950 sigue siendo grande, entre 44 % y 71 %. El modelo principal de homicidios (script 65) ya excluía 1943–1945.
