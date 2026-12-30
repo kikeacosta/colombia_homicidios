@@ -98,7 +98,7 @@ Se probó la alternativa de ajustar los datos antes de estimar. El total naciona
 
 **La comparación de tres métodos se puede reducir.** Todo lo que aporta cabe en una frase: el modelo de estados ocultos gana o empata casi siempre, y el estimador directo solo compite por encima de ~10 % de violencia y sobre totales de varios años. Además, `88` repite el orden de `72`, y `90` aporta sobre todo una figura.
 
-**En España, el estimador directo ya no es la cifra principal.** El modelo de estados ocultos da 192.900 muertes violentas en 1936–39, frente a 193.500 del directo, y no da valores negativos en las provincias con poca violencia. El directo sigue siendo útil por dos razones:
+**En España, el estimador directo ya no es la cifra principal.** El modelo de estados ocultos da 192.900 muertes violentas en 1936–39, frente a 193.500 del directo, y no da valores negativos en las provincias con poca violencia. Los dos cuentan como violencia el hambre que mató más hombres; al descontarla quedan 181.000 (`132`). El directo sigue siendo útil por dos razones:
 - no usa las causas inscritas, y por eso su coincidencia con Salas valida a las dos fuentes;
 - es la base del cálculo por edad y causa con que se separa el hambre de la violencia en 1940–42.
 
