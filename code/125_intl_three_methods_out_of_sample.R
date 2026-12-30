@@ -50,6 +50,7 @@
 #          output/tables/intl_three_methods_oos_vs_published.csv
 #          output/tables/intl_holdout_2015_oos_scores.csv         (the year 2015, as in 88)
 #          figures/09_international/intl_three_methods_oos_differences.png
+#          figures/09_international/intl_holdout_2015_oos.png
 #          data_inter/intl_three_methods_oos_fits.rds  (all the predictions, with the checks)
 # time     about 5 minutes with 3 processes. With the argument "reuse" it starts
 #          from the saved predictions and repeats only sections 3 to 5
@@ -310,4 +311,25 @@ fig <- ggplot(fd, aes(ratio, fila, colour = gana)) +
   theme_minimal(base_size = 10) +
   theme(legend.position = "bottom", panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"), strip.text = element_text(face = "bold"), strip.text.y = element_text(angle = 0, hjust = 0))
 ggsave("figures/09_international/intl_three_methods_oos_differences.png", fig, w = 12, h = 8.5, bg = "white", dpi = 160)
+country_names <- pais # (inside mutate, pais is the new column)
+# the year 2015 of the common block by unit, the figure of 88 out of sample
+met <- c(N = "Sin pistas\n(interpolación)", S = "1. Estados ocultos\n(razón de sexos)", B1 = "2. Regresión simple\n(+ total nacional)", D = "3. Directo\n(estimador de España)")
+f15 <- pred |> filter(test == "common block", ages == "all", year == 2015, m %in% names(met)) |>
+  left_join(scores |> filter(level == "unit_year", test == "common block", ages == "all", m == "S") |> select(country, violent_share_pct), by = "country") |>
+  mutate(pais = paste0(pais[country], "\n(", format(round(violent_share_pct, 1), decimal.mark = ",", trim = TRUE), " % violentas)"),
+         pais = factor(pais, unique(pais[order(match(country, names(country_names)))])), metodo = factor(met[m], met))
+lab <- f15 |> summarise(txt = paste0("error mediano ", round(100 * median(abs(hom_pred / hom_obs - 1))), " %"), .by = c(pais, metodo))
+fig2 <- ggplot(f15, aes(hom_obs, hom_pred)) +
+  geom_abline(slope = 1, intercept = 0, colour = "grey55", linetype = "22") +
+  geom_point(aes(colour = metodo), size = 1.5, alpha = 0.8, show.legend = FALSE) +
+  geom_text(data = lab, aes(x = 0, y = Inf, label = txt), hjust = -0.05, vjust = 1.4, size = 2.8, colour = "grey20", inherit.aes = FALSE) +
+  scale_x_log10(labels = scales::label_number(big.mark = ".", decimal.mark = ",")) + scale_y_log10(labels = scales::label_number(big.mark = ".", decimal.mark = ",")) +
+  scale_colour_manual(values = c("grey50", "#2a78d6", "#1baf7a", "#eb6834")) +
+  facet_grid(pais ~ metodo, scales = "free") +
+  labs(title = "¿Qué tan bien estima cada método las muertes violentas de un año que no vio? Estados o departamentos, 2015",
+       subtitle = "Se ocultaron las muertes violentas de 2011-2018 en cada país y todo se estimó sin ellas; el punto es una unidad en 2015.\nSobre la línea punteada, la estimación es exacta. Todas las edades. Escalas logarítmicas.",
+       x = "muertes violentas registradas en 2015", y = "muertes violentas estimadas") +
+  theme_minimal(base_size = 10) +
+  theme(panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"), strip.text = element_text(face = "bold"), strip.text.y = element_text(angle = 0, hjust = 0))
+ggsave("figures/09_international/intl_holdout_2015_oos.png", fig2, w = 13, h = 12, bg = "white", dpi = 160)
 say("done")
