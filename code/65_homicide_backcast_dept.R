@@ -107,6 +107,26 @@
 #          anuario cells flagged as gross errors in the full fit are left
 #          out of the scores.
 #
+# intervals  wider than those of the smoother in the years without a count of the
+#          whole unit (December 2026). the smoother takes the speed of change of
+#          eta as known, and in the hidden blocks the 90 % intervals held too few
+#          of the counts (80 % in 1979-84). intl_widen() of 70, calibrated in 117
+#          with five countries (b = 0.104, logit scale, national total known),
+#          adds b^2 k to the variance of eta: k = 1 / (1 / kb + 1 / ka), kb and ka
+#          the years to the nearest known year of the unit before and after. it
+#          is done in run_model(), so every table and figure has the same rule.
+#          the estimates do not change. tested by unit and block in 123.
+#            - known: a count of the whole unit (anuario not read as a gross
+#              error, or EEVV). there k = 0 and nothing changes
+#            - not known: the Policia (its bias moves), a national total and the
+#              count of a part of the unit. the variance of a part (q_part)
+#              covers how its share moves, not the walk of the whole unit, and
+#              the years it fills are not tested as truth
+#            - a wider interval does not correct a bias: 1946-1948 are still
+#              badly covered
+#            - the limits are of each unit-year: they cannot be added up to
+#              national limits
+#
 # caveats  - the target is homicides among REGISTERED deaths; deaths that
 #            were never registered are outside the model
 #          - 1979-2019 "homicide" is dx_v (homicide + undetermined intent +
@@ -148,6 +168,7 @@
 rm(list = ls())
 gc()
 source("code/00_setup.R")
+source("code/70_intl_model_functions.R") # only intl_distance() and intl_widen(), see "intervals"
 
 dir.create("figures/08_backcast", showWarnings = FALSE, recursive = TRUE)
 say <- function(...) cat(format(Sys.time(), "%H:%M:%S"), ..., "\n")
@@ -762,12 +783,19 @@ kf_joint <- function(m, par, smooth = FALSE) {
        sd_eta = t(sds[ie, ]), sd_u = t(sds[iu, ]), sd_beta = t(sds[ib, ]), p_out = pout, p_jump = pjmp)
 }
 
-# run the model on a long table (sorted by unit, then year)
+# run the model on a long table (sorted by unit, then year). sd_eta is the
+# corrected sd (see "intervals" in the header) and sd_eta_model the one of the smoother
 run_model <- function(dat, par, smooth = FALSE) {
   o <- kf_joint(prep(dat), par, smooth = smooth)
   if (!smooth) return(o)
   tibble(unit = dat$unit, year = dat$year, eta = c(o$eta), sd_eta = c(o$sd_eta), u = c(o$u), sd_u = c(o$sd_u),
-         beta = c(o$beta), sd_beta = c(o$sd_beta), p_outlier = c(o$p_out), p_jump = c(o$p_jump))
+         beta = c(o$beta), sd_beta = c(o$sd_beta), p_outlier = c(o$p_out), p_jump = c(o$p_jump),
+         # counts of the whole unit that this run reads (not those of a part, nor the hidden ones)
+         known = !is.na(dat$y_e) | (!is.na(dat$y_a) & is.na(dat$h_part) & coalesce(p_outlier, 0) <= 0.5)) |>
+    mutate(intl_distance(year, year[known]), .by = unit) |>
+    mutate(sd_eta_model = sd_eta, k_count = 1 / (1 / kb + 1 / ka),
+           sd_eta = intl_widen(sd_eta_model, kb, ka, link = link, national = "known", between = TRUE)) |>
+    select(-kb, -ka, -known)
 }
 
 par_names <- c("s_eta_hist", "s_eta_mod", "s_u_hist", "s_u_mod", "s_0_hist", "s_0_mod", "s_a", "s_p", "s_b", "p_out", "p_jump",
@@ -826,7 +854,8 @@ cl <- NULL
 if (n_cores > 1) {
   cl <- parallel::makeCluster(n_cores)
   parallel::clusterExport(cl, c("kf_joint", "prep", "run_model", "g_sr", "g_y", "lk", "il", "dil", "dlk", "link", "yrs", "pi_m", "s_e", "s_w",
-                                "s_out", "s_jump", "eta_break", "x0", "P0"))
+                                "s_out", "s_jump", "eta_break", "x0", "P0", "intl_distance", "intl_widen", "intl_widen_forms", "intl_widen_par"))
+  parallel::clusterEvalQ(cl, suppressPackageStartupMessages(library(dplyr)))
 }
 
 f_par <- "output/tables/homicide_backcast_parameters.csv"
@@ -1004,7 +1033,7 @@ write_csv(val_tab, "output/tables/homicide_backcast_validation.csv")
 val |>
   transmute(block, variant, unit, year, deaths_reg = d, pop, hom_obs = il(truth) * d, hom_pred = il(eta) * d,
             hom_pred_lo90 = il(eta - z90 * sd_eta) * d, hom_pred_hi90 = il(eta + z90 * sd_eta) * d,
-            rate_obs = 1e5 * hom_obs / pop, rate_pred = 1e5 * hom_pred / pop, sd_log_share = sd_eta, covered90 = covered) |>
+            rate_obs = 1e5 * hom_obs / pop, rate_pred = 1e5 * hom_pred / pop, sd_log_share = sd_eta, sd_log_share_model = sd_eta_model, covered90 = covered) |>
   write_csv("output/tables/homicide_backcast_validation_predictions.csv")
 cat("\n== validation: hidden blocks ==\n")
 print(as.data.frame(val_tab |> mutate(across(where(is.numeric), ~ round(.x, 2)))), row.names = FALSE)
@@ -1031,6 +1060,7 @@ est |>
             hom_policia = h_pol, hom_eevv = h_eevv, sources, share_est = h_est, share_lo90 = h_lo,
             share_hi90 = h_hi, hom_est, hom_lo90 = hom_lo, hom_hi90 = hom_hi, rate_est,
             rate_lo90 = rate_lo, rate_hi90 = rate_hi, sd_log_share = sd_eta,
+            sd_log_share_model = sd_eta_model, years_to_count = k_count, # sd before the correction, and k
             anuario_gross_error_prob = p_outlier, anuario_jump_prob = p_jump,
             # smoothed log ratio of the Policia to the vital-statistics count, in the years the model uses the Policia
             # (beta is on the scale of `link`; the ratio of the two counts is il(eta + beta) / il(eta))
@@ -1186,7 +1216,7 @@ if (has_age) {
       transmute(block = z$block, model = z$model, inputs = z$inputs, national = z$nat, unit, year, has_age = !is.na(dat$y_y),
                 deaths_reg = dat$d, pop = dat$pop, hom_obs = il(truth) * dat$d, hom_pred = il(eta) * dat$d,
                 hom_pred_lo90 = il(eta - z90 * sd_eta) * dat$d, hom_pred_hi90 = il(eta + z90 * sd_eta) * dat$d,
-                err_log = eta - truth, sd_log_share = sd_eta,
+                err_log = eta - truth, sd_log_share = sd_eta, sd_log_share_model = sd_eta_model,
                 covered90 = abs(truth - eta) <= z90 * sqrt(sd_eta^2 + s_obs^2 + q_truth)) |>
       filter(year %in% blocks[[z$block]], !is.na(hom_obs))
   }

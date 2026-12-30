@@ -21,7 +21,7 @@ header-includes: |
 | Componente | Estado | Lo que más falta |
 |---|---|---|
 | 1. Reconstrucción demográfica de Colombia | Completa a nivel nacional (1950–2023); por departamento solo desde 1985 | Ajuste departamental antes de 1985; un solo criterio de subregistro |
-| 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Corregir los intervalos; resolver 1966–1978; 1950 por departamento |
+| 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Resolver 1966–1978; 1950 por departamento |
 | 3. Validación en América | Terminada en lo esencial, ya fuera de muestra | Comparar con métodos publicados; quitar el sesgo hacia atrás |
 | 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Explicar la diferencia con Salas; repartir por provincia la inscripción tardía |
 | 5. Datos y biblioteca del DANE | Muy avanzada | Unos 170 PDF por descargar |
@@ -90,7 +90,7 @@ En nueve de los años sin dato de Cundinamarca con Bogotá (1934, 1935, 1937, 19
 ## Qué falta
 
 - **1966–1978 solo se puede validar en parte.** Las estadísticas vitales dan homicidios a nivel nacional en casi todos los años, pero no un cuadro para todos los departamentos. En Santander y Norte de Santander (1974–1975), el modelo, sin ver esos datos, queda entre 17 % por debajo y 7 % por encima. El reparto entre los demás depende sobre todo de la Policía, cuya serie cae 37 % en 1969 sin que lo hagan las estadísticas vitales.
-- **Los intervalos son demasiado estrechos en dos periodos.** Fuera de muestra, los del 90 % cubren 80 % en 1979–1984 y 65 % en 1946–1953. En 1915–1922, sin homicidios anteriores, falta aplicar la corrección de la validación internacional.
+- **Los intervalos ya están corregidos, menos en 1946–1953.** Desde el 29 de diciembre se amplían en los años sin conteo. Fuera de muestra, los del 90 % cubren 93 % en 1979–1984 (antes 80 %) y 73 % en 1946–1953 (antes 65 %), donde el modelo estima de más.
 - **El arranque de La Violencia sale aplanado:** 1949 queda 15 % por debajo de los anuarios y se lee como error en Santander y Valle. El total nacional de 1950, ya incluido, no lo resuelve: falta el dato por departamento.
 - **1915–1922 no debe usarse.** La estimación es inestable: 5.300 homicidios con la edad de 1957 y 3.800 sin ella.
 - **Desde 1950, los totales no incluyen** las muertes del conflicto sin registrar ni las desapariciones.
@@ -124,7 +124,7 @@ Con Valle 1959 incluido, la mejora se mantiene (36 % y 24 % en la primera prueba
 ### 3.3 Lista de mejoras
 
 1. ~~Añadir la razón de sexos de 15–44 años al modelo 65~~. Hecho. Confirma que el salto de la Policía en 1969 no es una caída de los homicidios.
-2. **Corregir los intervalos** con lo aprendido en la validación internacional. La prueba está hecha; falta aplicarla al modelo 65.
+2. ~~Corregir los intervalos con lo aprendido en la validación internacional~~. Hecho el 29 de diciembre.
 3. **Recuperar 1943–1945** como tope: homicidios, suicidios y accidentes, sin los menores de un mes (4.623 en 1944 y 4.564 en 1943).
 4. **Extender el reparto municipal a 1961–1967.** Los datos ya están, pero la ganancia esperada es pequeña: en 1958–1960 el error solo bajó de 20,5 % a 18,6 %.
 
@@ -243,7 +243,7 @@ También hay que leer en original a Díez Nicolás (1985), Ortega y Silvestre (2
 | 1 | ~~Guardar en git los datos de 1915–1931 y 1940–1944~~ | Hecho | Terminado el 28 de diciembre |
 | 2 | ~~Corregir el informe de España: sección 4.4, Lugo, secciones 2 y 8, HTML~~ | Hecho | Terminado el 28 de diciembre |
 | 3 | ~~Añadir la razón de sexos de 15–44 años al modelo de Colombia~~ | Hecho | Terminado el 29 de diciembre |
-| 4 | Aplicar los intervalos corregidos al modelo 65 (la validación fuera de muestra ya está hecha) | Medio | Necesario para publicar; sirve a Colombia y a América |
+| 4 | ~~Corregir los intervalos del modelo 65 y hacer la validación fuera de muestra~~ | Hecho | Terminado el 29 de diciembre |
 | 5 | ~~Actualizar la base de mortalidad (scripts 60, 61 y 53)~~ | Hecho | Terminado el 28 de diciembre |
 | 6 | ~~Estimar el efecto del hambre en España con la tabla de 1933–1940~~ | Hecho | Terminado el 28 de diciembre; la incertidumbre de 1940–1942 sigue dependiendo de ese efecto |
 | 7 | Extender el ajuste departamental antes de 1985 | Alto | Permite pasar de homicidios registrados a totales |

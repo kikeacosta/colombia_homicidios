@@ -1,11 +1,11 @@
 # Pendientes del proyecto
 
-Estado al 29 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo que falta en el análisis de España, por orden de importancia, está además en la sección 8 del [informe](reporte_prueba_ciega_estimador_espana.md).
+Estado al 30 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo que falta en el análisis de España, por orden de importancia, está además en la sección 8 del [informe](reporte_prueba_ciega_estimador_espana.md).
 
 ## Modelamiento e informes
 
 1. **Explicar la diferencia con Salas en la inscripción tardía.** De Salas se deducen ~108.200 muertes de la guerra inscritas después de 1939; en el registro hay entre 42.600 y 72.400 (script 113, sección 4.4 del informe). Hace falta el libro. Si 1951 y 1952 son un hueco de los datos, faltan además unas 700.
-2. **Aplicar los intervalos corregidos al modelo de Colombia** (`code/65`), con `intl_widen()` de `code/70` (escala logit, total nacional conocido: b = 0,104). Afecta a los años sin homicidios antes de la serie (1915–22). Calibración y límites en la sección 6.10 del [informe de validación](reporte_validacion_internacional.md); lo que falta para el artículo, en su sección 8 (los tres métodos ya están fuera de muestra, script 125).
+2. **Artículo de la validación en América:** lo que falta está en la sección 8 del [informe](reporte_validacion_internacional.md).
 3. **El piso de La Violencia del script 47 incluye suicidios.** El Cuadro 1 de Romero-Prieto y Meisel-Roca (2019) suma homicidios y suicidios, y el 47 lo compara con los homicidios solos. De las ~25.200 muertes que añade en 1950-1967, unas 8.900 vienen de esa diferencia; con homicidios solos serían ~16.300 (suponiendo la misma proporción de suicidios que en el registro). Los suicidios ya se corrigen aparte en el 42. Revisar también el script 124 (opción C), que lee la misma columna, y la frase del 47 que dice que el cuadro concuerda con la cobertura adulta.
 
 ## Datos
@@ -17,7 +17,8 @@ Estado al 29 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
 3. **Homicidios de 1925-1961: lo que queda** (script 121; la base, el script 53 y el modelo 65 ya los usan).
    - Poner al día las figuras de disponibilidad (script 32).
    - Comprobar si las muertes violentas y accidentales de 1945 de los dos Santanderes (537 y 312) están intercambiadas, como lo estaban las defunciones.
-   - Falta el cuadro por departamento de 1950: `LD_70104_1950_EJ_2` trae cuadros de 1938 y 1939. Buscar el anuario de 1950 en la biblioteca del DANE, y otro ejemplar del de 1961 (falta la p. 109, homicidios del Tolima).
+   - Falta el cuadro por departamento de 1950. `LD_70104_1950_EJ_2` es otro ejemplar del anuario de 1939, y no se sabe si el de 1950 se publicó. Quedan por mirar los boletines 1 a 17 (1951-1952) y los *Anales de Economía y Estadística* 61 a 76, que no están descargados. Los sumariados por homicidio (script 126) no lo sustituyen.
+   - Tolima 1961 (p. 109 del anuario): el catálogo del DANE solo tiene el ejemplar al que le falta esa página.
 
 ## DANE (repositorio `dane_biblioteca`)
 
