@@ -42,14 +42,14 @@ Diferencia entre la serie del 42 y la del 67, en porcentaje de la del 67. Las co
 
 | Periodo | Total | Criterio (theta) | Homicidios del conflicto | Desapariciones | Policía | Romero-Meisel | Registradas de partida |
 |---|---|---|---|---|---|---|---|
-| 1950-1961 | +17,1 | −7,4 | 0 | 0 | 0 | +23,8 | +0,7 |
-| 1962-1968 | +25,1 | −4,3 | 0 | 0 | +25,8 | +6,2 | −2,6 |
+| 1950-1961 | +19,3 | −5,7 | 0 | 0 | 0 | +24,2 | +0,7 |
+| 1962-1968 | +25,3 | −4,2 | 0 | 0 | +25,9 | +6,2 | −2,6 |
 | 1969-1977 | −0,7 | −3,3 | 0 | 0 | +0,1 | 0 | +2,5 |
 | 1978-1984 | −1,5 | −6,0 | 0 | 0 | +6,0 | 0 | −1,5 |
 | 1985-1997 | +3,8 | −5,5 | +0,4 | +9,2 | 0 | 0 | −0,3 |
 | 1998-2018 | +24,0 | 0 | +3,6 | +20,9 | 0 | 0 | −0,5 |
 
-- **El criterio de subregistro** explica entre 3 y 7 puntos hasta 1997, siempre en contra del 42.
+- **El criterio de subregistro** explica entre 3 y 6 puntos hasta 1997, siempre en contra del 42.
 - **El concepto** pesa más desde 1985: son sobre todo las desapariciones, que el 67 no cuenta.
 - **Las fuentes externas** pesan más antes de 1969.
 - **Las cifras registradas de partida** casi coinciden: la diferencia es de 3 puntos o menos por periodo.
@@ -61,7 +61,7 @@ Diferencia entre la serie del 42 y la del 67, en porcentaje de la del 67. Las co
 
 - **La comparación con la Policía da theta = 0,41.** El script 67 publica un error de cerca de 0,1 por cada medida de completitud. Volviendo a sortear los 23 departamentos, el intervalo del 95 % es de **0,25 a 0,68**: excluye tanto el 0 como el 1.
 - **No depende mucho del concepto.** Solo con homicidios, sin intención no determinada, sale 0,35 (0,18 a 0,64).
-- **En otros periodos sale parecido** (0,37 en 1962-1965 y 0,46 en 1979-1984), con errores de 0,2. En 1962-1965 no se distingue de cero.
+- **En otros periodos sale parecido** (0,36 en 1962-1965 y 0,46 en 1979-1984), con errores de 0,2. En 1962-1965 no se distingue de cero.
 - **El cambio de certificado de 1998 lo respalda.** Entre 1995-1997 y 1998-2000, en los 10 departamentos con peor registro las violentas registradas suben 51 % y la Policía no cambia. En los otros 13 no cambian las registradas y la Policía baja 6 %. No parece un aumento de la violencia, sino muertes que antes no se registraban. Ese salto equivale a una theta de 0,77, mayor que 0,41.
 - **Desde 1998** theta baja a 0,14 y no se distingue de cero (−0,07 a 0,30).
 
@@ -70,12 +70,12 @@ Diferencia entre la serie del 42 y la del 67, en porcentaje de la del 67. Las co
 - **El conflicto falta de verdad en el registro.** El script 52 muestra que esas muertes no están bajo otra causa: como mucho lo estaría un 10 %. No entraron al registro.
 - **Son muchas:** la estimación por sistemas múltiples añade unas 32.200 en 1985-1997 y 112.800 en 1998-2018, casi todas desapariciones. La regla del 67 las deja fuera.
 - **Parecen muertes distintas de las que recupera theta.** En 1985-1997 lo que añade el conflicto casi no depende de la calidad del registro del departamento (pendiente de 0,12; de 0,00 a 0,31).
-- **Antes de 1969 los conteos externos superan a lo que da theta.** La Policía está 27 % por encima de las registradas en 1962-1968, y theta solo añade 4,5 %.
+- **Antes de 1969 los conteos externos superan a lo que da theta.** La Policía está 27 % por encima de las registradas en 1962-1968, y theta solo añade 4,4 %.
 
 ## Lo que la evidencia no resuelve
 
 - **Theta puede estar subestimada.** Si la Policía también cuenta peor donde el registro es malo, la pendiente sale demasiado baja.
-- **Romero-Prieto y Meisel-Roca no es una prueba independiente de theta.** El artículo multiplica la mortalidad de sus tablas de vida por la proporción de muertes violentas del registro, es decir, supone que las violentas se omiten igual que las demás (theta = 1). Sin suicidios, su cifra supera a las registradas en 26 % en 1950-1961; con theta = 1, el factor nacional daría 23 %.
+- **Romero-Prieto y Meisel-Roca no es una prueba independiente de theta.** El artículo multiplica la mortalidad de sus tablas de vida por la proporción de muertes violentas del registro, es decir, supone que las violentas se omiten igual que las demás (theta = 1). Sin suicidios, su cifra supera a las registradas en 26 % en 1950-1961; con theta = 1, el factor nacional daría 18 %.
 - **La Policía sí es independiente, pero no apunta siempre hacia arriba.** Frente a las registradas, está 5 % por debajo en 1962, 47 % por encima en 1967 y 9 % por debajo en 1969-1977. Un cambio tan rápido puede deberse en parte a cómo se clasificaban las muertes. Por eso no se cambia la theta de antes de 1985.
 - **El déficit de homicidios del conflicto es un mínimo.** Solo cuenta cuando el conflicto supera a *todas* las violentas registradas del mismo sexo y edad. En 1998-2018 los homicidios del conflicto equivalen al 92 % de las registradas, así que probablemente faltan más.
 
@@ -93,7 +93,7 @@ Diferencia entre la serie del 42 y la del 67, en porcentaje de la del 67. Las co
 
 | Periodo | Solo lo registrado | A. Anterior | B. Regla del 67 | C. Combinada | C frente a A |
 |---|---|---|---|---|---|
-| 1950-1961 | 55.800 (33,7) | 70.000 (42,3) | 60.200 (36,4) | 70.000 (42,3) | 0 % |
+| 1950-1961 | 55.800 (33,7) | 70.000 (42,3) | 59.100 (35,8) | 70.000 (42,3) | 0 % |
 | 1962-1968 | 32.100 (25,2) | 43.100 (33,9) | 33.500 (26,3) | 43.100 (33,9) | 0 % |
 | 1969-1977 | 54.000 (26,9) | 54.100 (26,9) | 55.800 (27,8) | 55.800 (27,8) | +3,3 % |
 | 1978-1984 | 62.300 (33,3) | 66.300 (35,4) | 66.200 (35,4) | 67.600 (36,1) | +1,9 % |
@@ -105,7 +105,7 @@ Diferencia entre la serie del 42 y la del 67, en porcentaje de la del 67. Las co
 
 | Periodo | Solo lo registrado | A. Anterior | B. Regla del 67 | C. Combinada |
 |---|---|---|---|---|
-| 1950-1961 | 51,23 / 54,50 | 50,93 / 54,46 | 51,14 / 54,49 | 50,93 / 54,46 |
+| 1950-1961 | 51,23 / 54,50 | 50,93 / 54,46 | 51,16 / 54,49 | 50,93 / 54,46 |
 | 1962-1968 | 56,74 / 60,07 | 56,37 / 60,02 | 56,69 / 60,06 | 56,37 / 60,02 |
 | 1969-1977 | 60,78 / 65,19 | 60,78 / 65,19 | 60,74 / 65,18 | 60,74 / 65,18 |
 | 1978-1984 | 63,91 / 69,75 | 63,81 / 69,74 | 63,81 / 69,74 | 63,78 / 69,73 |
@@ -144,7 +144,7 @@ A es aquí registradas más conflicto, como hacía el script 50. El script 53 ad
 | Theta = 0,68 | +9,4 % | −0,32 |
 | Theta = 1 | +15,7 % | −0,53 |
 
-Sin Romero-Prieto y Meisel-Roca, C baja 14 % en 1950-1961 y 4 % en 1962-1968. **Hasta 1963 el nivel depende de esa fuente mucho más que de theta.** Sumar todo sin cuidado daría 6 % de más en 1950-1961 y 4 % en 1978-1984, frente a C.
+Sin Romero-Prieto y Meisel-Roca, C baja 16 % en 1950-1961 y 4 % en 1962-1968. **Hasta 1963 el nivel depende de esa fuente mucho más que de theta.** Sumar todo sin cuidado daría 5 % de más en 1950-1961 y 4 % en 1978-1984, frente a C.
 
 # 6. Qué había que rehacer
 
@@ -173,7 +173,7 @@ Sin Romero-Prieto y Meisel-Roca, C baja 14 % en 1950-1961 y 4 % en 1962-1968. **
 - Theta se mide con 1985-1997 y se aplica desde 1950, cuando no hay una prueba comparable.
 - Se aplica el mismo factor nacional a todos los sexos y edades.
 - Puede quedar algo de doble conteo si la Policía contó como homicidio a alguna persona que también figura como desaparecida.
-- En 1950-1968 el resultado es el de los conteos externos, no el de theta = 0,41. En 1950-1963 equivale casi a suponer theta = 1 (sección 4).
+- En 1950-1968 el resultado es el de los conteos externos, no el de theta = 0,41. En 1950-1963 equivale a suponer una theta de 1 o algo mayor (sección 4).
 - En 1998-2018 el total es probablemente un mínimo.
 
 **Cuándo habría convenido otra:** A, si se prefiere no tocar la serie nacional y aceptar que los departamentos con mal registro queden bajos; B, solo si el concepto deseado es homicidios sin desapariciones.
@@ -249,14 +249,14 @@ En los años de las dos primeras filas, theta no cambia el total nacional. Sí c
 | | 1958 | 1990 | 2002 |
 |---|---|---|---|
 | Violentas registradas | 6.966 | 24.674 | 34.080 |
-| Factor de theta | 1,066 | 1,054 | 1 |
-| Paso 1: añade theta | +458 | +1.341 | 0 |
+| Factor de theta | 1,045 | 1,054 | 1 |
+| Paso 1: añade theta | +316 | +1.341 | 0 |
 | Paso 2: añade el conflicto | 0 | +45 | +4.378 |
 | Paso 3: añade desapariciones | 0 | +2.363 | +8.753 |
-| Suma antes del paso 4 | 7.424 | 28.423 | 47.211 |
+| Suma antes del paso 4 | 7.282 | 28.423 | 47.211 |
 | Policía | sin dato | 24.308 | 28.837 |
 | Romero-Meisel, sin suicidios | 8.986 | sin dato | sin dato |
-| Paso 4: añade el conteo externo | +1.562 | 0 | 0 |
+| Paso 4: añade el conteo externo | +1.704 | 0 | 0 |
 | **Total con la opción C** | **8.986** | **28.423** | **47.211** |
 | Total con la regla anterior, sin suicidios | 8.986 | 27.093 | 47.211 |
 
@@ -325,12 +325,12 @@ La suma no es idéntica en todos los periodos porque el 67 parte de los registra
 
 | Unidad | Total por cada registrado, 1950-1968 | 1969-1984 | 1985-1997 | 1998-2019 |
 |---|---|---|---|---|
-| Bolívar + Córdoba + Sucre | 1,75 | 1,40 | 1,70 | 1,36 |
-| Magdalena + Cesar | 1,66 | 1,33 | 1,68 | 1,50 |
-| Territorios | 1,66 | 1,20 | 1,65 | 1,52 |
-| Nariño | 1,29 | 1,18 | 1,40 | 1,41 |
-| Cauca | 1,33 | 1,07 | 1,32 | 1,22 |
-| Las otras diez | 1,20 a 1,33 | 1,01 a 1,09 | 1,03 a 1,21 | 1,08 a 1,31 |
+| Bolívar + Córdoba + Sucre | 1,78 | 1,40 | 1,70 | 1,36 |
+| Magdalena + Cesar | 1,69 | 1,33 | 1,68 | 1,50 |
+| Territorios | 1,69 | 1,20 | 1,65 | 1,52 |
+| Nariño | 1,32 | 1,18 | 1,40 | 1,41 |
+| Cauca | 1,36 | 1,07 | 1,32 | 1,22 |
+| Las otras diez | 1,21 a 1,34 | 1,01 a 1,09 | 1,03 a 1,21 | 1,08 a 1,31 |
 
 **Cuánto cambia el script 50 en 1985-1997**
 
@@ -354,7 +354,9 @@ La suma no es idéntica en todos los periodos porque el 67 parte de los registra
 
 San Andrés (+31 %), la Amazonía (+19 %) y Chocó (+17 %) también suben. En los demás el cambio es de 5 % o menos. Desde 1998 no cambia ninguno.
 
-En el 53, en 1950-1968 se juntan dos cambios: theta mueve el reparto hacia los departamentos con mal registro, y quitar los suicidios baja el total. Los de buen registro bajan (Caldas, −12 %; Antioquia, −10 %) y algunos de mal registro suben (Bolívar, +22 %; Territorios, +20 %).
+En el 53, en 1950-1968 se juntan dos cambios: theta mueve el reparto hacia los departamentos con mal registro, y quitar los suicidios baja el total. Los de buen registro bajan (Caldas, −11 %; Valle del Cauca, −10 %; Antioquia, −8 %) y algunos de mal registro suben (Bolívar, +25 %; Territorios, +23 %).
+
+> **Corrección del 30 de diciembre.** El censo de 1951 tenía mal leídas varias filas de Valle del Cauca, y su registro parecía mucho peor de lo que era (completitud de 0,67 en 1950-1961; corregida, 0,95). Con el dato corregido, Valle baja de 20.490 a 18.791 muertes en 1950-1968 y las demás unidades suben entre 1 % y 3 %. Los totales nacionales no cambian, porque en esos años los fija un conteo externo.
 
 ## 8.8 Los suicidios de Romero-Prieto y Meisel-Roca
 
