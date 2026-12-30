@@ -1,0 +1,981 @@
+level,country,ages,test,units,comparison,error_1,error_2,difference,lo95,hi95,ratio,ratio_lo95,ratio_hi95,verdict,units_first_better_pct
+unit_year,brazil,15-44,backcast,26,S - N,13.2,17.08,-3.883,-9.109,-0.2817,0.7726,0.5998,0.9826,first better,69.23
+unit_year,brazil,15-44,backcast,26,D - N,54.66,17.08,37.58,26.36,50.25,3.2,2.224,4.421,second better,15.38
+unit_year,brazil,15-44,backcast,26,DN - N,30.29,17.08,13.21,3.959,24.57,1.773,1.192,2.487,second better,26.92
+unit_year,brazil,15-44,backcast,26,D - S,54.66,13.2,41.46,31.3,52.55,4.142,3.066,5.396,second better,15.38
+unit_year,brazil,15-44,backcast,26,DN - S,30.29,13.2,17.09,8.631,28.27,2.295,1.648,3.097,second better,11.54
+unit_year,brazil,15-44,backcast,26,DN - D,30.29,54.66,-24.37,-32.74,-15.63,0.5542,0.4257,0.7096,first better,73.08
+unit_year,brazil,15-44,backcast,26,B1 - ST,16.18,12.8,3.373,-0.323,7.783,1.263,0.972,1.568,not distinguishable,42.31
+unit_year,brazil,15-44,backcast,26,DT - ST,57.64,12.8,44.84,31.97,59.5,4.502,3.231,5.923,second better,7.692
+unit_year,brazil,15-44,backcast,26,DNT - ST,28.98,12.8,16.18,8.753,27.23,2.263,1.636,3.039,second better,11.54
+unit_year,brazil,15-44,backcast,26,DT - B1,57.64,16.18,41.46,29.82,55.48,3.563,2.606,5.099,second better,15.38
+unit_year,brazil,15-44,backcast,26,DNT - B1,28.98,16.18,12.8,5.817,23.21,1.791,1.326,2.461,second better,23.08
+unit_year,brazil,15-44,backcast,26,B1 - B0,16.18,26.11,-9.931,-14.83,-4.126,0.6196,0.4603,0.8397,first better,61.54
+unit_year,brazil,15-44,backcast,26,ST - B0,12.8,26.11,-13.3,-17.96,-7.787,0.4904,0.3819,0.6693,first better,80.77
+unit_year,brazil,15-44,backcast,26,ST - S,12.8,13.2,-0.3939,-3.162,2.736,0.9701,0.7909,1.216,not distinguishable,46.15
+unit_year,ecuador,15-44,backcast,21,S - N,33.37,29.12,4.253,-4.625,13.06,1.146,0.8725,1.562,not distinguishable,38.1
+unit_year,ecuador,15-44,backcast,21,D - N,92.86,29.12,63.74,53.59,71.28,3.189,2.406,4.321,second better,0
+unit_year,ecuador,15-44,backcast,21,DN - N,75.94,29.12,46.82,33.79,61.33,2.608,1.996,3.475,second better,4.762
+unit_year,ecuador,15-44,backcast,21,D - S,92.86,33.37,59.49,52.63,64.55,2.783,2.366,3.316,second better,4.762
+unit_year,ecuador,15-44,backcast,21,DN - S,75.94,33.37,42.57,30.66,55.66,2.276,1.921,2.643,second better,4.762
+unit_year,ecuador,15-44,backcast,21,DN - D,75.94,92.86,-16.92,-30.03,-1.569,0.8178,0.6735,0.9831,first better,76.19
+unit_year,ecuador,15-44,backcast,21,B1 - ST,24.32,30.03,-5.705,-10.28,-1.623,0.81,0.6543,0.9381,first better,76.19
+unit_year,ecuador,15-44,backcast,21,DT - ST,88.98,30.03,58.95,51.72,64.94,2.963,2.504,3.49,second better,0
+unit_year,ecuador,15-44,backcast,21,DNT - ST,67.21,30.03,37.18,23.91,56.29,2.238,1.832,2.788,second better,4.762
+unit_year,ecuador,15-44,backcast,21,DT - B1,88.98,24.32,64.66,57.36,70.92,3.659,3.138,4.876,second better,0
+unit_year,ecuador,15-44,backcast,21,DNT - B1,67.21,24.32,42.89,30.98,62.38,2.763,2.377,3.526,second better,0
+unit_year,ecuador,15-44,backcast,21,B1 - B0,24.32,19.55,4.774,0.2033,7.475,1.244,1.008,1.443,second better,42.86
+unit_year,ecuador,15-44,backcast,21,ST - B0,30.03,19.55,10.48,6.068,14.6,1.536,1.269,1.894,second better,9.524
+unit_year,ecuador,15-44,backcast,21,ST - S,30.03,33.37,-3.345,-8.565,0.4796,0.8998,0.7606,1.015,not distinguishable,57.14
+unit_year,mexico,15-44,backcast,32,S - N,22.28,20.54,1.743,-3.411,7.389,1.085,0.8516,1.381,not distinguishable,31.25
+unit_year,mexico,15-44,backcast,32,D - N,44.45,20.54,23.91,13.87,37.05,2.164,1.576,2.981,second better,12.5
+unit_year,mexico,15-44,backcast,32,DN - N,56.03,20.54,35.49,19.73,49.67,2.728,1.867,3.707,second better,12.5
+unit_year,mexico,15-44,backcast,32,D - S,44.45,22.28,22.17,12.95,33.98,1.995,1.516,2.695,second better,21.88
+unit_year,mexico,15-44,backcast,32,DN - S,56.03,22.28,33.74,19.12,46.61,2.514,1.797,3.339,second better,18.75
+unit_year,mexico,15-44,backcast,32,DN - D,56.03,44.45,11.57,3.262,16.57,1.26,1.074,1.37,second better,25
+unit_year,mexico,15-44,backcast,32,B1 - ST,21.09,18.91,2.181,-2.662,7.723,1.115,0.8792,1.426,not distinguishable,46.88
+unit_year,mexico,15-44,backcast,32,DT - ST,48.2,18.91,29.29,19.36,40.12,2.549,2.006,3.157,second better,12.5
+unit_year,mexico,15-44,backcast,32,DNT - ST,42.89,18.91,23.98,13.11,33.99,2.268,1.698,2.832,second better,18.75
+unit_year,mexico,15-44,backcast,32,DT - B1,48.2,21.09,27.11,17.72,37.38,2.286,1.783,2.85,second better,9.375
+unit_year,mexico,15-44,backcast,32,DNT - B1,42.89,21.09,21.8,11.54,31.06,2.034,1.534,2.521,second better,12.5
+unit_year,mexico,15-44,backcast,32,B1 - B0,21.09,24.74,-3.655,-9.506,1.32,0.8523,0.6916,1.058,not distinguishable,56.25
+unit_year,mexico,15-44,backcast,32,ST - B0,18.91,24.74,-5.836,-13.72,0.7635,0.7641,0.563,1.035,not distinguishable,62.5
+unit_year,mexico,15-44,backcast,32,ST - S,18.91,22.28,-3.375,-9.013,2.433,0.8485,0.654,1.125,not distinguishable,65.62
+unit_year,us,15-44,backcast,44,S - N,17.63,15.07,2.561,0.54,5.672,1.17,1.036,1.389,second better,38.64
+unit_year,us,15-44,backcast,44,D - N,98.55,15.07,83.48,81.63,85.47,6.541,6.078,7.551,second better,0
+unit_year,us,15-44,backcast,44,DN - N,98.82,15.07,83.75,79.65,85.97,6.559,6.031,7.495,second better,0
+unit_year,us,15-44,backcast,44,D - S,98.55,17.63,80.92,77.3,83.51,5.591,4.727,6.536,second better,4.545
+unit_year,us,15-44,backcast,44,DN - S,98.82,17.63,81.19,76.17,83.94,5.606,4.72,6.518,second better,2.273
+unit_year,us,15-44,backcast,44,DN - D,98.82,98.55,0.2651,-3.581,1.478,1.003,0.9637,1.015,not distinguishable,40.91
+unit_year,us,15-44,backcast,44,B1 - ST,15.38,15.22,0.162,-4.805,3.965,1.011,0.7384,1.29,not distinguishable,56.82
+unit_year,us,15-44,backcast,44,DT - ST,96.43,15.22,81.2,76.44,84.41,6.334,5.003,7.481,second better,6.818
+unit_year,us,15-44,backcast,44,DNT - ST,91.76,15.22,76.53,58.19,84.73,6.028,4.275,7.287,second better,6.818
+unit_year,us,15-44,backcast,44,DT - B1,96.43,15.38,81.04,78.25,83.92,6.268,5.299,7.689,second better,0
+unit_year,us,15-44,backcast,44,DNT - B1,91.76,15.38,76.37,59.56,83.54,5.964,4.71,7.13,second better,0
+unit_year,us,15-44,backcast,44,B1 - B0,15.38,15.15,0.2347,-1.273,1.652,1.015,0.9256,1.122,not distinguishable,61.36
+unit_year,us,15-44,backcast,44,ST - B0,15.22,15.15,0.07274,-4.191,4.873,1.005,0.7709,1.357,not distinguishable,47.73
+unit_year,us,15-44,backcast,44,ST - S,15.22,17.63,-2.406,-5.148,1.245,0.8635,0.7315,1.072,not distinguishable,54.55
+unit_year,brazil,all,backcast,26,S - N,33.01,23.48,9.53,-4.142,25.74,1.406,0.8405,2.161,not distinguishable,42.31
+unit_year,brazil,all,backcast,26,D - N,60.54,23.48,37.06,21.15,53.22,2.578,1.771,3.818,second better,26.92
+unit_year,brazil,all,backcast,26,DN - N,43.32,23.48,19.84,7.126,33.24,1.845,1.249,2.645,second better,38.46
+unit_year,brazil,all,backcast,26,D - S,60.54,33.01,27.53,12.5,42.54,1.834,1.286,2.935,second better,23.08
+unit_year,brazil,all,backcast,26,DN - S,43.32,33.01,10.31,-6.779,24.86,1.312,0.8524,2.087,not distinguishable,38.46
+unit_year,brazil,all,backcast,26,DN - D,43.32,60.54,-17.22,-28.48,-7.133,0.7156,0.5734,0.8737,first better,65.38
+unit_year,brazil,all,backcast,26,B1 - ST,25.95,24.14,1.807,-11.73,11.64,1.075,0.6572,1.612,not distinguishable,42.31
+unit_year,brazil,all,backcast,26,DT - ST,31.95,24.14,7.81,-3.216,18.8,1.324,0.9081,1.85,not distinguishable,30.77
+unit_year,brazil,all,backcast,26,DNT - ST,38.01,24.14,13.87,2.049,24,1.574,1.061,2.125,second better,30.77
+unit_year,brazil,all,backcast,26,DT - B1,31.95,25.95,6.004,-1.953,19.03,1.231,0.9384,1.801,not distinguishable,34.62
+unit_year,brazil,all,backcast,26,DNT - B1,38.01,25.95,12.06,2.771,24.8,1.465,1.087,2.078,second better,30.77
+unit_year,brazil,all,backcast,26,B1 - B0,25.95,38.29,-12.34,-25.4,-4.293,0.6777,0.4843,0.8727,first better,69.23
+unit_year,brazil,all,backcast,26,ST - B0,24.14,38.29,-14.15,-29.81,1.916,0.6305,0.3991,1.056,not distinguishable,69.23
+unit_year,brazil,all,backcast,26,ST - S,24.14,33.01,-8.869,-17.85,0.6859,0.7313,0.581,1.03,not distinguishable,65.38
+unit_year,colombia,all,backcast,15,S - N,21.28,35.6,-14.32,-24.74,-3.212,0.5978,0.4499,0.9014,first better,73.33
+unit_year,colombia,all,backcast,15,D - N,21.62,35.6,-13.98,-33.03,1.216,0.6073,0.3397,1.043,not distinguishable,73.33
+unit_year,colombia,all,backcast,15,DN - N,19.01,35.6,-16.58,-32.75,-5.58,0.5341,0.3292,0.8112,first better,80
+unit_year,colombia,all,backcast,15,D - S,21.62,21.28,0.3379,-11.76,12.48,1.016,0.6129,1.665,not distinguishable,60
+unit_year,colombia,all,backcast,15,DN - S,19.01,21.28,-2.266,-11.69,3.547,0.8935,0.6046,1.208,not distinguishable,73.33
+unit_year,colombia,all,backcast,15,DN - D,19.01,21.62,-2.604,-12.08,3.665,0.8796,0.6183,1.189,not distinguishable,66.67
+unit_year,colombia,all,backcast,15,B1 - ST,14.14,17.68,-3.541,-10.25,3.68,0.7997,0.5272,1.267,not distinguishable,53.33
+unit_year,colombia,all,backcast,15,DT - ST,19.38,17.68,1.706,-5.573,9.077,1.097,0.7702,1.728,not distinguishable,46.67
+unit_year,colombia,all,backcast,15,DNT - ST,17.9,17.68,0.2258,-6.036,6.173,1.013,0.7308,1.495,not distinguishable,60
+unit_year,colombia,all,backcast,15,DT - B1,19.38,14.14,5.247,-1.381,8.832,1.371,0.9367,1.917,not distinguishable,26.67
+unit_year,colombia,all,backcast,15,DNT - B1,17.9,14.14,3.766,-2.529,7.363,1.266,0.884,1.707,not distinguishable,46.67
+unit_year,colombia,all,backcast,15,B1 - B0,14.14,28.39,-14.25,-21.13,-8.07,0.4981,0.336,0.7176,first better,86.67
+unit_year,colombia,all,backcast,15,ST - B0,17.68,28.39,-10.71,-21.47,-2.27,0.6228,0.3671,0.9137,first better,73.33
+unit_year,colombia,all,backcast,15,ST - S,17.68,21.28,-3.601,-16.08,4.3,0.8308,0.4371,1.253,not distinguishable,73.33
+unit_year,ecuador,all,backcast,21,S - N,38.89,29.3,9.597,1.407,19.98,1.328,1.046,1.735,second better,42.86
+unit_year,ecuador,all,backcast,21,D - N,95.24,29.3,65.95,57.91,71.04,3.251,2.51,3.934,second better,0
+unit_year,ecuador,all,backcast,21,DN - N,95.65,29.3,66.36,56.25,71.26,3.265,2.539,3.889,second better,0
+unit_year,ecuador,all,backcast,21,D - S,95.24,38.89,56.35,45.45,63.83,2.449,1.905,3.135,second better,9.524
+unit_year,ecuador,all,backcast,21,DN - S,95.65,38.89,56.76,44.14,63.82,2.459,1.928,3.098,second better,4.762
+unit_year,ecuador,all,backcast,21,DN - D,95.65,95.24,0.4103,-5.59,2.051,1.004,0.9389,1.022,not distinguishable,38.1
+unit_year,ecuador,all,backcast,21,B1 - ST,21.09,38.73,-17.64,-29.3,-8.105,0.5446,0.3822,0.7487,first better,80.95
+unit_year,ecuador,all,backcast,21,DT - ST,94.68,38.73,55.95,46.51,64.42,2.445,1.954,3.165,second better,4.762
+unit_year,ecuador,all,backcast,21,DNT - ST,94.84,38.73,56.11,40.68,64.1,2.449,1.896,3.08,second better,9.524
+unit_year,ecuador,all,backcast,21,DT - B1,94.68,21.09,73.59,66.86,79.82,4.489,3.46,5.974,second better,0
+unit_year,ecuador,all,backcast,21,DNT - B1,94.84,21.09,73.75,59.92,79.05,4.497,3.467,5.808,second better,0
+unit_year,ecuador,all,backcast,21,B1 - B0,21.09,19.43,1.66,-0.6238,4.727,1.085,0.968,1.295,not distinguishable,33.33
+unit_year,ecuador,all,backcast,21,ST - B0,38.73,19.43,19.3,10.15,30.61,1.993,1.468,2.962,second better,9.524
+unit_year,ecuador,all,backcast,21,ST - S,38.73,38.89,-0.1626,-10.32,7.927,0.9958,0.7803,1.227,not distinguishable,52.38
+unit_year,mexico,all,backcast,32,S - N,25.21,23.89,1.313,-4.569,9.781,1.055,0.8185,1.453,not distinguishable,46.88
+unit_year,mexico,all,backcast,32,D - N,58.89,23.89,35,22.35,59.1,2.465,1.848,3.605,second better,15.62
+unit_year,mexico,all,backcast,32,DN - N,49.44,23.89,25.54,13.4,44.2,2.069,1.522,2.966,second better,18.75
+unit_year,mexico,all,backcast,32,D - S,58.89,25.21,33.69,19.54,56.24,2.336,1.662,3.448,second better,21.88
+unit_year,mexico,all,backcast,32,DN - S,49.44,25.21,24.23,10.62,42.38,1.961,1.347,2.877,second better,28.12
+unit_year,mexico,all,backcast,32,DN - D,49.44,58.89,-9.458,-22.88,-1.64,0.8394,0.686,0.9691,first better,68.75
+unit_year,mexico,all,backcast,32,B1 - ST,25.03,25.21,-0.1862,-6.778,10.69,0.9926,0.7623,1.458,not distinguishable,56.25
+unit_year,mexico,all,backcast,32,DT - ST,39.13,25.21,13.92,4.447,24.66,1.552,1.161,2.052,second better,31.25
+unit_year,mexico,all,backcast,32,DNT - ST,41.79,25.21,16.58,7.935,31.84,1.658,1.3,2.314,second better,28.12
+unit_year,mexico,all,backcast,32,DT - B1,39.13,25.03,14.11,1.872,23.17,1.564,1.06,2.083,second better,31.25
+unit_year,mexico,all,backcast,32,DNT - B1,41.79,25.03,16.77,5.245,30.73,1.67,1.163,2.277,second better,25
+unit_year,mexico,all,backcast,32,B1 - B0,25.03,30.69,-5.661,-10.47,0.5777,0.8155,0.6971,1.019,not distinguishable,65.62
+unit_year,mexico,all,backcast,32,ST - B0,25.21,30.69,-5.474,-15.72,3.489,0.8216,0.5977,1.143,not distinguishable,53.12
+unit_year,mexico,all,backcast,32,ST - S,25.21,25.21,0.004623,-4.592,3.644,1,0.8464,1.163,not distinguishable,40.62
+unit_year,us,all,backcast,48,S - N,17.67,17.84,-0.1695,-0.9184,0.3507,0.9905,0.9492,1.02,not distinguishable,58.33
+unit_year,us,all,backcast,48,D - N,1249,17.84,1231,1025,1501,70.02,55.97,88.21,second better,0
+unit_year,us,all,backcast,48,DN - N,122.4,17.84,104.6,80.95,180.6,6.863,5.251,11.42,second better,0
+unit_year,us,all,backcast,48,D - S,1249,17.67,1231,1025,1502,70.69,56.9,89.44,second better,0
+unit_year,us,all,backcast,48,DN - S,122.4,17.67,104.8,81.07,180.8,6.929,5.288,11.56,second better,0
+unit_year,us,all,backcast,48,DN - D,122.4,1249,-1127,-1348,-933,0.09802,0.07852,0.1414,first better,100
+unit_year,us,all,backcast,48,B1 - ST,16.03,13.07,2.956,0.1809,5.682,1.226,1.013,1.469,second better,41.67
+unit_year,us,all,backcast,48,DT - ST,40.18,13.07,27.11,17.28,49.48,3.073,2.34,4.713,second better,6.25
+unit_year,us,all,backcast,48,DNT - ST,99.52,13.07,86.45,79.09,88.16,7.613,6.77,8.694,second better,0
+unit_year,us,all,backcast,48,DT - B1,40.18,16.03,24.15,13.01,47.7,2.507,1.764,4.116,second better,27.08
+unit_year,us,all,backcast,48,DNT - B1,99.52,16.03,83.49,76.47,86.01,6.209,5.335,7.439,second better,0
+unit_year,us,all,backcast,48,B1 - B0,16.03,16.35,-0.3254,-3.52,2.412,0.9801,0.8005,1.157,not distinguishable,47.92
+unit_year,us,all,backcast,48,ST - B0,13.07,16.35,-3.282,-6.119,-1.078,0.7993,0.6741,0.9262,first better,60.42
+unit_year,us,all,backcast,48,ST - S,13.07,17.67,-4.597,-5.731,-3.227,0.7398,0.6754,0.8076,first better,72.92
+unit_year,brazil,15-44,common block,26,S - N,7.958,10.11,-2.153,-4.894,-0.1948,0.7871,0.592,0.9805,first better,65.38
+unit_year,brazil,15-44,common block,26,D - N,9.085,10.11,-1.026,-4.287,1.677,0.8985,0.6534,1.174,not distinguishable,53.85
+unit_year,brazil,15-44,common block,26,DN - N,9.587,10.11,-0.5245,-3.579,2.623,0.9481,0.7124,1.28,not distinguishable,61.54
+unit_year,brazil,15-44,common block,26,D - S,9.085,7.958,1.127,-1.665,4.16,1.142,0.8193,1.635,not distinguishable,50
+unit_year,brazil,15-44,common block,26,DN - S,9.587,7.958,1.628,-0.02093,3.906,1.205,0.9976,1.537,not distinguishable,30.77
+unit_year,brazil,15-44,common block,26,DN - D,9.587,9.085,0.5017,-1.878,3.595,1.055,0.8302,1.447,not distinguishable,53.85
+unit_year,brazil,15-44,common block,26,B1 - ST,12.46,5.424,7.034,3.123,12.14,2.297,1.557,3.527,second better,15.38
+unit_year,brazil,15-44,common block,26,DT - ST,7.453,5.424,2.029,0.5039,3.722,1.374,1.079,1.827,second better,23.08
+unit_year,brazil,15-44,common block,26,DNT - ST,7.759,5.424,2.335,0.789,4.099,1.43,1.134,1.89,second better,23.08
+unit_year,brazil,15-44,common block,26,DT - B1,7.453,12.46,-5.005,-10.39,-0.4654,0.5983,0.395,0.9429,first better,61.54
+unit_year,brazil,15-44,common block,26,DNT - B1,7.759,12.46,-4.699,-9.975,-0.2323,0.6228,0.4179,0.9759,first better,57.69
+unit_year,brazil,15-44,common block,26,B1 - B0,12.46,19.32,-6.861,-14.8,-0.2667,0.6448,0.4088,0.98,first better,73.08
+unit_year,brazil,15-44,common block,26,ST - B0,5.424,19.32,-13.9,-22.52,-7.558,0.2808,0.1665,0.4429,first better,92.31
+unit_year,brazil,15-44,common block,26,ST - S,5.424,7.958,-2.534,-4.379,-0.6614,0.6816,0.522,0.8955,first better,76.92
+unit_year,ecuador,15-44,common block,21,S - N,25.18,27.75,-2.579,-10.13,2.705,0.9071,0.6758,1.108,not distinguishable,66.67
+unit_year,ecuador,15-44,common block,21,D - N,66.67,27.75,38.91,22.82,58.26,2.402,1.679,3.325,second better,14.29
+unit_year,ecuador,15-44,common block,21,DN - N,65.4,27.75,37.65,17.12,61.98,2.356,1.521,3.527,second better,9.524
+unit_year,ecuador,15-44,common block,21,D - S,66.67,25.18,41.49,28.57,58.65,2.648,1.979,3.671,second better,9.524
+unit_year,ecuador,15-44,common block,21,DN - S,65.4,25.18,40.22,23.7,62.64,2.598,1.841,3.767,second better,9.524
+unit_year,ecuador,15-44,common block,21,DN - D,65.4,66.67,-1.266,-12.29,13.62,0.981,0.8081,1.204,not distinguishable,33.33
+unit_year,ecuador,15-44,common block,21,B1 - ST,24.63,20.55,4.075,-1.625,11.74,1.198,0.9259,1.599,not distinguishable,42.86
+unit_year,ecuador,15-44,common block,21,DT - ST,81.72,20.55,61.16,38.37,71.9,3.976,2.846,5.332,second better,4.762
+unit_year,ecuador,15-44,common block,21,DNT - ST,65.89,20.55,45.34,30.66,62.51,3.206,2.4,4.303,second better,4.762
+unit_year,ecuador,15-44,common block,21,DT - B1,81.72,24.63,57.09,34.77,66.94,3.318,2.302,4.264,second better,4.762
+unit_year,ecuador,15-44,common block,21,DNT - B1,65.89,24.63,41.26,25.73,56.39,2.675,1.897,3.385,second better,9.524
+unit_year,ecuador,15-44,common block,21,B1 - B0,24.63,26.25,-1.625,-3.472,1.742,0.9381,0.8728,1.062,not distinguishable,61.9
+unit_year,ecuador,15-44,common block,21,ST - B0,20.55,26.25,-5.701,-12.94,0.2344,0.7829,0.6031,1.012,not distinguishable,57.14
+unit_year,ecuador,15-44,common block,21,ST - S,20.55,25.18,-4.623,-8.555,-0.6603,0.8164,0.6829,0.9676,first better,80.95
+unit_year,mexico,15-44,common block,32,S - N,12.97,18.82,-5.854,-9.87,-1.573,0.689,0.5076,0.8969,first better,71.88
+unit_year,mexico,15-44,common block,32,D - N,24.67,18.82,5.848,-0.599,15.96,1.311,0.9703,1.978,not distinguishable,34.38
+unit_year,mexico,15-44,common block,32,DN - N,22.4,18.82,3.578,-1.568,13.84,1.19,0.9247,1.809,not distinguishable,34.38
+unit_year,mexico,15-44,common block,32,D - S,24.67,12.97,11.7,7.138,19.63,1.902,1.516,2.598,second better,9.375
+unit_year,mexico,15-44,common block,32,DN - S,22.4,12.97,9.432,5.781,17.25,1.727,1.407,2.354,second better,9.375
+unit_year,mexico,15-44,common block,32,DN - D,22.4,24.67,-2.27,-4.884,0.4036,0.908,0.8366,1.02,not distinguishable,53.12
+unit_year,mexico,15-44,common block,32,B1 - ST,15.75,12.49,3.254,-0.3831,8.022,1.26,0.9704,1.682,not distinguishable,34.38
+unit_year,mexico,15-44,common block,32,DT - ST,21.88,12.49,9.381,5.201,18.61,1.751,1.38,2.516,second better,12.5
+unit_year,mexico,15-44,common block,32,DNT - ST,20.48,12.49,7.989,4.534,15.12,1.639,1.326,2.184,second better,12.5
+unit_year,mexico,15-44,common block,32,DT - B1,21.88,15.75,6.127,0.7652,14.5,1.389,1.04,1.883,second better,21.88
+unit_year,mexico,15-44,common block,32,DNT - B1,20.48,15.75,4.734,-0.4574,10.96,1.301,0.9763,1.688,not distinguishable,28.12
+unit_year,mexico,15-44,common block,32,B1 - B0,15.75,24.31,-8.557,-12.74,-3.113,0.6479,0.5518,0.8409,first better,75
+unit_year,mexico,15-44,common block,32,ST - B0,12.49,24.31,-11.81,-18.66,-4.938,0.5141,0.3873,0.727,first better,81.25
+unit_year,mexico,15-44,common block,32,ST - S,12.49,12.97,-0.475,-2.387,1.652,0.9634,0.8331,1.159,not distinguishable,50
+unit_year,us,15-44,common block,44,S - N,8.756,8.618,0.1381,-0.2817,0.6707,1.016,0.9675,1.076,not distinguishable,52.27
+unit_year,us,15-44,common block,44,D - N,90.88,8.618,82.26,62.49,89.07,10.55,8.138,12.08,second better,0
+unit_year,us,15-44,common block,44,DN - N,72.25,8.618,63.63,51.11,83.88,8.383,6.87,10.27,second better,0
+unit_year,us,15-44,common block,44,D - S,90.88,8.756,82.12,62.32,88.92,10.38,7.956,12.02,second better,0
+unit_year,us,15-44,common block,44,DN - S,72.25,8.756,63.49,50.88,83.71,8.251,6.631,10.22,second better,0
+unit_year,us,15-44,common block,44,DN - D,72.25,90.88,-18.63,-28.54,-1.587,0.795,0.6901,0.9804,first better,56.82
+unit_year,us,15-44,common block,44,B1 - ST,12.88,7.825,5.058,2.798,6.827,1.646,1.313,1.96,second better,20.45
+unit_year,us,15-44,common block,44,DT - ST,95.62,7.825,87.8,82.84,90.67,12.22,9.888,14.57,second better,0
+unit_year,us,15-44,common block,44,DNT - ST,69.88,7.825,62.06,47.34,81.49,8.931,6.835,11.25,second better,0
+unit_year,us,15-44,common block,44,DT - B1,95.62,12.88,82.74,78.02,86.14,7.422,6.416,9.154,second better,0
+unit_year,us,15-44,common block,44,DNT - B1,69.88,12.88,57,41.86,77.07,5.424,4.233,7.11,second better,2.273
+unit_year,us,15-44,common block,44,B1 - B0,12.88,12.47,0.4149,-1.682,1.277,1.033,0.8788,1.103,not distinguishable,56.82
+unit_year,us,15-44,common block,44,ST - B0,7.825,12.47,-4.643,-7.57,-2.959,0.6276,0.4962,0.7562,first better,72.73
+unit_year,us,15-44,common block,44,ST - S,7.825,8.756,-0.9307,-1.712,-0.01384,0.8937,0.8104,0.9985,first better,70.45
+unit_year,brazil,all,common block,26,S - N,10.8,11.91,-1.103,-4.672,0.7553,0.9073,0.6978,1.068,not distinguishable,65.38
+unit_year,brazil,all,common block,26,D - N,14.45,11.91,2.545,-2.739,7.584,1.214,0.8216,1.762,not distinguishable,42.31
+unit_year,brazil,all,common block,26,DN - N,13.15,11.91,1.242,-5.022,6.683,1.104,0.6747,1.658,not distinguishable,38.46
+unit_year,brazil,all,common block,26,D - S,14.45,10.8,3.648,0.5046,8.34,1.338,1.041,1.899,second better,30.77
+unit_year,brazil,all,common block,26,DN - S,13.15,10.8,2.345,-1.728,7.335,1.217,0.8589,1.771,not distinguishable,38.46
+unit_year,brazil,all,common block,26,DN - D,13.15,14.45,-1.303,-3.443,0.3735,0.9098,0.7575,1.025,not distinguishable,80.77
+unit_year,brazil,all,common block,26,B1 - ST,15.17,6.13,9.045,4.182,17.2,2.476,1.614,3.977,second better,11.54
+unit_year,brazil,all,common block,26,DT - ST,17.08,6.13,10.95,6.568,15.27,2.787,1.872,3.86,second better,11.54
+unit_year,brazil,all,common block,26,DNT - ST,12.22,6.13,6.092,3.228,8.908,1.994,1.427,2.689,second better,11.54
+unit_year,brazil,all,common block,26,DT - B1,17.08,15.17,1.906,-6.77,7.706,1.126,0.7064,1.701,not distinguishable,42.31
+unit_year,brazil,all,common block,26,DNT - B1,12.22,15.17,-2.954,-11.77,2.553,0.8054,0.4943,1.227,not distinguishable,46.15
+unit_year,brazil,all,common block,26,B1 - B0,15.17,32.11,-16.93,-25.11,-7.387,0.4726,0.3449,0.6611,first better,88.46
+unit_year,brazil,all,common block,26,ST - B0,6.13,32.11,-25.98,-36.6,-13.31,0.1909,0.1305,0.3284,first better,92.31
+unit_year,brazil,all,common block,26,ST - S,6.13,10.8,-4.673,-6.887,-2.093,0.5674,0.4366,0.7861,first better,84.62
+unit_year,colombia,all,common block,15,S - N,7.269,8.919,-1.65,-5.057,0.3873,0.815,0.5412,1.053,not distinguishable,66.67
+unit_year,colombia,all,common block,15,D - N,13.52,8.919,4.605,-0.7449,8.313,1.516,0.9369,2.189,not distinguishable,33.33
+unit_year,colombia,all,common block,15,DN - N,12.52,8.919,3.602,-2.2,8.794,1.404,0.8046,2.196,not distinguishable,33.33
+unit_year,colombia,all,common block,15,D - S,13.52,7.269,6.255,2.706,9.621,1.86,1.339,2.698,second better,20
+unit_year,colombia,all,common block,15,DN - S,12.52,7.269,5.252,1.334,9.671,1.722,1.173,2.491,second better,20
+unit_year,colombia,all,common block,15,DN - D,12.52,13.52,-1.003,-3.929,2.168,0.9258,0.703,1.173,not distinguishable,46.67
+unit_year,colombia,all,common block,15,B1 - ST,13.61,5.173,8.433,4.995,15.89,2.63,1.859,4.117,second better,20
+unit_year,colombia,all,common block,15,DT - ST,12.47,5.173,7.299,4.364,10.96,2.411,1.849,3.22,second better,6.667
+unit_year,colombia,all,common block,15,DNT - ST,10.95,5.173,5.779,3.862,10.6,2.117,1.748,3.178,second better,6.667
+unit_year,colombia,all,common block,15,DT - B1,12.47,13.61,-1.135,-8.52,4.226,0.9166,0.5468,1.377,not distinguishable,53.33
+unit_year,colombia,all,common block,15,DNT - B1,10.95,13.61,-2.654,-8.802,4.161,0.8049,0.53,1.38,not distinguishable,66.67
+unit_year,colombia,all,common block,15,B1 - B0,13.61,23.37,-9.764,-19.74,-2.589,0.5822,0.4225,0.841,first better,73.33
+unit_year,colombia,all,common block,15,ST - B0,5.173,23.37,-18.2,-31.9,-8.915,0.2213,0.1347,0.3791,first better,86.67
+unit_year,colombia,all,common block,15,ST - S,5.173,7.269,-2.097,-4.079,-0.08027,0.7116,0.5298,0.9853,first better,80
+unit_year,ecuador,all,common block,21,S - N,27.23,31.16,-3.922,-10.37,3.147,0.8741,0.6747,1.112,not distinguishable,52.38
+unit_year,ecuador,all,common block,21,D - N,95.24,31.16,64.08,57.6,71.66,3.057,2.561,3.926,second better,4.762
+unit_year,ecuador,all,common block,21,DN - N,91.43,31.16,60.28,42.54,67.55,2.935,2.385,3.7,second better,4.762
+unit_year,ecuador,all,common block,21,D - S,95.24,27.23,68,58.36,76.49,3.497,2.64,4.771,second better,4.762
+unit_year,ecuador,all,common block,21,DN - S,91.43,27.23,64.2,47.83,71.15,3.357,2.555,4.435,second better,0
+unit_year,ecuador,all,common block,21,DN - D,91.43,95.24,-3.807,-24.5,0.2265,0.96,0.7445,1.002,not distinguishable,61.9
+unit_year,ecuador,all,common block,21,B1 - ST,28.63,22.61,6.03,-1.597,14.34,1.267,0.9462,1.914,not distinguishable,33.33
+unit_year,ecuador,all,common block,21,DT - ST,91.9,22.61,69.3,59.02,79.67,4.066,2.843,6.574,second better,0
+unit_year,ecuador,all,common block,21,DNT - ST,80.07,22.61,57.46,39.05,70.51,3.542,2.497,4.977,second better,4.762
+unit_year,ecuador,all,common block,21,DT - B1,91.9,28.63,63.27,54.16,72.38,3.209,2.563,4.254,second better,0
+unit_year,ecuador,all,common block,21,DNT - B1,80.07,28.63,51.43,33.6,63.68,2.796,2.134,3.38,second better,4.762
+unit_year,ecuador,all,common block,21,B1 - B0,28.63,29.18,-0.5432,-1.932,3.934,0.9814,0.9356,1.179,not distinguishable,57.14
+unit_year,ecuador,all,common block,21,ST - B0,22.61,29.18,-6.573,-14.2,3.614,0.7747,0.5319,1.154,not distinguishable,57.14
+unit_year,ecuador,all,common block,21,ST - S,22.61,27.23,-4.628,-9.398,-0.05955,0.83,0.6504,0.9982,first better,71.43
+unit_year,mexico,all,common block,32,S - N,15.58,18.06,-2.474,-8.118,1.05,0.863,0.6354,1.071,not distinguishable,59.38
+unit_year,mexico,all,common block,32,D - N,47.43,18.06,29.38,10.06,49.27,2.627,1.424,4.367,second better,31.25
+unit_year,mexico,all,common block,32,DN - N,28.1,18.06,10.05,-2.626,22.03,1.556,0.8855,2.442,not distinguishable,31.25
+unit_year,mexico,all,common block,32,D - S,47.43,15.58,31.85,15.36,51.39,3.044,1.834,4.963,second better,21.88
+unit_year,mexico,all,common block,32,DN - S,28.1,15.58,12.52,3.421,23.37,1.803,1.203,2.769,second better,25
+unit_year,mexico,all,common block,32,DN - D,28.1,47.43,-19.33,-35.09,-3.927,0.5925,0.4091,0.8954,first better,62.5
+unit_year,mexico,all,common block,32,B1 - ST,18.81,14.37,4.439,-3.254,11.6,1.309,0.8268,1.891,not distinguishable,43.75
+unit_year,mexico,all,common block,32,DT - ST,55.91,14.37,41.54,27.6,61.57,3.891,2.739,5.488,second better,0
+unit_year,mexico,all,common block,32,DNT - ST,28.5,14.37,14.13,5.57,23.15,1.984,1.342,2.672,second better,34.38
+unit_year,mexico,all,common block,32,DT - B1,55.91,18.81,37.1,22.94,56.97,2.973,2.05,4.451,second better,3.125
+unit_year,mexico,all,common block,32,DNT - B1,28.5,18.81,9.695,1.437,18.8,1.515,1.071,2.171,second better,28.12
+unit_year,mexico,all,common block,32,B1 - B0,18.81,28.39,-9.578,-15.39,-3.589,0.6626,0.5147,0.8581,first better,71.88
+unit_year,mexico,all,common block,32,ST - B0,14.37,28.39,-14.02,-20.53,-4.428,0.5062,0.3873,0.7934,first better,71.88
+unit_year,mexico,all,common block,32,ST - S,14.37,15.58,-1.216,-3.759,2.712,0.922,0.7953,1.224,not distinguishable,62.5
+unit_year,us,all,common block,48,S - N,9.054,8.983,0.0709,-0.3084,0.5272,1.008,0.9696,1.057,not distinguishable,56.25
+unit_year,us,all,common block,48,D - N,99.22,8.983,90.24,88.19,91.59,11.05,9.162,12.74,second better,0
+unit_year,us,all,common block,48,DN - N,98.11,8.983,89.13,85.05,90.64,10.92,9.033,12.52,second better,0
+unit_year,us,all,common block,48,D - S,99.22,9.054,90.17,88.47,91.38,10.96,9.501,12.48,second better,0
+unit_year,us,all,common block,48,DN - S,98.11,9.054,89.06,85.09,90.53,10.84,9.285,12.24,second better,0
+unit_year,us,all,common block,48,DN - D,98.11,99.22,-1.106,-5.23,-0.02181,0.9889,0.9474,0.9998,first better,47.92
+unit_year,us,all,common block,48,B1 - ST,13.67,7.633,6.039,3.135,8.877,1.791,1.363,2.211,second better,25
+unit_year,us,all,common block,48,DT - ST,98.84,7.633,91.21,89.07,92.46,12.95,10.5,15.08,second better,0
+unit_year,us,all,common block,48,DNT - ST,96.89,7.633,89.26,77.1,91.09,12.69,10.28,14.46,second better,0
+unit_year,us,all,common block,48,DT - B1,98.84,13.67,85.17,82,87.64,7.23,5.953,8.787,second better,0
+unit_year,us,all,common block,48,DNT - B1,96.89,13.67,83.22,70.31,86.57,7.087,5.671,8.626,second better,2.083
+unit_year,us,all,common block,48,B1 - B0,13.67,16.09,-2.415,-4.144,-0.7575,0.8499,0.7623,0.9509,first better,79.17
+unit_year,us,all,common block,48,ST - B0,7.633,16.09,-8.453,-11.77,-5.281,0.4745,0.3784,0.6216,first better,81.25
+unit_year,us,all,common block,48,ST - S,7.633,9.054,-1.421,-2.158,-0.4322,0.843,0.7647,0.9516,first better,68.75
+unit_year,ecuador,15-44,forward,21,S - N,49.67,48.63,1.042,-1.252,4.101,1.021,0.9769,1.086,not distinguishable,38.1
+unit_year,ecuador,15-44,forward,21,D - N,55.38,48.63,6.754,-21.71,49.96,1.139,0.6265,2.145,not distinguishable,47.62
+unit_year,ecuador,15-44,forward,21,DN - N,90.91,48.63,42.28,-4.219,51.93,1.87,0.9224,2.255,not distinguishable,23.81
+unit_year,ecuador,15-44,forward,21,D - S,55.38,49.67,5.712,-22.32,49.45,1.115,0.6215,2.114,not distinguishable,47.62
+unit_year,ecuador,15-44,forward,21,DN - S,90.91,49.67,41.24,-4.654,51.39,1.83,0.915,2.206,not distinguishable,23.81
+unit_year,ecuador,15-44,forward,21,DN - D,90.91,55.38,35.53,-1.121,53.27,1.642,0.9878,2.434,not distinguishable,57.14
+unit_year,ecuador,15-44,forward,21,B1 - ST,34.15,39.91,-5.765,-23.1,7.731,0.8555,0.5834,1.238,not distinguishable,66.67
+unit_year,ecuador,15-44,forward,21,DT - ST,33.95,39.91,-5.961,-23.7,34.62,0.8506,0.5216,1.761,not distinguishable,52.38
+unit_year,ecuador,15-44,forward,21,DNT - ST,85.32,39.91,45.41,3.328,57.87,2.138,1.111,2.896,second better,38.1
+unit_year,ecuador,15-44,forward,21,DT - B1,33.95,34.15,-0.1959,-17.89,50.28,0.9943,0.5639,2.458,not distinguishable,38.1
+unit_year,ecuador,15-44,forward,21,DNT - B1,85.32,34.15,51.18,6.196,65,2.499,1.224,3.44,second better,28.57
+unit_year,ecuador,15-44,forward,21,B1 - B0,34.15,34.12,0.02674,-8.343,4.853,1.001,0.7929,1.144,not distinguishable,66.67
+unit_year,ecuador,15-44,forward,21,ST - B0,39.91,34.12,5.792,-9.914,21.1,1.17,0.7489,1.613,not distinguishable,42.86
+unit_year,ecuador,15-44,forward,21,ST - S,39.91,49.67,-9.759,-35.63,18.35,0.8035,0.3998,1.411,not distinguishable,42.86
+unit_year,ecuador,all,forward,21,S - N,56.36,56.94,-0.5799,-1.956,6.617,0.9898,0.9643,1.166,not distinguishable,28.57
+unit_year,ecuador,all,forward,21,D - N,90.63,56.94,33.69,-8.117,54.86,1.592,0.8758,2.361,not distinguishable,28.57
+unit_year,ecuador,all,forward,21,DN - N,96.97,56.94,40.03,28.72,57.17,1.703,1.436,2.432,second better,33.33
+unit_year,ecuador,all,forward,21,D - S,90.63,56.36,34.27,-9.011,49.21,1.608,0.86,2.082,not distinguishable,28.57
+unit_year,ecuador,all,forward,21,DN - S,96.97,56.36,40.61,27.17,51.75,1.721,1.405,2.143,second better,33.33
+unit_year,ecuador,all,forward,21,DN - D,96.97,90.63,6.342,0,39.46,1.07,1,1.697,not distinguishable,38.1
+unit_year,ecuador,all,forward,21,B1 - ST,44.37,63.47,-19.1,-53.71,1.616,0.6991,0.4269,1.036,not distinguishable,71.43
+unit_year,ecuador,all,forward,21,DT - ST,92.06,63.47,28.58,-17.5,49.71,1.45,0.819,2.322,not distinguishable,71.43
+unit_year,ecuador,all,forward,21,DNT - ST,87.33,63.47,23.85,-22.93,45.05,1.376,0.7689,2.157,not distinguishable,61.9
+unit_year,ecuador,all,forward,21,DT - B1,92.06,44.37,47.69,18.78,60.56,2.075,1.304,3.184,second better,38.1
+unit_year,ecuador,all,forward,21,DNT - B1,87.33,44.37,42.95,14.9,56.31,1.968,1.246,2.943,second better,33.33
+unit_year,ecuador,all,forward,21,B1 - B0,44.37,46.96,-2.589,-7.611,4.523,0.9449,0.8029,1.085,not distinguishable,85.71
+unit_year,ecuador,all,forward,21,ST - B0,63.47,46.96,16.51,-2.393,52.81,1.352,0.9517,2.324,not distinguishable,28.57
+unit_year,ecuador,all,forward,21,ST - S,63.47,56.36,7.112,-31.44,57.09,1.126,0.5246,2.246,not distinguishable,33.33
+unit_year,brazil,15-44,interior,26,S - N,6.732,8.143,-1.411,-2.297,-0.5203,0.8268,0.7268,0.9354,first better,76.92
+unit_year,brazil,15-44,interior,26,D - N,15.7,8.143,7.56,5.181,10.7,1.928,1.639,2.273,second better,7.692
+unit_year,brazil,15-44,interior,26,DN - N,13.69,8.143,5.545,3.215,8.959,1.681,1.413,2.062,second better,11.54
+unit_year,brazil,15-44,interior,26,D - S,15.7,6.732,8.971,6.568,12.16,2.333,1.969,2.787,second better,0
+unit_year,brazil,15-44,interior,26,DN - S,13.69,6.732,6.956,4.744,10.28,2.033,1.71,2.485,second better,0
+unit_year,brazil,15-44,interior,26,DN - D,13.69,15.7,-2.015,-4.232,0.2346,0.8717,0.746,1.016,not distinguishable,65.38
+unit_year,brazil,15-44,interior,26,B1 - ST,11.35,6.087,5.268,3.589,7.661,1.865,1.57,2.319,second better,3.846
+unit_year,brazil,15-44,interior,26,DT - ST,12.55,6.087,6.467,4.771,8.726,2.062,1.786,2.444,second better,0
+unit_year,brazil,15-44,interior,26,DNT - ST,12.97,6.087,6.879,4.903,9.899,2.13,1.82,2.602,second better,3.846
+unit_year,brazil,15-44,interior,26,DT - B1,12.55,11.35,1.199,-1.542,3.543,1.106,0.883,1.339,not distinguishable,57.69
+unit_year,brazil,15-44,interior,26,DNT - B1,12.97,11.35,1.611,-1.339,4.683,1.142,0.8944,1.43,not distinguishable,38.46
+unit_year,brazil,15-44,interior,26,B1 - B0,11.35,18.95,-7.596,-10.88,-4.208,0.5992,0.4876,0.7521,first better,76.92
+unit_year,brazil,15-44,interior,26,ST - B0,6.087,18.95,-12.86,-16.44,-9.687,0.3212,0.2464,0.4046,first better,96.15
+unit_year,brazil,15-44,interior,26,ST - S,6.087,6.732,-0.6453,-1.297,-0.1558,0.9042,0.8179,0.9759,first better,69.23
+unit_year,ecuador,15-44,interior,21,S - N,20.87,20.43,0.4405,-2.044,2.249,1.022,0.9066,1.118,not distinguishable,47.62
+unit_year,ecuador,15-44,interior,21,D - N,57.99,20.43,37.56,23.21,54.3,2.838,2.143,3.615,second better,0
+unit_year,ecuador,15-44,interior,21,DN - N,59.79,20.43,39.36,20.36,55.32,2.926,2.061,3.647,second better,0
+unit_year,ecuador,15-44,interior,21,D - S,57.99,20.87,37.12,24.03,53.71,2.778,2.239,3.492,second better,0
+unit_year,ecuador,15-44,interior,21,DN - S,59.79,20.87,38.92,21.33,55.11,2.865,2.146,3.511,second better,0
+unit_year,ecuador,15-44,interior,21,DN - D,59.79,57.99,1.803,-5.219,6.387,1.031,0.9039,1.118,not distinguishable,42.86
+unit_year,ecuador,15-44,interior,21,B1 - ST,15.32,17.51,-2.191,-5.777,0.7892,0.8749,0.703,1.041,not distinguishable,52.38
+unit_year,ecuador,15-44,interior,21,DT - ST,49.06,17.51,31.54,16.07,51.78,2.801,1.991,3.501,second better,4.762
+unit_year,ecuador,15-44,interior,21,DNT - ST,54.85,17.51,37.34,18.71,57.13,3.132,2.169,3.889,second better,0
+unit_year,ecuador,15-44,interior,21,DT - B1,49.06,15.32,33.74,19.53,53.38,3.202,2.471,3.997,second better,0
+unit_year,ecuador,15-44,interior,21,DNT - B1,54.85,15.32,39.53,22.06,59.28,3.58,2.635,4.484,second better,0
+unit_year,ecuador,15-44,interior,21,B1 - B0,15.32,16.69,-1.368,-2.994,0.2687,0.918,0.8299,1.019,not distinguishable,61.9
+unit_year,ecuador,15-44,interior,21,ST - B0,17.51,16.69,0.8229,-2.1,4.529,1.049,0.8919,1.319,not distinguishable,61.9
+unit_year,ecuador,15-44,interior,21,ST - S,17.51,20.87,-3.359,-4.344,-0.5493,0.8391,0.7907,0.9747,first better,76.19
+unit_year,mexico,15-44,interior,32,S - N,14.2,16.49,-2.288,-4.73,-0.2291,0.8613,0.7366,0.9851,first better,68.75
+unit_year,mexico,15-44,interior,32,D - N,33.06,16.49,16.57,10.22,26.04,2.005,1.617,2.614,second better,9.375
+unit_year,mexico,15-44,interior,32,DN - N,31.49,16.49,15,10.08,24.32,1.91,1.602,2.52,second better,12.5
+unit_year,mexico,15-44,interior,32,D - S,33.06,14.2,18.86,13.48,27.71,2.328,2.019,2.883,second better,3.125
+unit_year,mexico,15-44,interior,32,DN - S,31.49,14.2,17.29,12.97,25.99,2.217,1.95,2.781,second better,3.125
+unit_year,mexico,15-44,interior,32,DN - D,31.49,33.06,-1.572,-3.411,1.05,0.9524,0.901,1.035,not distinguishable,43.75
+unit_year,mexico,15-44,interior,32,B1 - ST,16.22,12.31,3.914,1.835,6.652,1.318,1.147,1.541,second better,28.12
+unit_year,mexico,15-44,interior,32,DT - ST,31.83,12.31,19.52,13.82,26.91,2.585,2.152,3.207,second better,0
+unit_year,mexico,15-44,interior,32,DNT - ST,31.52,12.31,19.21,13.75,27.65,2.56,2.155,3.234,second better,0
+unit_year,mexico,15-44,interior,32,DT - B1,31.83,16.22,15.6,10.8,21.79,1.962,1.685,2.35,second better,6.25
+unit_year,mexico,15-44,interior,32,DNT - B1,31.52,16.22,15.29,10.8,22.59,1.943,1.688,2.368,second better,6.25
+unit_year,mexico,15-44,interior,32,B1 - B0,16.22,21.28,-5.059,-11.01,-2.12,0.7623,0.5963,0.8878,first better,75
+unit_year,mexico,15-44,interior,32,ST - B0,12.31,21.28,-8.973,-15.86,-5.789,0.5784,0.4441,0.6762,first better,87.5
+unit_year,mexico,15-44,interior,32,ST - S,12.31,14.2,-1.89,-3.233,-0.1064,0.8669,0.7785,0.9909,first better,59.38
+unit_year,us,15-44,interior,44,S - N,8.527,8.666,-0.1387,-0.4931,0.2132,0.984,0.9442,1.025,not distinguishable,47.73
+unit_year,us,15-44,interior,44,D - N,87.99,8.666,79.32,70.43,86.22,10.15,9.06,11.38,second better,0
+unit_year,us,15-44,interior,44,DN - N,77.52,8.666,68.86,57.69,78.03,8.946,7.924,9.914,second better,0
+unit_year,us,15-44,interior,44,D - S,87.99,8.527,79.46,70.61,86.31,10.32,9.209,11.63,second better,0
+unit_year,us,15-44,interior,44,DN - S,77.52,8.527,69,57.76,78.08,9.091,8.067,10.1,second better,0
+unit_year,us,15-44,interior,44,DN - D,77.52,87.99,-10.47,-16.86,-4.853,0.8811,0.8019,0.9445,first better,68.18
+unit_year,us,15-44,interior,44,B1 - ST,11.1,7.389,3.711,2.335,5.346,1.502,1.295,1.769,second better,22.73
+unit_year,us,15-44,interior,44,DT - ST,70.81,7.389,63.43,52.1,75.84,9.584,8.212,11.2,second better,0
+unit_year,us,15-44,interior,44,DNT - ST,72.88,7.389,65.49,55.72,74.09,9.863,8.539,11.25,second better,0
+unit_year,us,15-44,interior,44,DT - B1,70.81,11.1,59.71,48.37,72.28,6.38,5.251,7.579,second better,0
+unit_year,us,15-44,interior,44,DNT - B1,72.88,11.1,61.78,52,70.54,6.566,5.532,7.551,second better,0
+unit_year,us,15-44,interior,44,B1 - B0,11.1,11.49,-0.3873,-1.41,0.3164,0.9663,0.8835,1.03,not distinguishable,68.18
+unit_year,us,15-44,interior,44,ST - B0,7.389,11.49,-4.098,-6.232,-2.667,0.6432,0.5294,0.7482,first better,75
+unit_year,us,15-44,interior,44,ST - S,7.389,8.527,-1.138,-1.898,-0.355,0.8665,0.778,0.9569,first better,65.91
+unit_year,brazil,all,interior,26,S - N,9.026,9.705,-0.6794,-1.835,-0.007316,0.93,0.8259,0.9992,first better,69.23
+unit_year,brazil,all,interior,26,D - N,24.72,9.705,15.01,10.18,20.37,2.547,2.02,3.092,second better,3.846
+unit_year,brazil,all,interior,26,DN - N,21.2,9.705,11.49,8,16.28,2.184,1.795,2.643,second better,3.846
+unit_year,brazil,all,interior,26,D - S,24.72,9.026,15.69,11.24,21.03,2.739,2.268,3.251,second better,0
+unit_year,brazil,all,interior,26,DN - S,21.2,9.026,12.17,9.232,17.06,2.349,2.036,2.829,second better,0
+unit_year,brazil,all,interior,26,DN - D,21.2,24.72,-3.521,-6.416,-0.6032,0.8575,0.7705,0.9744,first better,65.38
+unit_year,brazil,all,interior,26,B1 - ST,16.77,7.582,9.189,6.492,12.36,2.212,1.827,2.681,second better,7.692
+unit_year,brazil,all,interior,26,DT - ST,20.36,7.582,12.78,9.16,16.31,2.685,2.231,3.105,second better,0
+unit_year,brazil,all,interior,26,DNT - ST,20.49,7.582,12.91,9.398,17.63,2.702,2.238,3.282,second better,3.846
+unit_year,brazil,all,interior,26,DT - B1,20.36,16.77,3.588,-0.4384,7.107,1.214,0.9747,1.449,not distinguishable,34.62
+unit_year,brazil,all,interior,26,DNT - B1,20.49,16.77,3.717,-0.3741,7.943,1.222,0.9791,1.49,not distinguishable,42.31
+unit_year,brazil,all,interior,26,B1 - B0,16.77,25.59,-8.823,-13.4,-4.53,0.6552,0.5478,0.7909,first better,92.31
+unit_year,brazil,all,interior,26,ST - B0,7.582,25.59,-18.01,-23.4,-12.53,0.2962,0.2347,0.3899,first better,100
+unit_year,brazil,all,interior,26,ST - S,7.582,9.026,-1.444,-2.149,-0.5751,0.84,0.7748,0.9317,first better,80.77
+unit_year,colombia,all,interior,15,S - N,8.577,18.12,-9.547,-12.67,-5.813,0.4732,0.3545,0.6426,first better,93.33
+unit_year,colombia,all,interior,15,D - N,11.55,18.12,-6.569,-10.59,-1.676,0.6375,0.4583,0.8961,first better,60
+unit_year,colombia,all,interior,15,DN - N,10.98,18.12,-7.145,-12.07,-1.038,0.6058,0.3886,0.939,first better,60
+unit_year,colombia,all,interior,15,D - S,11.55,8.577,2.978,0.7836,5.866,1.347,1.081,1.685,second better,13.33
+unit_year,colombia,all,interior,15,DN - S,10.98,8.577,2.402,0.009644,6.03,1.28,1.001,1.647,second better,26.67
+unit_year,colombia,all,interior,15,DN - D,10.98,11.55,-0.5758,-2.125,1.854,0.9502,0.8014,1.141,not distinguishable,66.67
+unit_year,colombia,all,interior,15,B1 - ST,7.396,7.323,0.07279,-1.339,1.619,1.01,0.849,1.246,not distinguishable,26.67
+unit_year,colombia,all,interior,15,DT - ST,10.34,7.323,3.018,0.8609,5.695,1.412,1.118,1.715,second better,13.33
+unit_year,colombia,all,interior,15,DNT - ST,10.58,7.323,3.256,0.7661,6.46,1.445,1.109,1.805,second better,13.33
+unit_year,colombia,all,interior,15,DT - B1,10.34,7.396,2.945,0.3893,5.739,1.398,1.056,1.733,second better,26.67
+unit_year,colombia,all,interior,15,DNT - B1,10.58,7.396,3.183,0.3507,6.396,1.43,1.049,1.794,second better,20
+unit_year,colombia,all,interior,15,B1 - B0,7.396,20.27,-12.88,-18.86,-8.91,0.3648,0.2747,0.5011,first better,93.33
+unit_year,colombia,all,interior,15,ST - B0,7.323,20.27,-12.95,-18.92,-9.389,0.3612,0.2558,0.4741,first better,93.33
+unit_year,colombia,all,interior,15,ST - S,7.323,8.577,-1.253,-1.953,-0.4487,0.8539,0.7754,0.9488,first better,86.67
+unit_year,ecuador,all,interior,21,S - N,22.37,21.3,1.069,-3.216,5.1,1.05,0.8566,1.251,not distinguishable,47.62
+unit_year,ecuador,all,interior,21,D - N,79.56,21.3,58.26,39.19,69.07,3.736,2.869,4.284,second better,0
+unit_year,ecuador,all,interior,21,DN - N,77.82,21.3,56.53,36.06,68.91,3.654,2.705,4.295,second better,4.762
+unit_year,ecuador,all,interior,21,D - S,79.56,22.37,57.19,38.56,67.75,3.557,2.736,4.223,second better,0
+unit_year,ecuador,all,interior,21,DN - S,77.82,22.37,55.46,35.93,67.76,3.48,2.658,4.151,second better,0
+unit_year,ecuador,all,interior,21,DN - D,77.82,79.56,-1.736,-6.449,4.546,0.9782,0.9097,1.062,not distinguishable,66.67
+unit_year,ecuador,all,interior,21,B1 - ST,15.91,20.66,-4.751,-8.164,0.3829,0.77,0.6214,1.018,not distinguishable,61.9
+unit_year,ecuador,all,interior,21,DT - ST,61.79,20.66,41.12,23.75,63.45,2.99,2.244,4.062,second better,0
+unit_year,ecuador,all,interior,21,DNT - ST,73.52,20.66,52.86,31.95,70.66,3.558,2.703,4.609,second better,0
+unit_year,ecuador,all,interior,21,DT - B1,61.79,15.91,45.88,28.96,65.82,3.883,3.043,4.92,second better,0
+unit_year,ecuador,all,interior,21,DNT - B1,73.52,15.91,57.61,36.91,73.8,4.621,3.662,5.581,second better,0
+unit_year,ecuador,all,interior,21,B1 - B0,15.91,17.44,-1.526,-4.222,0.709,0.9125,0.7734,1.038,not distinguishable,61.9
+unit_year,ecuador,all,interior,21,ST - B0,20.66,17.44,3.225,-1.439,6.129,1.185,0.9315,1.403,not distinguishable,42.86
+unit_year,ecuador,all,interior,21,ST - S,20.66,22.37,-1.702,-3.781,-0.4126,0.9239,0.8363,0.9799,first better,80.95
+unit_year,mexico,all,interior,32,S - N,15.86,16.84,-0.9793,-3.729,1.77,0.9418,0.8061,1.107,not distinguishable,56.25
+unit_year,mexico,all,interior,32,D - N,48.79,16.84,31.95,23.54,42.67,2.898,2.275,3.621,second better,6.25
+unit_year,mexico,all,interior,32,DN - N,42.89,16.84,26.05,16.97,37.18,2.547,1.933,3.255,second better,6.25
+unit_year,mexico,all,interior,32,D - S,48.79,15.86,32.93,25.49,43.08,3.077,2.477,3.686,second better,3.125
+unit_year,mexico,all,interior,32,DN - S,42.89,15.86,27.03,18.94,37.47,2.704,2.146,3.309,second better,0
+unit_year,mexico,all,interior,32,DN - D,42.89,48.79,-5.904,-11.8,-0.7354,0.879,0.7677,0.9865,first better,65.62
+unit_year,mexico,all,interior,32,B1 - ST,18.84,12.66,6.177,3.136,9.481,1.488,1.238,1.764,second better,31.25
+unit_year,mexico,all,interior,32,DT - ST,53.7,12.66,41.03,31.23,56.65,4.241,3.582,5.246,second better,0
+unit_year,mexico,all,interior,32,DNT - ST,39.63,12.66,26.97,19.18,38.69,3.13,2.553,3.966,second better,0
+unit_year,mexico,all,interior,32,DT - B1,53.7,18.84,34.86,25.62,48.99,2.85,2.376,3.526,second better,3.125
+unit_year,mexico,all,interior,32,DNT - B1,39.63,18.84,20.79,13.39,31.45,2.104,1.696,2.671,second better,12.5
+unit_year,mexico,all,interior,32,B1 - B0,18.84,25,-6.164,-11.53,-3.094,0.7535,0.6116,0.8634,first better,84.38
+unit_year,mexico,all,interior,32,ST - B0,12.66,25,-12.34,-18.42,-8.269,0.5064,0.4052,0.6139,first better,78.12
+unit_year,mexico,all,interior,32,ST - S,12.66,15.86,-3.197,-6.526,-1.234,0.7984,0.6649,0.9109,first better,65.62
+unit_year,us,all,interior,48,S - N,8.661,8.927,-0.2658,-0.5659,0.09359,0.9702,0.9367,1.012,not distinguishable,60.42
+unit_year,us,all,interior,48,D - N,98.94,8.927,90.01,88.67,91.31,11.08,10.04,12.72,second better,0
+unit_year,us,all,interior,48,DN - N,97.64,8.927,88.72,85.36,90.05,10.94,9.947,12.37,second better,0
+unit_year,us,all,interior,48,D - S,98.94,8.661,90.28,88.93,91.47,11.42,10.25,12.93,second better,0
+unit_year,us,all,interior,48,DN - S,97.64,8.661,88.98,85.64,90.16,11.27,10.18,12.58,second better,0
+unit_year,us,all,interior,48,DN - D,97.64,98.94,-1.292,-5.223,-0.2806,0.9869,0.9473,0.9971,first better,56.25
+unit_year,us,all,interior,48,B1 - ST,11.43,7.533,3.894,2.607,5.726,1.517,1.325,1.829,second better,14.58
+unit_year,us,all,interior,48,DT - ST,97.59,7.533,90.06,88.82,91.36,12.96,11.27,15.58,second better,0
+unit_year,us,all,interior,48,DNT - ST,96.6,7.533,89.07,74.83,90.23,12.82,11.21,14.25,second better,0
+unit_year,us,all,interior,48,DT - B1,97.59,11.43,86.17,84.29,87.6,8.541,7.36,9.758,second better,0
+unit_year,us,all,interior,48,DNT - B1,96.6,11.43,85.18,70.75,86.7,8.454,7.119,9.314,second better,0
+unit_year,us,all,interior,48,B1 - B0,11.43,13.5,-2.068,-3.115,-0.7874,0.8467,0.7779,0.9345,first better,70.83
+unit_year,us,all,interior,48,ST - B0,7.533,13.5,-5.962,-7.88,-4.277,0.5582,0.4697,0.6465,first better,85.42
+unit_year,us,all,interior,48,ST - S,7.533,8.661,-1.128,-1.876,-0.3815,0.8698,0.7752,0.9553,first better,70.83
+unit_total,brazil,15-44,backcast,26,S - N,7.114,13.91,-6.798,-9.97,-2.963,0.5114,0.3094,0.7985,first better,80.77
+unit_total,brazil,15-44,backcast,26,D - N,38.89,13.91,24.98,6.209,39.53,2.795,1.445,4.43,second better,23.08
+unit_total,brazil,15-44,backcast,26,DN - N,26.4,13.91,12.48,0.149,22.12,1.897,1.01,2.843,second better,30.77
+unit_total,brazil,15-44,backcast,26,D - S,38.89,7.114,31.77,13.42,45.61,5.466,2.33,10.85,second better,15.38
+unit_total,brazil,15-44,backcast,26,DN - S,26.4,7.114,19.28,8.042,28.17,3.71,1.846,7.32,second better,23.08
+unit_total,brazil,15-44,backcast,26,DN - D,26.4,38.89,-12.49,-24.86,0.8993,0.6787,0.4218,1.034,not distinguishable,73.08
+unit_total,brazil,15-44,backcast,26,B1 - ST,10.23,7.576,2.65,-4.512,7.971,1.35,0.5248,2.439,not distinguishable,42.31
+unit_total,brazil,15-44,backcast,26,DT - ST,40.48,7.576,32.91,20.27,48.72,5.344,3.211,10.03,second better,15.38
+unit_total,brazil,15-44,backcast,26,DNT - ST,24.87,7.576,17.29,6.612,23.73,3.282,1.839,5.209,second better,19.23
+unit_total,brazil,15-44,backcast,26,DT - B1,40.48,10.23,30.26,15.82,48.28,3.959,2.162,9.878,second better,19.23
+unit_total,brazil,15-44,backcast,26,DNT - B1,24.87,10.23,14.64,2.92,24.39,2.432,1.242,5.753,second better,26.92
+unit_total,brazil,15-44,backcast,26,B1 - B0,10.23,22.39,-12.16,-19.19,-7.064,0.4568,0.2171,0.6775,first better,69.23
+unit_total,brazil,15-44,backcast,26,ST - B0,7.576,22.39,-14.81,-22.34,-8.729,0.3384,0.183,0.5219,first better,80.77
+unit_total,brazil,15-44,backcast,26,ST - S,7.576,7.114,0.4619,-5.341,4.65,1.065,0.5077,2.058,not distinguishable,50
+unit_total,ecuador,15-44,backcast,21,S - N,27.83,22.58,5.249,-12.83,19.55,1.232,0.6198,2.817,not distinguishable,38.1
+unit_total,ecuador,15-44,backcast,21,D - N,63.95,22.58,41.37,24.22,62.77,2.832,1.678,6.426,second better,14.29
+unit_total,ecuador,15-44,backcast,21,DN - N,53.07,22.58,30.49,8.633,77.11,2.35,1.231,5.563,second better,14.29
+unit_total,ecuador,15-44,backcast,21,D - S,63.95,27.83,36.12,20.26,60.94,2.298,1.626,3.728,second better,14.29
+unit_total,ecuador,15-44,backcast,21,DN - S,53.07,27.83,25.24,3.368,76.09,1.907,1.158,3.684,second better,14.29
+unit_total,ecuador,15-44,backcast,21,DN - D,53.07,63.95,-10.88,-30.23,40.01,0.8299,0.4785,1.625,not distinguishable,71.43
+unit_total,ecuador,15-44,backcast,21,B1 - ST,16.83,25.7,-8.868,-21.46,-1.428,0.6549,0.3059,0.9339,first better,80.95
+unit_total,ecuador,15-44,backcast,21,DT - ST,63.71,25.7,38.01,16.57,94.67,2.479,1.459,4.52,second better,19.05
+unit_total,ecuador,15-44,backcast,21,DNT - ST,43.87,25.7,18.17,2.472,95.52,1.707,1.06,4.257,second better,19.05
+unit_total,ecuador,15-44,backcast,21,DT - B1,63.71,16.83,46.88,25.81,102.7,3.786,2.348,9.407,second better,14.29
+unit_total,ecuador,15-44,backcast,21,DNT - B1,43.87,16.83,27.04,11.55,108,2.607,1.598,7.419,second better,9.524
+unit_total,ecuador,15-44,backcast,21,B1 - B0,16.83,14.89,1.942,-8.353,8.315,1.13,0.5558,1.807,not distinguishable,38.1
+unit_total,ecuador,15-44,backcast,21,ST - B0,25.7,14.89,10.81,0.3176,25.76,1.726,1.013,4.438,second better,23.81
+unit_total,ecuador,15-44,backcast,21,ST - S,25.7,27.83,-2.135,-6.056,10.49,0.9233,0.7961,1.404,not distinguishable,57.14
+unit_total,mexico,15-44,backcast,32,S - N,20.27,18.7,1.573,-5.155,11.05,1.084,0.775,1.657,not distinguishable,40.62
+unit_total,mexico,15-44,backcast,32,D - N,24.28,18.7,5.585,-6.287,16.68,1.299,0.7579,2.249,not distinguishable,40.62
+unit_total,mexico,15-44,backcast,32,DN - N,35.33,18.7,16.63,-1.217,34.26,1.889,0.943,3.351,not distinguishable,31.25
+unit_total,mexico,15-44,backcast,32,D - S,24.28,20.27,4.012,-7.646,13.48,1.198,0.7273,1.833,not distinguishable,46.88
+unit_total,mexico,15-44,backcast,32,DN - S,35.33,20.27,15.06,-2.967,30.54,1.743,0.8865,2.706,not distinguishable,37.5
+unit_total,mexico,15-44,backcast,32,DN - D,35.33,24.28,11.05,-3.885,21.76,1.455,0.8423,1.878,not distinguishable,40.62
+unit_total,mexico,15-44,backcast,32,B1 - ST,16.47,19.95,-3.478,-10.69,13.54,0.8257,0.5861,1.864,not distinguishable,56.25
+unit_total,mexico,15-44,backcast,32,DT - ST,27.3,19.95,7.349,-0.3726,16.54,1.368,0.9849,2.304,not distinguishable,40.62
+unit_total,mexico,15-44,backcast,32,DNT - ST,23.79,19.95,3.839,-5.655,14.42,1.192,0.7663,1.998,not distinguishable,37.5
+unit_total,mexico,15-44,backcast,32,DT - B1,27.3,16.47,10.83,-3.563,17.33,1.657,0.8791,2.183,not distinguishable,21.88
+unit_total,mexico,15-44,backcast,32,DNT - B1,23.79,16.47,7.317,-8.249,15.47,1.444,0.7035,2.053,not distinguishable,34.38
+unit_total,mexico,15-44,backcast,32,B1 - B0,16.47,24.57,-8.102,-15.28,3.543,0.6703,0.5196,1.199,not distinguishable,62.5
+unit_total,mexico,15-44,backcast,32,ST - B0,19.95,24.57,-4.624,-16.57,8.005,0.8118,0.4366,1.546,not distinguishable,46.88
+unit_total,mexico,15-44,backcast,32,ST - S,19.95,20.27,-0.3207,-12,9.493,0.9842,0.5478,1.578,not distinguishable,59.38
+unit_total,us,15-44,backcast,44,S - N,14.18,9.947,4.232,-0.5438,8.911,1.425,0.9567,2.312,not distinguishable,40.91
+unit_total,us,15-44,backcast,44,D - N,54.67,9.947,44.72,22.56,53.2,5.496,2.991,9.475,second better,15.91
+unit_total,us,15-44,backcast,44,DN - N,80.76,9.947,70.81,55.91,92.71,8.119,5.452,14.9,second better,4.545
+unit_total,us,15-44,backcast,44,D - S,54.67,14.18,40.49,18.92,49.15,3.856,2.221,6.129,second better,25
+unit_total,us,15-44,backcast,44,DN - S,80.76,14.18,66.58,51.27,87.59,5.695,4.194,9.22,second better,6.818
+unit_total,us,15-44,backcast,44,DN - D,80.76,54.67,26.09,14.16,51.49,1.477,1.24,2.416,second better,36.36
+unit_total,us,15-44,backcast,44,B1 - ST,12,12.98,-0.9756,-9.207,6.229,0.9248,0.5218,1.595,not distinguishable,54.55
+unit_total,us,15-44,backcast,44,DT - ST,61.78,12.98,48.8,33.55,89.76,4.76,2.778,9.82,second better,11.36
+unit_total,us,15-44,backcast,44,DNT - ST,69.66,12.98,56.68,39.72,81.08,5.368,3.192,8.978,second better,25
+unit_total,us,15-44,backcast,44,DT - B1,61.78,12,49.77,35.76,89.85,5.147,3.195,10.24,second better,11.36
+unit_total,us,15-44,backcast,44,DNT - B1,69.66,12,57.66,41.62,79.82,5.804,3.699,8.663,second better,11.36
+unit_total,us,15-44,backcast,44,B1 - B0,12,9.686,2.316,-2.021,3.499,1.239,0.8623,1.395,not distinguishable,56.82
+unit_total,us,15-44,backcast,44,ST - B0,12.98,9.686,3.292,-5.959,10.34,1.34,0.6487,2.138,not distinguishable,43.18
+unit_total,us,15-44,backcast,44,ST - S,12.98,14.18,-1.202,-6.595,6.101,0.9152,0.609,1.537,not distinguishable,54.55
+unit_total,brazil,all,backcast,26,S - N,26.8,20.76,6.043,-2.171,27.51,1.291,0.9093,2.462,not distinguishable,42.31
+unit_total,brazil,all,backcast,26,D - N,41.36,20.76,20.6,-0.4554,44.22,1.992,0.9811,3.635,not distinguishable,26.92
+unit_total,brazil,all,backcast,26,DN - N,26.52,20.76,5.76,-1.212,22.71,1.277,0.9503,2.328,not distinguishable,38.46
+unit_total,brazil,all,backcast,26,D - S,41.36,26.8,14.56,-6.766,33.96,1.543,0.7966,2.528,not distinguishable,42.31
+unit_total,brazil,all,backcast,26,DN - S,26.52,26.8,-0.2832,-17.99,14.18,0.9894,0.6082,1.543,not distinguishable,46.15
+unit_total,brazil,all,backcast,26,DN - D,26.52,41.36,-14.84,-34.55,6.99,0.6412,0.4191,1.249,not distinguishable,61.54
+unit_total,brazil,all,backcast,26,B1 - ST,20.25,23.41,-3.16,-14.17,16.2,0.865,0.4914,2.342,not distinguishable,46.15
+unit_total,brazil,all,backcast,26,DT - ST,28.84,23.41,5.428,-8.002,20.17,1.232,0.7169,2.738,not distinguishable,50
+unit_total,brazil,all,backcast,26,DNT - ST,23.72,23.41,0.3146,-10.87,23.43,1.013,0.6584,2.531,not distinguishable,46.15
+unit_total,brazil,all,backcast,26,DT - B1,28.84,20.25,8.588,-5.872,18.75,1.424,0.7882,2.361,not distinguishable,46.15
+unit_total,brazil,all,backcast,26,DNT - B1,23.72,20.25,3.475,-8.597,24.36,1.172,0.7104,2.512,not distinguishable,46.15
+unit_total,brazil,all,backcast,26,B1 - B0,20.25,33.19,-12.94,-25.75,-0.4264,0.61,0.37,0.9845,first better,73.08
+unit_total,brazil,all,backcast,26,ST - B0,23.41,33.19,-9.784,-26.17,5.729,0.7052,0.3152,1.241,not distinguishable,61.54
+unit_total,brazil,all,backcast,26,ST - S,23.41,26.8,-3.395,-19.49,4.261,0.8733,0.3995,1.206,not distinguishable,69.23
+unit_total,colombia,all,backcast,15,S - N,23.85,35.56,-11.71,-26.62,2.367,0.6708,0.317,1.11,not distinguishable,66.67
+unit_total,colombia,all,backcast,15,D - N,15.64,35.56,-19.92,-34.03,-0.3526,0.4399,0.1226,0.9836,first better,73.33
+unit_total,colombia,all,backcast,15,DN - N,11.42,35.56,-24.14,-34.5,-9.307,0.3211,0.1378,0.5951,first better,86.67
+unit_total,colombia,all,backcast,15,D - S,15.64,23.85,-8.21,-19.71,6.648,0.6558,0.1828,1.459,not distinguishable,60
+unit_total,colombia,all,backcast,15,DN - S,11.42,23.85,-12.43,-18.24,-1.481,0.4787,0.2353,0.8992,first better,93.33
+unit_total,colombia,all,backcast,15,DN - D,11.42,15.64,-4.224,-15.51,7.057,0.73,0.2617,2.618,not distinguishable,53.33
+unit_total,colombia,all,backcast,15,B1 - ST,9.252,10.52,-1.268,-17.21,8.371,0.8795,0.1257,2.497,not distinguishable,46.67
+unit_total,colombia,all,backcast,15,DT - ST,9.058,10.52,-1.463,-13.67,7.864,0.861,0.3281,2.097,not distinguishable,53.33
+unit_total,colombia,all,backcast,15,DNT - ST,7.12,10.52,-3.401,-16.09,3.455,0.6767,0.1986,1.574,not distinguishable,60
+unit_total,colombia,all,backcast,15,DT - B1,9.058,9.252,-0.1944,-7.664,7.617,0.979,0.4734,4.263,not distinguishable,40
+unit_total,colombia,all,backcast,15,DNT - B1,7.12,9.252,-2.133,-9.721,6.072,0.7695,0.3263,3.454,not distinguishable,73.33
+unit_total,colombia,all,backcast,15,B1 - B0,9.252,23.74,-14.49,-24.78,-7.423,0.3897,0.06261,0.6272,first better,86.67
+unit_total,colombia,all,backcast,15,ST - B0,10.52,23.74,-13.22,-26.26,0.8402,0.4431,0.1879,1.035,not distinguishable,73.33
+unit_total,colombia,all,backcast,15,ST - S,10.52,23.85,-13.33,-18.42,5.673,0.4411,0.2345,1.466,not distinguishable,80
+unit_total,ecuador,all,backcast,21,S - N,32.91,11.88,21.03,0.3382,58.84,2.77,1.015,6.485,second better,23.81
+unit_total,ecuador,all,backcast,21,D - N,66.28,11.88,54.4,33.23,85.59,5.578,2.622,12.63,second better,0
+unit_total,ecuador,all,backcast,21,DN - N,75.56,11.88,63.68,20.53,138.5,6.36,2.432,13.41,second better,0
+unit_total,ecuador,all,backcast,21,D - S,66.28,32.91,33.37,-4.073,70.52,2.014,0.9368,4.387,not distinguishable,23.81
+unit_total,ecuador,all,backcast,21,DN - S,75.56,32.91,42.66,-3.312,111.9,2.296,0.9231,4.702,not distinguishable,23.81
+unit_total,ecuador,all,backcast,21,DN - D,75.56,66.28,9.284,-21.94,57.65,1.14,0.6098,1.594,not distinguishable,47.62
+unit_total,ecuador,all,backcast,21,B1 - ST,17.87,29.86,-11.98,-39.78,7.594,0.5986,0.2065,1.648,not distinguishable,66.67
+unit_total,ecuador,all,backcast,21,DT - ST,67.13,29.86,37.27,14.11,96.94,2.248,1.281,5.878,second better,9.524
+unit_total,ecuador,all,backcast,21,DNT - ST,64.57,29.86,34.71,6.301,90.3,2.163,1.141,5.315,second better,23.81
+unit_total,ecuador,all,backcast,21,DT - B1,67.13,17.87,49.26,29.99,104.2,3.756,2.518,9.058,second better,9.524
+unit_total,ecuador,all,backcast,21,DNT - B1,64.57,17.87,46.7,21.17,106.4,3.613,2.057,8.583,second better,4.762
+unit_total,ecuador,all,backcast,21,B1 - B0,17.87,16.64,1.237,-4.064,3.757,1.074,0.8147,1.367,not distinguishable,42.86
+unit_total,ecuador,all,backcast,21,ST - B0,29.86,16.64,13.22,-6.737,40.02,1.795,0.6553,4.451,not distinguishable,33.33
+unit_total,ecuador,all,backcast,21,ST - S,29.86,32.91,-3.05,-33.76,8.498,0.9073,0.4031,1.279,not distinguishable,52.38
+unit_total,mexico,all,backcast,32,S - N,22.05,23.21,-1.16,-9.168,8.945,0.95,0.608,1.402,not distinguishable,53.12
+unit_total,mexico,all,backcast,32,D - N,42.11,23.21,18.91,4.786,33.73,1.815,1.193,2.559,second better,37.5
+unit_total,mexico,all,backcast,32,DN - N,21.82,23.21,-1.384,-8.948,16.79,0.9404,0.6617,1.728,not distinguishable,50
+unit_total,mexico,all,backcast,32,D - S,42.11,22.05,20.07,1.873,37.23,1.91,1.063,3.301,second better,37.5
+unit_total,mexico,all,backcast,32,DN - S,21.82,22.05,-0.2239,-11.79,19.51,0.9898,0.6084,2.168,not distinguishable,53.12
+unit_total,mexico,all,backcast,32,DN - D,21.82,42.11,-20.29,-34.43,3.049,0.5182,0.3494,1.087,not distinguishable,68.75
+unit_total,mexico,all,backcast,32,B1 - ST,29.71,24.5,5.214,-7.932,16.43,1.213,0.6912,1.906,not distinguishable,59.38
+unit_total,mexico,all,backcast,32,DT - ST,17.83,24.5,-6.664,-16.02,16.45,0.728,0.3919,1.891,not distinguishable,59.38
+unit_total,mexico,all,backcast,32,DNT - ST,25.81,24.5,1.31,-10.56,17.47,1.053,0.6378,1.928,not distinguishable,56.25
+unit_total,mexico,all,backcast,32,DT - B1,17.83,29.71,-11.88,-23.29,14.49,0.6002,0.2973,1.668,not distinguishable,59.38
+unit_total,mexico,all,backcast,32,DNT - B1,25.81,29.71,-3.905,-17.03,13.98,0.8686,0.5202,1.674,not distinguishable,56.25
+unit_total,mexico,all,backcast,32,B1 - B0,29.71,30.71,-0.9956,-11.08,7.682,0.9676,0.6412,1.304,not distinguishable,68.75
+unit_total,mexico,all,backcast,32,ST - B0,24.5,30.71,-6.21,-16.25,4.609,0.7978,0.5391,1.203,not distinguishable,50
+unit_total,mexico,all,backcast,32,ST - S,24.5,22.05,2.451,-7.547,10.69,1.111,0.7573,1.677,not distinguishable,43.75
+unit_total,us,all,backcast,48,S - N,11.29,10.32,0.9648,-1.407,2.033,1.093,0.8486,1.195,not distinguishable,50
+unit_total,us,all,backcast,48,D - N,1207,10.32,1197,960.2,1763,117,71.08,196.3,second better,0
+unit_total,us,all,backcast,48,DN - N,191.1,10.32,180.8,91.11,260.2,18.51,8.5,32.49,second better,6.25
+unit_total,us,all,backcast,48,D - S,1207,11.29,1196,959.9,1762,107,71.95,202.2,second better,0
+unit_total,us,all,backcast,48,DN - S,191.1,11.29,179.8,91.37,259.6,16.93,8.242,34.58,second better,6.25
+unit_total,us,all,backcast,48,DN - D,191.1,1207,-1016,-1533,-816.9,0.1583,0.09798,0.2086,first better,100
+unit_total,us,all,backcast,48,B1 - ST,14.16,11.67,2.496,-1.727,6.363,1.214,0.8527,1.57,not distinguishable,41.67
+unit_total,us,all,backcast,48,DT - ST,35.7,11.67,24.03,9.161,64.25,3.06,1.789,6.354,second better,20.83
+unit_total,us,all,backcast,48,DNT - ST,79.56,11.67,67.9,46.65,94.27,6.819,4.932,10.09,second better,6.25
+unit_total,us,all,backcast,48,DT - B1,35.7,14.16,21.54,5.857,61.98,2.521,1.381,6.055,second better,29.17
+unit_total,us,all,backcast,48,DNT - B1,79.56,14.16,65.4,43.69,93.67,5.617,3.833,9.915,second better,8.333
+unit_total,us,all,backcast,48,B1 - B0,14.16,16.02,-1.855,-6.742,3.266,0.8842,0.6094,1.27,not distinguishable,52.08
+unit_total,us,all,backcast,48,ST - B0,11.67,16.02,-4.351,-7.229,0.1963,0.7284,0.5805,1.018,not distinguishable,58.33
+unit_total,us,all,backcast,48,ST - S,11.67,11.29,0.3799,-3.07,4.403,1.034,0.7829,1.65,not distinguishable,54.17
+unit_total,brazil,15-44,common block,26,S - N,6.759,11.86,-5.1,-8.56,1.004,0.57,0.3998,1.129,not distinguishable,57.69
+unit_total,brazil,15-44,common block,26,D - N,7.062,11.86,-4.797,-8.134,1.147,0.5955,0.4227,1.205,not distinguishable,57.69
+unit_total,brazil,15-44,common block,26,DN - N,7.933,11.86,-3.926,-8.411,2.127,0.669,0.3702,1.291,not distinguishable,61.54
+unit_total,brazil,15-44,common block,26,D - S,7.062,6.759,0.303,-5.017,3.359,1.045,0.5333,1.684,not distinguishable,50
+unit_total,brazil,15-44,common block,26,DN - S,7.933,6.759,1.174,-2.981,4.572,1.174,0.6841,1.795,not distinguishable,50
+unit_total,brazil,15-44,common block,26,DN - D,7.933,7.062,0.8708,-2.946,4.882,1.123,0.6232,1.821,not distinguishable,57.69
+unit_total,brazil,15-44,common block,26,B1 - ST,12.95,4.811,8.141,3.205,14.17,2.692,1.69,6.218,second better,15.38
+unit_total,brazil,15-44,common block,26,DT - ST,3.685,4.811,-1.126,-3.514,2.264,0.7659,0.4067,1.849,not distinguishable,50
+unit_total,brazil,15-44,common block,26,DNT - ST,4.269,4.811,-0.5418,-2.717,4.023,0.8874,0.491,2.392,not distinguishable,46.15
+unit_total,brazil,15-44,common block,26,DT - B1,3.685,12.95,-9.268,-15.34,-3.277,0.2845,0.1246,0.5657,first better,73.08
+unit_total,brazil,15-44,common block,26,DNT - B1,4.269,12.95,-8.683,-14.6,-2.405,0.3296,0.1404,0.6941,first better,69.23
+unit_total,brazil,15-44,common block,26,B1 - B0,12.95,17.79,-4.841,-14.21,2.231,0.7279,0.4016,1.19,not distinguishable,65.38
+unit_total,brazil,15-44,common block,26,ST - B0,4.811,17.79,-12.98,-23.74,-5.633,0.2704,0.1021,0.5093,first better,88.46
+unit_total,brazil,15-44,common block,26,ST - S,4.811,6.759,-1.948,-5.407,0.2054,0.7117,0.3513,1.037,not distinguishable,84.62
+unit_total,ecuador,15-44,common block,21,S - N,15.45,19.09,-3.64,-11.34,3.908,0.8093,0.326,1.247,not distinguishable,71.43
+unit_total,ecuador,15-44,common block,21,D - N,36.62,19.09,17.53,2.5,52.87,1.918,1.15,4.193,second better,19.05
+unit_total,ecuador,15-44,common block,21,DN - N,43.13,19.09,24.04,-12.01,90.35,2.259,0.391,6.457,not distinguishable,38.1
+unit_total,ecuador,15-44,common block,21,D - S,36.62,15.45,21.17,4.689,57.83,2.37,1.281,7.138,second better,19.05
+unit_total,ecuador,15-44,common block,21,DN - S,43.13,15.45,27.68,-9.691,95.31,2.792,0.4562,8.704,not distinguishable,23.81
+unit_total,ecuador,15-44,common block,21,DN - D,43.13,36.62,6.513,-26.11,37.48,1.178,0.2696,1.963,not distinguishable,47.62
+unit_total,ecuador,15-44,common block,21,B1 - ST,12.03,12.85,-0.8155,-14.22,17.5,0.9365,0.3868,3.208,not distinguishable,38.1
+unit_total,ecuador,15-44,common block,21,DT - ST,51.31,12.85,38.46,-0.7434,141.3,3.993,0.9553,13.29,not distinguishable,19.05
+unit_total,ecuador,15-44,common block,21,DNT - ST,37.56,12.85,24.71,-6.406,103.1,2.923,0.61240000000000006,10.56,not distinguishable,28.57
+unit_total,ecuador,15-44,common block,21,DT - B1,51.31,12.03,39.27,-1.264,139.4,4.264,0.8846,14.42,not distinguishable,23.81
+unit_total,ecuador,15-44,common block,21,DNT - B1,37.56,12.03,25.52,-10.53,101.6,3.121,0.5412,11.28,not distinguishable,33.33
+unit_total,ecuador,15-44,common block,21,B1 - B0,12.03,13.18,-1.151,-2.659,3.391,0.9127,0.7697,1.224,not distinguishable,52.38
+unit_total,ecuador,15-44,common block,21,ST - B0,12.85,13.18,-0.3357,-14.11,14.49,0.9745,0.3597,2.474,not distinguishable,71.43
+unit_total,ecuador,15-44,common block,21,ST - S,12.85,15.45,-2.6,-7.524,5.289,0.8317,0.513,1.458,not distinguishable,57.14
+unit_total,mexico,15-44,common block,32,S - N,11.81,12.08,-0.2725,-9.101,3.955,0.9775,0.3543,1.413,not distinguishable,59.38
+unit_total,mexico,15-44,common block,32,D - N,13.44,12.08,1.356,-7.836,9.45,1.112,0.4982,1.986,not distinguishable,37.5
+unit_total,mexico,15-44,common block,32,DN - N,13.69,12.08,1.61,-7.841,9.772,1.133,0.5114,2.003,not distinguishable,37.5
+unit_total,mexico,15-44,common block,32,D - S,13.44,11.81,1.628,-5.37,13.38,1.138,0.5931,3.699,not distinguishable,37.5
+unit_total,mexico,15-44,common block,32,DN - S,13.69,11.81,1.882,-5.403,13.82,1.159,0.5894,3.685,not distinguishable,43.75
+unit_total,mexico,15-44,common block,32,DN - D,13.69,13.44,0.254,-0.4892,0.7234,1.019,0.953,1.055,not distinguishable,50
+unit_total,mexico,15-44,common block,32,B1 - ST,10.01,11.16,-1.158,-4.529,6.499,0.8963,0.6765,2.682,not distinguishable,50
+unit_total,mexico,15-44,common block,32,DT - ST,14.24,11.16,3.073,-4.204,13.25,1.275,0.6786,3.896,not distinguishable,34.38
+unit_total,mexico,15-44,common block,32,DNT - ST,13.17,11.16,2.003,-4.607,11.28,1.179,0.6375,3.589,not distinguishable,37.5
+unit_total,mexico,15-44,common block,32,DT - B1,14.24,10.01,4.231,-4.652,10.96,1.423,0.6701,2.157,not distinguishable,53.12
+unit_total,mexico,15-44,common block,32,DNT - B1,13.17,10.01,3.161,-5.288,9.131,1.316,0.6287,1.972,not distinguishable,53.12
+unit_total,mexico,15-44,common block,32,B1 - B0,10.01,17.19,-7.184,-14.57,-2.484,0.5821,0.4134,0.8442,first better,75
+unit_total,mexico,15-44,common block,32,ST - B0,11.16,17.19,-6.027,-17.47,-0.8818,0.6494,0.2157,0.9344,first better,75
+unit_total,mexico,15-44,common block,32,ST - S,11.16,11.81,-0.6463,-1.551,1.197,0.9453,0.8505,1.223,not distinguishable,62.5
+unit_total,us,15-44,common block,44,S - N,4.169,3.808,0.3611,-0.8954,0.8887,1.095,0.8261,1.258,not distinguishable,54.55
+unit_total,us,15-44,common block,44,D - N,47.31,3.808,43.5,31.07,52.91,12.42,6.777,17.73,second better,6.818
+unit_total,us,15-44,common block,44,DN - N,43.76,3.808,39.95,30.45,66.84,11.49,6.999,18.16,second better,6.818
+unit_total,us,15-44,common block,44,D - S,47.31,4.169,43.14,30.62,52.8,11.35,7.322,19.33,second better,6.818
+unit_total,us,15-44,common block,44,DN - S,43.76,4.169,39.59,30.4,67.15,10.5,7.562,17.7,second better,6.818
+unit_total,us,15-44,common block,44,DN - D,43.76,47.31,-3.551,-15.56,22.7,0.92490000000000006,0.6998,1.476,not distinguishable,47.73
+unit_total,us,15-44,common block,44,B1 - ST,8.436,4.205,4.231,2.241,8.736,2.006,1.478,3.58,second better,15.91
+unit_total,us,15-44,common block,44,DT - ST,50.69,4.205,46.48,34.82,62.15,12.06,8.453,19.54,second better,4.545
+unit_total,us,15-44,common block,44,DNT - ST,42.96,4.205,38.76,28.51,57.07,10.22,7.184,16.88,second better,6.818
+unit_total,us,15-44,common block,44,DT - B1,50.69,8.436,42.25,30.26,57.87,6.009,3.837,8.625,second better,9.091
+unit_total,us,15-44,common block,44,DNT - B1,42.96,8.436,34.52,23.64,52.82,5.092,3.119,7.631,second better,11.36
+unit_total,us,15-44,common block,44,B1 - B0,8.436,11.9,-3.465,-5.835,0.07846,0.7088,0.5613,1.006,not distinguishable,54.55
+unit_total,us,15-44,common block,44,ST - B0,4.205,11.9,-7.697,-10.7,-3.636,0.3533,0.2127,0.5457,first better,81.82
+unit_total,us,15-44,common block,44,ST - S,4.205,4.169,0.03515,-0.1428,0.1611,1.008,0.961,1.045,not distinguishable,47.73
+unit_total,brazil,all,common block,26,S - N,10.36,15.48,-5.125,-6.53,2.787,0.669,0.5937,1.447,not distinguishable,53.85
+unit_total,brazil,all,common block,26,D - N,8.45,15.48,-7.033,-10.92,5.767,0.5458,0.3355,1.762,not distinguishable,57.69
+unit_total,brazil,all,common block,26,DN - N,8.042,15.48,-7.441,-11.82,3.563,0.5194,0.283,1.516,not distinguishable,53.85
+unit_total,brazil,all,common block,26,D - S,8.45,10.36,-1.908,-6.201,4.759,0.8158,0.4896,1.512,not distinguishable,61.54
+unit_total,brazil,all,common block,26,DN - S,8.042,10.36,-2.316,-7.479,2.908,0.7764,0.3859,1.313,not distinguishable,61.54
+unit_total,brazil,all,common block,26,DN - D,8.042,8.45,-0.4085,-4.206,2.235,0.9517,0.5886,1.354,not distinguishable,65.38
+unit_total,brazil,all,common block,26,B1 - ST,11.89,4.504,7.387,2.405,18.73,2.64,1.431,6.887,second better,23.08
+unit_total,brazil,all,common block,26,DT - ST,15.97,4.504,11.46,1.867,16.41,3.545,1.272,7.24,second better,23.08
+unit_total,brazil,all,common block,26,DNT - ST,7.952,4.504,3.448,-1.332,8.079,1.766,0.7885,3.596,not distinguishable,26.92
+unit_total,brazil,all,common block,26,DT - B1,15.97,11.89,4.076,-10.82,9.605,1.343,0.4792,2.088,not distinguishable,42.31
+unit_total,brazil,all,common block,26,DNT - B1,7.952,11.89,-3.939,-15.69,0.9029,0.6687,0.2796,1.114,not distinguishable,57.69
+unit_total,brazil,all,common block,26,B1 - B0,11.89,33.88,-21.99,-27.73,-6.647,0.3509,0.2339,0.6591,first better,84.62
+unit_total,brazil,all,common block,26,ST - B0,4.504,33.88,-29.38,-37.35,-12.31,0.1329,0.06923,0.3018,first better,88.46
+unit_total,brazil,all,common block,26,ST - S,4.504,10.36,-5.854,-9.026,-3.088,0.4348,0.2424,0.6586,first better,84.62
+unit_total,colombia,all,common block,15,S - N,6.635,9.943,-3.308,-9.336,1.435,0.6673,0.3823,1.275,not distinguishable,66.67
+unit_total,colombia,all,common block,15,D - N,5.21,9.943,-4.734,-11.99,10.49,0.5239,0.1995,3.013,not distinguishable,60
+unit_total,colombia,all,common block,15,DN - N,4.956,9.943,-4.987,-11.98,6.244,0.4985,0.2367,2.246,not distinguishable,46.67
+unit_total,colombia,all,common block,15,D - S,5.21,6.635,-1.425,-5.461,9.066,0.7852,0.4087,3.42,not distinguishable,53.33
+unit_total,colombia,all,common block,15,DN - S,4.956,6.635,-1.678,-6.891,6.792,0.747,0.3467,2.59,not distinguishable,40
+unit_total,colombia,all,common block,15,DN - D,4.956,5.21,-0.2533,-6.256,5.877,0.9514,0.3897,2.421,not distinguishable,40
+unit_total,colombia,all,common block,15,B1 - ST,10.36,3.614,6.744,3.26,21.03,2.866,1.571,10.42,second better,13.33
+unit_total,colombia,all,common block,15,DT - ST,5.127,3.614,1.513,-2.154,10.84,1.419,0.6318,5.882,not distinguishable,33.33
+unit_total,colombia,all,common block,15,DNT - ST,5.061,3.614,1.446,-1.53,9.728,1.4,0.6873,5.457,not distinguishable,33.33
+unit_total,colombia,all,common block,15,DT - B1,5.127,10.36,-5.231,-19.41,3.816,0.495,0.1588,1.425,not distinguishable,73.33
+unit_total,colombia,all,common block,15,DNT - B1,5.061,10.36,-5.297,-18.82,3.149,0.4886,0.1856,1.351,not distinguishable,73.33
+unit_total,colombia,all,common block,15,B1 - B0,10.36,24.71,-14.35,-26.97,-0.911,0.4192,0.2809,0.9245,first better,80
+unit_total,colombia,all,common block,15,ST - B0,3.614,24.71,-21.1,-38.97,-4.989,0.1463,0.05171,0.5338,first better,86.67
+unit_total,colombia,all,common block,15,ST - S,3.614,6.635,-3.02,-5.153,2.111,0.5448,0.218,1.6,not distinguishable,73.33
+unit_total,ecuador,all,common block,21,S - N,14.17,14.43,-0.2644,-17.17,5.182,0.9817,0.3681,1.461,not distinguishable,33.33
+unit_total,ecuador,all,common block,21,D - N,69.97,14.43,55.54,29.35,72.01,4.849,2.09,7.966,second better,14.29
+unit_total,ecuador,all,common block,21,DN - N,49.07,14.43,34.64,6.563,74.35,3.4,1.306,6.458,second better,14.29
+unit_total,ecuador,all,common block,21,D - S,69.97,14.17,55.81,34.21,79.14,4.94,2.653,9.208,second better,14.29
+unit_total,ecuador,all,common block,21,DN - S,49.07,14.17,34.9,9.537,74.6,3.464,1.613,7.27,second better,14.29
+unit_total,ecuador,all,common block,21,DN - D,49.07,69.97,-20.91,-49.76,31.19,0.7012,0.3384,1.515,not distinguishable,57.14
+unit_total,ecuador,all,common block,21,B1 - ST,17.62,9.723,7.902,-9.991,14.83,1.813,0.5505,2.871,not distinguishable,57.14
+unit_total,ecuador,all,common block,21,DT - ST,88.83,9.723,79.11,34.72,155.9,9.136,3.089,21.68,second better,9.524
+unit_total,ecuador,all,common block,21,DNT - ST,51.12,9.723,41.39,4.391,81.98,5.257,1.199,9.588,second better,14.29
+unit_total,ecuador,all,common block,21,DT - B1,88.83,17.62,71.2,35.55,154.2,5.04,2.811,15.17,second better,0
+unit_total,ecuador,all,common block,21,DNT - B1,51.12,17.62,33.49,5.076,78.67,2.9,1.238,5.886,second better,19.05
+unit_total,ecuador,all,common block,21,B1 - B0,17.62,17.85,-0.228,-3.932,4.284,0.9872,0.7975,1.368,not distinguishable,61.9
+unit_total,ecuador,all,common block,21,ST - B0,9.723,17.85,-8.13,-17.9,11.13,0.5446,0.3043,1.911,not distinguishable,47.62
+unit_total,ecuador,all,common block,21,ST - S,9.723,14.17,-4.443,-6.89,3.681,0.6864,0.5808,1.199,not distinguishable,52.38
+unit_total,mexico,all,common block,32,S - N,9.556,14.55,-4.991,-10.4,3.602,0.6569,0.4247,1.246,not distinguishable,56.25
+unit_total,mexico,all,common block,32,D - N,33.04,14.55,18.49,5.171,37.51,2.271,1.287,4.199,second better,34.38
+unit_total,mexico,all,common block,32,DN - N,27.44,14.55,12.89,1.733,17.85,1.886,1.116,2.562,second better,31.25
+unit_total,mexico,all,common block,32,D - S,33.04,9.556,23.48,9.94,41.95,3.457,1.555,6.58,second better,21.88
+unit_total,mexico,all,common block,32,DN - S,27.44,9.556,17.88,5.875,22.15,2.871,1.453,4.28,second better,25
+unit_total,mexico,all,common block,32,DN - D,27.44,33.04,-5.6,-24.67,5.334,0.8305,0.4341,1.229,not distinguishable,68.75
+unit_total,mexico,all,common block,32,B1 - ST,15.03,10.38,4.645,-7.626,10.68,1.447,0.5877,2.421,not distinguishable,43.75
+unit_total,mexico,all,common block,32,DT - ST,33.82,10.38,23.44,11.47,37.53,3.258,1.662,5.193,second better,21.88
+unit_total,mexico,all,common block,32,DNT - ST,21.83,10.38,11.45,3.26,20.95,2.103,1.174,3.494,second better,34.38
+unit_total,mexico,all,common block,32,DT - B1,33.82,15.03,18.79,7.292,36.57,2.251,1.42,4.381,second better,31.25
+unit_total,mexico,all,common block,32,DNT - B1,21.83,15.03,6.802,0.3221,19.62,1.453,1.018,3.205,second better,34.38
+unit_total,mexico,all,common block,32,B1 - B0,15.03,21.84,-6.819,-15.21,0.7169,0.6879,0.4434,1.054,not distinguishable,87.5
+unit_total,mexico,all,common block,32,ST - B0,10.38,21.84,-11.46,-22.12,3.147,0.4752,0.2653,1.245,not distinguishable,71.88
+unit_total,mexico,all,common block,32,ST - S,10.38,9.556,0.8251,-1.175,2.153,1.086,0.8706,1.281,not distinguishable,40.62
+unit_total,us,all,common block,48,S - N,5.281,5.19,0.09034,-0.4385,0.673,1.017,0.9194,1.176,not distinguishable,50
+unit_total,us,all,common block,48,D - N,59.48,5.19,54.29,35.79,72.47,11.46,7.479,18.38,second better,0
+unit_total,us,all,common block,48,DN - N,64.68,5.19,59.49,33.23,84.5,12.46,7.28,18.76,second better,4.167
+unit_total,us,all,common block,48,D - S,59.48,5.281,54.2,35.81,72.66,11.26,7.604,17.43,second better,0
+unit_total,us,all,common block,48,DN - S,64.68,5.281,59.4,32.91,84.55,12.25,7.414,18.22,second better,4.167
+unit_total,us,all,common block,48,DN - D,64.68,59.48,5.2,-28.44,37.38,1.087,0.6032,1.851,not distinguishable,45.83
+unit_total,us,all,common block,48,B1 - ST,11.59,4.823,6.763,2.405,11.14,2.402,1.424,3.492,second better,22.92
+unit_total,us,all,common block,48,DT - ST,82.28,4.823,77.46,54.27,95.19,17.06,11.16,24.19,second better,6.25
+unit_total,us,all,common block,48,DNT - ST,46.76,4.823,41.94,30.46,65.78,9.696,7.2,14.8,second better,6.25
+unit_total,us,all,common block,48,DT - B1,82.28,11.59,70.69,46.36,90.5,7.102,4.491,12.13,second better,10.42
+unit_total,us,all,common block,48,DNT - B1,46.76,11.59,35.17,21.92,60.32,4.036,2.626,8.118,second better,18.75
+unit_total,us,all,common block,48,B1 - B0,11.59,13.82,-2.231,-5.667,0.3349,0.8385,0.5858,1.025,not distinguishable,75
+unit_total,us,all,common block,48,ST - B0,4.823,13.82,-8.994,-13.24,-5.734,0.3491,0.2504,0.4981,first better,77.08
+unit_total,us,all,common block,48,ST - S,4.823,5.281,-0.458,-1.278,0.8652,0.9133,0.7627,1.172,not distinguishable,56.25
+unit_total,ecuador,15-44,forward,21,S - N,50.25,50.24,0.007026,-2.203,4.282,1,0.9642,1.089,not distinguishable,33.33
+unit_total,ecuador,15-44,forward,21,D - N,38.41,50.24,-11.83,-29.2,68.95,0.7645,0.5362,2.651,not distinguishable,57.14
+unit_total,ecuador,15-44,forward,21,DN - N,66.72,50.24,16.48,-17.93,44.54,1.328,0.6734,2.084,not distinguishable,28.57
+unit_total,ecuador,15-44,forward,21,D - S,38.41,50.25,-11.84,-27.48,66.91,0.7644,0.5392,2.552,not distinguishable,61.9
+unit_total,ecuador,15-44,forward,21,DN - S,66.72,50.25,16.47,-20.5,42.68,1.328,0.6434,1.928,not distinguishable,33.33
+unit_total,ecuador,15-44,forward,21,DN - D,66.72,38.41,28.31,-39.65,55.48,1.737,0.6569,2.725,not distinguishable,47.62
+unit_total,ecuador,15-44,forward,21,B1 - ST,24.31,37.23,-12.91,-22.75,14.15,0.6531,0.3757,1.384,not distinguishable,66.67
+unit_total,ecuador,15-44,forward,21,DT - ST,12.62,37.23,-24.6,-32.61,18.97,0.3391,0.1641,1.371,not distinguishable,71.43
+unit_total,ecuador,15-44,forward,21,DNT - ST,20.24,37.23,-16.99,-34.51,13.29,0.5436,0.2589,1.514,not distinguishable,57.14
+unit_total,ecuador,15-44,forward,21,DT - B1,12.62,24.31,-11.69,-38.91,17.7,0.5192,0.1921,1.708,not distinguishable,57.14
+unit_total,ecuador,15-44,forward,21,DNT - B1,20.24,24.31,-4.079,-34.48,26.56,0.8322,0.292,2.687,not distinguishable,57.14
+unit_total,ecuador,15-44,forward,21,B1 - B0,24.31,35.78,-11.46,-22.14,6.318,0.6796,0.502,1.395,not distinguishable,76.19
+unit_total,ecuador,15-44,forward,21,ST - B0,37.23,35.78,1.45,-14.35,21.23,1.041,0.6787,2.572,not distinguishable,38.1
+unit_total,ecuador,15-44,forward,21,ST - S,37.23,50.25,-13.02,-36.12,8.056,0.7409,0.3721,1.187,not distinguishable,61.9
+unit_total,ecuador,all,forward,21,S - N,51.31,50.4,0.9118,-5.644,6.301,1.018,0.9204,1.148,not distinguishable,33.33
+unit_total,ecuador,all,forward,21,D - N,32.56,50.4,-17.84,-48.03,32.25,0.646,0.2287,1.735,not distinguishable,57.14
+unit_total,ecuador,all,forward,21,DN - N,62.79,50.4,12.39,-20.28,46.13,1.246,0.6403,2.051,not distinguishable,47.62
+unit_total,ecuador,all,forward,21,D - S,32.56,51.31,-18.75,-49.03,29.07,0.6346,0.2479,1.6,not distinguishable,61.9
+unit_total,ecuador,all,forward,21,DN - S,62.79,51.31,11.48,-21.39,43.81,1.224,0.6567,1.948,not distinguishable,52.38
+unit_total,ecuador,all,forward,21,DN - D,62.79,32.56,30.23,-25,57.47,1.928,0.6621,4.591,not distinguishable,33.33
+unit_total,ecuador,all,forward,21,B1 - ST,58.24,73.11,-14.87,-67.58,1.899,0.7966,0.1948,1.029,not distinguishable,76.19
+unit_total,ecuador,all,forward,21,DT - ST,31.3,73.11,-41.81,-80.42,-12.78,0.4281,0.1055,0.7145,first better,71.43
+unit_total,ecuador,all,forward,21,DNT - ST,26.16,73.11,-46.95,-75.56,-12.73,0.3578,0.1608,0.7946,first better,76.19
+unit_total,ecuador,all,forward,21,DT - B1,31.3,58.24,-26.94,-57.61,29.28,0.5374,0.1444,2.874,not distinguishable,57.14
+unit_total,ecuador,all,forward,21,DNT - B1,26.16,58.24,-32.08,-57.26,35.71,0.4492,0.2197,2.846,not distinguishable,52.38
+unit_total,ecuador,all,forward,21,B1 - B0,58.24,66.57,-8.323,-8.73,-0.8374,0.875,0.8232,0.9528,first better,85.71
+unit_total,ecuador,all,forward,21,ST - B0,73.11,66.57,6.546,-8.669,65.06,1.098,0.883,4.226,not distinguishable,28.57
+unit_total,ecuador,all,forward,21,ST - S,73.11,51.31,21.8,-21.42,52.81,1.425,0.6716,2.183,not distinguishable,33.33
+unit_total,brazil,15-44,interior,26,S - N,5.006,7.76,-2.754,-4.186,-0.9372,0.6451,0.5236,0.8647,first better,73.08
+unit_total,brazil,15-44,interior,26,D - N,11.95,7.76,4.194,0.5014,7.314,1.54,1.064,1.977,second better,23.08
+unit_total,brazil,15-44,interior,26,DN - N,9.469,7.76,1.709,-0.5019,4.849,1.22,0.9425,1.673,not distinguishable,34.62
+unit_total,brazil,15-44,interior,26,D - S,11.95,5.006,6.948,3.13,10.06,2.388,1.585,3.117,second better,7.692
+unit_total,brazil,15-44,interior,26,DN - S,9.469,5.006,4.463,2.254,7.342,1.892,1.406,2.546,second better,23.08
+unit_total,brazil,15-44,interior,26,DN - D,9.469,11.95,-2.485,-5.535,1.986,0.7921,0.601,1.224,not distinguishable,65.38
+unit_total,brazil,15-44,interior,26,B1 - ST,9.65,4.342,5.307,3.102,7.953,2.222,1.662,2.978,second better,0
+unit_total,brazil,15-44,interior,26,DT - ST,7.677,4.342,3.335,1.745,5.426,1.768,1.346,2.362,second better,23.08
+unit_total,brazil,15-44,interior,26,DNT - ST,8.204,4.342,3.862,1.949,7.243,1.889,1.399,2.759,second better,26.92
+unit_total,brazil,15-44,interior,26,DT - B1,7.677,9.65,-1.972,-5.087,0.8085,0.7956,0.5768,1.097,not distinguishable,57.69
+unit_total,brazil,15-44,interior,26,DNT - B1,8.204,9.65,-1.445,-4.197,2.095,0.8502,0.62,1.257,not distinguishable,61.54
+unit_total,brazil,15-44,interior,26,B1 - B0,9.65,17.36,-7.707,-12.06,-3.418,0.556,0.4074,0.7582,first better,76.92
+unit_total,brazil,15-44,interior,26,ST - B0,4.342,17.36,-13.01,-17.57,-9.026,0.2502,0.178,0.3632,first better,92.31
+unit_total,brazil,15-44,interior,26,ST - S,4.342,5.006,-0.6635,-1.683,0.06761,0.8675,0.7032,1.014,not distinguishable,76.92
+unit_total,ecuador,15-44,interior,21,S - N,14.18,13.24,0.9428,-4.611,6.466,1.071,0.7017,1.607,not distinguishable,61.9
+unit_total,ecuador,15-44,interior,21,D - N,41.16,13.24,27.92,15.26,43.07,3.109,1.964,4.806,second better,4.762
+unit_total,ecuador,15-44,interior,21,DN - N,38.89,13.24,25.65,15.88,44.73,2.938,2.02,4.999,second better,4.762
+unit_total,ecuador,15-44,interior,21,D - S,41.16,14.18,26.98,14.83,40.9,2.903,1.914,4.404,second better,0
+unit_total,ecuador,15-44,interior,21,DN - S,38.89,14.18,24.71,15.76,42.91,2.742,1.982,4.429,second better,0
+unit_total,ecuador,15-44,interior,21,DN - D,38.89,41.16,-2.274,-7.542,11.31,0.9448,0.8312,1.318,not distinguishable,66.67
+unit_total,ecuador,15-44,interior,21,B1 - ST,10,13.5,-3.497,-10.73,3.016,0.7409,0.3999,1.27,not distinguishable,57.14
+unit_total,ecuador,15-44,interior,21,DT - ST,35.06,13.5,21.57,8.273,41.73,2.598,1.606,4.2,second better,4.762
+unit_total,ecuador,15-44,interior,21,DNT - ST,40.75,13.5,27.25,11.24,48.37,3.019,1.789,4.695,second better,0
+unit_total,ecuador,15-44,interior,21,DT - B1,35.06,10,25.06,11.48,47.74,3.507,1.99,7.301,second better,9.524
+unit_total,ecuador,15-44,interior,21,DNT - B1,40.75,10,30.75,13.99,54.69,4.075,2.175,8.051,second better,9.524
+unit_total,ecuador,15-44,interior,21,B1 - B0,10,11.54,-1.539,-4.859,1.037,0.8666,0.6668,1.116,not distinguishable,61.9
+unit_total,ecuador,15-44,interior,21,ST - B0,13.5,11.54,1.958,-5.085,9.103,1.17,0.667,2.132,not distinguishable,57.14
+unit_total,ecuador,15-44,interior,21,ST - S,13.5,14.18,-0.6833,-4.07,3.322,0.9518,0.7438,1.34,not distinguishable,66.67
+unit_total,mexico,15-44,interior,32,S - N,9.66,10.9,-1.239,-6.134,2.37,0.8863,0.575,1.258,not distinguishable,50
+unit_total,mexico,15-44,interior,32,D - N,18.68,10.9,7.781,1.755,13.28,1.714,1.126,2.353,second better,28.12
+unit_total,mexico,15-44,interior,32,DN - N,18.91,10.9,8.01,1.515,13.63,1.735,1.113,2.387,second better,28.12
+unit_total,mexico,15-44,interior,32,D - S,18.68,9.66,9.02,3.794,14.88,1.934,1.33,2.648,second better,31.25
+unit_total,mexico,15-44,interior,32,DN - S,18.91,9.66,9.249,3.356,15.13,1.957,1.307,2.686,second better,34.38
+unit_total,mexico,15-44,interior,32,DN - D,18.91,18.68,0.2286,-2.554,2.434,1.012,0.8597,1.131,not distinguishable,59.38
+unit_total,mexico,15-44,interior,32,B1 - ST,12.61,8.549,4.058,0.7811,8.176,1.475,1.09,2.161,second better,34.38
+unit_total,mexico,15-44,interior,32,DT - ST,18.35,8.549,9.805,5.808,15.74,2.147,1.617,3.16,second better,21.88
+unit_total,mexico,15-44,interior,32,DNT - ST,19.72,8.549,11.17,6.532,15.52,2.307,1.698,3.235,second better,18.75
+unit_total,mexico,15-44,interior,32,DT - B1,18.35,12.61,5.747,0.5428,11.68,1.456,1.039,2.173,second better,37.5
+unit_total,mexico,15-44,interior,32,DNT - B1,19.72,12.61,7.112,1.484,11.83,1.564,1.099,2.213,second better,31.25
+unit_total,mexico,15-44,interior,32,B1 - B0,12.61,19.46,-6.855,-13.26,-2.805,0.6478,0.4841,0.8354,first better,84.38
+unit_total,mexico,15-44,interior,32,ST - B0,8.549,19.46,-10.91,-19.04,-6.651,0.4393,0.2838,0.5789,first better,87.5
+unit_total,mexico,15-44,interior,32,ST - S,8.549,9.66,-1.111,-4.507,0.3037,0.885,0.619,1.035,not distinguishable,62.5
+unit_total,us,15-44,interior,44,S - N,6.043,6.296,-0.2529,-0.9442,0.7261,0.9598,0.8653,1.14,not distinguishable,63.64
+unit_total,us,15-44,interior,44,D - N,44.07,6.296,37.78,31.43,49.28,7,5.232,10.03,second better,4.545
+unit_total,us,15-44,interior,44,DN - N,34.41,6.296,28.11,23.74,40.19,5.465,4.311,7.825,second better,2.273
+unit_total,us,15-44,interior,44,D - S,44.07,6.043,38.03,31.63,49.56,7.293,5.608,9.872,second better,2.273
+unit_total,us,15-44,interior,44,DN - S,34.41,6.043,28.37,23.96,40.36,5.694,4.535,7.792,second better,2.273
+unit_total,us,15-44,interior,44,DN - D,34.41,44.07,-9.666,-18.37,0.0877,0.7807,0.6413,1.002,not distinguishable,59.09
+unit_total,us,15-44,interior,44,B1 - ST,9.623,5.394,4.228,2.118,6.179,1.784,1.327,2.272,second better,22.73
+unit_total,us,15-44,interior,44,DT - ST,32.73,5.394,27.34,21.31,33.08,6.068,4.327,7.778,second better,4.545
+unit_total,us,15-44,interior,44,DNT - ST,35.51,5.394,30.11,22.96,40.33,6.582,4.74,8.692,second better,0
+unit_total,us,15-44,interior,44,DT - B1,32.73,9.623,23.11,16.77,29.36,3.402,2.54,4.38,second better,4.545
+unit_total,us,15-44,interior,44,DNT - B1,35.51,9.623,25.88,18.56,36.5,3.69,2.783,4.974,second better,11.36
+unit_total,us,15-44,interior,44,B1 - B0,9.623,9.922,-0.2994,-2.571,1.361,0.9698,0.7854,1.145,not distinguishable,52.27
+unit_total,us,15-44,interior,44,ST - B0,5.394,9.922,-4.528,-7.345,-2.194,0.5437,0.4021,0.7571,first better,72.73
+unit_total,us,15-44,interior,44,ST - S,5.394,6.043,-0.6489,-1.595,0.5916,0.8926,0.7602,1.111,not distinguishable,65.91
+unit_total,brazil,all,interior,26,S - N,7.64,9.617,-1.978,-3.377,0.2162,0.7944,0.6773,1.03,not distinguishable,57.69
+unit_total,brazil,all,interior,26,D - N,19.63,9.617,10.01,4.803,17.81,2.041,1.467,3.08,second better,11.54
+unit_total,brazil,all,interior,26,DN - N,15.58,9.617,5.964,3.064,11.17,1.62,1.304,2.376,second better,30.77
+unit_total,brazil,all,interior,26,D - S,19.63,7.64,11.99,7.04,18.8,2.569,1.923,3.376,second better,7.692
+unit_total,brazil,all,interior,26,DN - S,15.58,7.64,7.941,5.276,12.22,2.039,1.648,2.665,second better,19.23
+unit_total,brazil,all,interior,26,DN - D,15.58,19.63,-4.048,-9.515,1.387,0.7938,0.6378,1.086,not distinguishable,76.92
+unit_total,brazil,all,interior,26,B1 - ST,12.8,5.919,6.877,4.812,11.03,2.162,1.746,3.125,second better,11.54
+unit_total,brazil,all,interior,26,DT - ST,15.93,5.919,10.01,5.796,13.86,2.691,1.928,3.706,second better,3.846
+unit_total,brazil,all,interior,26,DNT - ST,15.16,5.919,9.245,4.744,13.97,2.562,1.764,3.754,second better,7.692
+unit_total,brazil,all,interior,26,DT - B1,15.93,12.8,3.134,-2.791,6.768,1.245,0.8118,1.572,not distinguishable,46.15
+unit_total,brazil,all,interior,26,DNT - B1,15.16,12.8,2.368,-4.13,6.812,1.185,0.732,1.57,not distinguishable,50
+unit_total,brazil,all,interior,26,B1 - B0,12.8,25.36,-12.56,-17.05,-5.246,0.5046,0.4155,0.7261,first better,92.31
+unit_total,brazil,all,interior,26,ST - B0,5.919,25.36,-19.44,-25.03,-11.99,0.2334,0.1716,0.3415,first better,96.15
+unit_total,brazil,all,interior,26,ST - S,5.919,7.64,-1.721,-3.412,-0.5888,0.7747,0.5979,0.9143,first better,76.92
+unit_total,colombia,all,interior,15,S - N,7.448,20.02,-12.57,-17.37,-1.914,0.372,0.1771,0.8284,first better,80
+unit_total,colombia,all,interior,15,D - N,7.231,20.02,-12.79,-15.64,-2.892,0.3611,0.2691,0.7457,first better,93.33
+unit_total,colombia,all,interior,15,DN - N,6.522,20.02,-13.5,-18.44,0.9497,0.3257,0.1506,1.077,not distinguishable,66.67
+unit_total,colombia,all,interior,15,D - S,7.231,7.448,-0.2167,-4.14,4.072,0.9709,0.517,2.18,not distinguishable,46.67
+unit_total,colombia,all,interior,15,DN - S,6.522,7.448,-0.9259,-3.814,6.116,0.8757,0.4826,1.835,not distinguishable,46.67
+unit_total,colombia,all,interior,15,DN - D,6.522,7.231,-0.7092,-4.373,6.009,0.9019,0.418,2.061,not distinguishable,53.33
+unit_total,colombia,all,interior,15,B1 - ST,4.418,5.351,-0.9322,-5.249,2.273,0.8258,0.4047,1.743,not distinguishable,46.67
+unit_total,colombia,all,interior,15,DT - ST,5.484,5.351,0.133,-3.652,3.97,1.025,0.5115,1.84,not distinguishable,53.33
+unit_total,colombia,all,interior,15,DNT - ST,6.524,5.351,1.173,-1.911,7.665,1.219,0.7116,2.375,not distinguishable,40
+unit_total,colombia,all,interior,15,DT - B1,5.484,4.418,1.065,-2.633,6.237,1.241,0.5391,2.653,not distinguishable,46.67
+unit_total,colombia,all,interior,15,DNT - B1,6.524,4.418,2.105,-1.479,10.28,1.477,0.7633,3.745,not distinguishable,40
+unit_total,colombia,all,interior,15,B1 - B0,4.418,19.78,-15.36,-26.22,-5.58,0.2234,0.1176,0.5252,first better,86.67
+unit_total,colombia,all,interior,15,ST - B0,5.351,19.78,-14.43,-23.25,-5.315,0.2705,0.1364,0.5473,first better,86.67
+unit_total,colombia,all,interior,15,ST - S,5.351,7.448,-2.097,-2.747,0.4535,0.7184,0.5778,1.114,not distinguishable,73.33
+unit_total,ecuador,all,interior,21,S - N,14.86,15.1,-0.2367,-4.648,8.751,0.9843,0.725,1.659,not distinguishable,47.62
+unit_total,ecuador,all,interior,21,D - N,52.62,15.1,37.52,23.61,66.62,3.486,2.525,5.557,second better,9.524
+unit_total,ecuador,all,interior,21,DN - N,44.14,15.1,29.05,11.24,46.1,2.924,1.732,4.317,second better,14.29
+unit_total,ecuador,all,interior,21,D - S,52.62,14.86,37.76,23.48,66.52,3.541,2.402,5.817,second better,4.762
+unit_total,ecuador,all,interior,21,DN - S,44.14,14.86,29.28,12.28,45.94,2.971,1.709,4.363,second better,4.762
+unit_total,ecuador,all,interior,21,DN - D,44.14,52.62,-8.475,-26.16,-5.36,0.8389,0.6051,0.8962,first better,95.24
+unit_total,ecuador,all,interior,21,B1 - ST,10.46,10.26,0.207,-7.857,6.371,1.02,0.5232,1.722,not distinguishable,52.38
+unit_total,ecuador,all,interior,21,DT - ST,28.72,10.26,18.47,7.273,43.52,2.801,1.602,5.389,second better,4.762
+unit_total,ecuador,all,interior,21,DNT - ST,30.25,10.26,20,8.65,43.13,2.95,1.747,5.684,second better,4.762
+unit_total,ecuador,all,interior,21,DT - B1,28.72,10.46,18.26,7.519,43.39,2.745,1.591,5.396,second better,4.762
+unit_total,ecuador,all,interior,21,DNT - B1,30.25,10.46,19.79,8.655,42.99,2.891,1.7,5.833,second better,4.762
+unit_total,ecuador,all,interior,21,B1 - B0,10.46,13.73,-3.267,-7.104,3.451,0.762,0.5279,1.411,not distinguishable,66.67
+unit_total,ecuador,all,interior,21,ST - B0,10.26,13.73,-3.474,-10.48,6.688,0.7469,0.4575,1.659,not distinguishable,52.38
+unit_total,ecuador,all,interior,21,ST - S,10.26,14.86,-4.605,-5.598,-2.695,0.6901,0.6029,0.8386,first better,85.71
+unit_total,mexico,all,interior,32,S - N,13.8,13.83,-0.03479,-4.638,3.142,0.9975,0.7242,1.267,not distinguishable,43.75
+unit_total,mexico,all,interior,32,D - N,27.96,13.83,14.12,8.198,24.61,2.021,1.49,3.059,second better,18.75
+unit_total,mexico,all,interior,32,DN - N,29.22,13.83,15.39,7.337,21.79,2.112,1.489,2.817,second better,18.75
+unit_total,mexico,all,interior,32,D - S,27.96,13.8,14.16,8.745,24.48,2.026,1.581,3.092,second better,21.88
+unit_total,mexico,all,interior,32,DN - S,29.22,13.8,15.42,8.684,21.55,2.118,1.63,2.771,second better,15.62
+unit_total,mexico,all,interior,32,DN - D,29.22,27.96,1.264,-10.18,7.644,1.045,0.6994,1.303,not distinguishable,59.38
+unit_total,mexico,all,interior,32,B1 - ST,14.48,9.185,5.293,1.996,9.601,1.576,1.169,2.157,second better,37.5
+unit_total,mexico,all,interior,32,DT - ST,29.74,9.185,20.55,13.79,27.05,3.238,2.254,4.319,second better,9.375
+unit_total,mexico,all,interior,32,DNT - ST,28.1,9.185,18.92,9.808,24.16,3.06,1.919,4.111,second better,12.5
+unit_total,mexico,all,interior,32,DT - B1,29.74,14.48,15.26,6.754,22.14,2.054,1.377,2.646,second better,31.25
+unit_total,mexico,all,interior,32,DNT - B1,28.1,14.48,13.63,4.106,18.83,1.941,1.243,2.42,second better,25
+unit_total,mexico,all,interior,32,B1 - B0,14.48,25.42,-10.94,-13.97,-5.05,0.5696,0.4904,0.7597,first better,78.12
+unit_total,mexico,all,interior,32,ST - B0,9.185,25.42,-16.23,-20.19,-9.406,0.3614,0.2775,0.544,first better,84.38
+unit_total,mexico,all,interior,32,ST - S,9.185,13.8,-4.613,-7.054,-0.6762,0.6657,0.5225,0.9386,first better,56.25
+unit_total,us,all,interior,48,S - N,5.779,5.561,0.2173,-0.5937,0.7229,1.039,0.907,1.139,not distinguishable,52.08
+unit_total,us,all,interior,48,D - N,50.35,5.561,44.79,37.91,55.56,9.054,6.871,11.55,second better,0
+unit_total,us,all,interior,48,DN - N,51.12,5.561,45.56,31.77,54.09,9.192,6.322,11.16,second better,2.083
+unit_total,us,all,interior,48,D - S,50.35,5.779,44.57,37.79,55.48,8.713,6.876,11.41,second better,0
+unit_total,us,all,interior,48,DN - S,51.12,5.779,45.34,31.76,54.29,8.847,6.31,10.88,second better,2.083
+unit_total,us,all,interior,48,DN - D,51.12,50.35,0.771,-15,10.13,1.015,0.737,1.216,not distinguishable,60.42
+unit_total,us,all,interior,48,B1 - ST,8.382,5.155,3.226,0.8879,5.458,1.626,1.145,2.251,second better,41.67
+unit_total,us,all,interior,48,DT - ST,63.37,5.155,58.21,45.87,69.92,12.29,9.142,16.05,second better,2.083
+unit_total,us,all,interior,48,DNT - ST,42.75,5.155,37.6,30.79,46.24,8.293,6.309,11.18,second better,8.333
+unit_total,us,all,interior,48,DT - B1,63.37,8.382,54.99,42.37,66.97,7.56,5.633,10.01,second better,0
+unit_total,us,all,interior,48,DNT - B1,42.75,8.382,34.37,27.2,43.45,5.101,3.814,6.999,second better,10.42
+unit_total,us,all,interior,48,B1 - B0,8.382,10.29,-1.905,-4.056,-0.1306,0.8148,0.6474,0.9865,first better,66.67
+unit_total,us,all,interior,48,ST - B0,5.155,10.29,-5.132,-8.026,-2.688,0.5011,0.3525,0.6921,first better,72.92
+unit_total,us,all,interior,48,ST - S,5.155,5.779,-0.6233,-1.513,0.51,0.8921,0.7464,1.094,not distinguishable,68.75
+unit_total,mean of countries,15-44,backcast,123,S - N,17.35,16.28,1.064,-4.009,5.935,0.9934,0.7632,1.338,not distinguishable,NA
+unit_total,mean of countries,15-44,backcast,123,D - N,45.45,16.28,29.16,21.45,37.25,2.742,2.113,3.832,second better,NA
+unit_total,mean of countries,15-44,backcast,123,DN - N,48.89,16.28,32.6,24.34,45.29,2.876,2.198,4.039,second better,NA
+unit_total,mean of countries,15-44,backcast,123,D - S,45.45,17.35,28.1,20.13,35.73,2.76,2.077,3.628,second better,NA
+unit_total,mean of countries,15-44,backcast,123,DN - S,48.89,17.35,31.54,23.55,45.02,2.895,2.201,3.93,second better,NA
+unit_total,mean of countries,15-44,backcast,123,DN - D,48.89,45.45,3.441,-3.867,17.83,1.049,0.8536,1.32,not distinguishable,NA
+unit_total,mean of countries,15-44,backcast,123,B1 - ST,13.88,16.55,-2.668,-7.102,2.06,0.9064,0.65,1.203,not distinguishable,NA
+unit_total,mean of countries,15-44,backcast,123,DT - ST,48.32,16.55,31.77,23.19,51.19,3.048,2.395,4.199,second better,NA
+unit_total,mean of countries,15-44,backcast,123,DNT - ST,40.55,16.55,24,16.94,43.16,2.447,1.883,3.311,second better,NA
+unit_total,mean of countries,15-44,backcast,123,DT - B1,48.32,13.88,34.43,25.84,53.77,3.363,2.564,4.946,second better,NA
+unit_total,mean of countries,15-44,backcast,123,DNT - B1,40.55,13.88,26.66,19.11,46.44,2.7,2.026,3.857,second better,NA
+unit_total,mean of countries,15-44,backcast,123,B1 - B0,13.88,17.88,-4.001,-7.644,-0.5056,0.8093,0.6035,1.004,first better,NA
+unit_total,mean of countries,15-44,backcast,123,ST - B0,16.55,17.88,-1.333,-6.71,3.551,0.8928,0.6414,1.193,not distinguishable,NA
+unit_total,mean of countries,15-44,backcast,123,ST - S,16.55,17.35,-0.799,-4.12,3.856,0.9701,0.7646,1.3,not distinguishable,NA
+unit_year,mean of countries,15-44,backcast,123,S - N,21.62,20.45,1.168,-1.864,4.112,1.03,0.9173,1.164,not distinguishable,NA
+unit_year,mean of countries,15-44,backcast,123,D - N,72.63,20.45,52.18,47.48,56.87,3.467,2.997,3.969,second better,NA
+unit_year,mean of countries,15-44,backcast,123,DN - N,65.27,20.45,44.82,38.96,50.23,3.016,2.577,3.45,second better,NA
+unit_year,mean of countries,15-44,backcast,123,D - S,72.63,21.62,51.01,46.89,55.4,3.367,2.982,3.787,second better,NA
+unit_year,mean of countries,15-44,backcast,123,DN - S,65.27,21.62,43.65,38.06,48.66,2.929,2.552,3.299,second better,NA
+unit_year,mean of countries,15-44,backcast,123,DN - D,65.27,72.63,-7.362,-11.81,-2.878,0.8699,0.7942,0.9379,first better,NA
+unit_year,mean of countries,15-44,backcast,123,B1 - ST,19.24,19.24,0.00288,-2.324,2.062,1.036,0.904,1.152,not distinguishable,NA
+unit_year,mean of countries,15-44,backcast,123,DT - ST,72.81,19.24,53.57,48.88,58.28,3.831,3.367,4.273,second better,NA
+unit_year,mean of countries,15-44,backcast,123,DNT - ST,57.71,19.24,38.47,31.76,44.64,2.885,2.484,3.207,second better,NA
+unit_year,mean of countries,15-44,backcast,123,DT - B1,72.81,19.24,53.57,49.25,58.21,3.697,3.298,4.222,second better,NA
+unit_year,mean of countries,15-44,backcast,123,DNT - B1,57.71,19.24,38.46,32.14,44.52,2.784,2.464,3.148,second better,NA
+unit_year,mean of countries,15-44,backcast,123,B1 - B0,19.24,21.39,-2.144,-4.383,-0.02421,0.9038,0.8104,1,first better,NA
+unit_year,mean of countries,15-44,backcast,123,ST - B0,19.24,21.39,-2.147,-4.886,0.7835,0.8721,0.7739,1.012,not distinguishable,NA
+unit_year,mean of countries,15-44,backcast,123,ST - S,19.24,21.62,-2.38,-4.403,-0.1646,0.8943,0.8095,1.002,first better,NA
+unit_total,mean of countries,all,backcast,142,S - N,23.38,20.35,3.033,-3.14,12.66,1.2,0.8918,1.535,not distinguishable,NA
+unit_total,mean of countries,all,backcast,142,D - N,274.5,20.35,254.2,208.7,367,4.011,2.932,5.172,second better,NA
+unit_total,mean of countries,all,backcast,142,DN - N,65.28,20.35,44.94,25.59,66.29,2.145,1.556,2.764,second better,NA
+unit_total,mean of countries,all,backcast,142,D - S,274.5,23.38,251.2,205.1,364.2,3.341,2.498,4.57,second better,NA
+unit_total,mean of countries,all,backcast,142,DN - S,65.28,23.38,41.9,22.79,63.03,1.787,1.333,2.432,second better,NA
+unit_total,mean of countries,all,backcast,142,DN - D,65.28,274.5,-209.3,-312.2,-167.9,0.5348,0.3978,0.7075,first better,NA
+unit_total,mean of countries,all,backcast,142,B1 - ST,18.25,19.99,-1.74,-9.373,4.357,0.9232,0.5916,1.288,not distinguishable,NA
+unit_total,mean of countries,all,backcast,142,DT - ST,31.71,19.99,11.72,4.532,26.58,1.397,1.044,2.122,second better,NA
+unit_total,mean of countries,all,backcast,142,DNT - ST,40.16,19.99,20.17,11.33,34.63,1.605,1.162,2.322,second better,NA
+unit_total,mean of countries,all,backcast,142,DT - B1,31.71,18.25,13.46,6.798,29.06,1.513,1.165,2.396,second better,NA
+unit_total,mean of countries,all,backcast,142,DNT - B1,40.16,18.25,21.91,13.97,36.86,1.739,1.356,2.657,second better,NA
+unit_total,mean of countries,all,backcast,142,B1 - B0,18.25,24.06,-5.809,-9.877,-2.393,0.7377,0.5216,0.8807,first better,NA
+unit_total,mean of countries,all,backcast,142,ST - B0,19.99,24.06,-4.069,-10.37,3.708,0.7991,0.5742,1.107,not distinguishable,NA
+unit_total,mean of countries,all,backcast,142,ST - S,19.99,23.38,-3.389,-10.58,1.63,0.8331,0.6327,1.095,not distinguishable,NA
+unit_year,mean of countries,all,backcast,142,S - N,27.21,26.02,1.191,-2.859,5.99,1.031,0.8985,1.192,not distinguishable,NA
+unit_year,mean of countries,all,backcast,142,D - N,297.1,26.02,271,228.4,326.9,3.879,3.326,4.646,second better,NA
+unit_year,mean of countries,all,backcast,142,DN - N,65.97,26.02,39.95,31.88,55.93,2.148,1.831,2.567,second better,NA
+unit_year,mean of countries,all,backcast,142,D - S,297.1,27.21,269.9,228.3,324.3,3.762,3.215,4.485,second better,NA
+unit_year,mean of countries,all,backcast,142,DN - S,65.97,27.21,38.76,30.16,54.18,2.083,1.764,2.483,second better,NA
+unit_year,mean of countries,all,backcast,142,DN - D,65.97,297.1,-231.1,-276.7,-192.7,0.5536,0.4949,0.6132,first better,NA
+unit_year,mean of countries,all,backcast,142,B1 - ST,20.45,23.77,-3.321,-7.641,0.4704,0.8936,0.7616,1.053,not distinguishable,NA
+unit_year,mean of countries,all,backcast,142,DT - ST,45.06,23.77,21.3,16.77,26.75,1.761,1.522,2.072,second better,NA
+unit_year,mean of countries,all,backcast,142,DNT - ST,58.41,23.77,34.65,29.78,38.24,2.18,1.904,2.472,second better,NA
+unit_year,mean of countries,all,backcast,142,DT - B1,45.06,20.45,24.62,20.48,30.11,1.97,1.699,2.298,second better,NA
+unit_year,mean of countries,all,backcast,142,DNT - B1,58.41,20.45,37.97,33.26,41.34,2.44,2.134,2.747,second better,NA
+unit_year,mean of countries,all,backcast,142,B1 - B0,20.45,26.63,-6.182,-9.149,-3.682,0.7822,0.7022,0.8736,first better,NA
+unit_year,mean of countries,all,backcast,142,ST - B0,23.77,26.63,-2.862,-7.284,1.917,0.8754,0.7336,1.038,not distinguishable,NA
+unit_year,mean of countries,all,backcast,142,ST - S,23.77,27.21,-3.445,-7.085,-0.2052,0.8515,0.7412,0.9633,first better,NA
+unit_total,mean of countries,15-44,common block,123,S - N,9.547,11.71,-2.163,-5.478,0.3635,0.8382,0.5858,1.024,not distinguishable,NA
+unit_total,mean of countries,15-44,common block,123,D - N,26.11,11.71,14.4,9.226,24.24,1.993,1.496,2.741,second better,NA
+unit_total,mean of countries,15-44,common block,123,DN - N,27.13,11.71,15.42,5.358,32.84,2.106,1.268,3.017,second better,NA
+unit_total,mean of countries,15-44,common block,123,D - S,26.11,9.547,16.56,11.68,27.24,2.378,1.807,3.738,second better,NA
+unit_total,mean of countries,15-44,common block,123,DN - S,27.13,9.547,17.58,7.4,35.28,2.513,1.517,3.958,second better,NA
+unit_total,mean of countries,15-44,common block,123,DN - D,27.13,26.11,1.022,-7.489,11.33,1.057,0.7063,1.299,not distinguishable,NA
+unit_total,mean of countries,15-44,common block,123,B1 - ST,10.86,8.257,2.6,-0.3866,8.069,1.459,1.163,2.457,not distinguishable,NA
+unit_total,mean of countries,15-44,common block,123,DT - ST,29.98,8.257,21.72,11.51,47.33,2.619,1.784,4.333,second better,NA
+unit_total,mean of countries,15-44,common block,123,DNT - ST,24.49,8.257,16.23,7.403,36.14,2.365,1.504,4.029,second better,NA
+unit_total,mean of countries,15-44,common block,123,DT - B1,29.98,10.86,19.12,7.464,44.37,1.794,1.05,2.57,second better,NA
+unit_total,mean of countries,15-44,common block,123,DNT - B1,24.49,10.86,13.63,3.416,32.77,1.62,0.9139,2.395,second better,NA
+unit_total,mean of countries,15-44,common block,123,B1 - B0,10.86,15.02,-4.16,-6.93,-1.303,0.7236,0.6162,0.8974,first better,NA
+unit_total,mean of countries,15-44,common block,123,ST - B0,8.257,15.02,-6.76,-12.04,-3.171,0.4959,0.3032,0.6434,first better,NA
+unit_total,mean of countries,15-44,common block,123,ST - S,8.257,9.547,-1.29,-3.048,0.709,0.8667,0.6901,1.024,not distinguishable,NA
+unit_year,mean of countries,15-44,common block,123,S - N,13.71,16.33,-2.612,-4.843,-0.8415,0.8408,0.7391,0.9291,first better,NA
+unit_year,mean of countries,15-44,common block,123,D - N,47.83,16.33,31.5,24.48,37.13,2.337,1.983,2.68,second better,NA
+unit_year,mean of countries,15-44,common block,123,DN - N,42.41,16.33,26.08,19.45,34.83,2.173,1.862,2.596,second better,NA
+unit_year,mean of countries,15-44,common block,123,D - S,47.83,13.71,34.11,27.67,39.39,2.779,2.41,3.208,second better,NA
+unit_year,mean of countries,15-44,common block,123,DN - S,42.41,13.71,28.69,22.83,36.96,2.584,2.293,3.035,second better,NA
+unit_year,mean of countries,15-44,common block,123,DN - D,42.41,47.83,-5.417,-8.783,0.8321,0.9297,0.8592,1.045,not distinguishable,NA
+unit_year,mean of countries,15-44,common block,123,B1 - ST,16.43,11.57,4.855,2.83,7.421,1.546,1.339,1.796,second better,NA
+unit_year,mean of countries,15-44,common block,123,DT - ST,51.67,11.57,40.09,34.39,43.71,3.288,2.909,3.778,second better,NA
+unit_year,mean of countries,15-44,common block,123,DNT - ST,41,11.57,29.43,23.9,36,2.863,2.524,3.295,second better,NA
+unit_year,mean of countries,15-44,common block,123,DT - B1,51.67,16.43,35.24,29.5,38.68,2.127,1.799,2.503,second better,NA
+unit_year,mean of countries,15-44,common block,123,DNT - B1,41,16.43,24.57,18.73,30.81,1.852,1.57,2.176,second better,NA
+unit_year,mean of countries,15-44,common block,123,B1 - B0,16.43,20.59,-4.157,-6.351,-1.872,0.7977,0.7054,0.9038,first better,NA
+unit_year,mean of countries,15-44,common block,123,ST - B0,11.57,20.59,-9.013,-12.48,-6.171,0.516,0.4362,0.6078,first better,NA
+unit_year,mean of countries,15-44,common block,123,ST - S,11.57,13.71,-2.141,-3.373,-0.9653,0.832,0.7602,0.911,first better,NA
+unit_total,mean of countries,all,common block,142,S - N,9.199,11.92,-2.72,-5.958,0.245,0.7822,0.6394,1.018,not distinguishable,NA
+unit_total,mean of countries,all,common block,142,D - N,35.23,11.92,23.31,15.72,31.84,2.049,1.531,3.254,second better,NA
+unit_total,mean of countries,all,common block,142,DN - N,30.84,11.92,18.92,11.35,29.22,1.833,1.337,2.898,second better,NA
+unit_total,mean of countries,all,common block,142,D - S,35.23,9.199,26.03,19.05,34.16,2.619,2.019,3.904,second better,NA
+unit_total,mean of countries,all,common block,142,DN - S,30.84,9.199,21.64,14.69,31.2,2.343,1.747,3.378,second better,NA
+unit_total,mean of countries,all,common block,142,DN - D,30.84,35.23,-4.393,-14.58,7.286,0.8947,0.6529,1.164,not distinguishable,NA
+unit_total,mean of countries,all,common block,142,B1 - ST,13.3,6.609,6.688,1.828,10.32,2.166,1.47,2.983,second better,NA
+unit_total,mean of countries,all,common block,142,DT - ST,45.2,6.609,38.6,28.27,57.88,4.802,3.159,7.177,second better,NA
+unit_total,mean of countries,all,common block,142,DNT - ST,26.54,6.609,19.93,12.3,29.85,3.052,2.037,4.361,second better,NA
+unit_total,mean of countries,all,common block,142,DT - B1,45.2,13.3,31.91,21.91,52.38,2.217,1.585,3.287,second better,NA
+unit_total,mean of countries,all,common block,142,DNT - B1,26.54,13.3,13.25,6.045,23.78,1.409,1.022,1.983,second better,NA
+unit_total,mean of countries,all,common block,142,B1 - B0,13.3,22.42,-9.124,-11.9,-4.283,0.609,0.5252,0.7808,first better,NA
+unit_total,mean of countries,all,common block,142,ST - B0,6.609,22.42,-15.81,-19.56,-8.603,0.2811,0.2146,0.4503,first better,NA
+unit_total,mean of countries,all,common block,142,ST - S,6.609,9.199,-2.59,-3.553,-0.1068,0.6943,0.5724,0.919,first better,NA
+unit_year,mean of countries,all,common block,142,S - N,13.99,15.8,-1.816,-3.848,-0.3019,0.8912,0.7804,0.9673,first better,NA
+unit_year,mean of countries,all,common block,142,D - N,53.97,15.8,38.17,33.58,42.63,2.77,2.298,3.253,second better,NA
+unit_year,mean of countries,all,common block,142,DN - N,48.66,15.8,32.86,28.28,35.93,2.386,1.968,2.805,second better,NA
+unit_year,mean of countries,all,common block,142,D - S,53.97,13.99,39.98,35.94,44.44,3.109,2.678,3.664,second better,NA
+unit_year,mean of countries,all,common block,142,DN - S,48.66,13.99,34.67,30.89,37.5,2.677,2.319,3.101,second better,NA
+unit_year,mean of countries,all,common block,142,DN - D,48.66,53.97,-5.31,-10.43,-1.984,0.8612,0.7728,0.9473,first better,NA
+unit_year,mean of countries,all,common block,142,B1 - ST,17.98,11.18,6.797,4.221,9.848,1.808,1.534,2.151,second better,NA
+unit_year,mean of countries,all,common block,142,DT - ST,55.24,11.18,44.06,40.35,48.68,4.244,3.647,4.901,second better,NA
+unit_year,mean of countries,all,common block,142,DNT - ST,45.73,11.18,34.54,29.59,37.94,3.275,2.86,3.762,second better,NA
+unit_year,mean of countries,all,common block,142,DT - B1,55.24,17.98,37.26,33.1,42.09,2.347,1.959,2.735,second better,NA
+unit_year,mean of countries,all,common block,142,DNT - B1,45.73,17.98,27.75,22.05,31.38,1.811,1.532,2.123,second better,NA
+unit_year,mean of countries,all,common block,142,B1 - B0,17.98,25.83,-7.846,-10.24,-4.774,0.6861,0.6268,0.7808,first better,NA
+unit_year,mean of countries,all,common block,142,ST - B0,11.18,25.83,-14.64,-18.5,-10.26,0.3794,0.3252,0.4663,first better,NA
+unit_year,mean of countries,all,common block,142,ST - S,11.18,13.99,-2.807,-3.918,-1.292,0.7641,0.6996,0.8687,first better,NA
+unit_total,mean of countries,15-44,interior,123,S - N,8.722,9.548,-0.8258,-2.683,0.9879,0.8756,0.7515,1.034,not distinguishable,NA
+unit_total,mean of countries,15-44,interior,123,D - N,28.97,9.548,19.42,15.27,24.45,2.753,2.246,3.233,second better,NA
+unit_total,mean of countries,15-44,interior,123,DN - N,25.42,9.548,15.87,12.94,21.47,2.414,2.07,2.937,second better,NA
+unit_total,mean of countries,15-44,interior,123,D - S,28.97,8.722,20.24,16.21,24.96,3.144,2.542,3.631,second better,NA
+unit_total,mean of countries,15-44,interior,123,DN - S,25.42,8.722,16.7,13.9,21.96,2.757,2.343,3.26,second better,NA
+unit_total,mean of countries,15-44,interior,123,DN - D,25.42,28.97,-3.549,-5.916,0.787,0.8769,0.8036,1.033,not distinguishable,NA
+unit_total,mean of countries,15-44,interior,123,B1 - ST,10.47,7.946,2.524,0.5088,4.584,1.443,1.184,1.727,second better,NA
+unit_total,mean of countries,15-44,interior,123,DT - ST,23.46,7.946,15.51,11.75,21.05,2.781,2.325,3.318,second better,NA
+unit_total,mean of countries,15-44,interior,123,DNT - ST,26.04,7.946,18.1,13.26,23.87,3.05,2.521,3.641,second better,NA
+unit_total,mean of countries,15-44,interior,123,DT - B1,23.46,10.47,12.99,8.77,19.01,1.928,1.582,2.44,second better,NA
+unit_total,mean of countries,15-44,interior,123,DNT - B1,26.04,10.47,15.57,10.4,22.09,2.115,1.707,2.669,second better,NA
+unit_total,mean of countries,15-44,interior,123,B1 - B0,10.47,14.57,-4.1,-6.265,-2.46,0.7417,0.6441,0.8381,first better,NA
+unit_total,mean of countries,15-44,interior,123,ST - B0,7.946,14.57,-6.624,-9.605,-4.294,0.5142,0.4178,0.6303,first better,NA
+unit_total,mean of countries,15-44,interior,123,ST - S,7.946,8.722,-0.7767,-2.154,0.2501,0.8987,0.7813,0.9964,not distinguishable,NA
+unit_year,mean of countries,15-44,interior,123,S - N,12.58,13.43,-0.8491,-1.826,-0.1781,0.9198,0.8642,0.9646,first better,NA
+unit_year,mean of countries,15-44,interior,123,D - N,48.69,13.43,35.25,30.47,40.59,3.249,2.952,3.608,second better,NA
+unit_year,mean of countries,15-44,interior,123,DN - N,45.62,13.43,32.19,26.9,37.59,3.028,2.731,3.368,second better,NA
+unit_year,mean of countries,15-44,interior,123,D - S,48.69,12.58,36.1,31.65,41.39,3.532,3.283,3.906,second better,NA
+unit_year,mean of countries,15-44,interior,123,DN - S,45.62,12.58,33.04,28.11,38.31,3.292,3.03,3.648,second better,NA
+unit_year,mean of countries,15-44,interior,123,DN - D,45.62,48.69,-3.063,-5.543,-1.031,0.9319,0.8797,0.9786,first better,NA
+unit_year,mean of countries,15-44,interior,123,B1 - ST,13.5,10.83,2.675,1.556,3.852,1.341,1.23,1.469,second better,NA
+unit_year,mean of countries,15-44,interior,123,DT - ST,41.06,10.83,30.24,25.24,36.36,3.459,3.116,3.803,second better,NA
+unit_year,mean of countries,15-44,interior,123,DNT - ST,43.05,10.83,32.23,26.78,38.4,3.603,3.221,3.999,second better,NA
+unit_year,mean of countries,15-44,interior,123,DT - B1,41.06,13.5,27.56,22.8,33.45,2.58,2.317,2.851,second better,NA
+unit_year,mean of countries,15-44,interior,123,DNT - B1,43.05,13.5,29.55,24.29,35.44,2.687,2.398,2.986,second better,NA
+unit_year,mean of countries,15-44,interior,123,B1 - B0,13.5,17.1,-3.603,-5.282,-2.429,0.7978,0.73,0.8582,first better,NA
+unit_year,mean of countries,15-44,interior,123,ST - B0,10.83,17.1,-6.278,-8.358,-4.632,0.5951,0.5294,0.6574,first better,NA
+unit_year,mean of countries,15-44,interior,123,ST - S,10.83,12.58,-1.758,-2.218,-0.879,0.8689,0.831,0.9233,first better,NA
+unit_total,mean of countries,all,interior,142,S - N,9.905,12.83,-2.921,-4.36,0.1718,0.7868,0.6688,0.9773,not distinguishable,NA
+unit_total,mean of countries,all,interior,142,D - N,31.56,12.83,18.73,16.05,26.63,2.16,1.918,2.723,second better,NA
+unit_total,mean of countries,all,interior,142,DN - N,29.32,12.83,16.49,12.12,21.71,1.974,1.617,2.601,second better,NA
+unit_total,mean of countries,all,interior,142,D - S,31.56,9.905,21.65,18.59,28.81,2.745,2.335,3.439,second better,NA
+unit_total,mean of countries,all,interior,142,DN - S,29.32,9.905,19.41,14.88,23.29,2.509,2.105,2.997,second better,NA
+unit_total,mean of countries,all,interior,142,DN - D,29.32,31.56,-2.24,-7.958,-0.1044,0.9139,0.7346,1.079,first better,NA
+unit_total,mean of countries,all,interior,142,B1 - ST,10.11,7.173,2.934,0.9005,4.811,1.361,1.089,1.686,second better,NA
+unit_total,mean of countries,all,interior,142,DT - ST,28.65,7.173,21.48,17.61,26.82,3.145,2.508,3.843,second better,NA
+unit_total,mean of countries,all,interior,142,DNT - ST,24.56,7.173,17.39,14.03,22.63,2.977,2.422,3.664,second better,NA
+unit_total,mean of countries,all,interior,142,DT - B1,28.65,10.11,18.54,14.55,24.27,2.311,1.833,2.866,second better,NA
+unit_total,mean of countries,all,interior,142,DNT - B1,24.56,10.11,14.45,10.86,19.89,2.188,1.744,2.762,second better,NA
+unit_total,mean of countries,all,interior,142,B1 - B0,10.11,18.91,-8.807,-10.94,-5.487,0.5249,0.4536,0.6682,first better,NA
+unit_total,mean of countries,all,interior,142,ST - B0,7.173,18.91,-11.74,-14.07,-7.964,0.3857,0.3207,0.514,first better,NA
+unit_total,mean of countries,all,interior,142,ST - S,7.173,9.905,-2.732,-3.31,-1.635,0.7441,0.6863,0.8507,first better,NA
+unit_year,mean of countries,all,interior,142,S - N,12.9,14.98,-2.08,-3.299,-0.848,0.8417,0.7774,0.909,first better,NA
+unit_year,mean of countries,all,interior,142,D - N,52.71,14.98,37.73,33.16,41.28,2.87,2.558,3.156,second better,NA
+unit_year,mean of countries,all,interior,142,DN - N,50.11,14.98,35.13,30.35,38.87,2.666,2.339,3.002,second better,NA
+unit_year,mean of countries,all,interior,142,D - S,52.71,12.9,39.81,35.52,43.05,3.41,3.107,3.673,second better,NA
+unit_year,mean of countries,all,interior,142,DN - S,50.11,12.9,37.21,32.67,40.69,3.168,2.872,3.43,second better,NA
+unit_year,mean of countries,all,interior,142,DN - D,50.11,52.71,-2.606,-4.312,-0.7203,0.9289,0.8832,0.9775,first better,NA
+unit_year,mean of countries,all,interior,142,B1 - ST,14.07,11.15,2.916,1.841,4.435,1.312,1.217,1.448,second better,NA
+unit_year,mean of countries,all,interior,142,DT - ST,48.76,11.15,37.6,33.42,43.15,3.622,3.298,4.017,second better,NA
+unit_year,mean of countries,all,interior,142,DNT - ST,48.16,11.15,37.01,31.74,41.54,3.542,3.184,3.872,second better,NA
+unit_year,mean of countries,all,interior,142,DT - B1,48.76,14.07,34.69,30.6,39.88,2.761,2.5,3.013,second better,NA
+unit_year,mean of countries,all,interior,142,DNT - B1,48.16,14.07,34.09,28.8,38.2,2.7,2.409,2.915,second better,NA
+unit_year,mean of countries,all,interior,142,B1 - B0,14.07,20.36,-6.292,-8.144,-4.97,0.6741,0.6203,0.7299,first better,NA
+unit_year,mean of countries,all,interior,142,ST - B0,11.15,20.36,-9.208,-11.6,-7.667,0.5139,0.4585,0.5636,first better,NA
+unit_year,mean of countries,all,interior,142,ST - S,11.15,12.9,-1.745,-2.628,-1.254,0.8562,0.8063,0.8939,first better,NA

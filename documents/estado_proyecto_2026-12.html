@@ -232,13 +232,12 @@ subregistro</td>
 <td>2. Homicidios de Colombia, 1915–2019</td>
 <td>Prototipo que corre completo; usa la edad desde el 29 de
 diciembre</td>
-<td>Corregir los intervalos; resolver 1966–1978; 1950 por
-departamento</td>
+<td>Resolver 1966–1978; 1950 por departamento</td>
 </tr>
 <tr class="odd">
 <td>3. Validación en América</td>
-<td>Terminada en lo esencial</td>
-<td>Intervalos hacia atrás; prueba totalmente fuera de muestra</td>
+<td>Terminada en lo esencial, ya fuera de muestra</td>
+<td>Comparar con métodos publicados; quitar el sesgo hacia atrás</td>
 </tr>
 <tr class="even">
 <td>4. España, 1926–1950</td>
@@ -459,10 +458,11 @@ Norte de Santander (1974–1975), el modelo, sin ver esos datos, queda
 entre 17 % por debajo y 7 % por encima. El reparto entre los demás
 depende sobre todo de la Policía, cuya serie cae 37 % en 1969 sin que lo
 hagan las estadísticas vitales.</li>
-<li><strong>Los intervalos son demasiado estrechos en dos
-periodos.</strong> Fuera de muestra, los del 90 % cubren 80 % en
-1979–1984 y 65 % en 1946–1953. En 1915–1922, sin homicidios anteriores,
-falta aplicar la corrección de la validación internacional.</li>
+<li><strong>Los intervalos ya están corregidos, menos en
+1946–1953.</strong> Desde el 29 de diciembre se amplían en los años sin
+conteo. Fuera de muestra, los del 90 % cubren 93 % en 1979–1984 (antes
+80 %) y 73 % en 1946–1953 (antes 65 %), donde el modelo estima de
+más.</li>
 <li><strong>El arranque de La Violencia sale aplanado:</strong> 1949
 queda 15 % por debajo de los anuarios y se lee como error en Santander y
 Valle. El total nacional de 1950, ya incluido, no lo resuelve: falta el
@@ -529,8 +529,8 @@ los años vecinos. Ese modelo ganó menos con la edad: de 21 % a 18 % en
 <li><del>Añadir la razón de sexos de 15–44 años al modelo 65</del>.
 Hecho. Confirma que el salto de la Policía en 1969 no es una caída de
 los homicidios.</li>
-<li><strong>Calibrar los intervalos hacia atrás</strong> con lo
-aprendido en la validación internacional.</li>
+<li><del>Corregir los intervalos con lo aprendido en la validación
+internacional</del>. Hecho el 29 de diciembre.</li>
 <li><strong>Recuperar 1943–1945</strong> como tope: homicidios,
 suicidios y accidentes, sin los menores de un mes (4.623 en 1944 y 4.564
 en 1943).</li>
@@ -544,23 +544,25 @@ en América</h1>
 <p>Validación por estado o departamento en Brasil (1979–2020), México
 (1990–2024), Estados Unidos (1968–2019), Ecuador (1990–2024) y Colombia
 (1979–2019).</p>
+<p>Desde el 29 de diciembre las cifras son del todo fuera de muestra y
+las diferencias entre métodos llevan intervalo.</p>
 <ul>
-<li>En Colombia, la razón de sexos baja el error de 18 % a 8 % en años
-intermedios y de 35 % a 18 % hacia atrás.</li>
-<li>Ayuda cuando la violencia supera más o menos entre 5 % y 10 % de las
-muertes. Por debajo aporta poco.</li>
-<li>Si no se conoce el total nacional, el modelo principal gana o empata
-casi siempre.</li>
+<li>En Colombia, la razón de sexos baja el error de 18 % a 9 % en años
+intermedios y de 36 % a 21 % hacia atrás.</li>
+<li>En los demás países solo ayuda con claridad en las edades 15–44 de
+Brasil y México. Con todas las edades, donde la violencia pesa poco, no
+se ve una mejora clara.</li>
+<li>El modelo principal gana o empata casi siempre. Las excepciones
+claras son Ecuador hacia atrás, donde gana la regresión, y Colombia
+hacia atrás en totales de varios años, donde gana el estimador directo
+con tendencia.</li>
+<li>Los intervalos hacia atrás ya tienen corrección (sección 6.10 del
+informe), y se evaluaron los cambios de un año a otro.</li>
 </ul>
 <h2 id="qué-falta-2">Qué falta</h2>
 <ul>
-<li><strong>Calibrar los intervalos hacia atrás:</strong> los del 90 %
-cubren entre 64 % y 88 %.</li>
-<li><strong>Hacer la prueba totalmente fuera de muestra:</strong> hoy
-los parámetros se estiman con todos los datos, incluidos los
-ocultos.</li>
-<li><strong>Evaluar los cambios de un año a otro</strong>, además del
-nivel.</li>
+<li><strong>Reducir la sobrestimación hacia atrás:</strong> 29 % en
+Colombia, 26 % en Brasil y 39 % en Ecuador con todas las edades.</li>
 <li><strong>Permitir que cambie la razón de sexos no violenta</strong>
 con la estructura por edad.</li>
 <li><strong>Probar el método en Colombia en 2020 y 2021</strong>, con
@@ -569,8 +571,9 @@ violencia y COVID a la vez. Las defunciones ya están en la base.</li>
 (Kobak y otros; Salomon y Murray; GBD) y hacer una búsqueda
 bibliográfica sistemática.</li>
 </ul>
-<p>Todo esto se puede hacer con los datos disponibles. Los dos primeros
-puntos son los que más probablemente pediría un revisor.</p>
+<p>Todo esto se puede hacer con los datos disponibles. La comparación
+con los métodos publicados es lo que más probablemente pediría un
+revisor.</p>
 <h1 id="componente-4-españa">5. Componente 4: España</h1>
 <h2 id="qué-está-hecho-3">Qué está hecho</h2>
 <p>El informe está completo. El 28 de diciembre se rehízo el ajuste por
@@ -896,9 +899,10 @@ Colombia</del></td>
 </tr>
 <tr class="even">
 <td>4</td>
-<td>Calibrar los intervalos y hacer la validación fuera de muestra</td>
-<td>Medio</td>
-<td>Necesario para publicar; sirve a Colombia y a América</td>
+<td><del>Corregir los intervalos del modelo 65 y hacer la validación
+fuera de muestra</del></td>
+<td>Hecho</td>
+<td>Terminado el 29 de diciembre</td>
 </tr>
 <tr class="odd">
 <td>5</td>
