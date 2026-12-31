@@ -13,11 +13,13 @@
 #                   departments; 85+ folded into 80+ as in the national
 #                   series; deaths of unknown age (1.6 % in 1985, 0.1 % in
 #                   2023) spread within department, year, sex and component
-#   population      DANE: retroprojection 1985-2017 and the 2018 census
-#                   projections 2018-2023, the same file. Not WPP, so the
-#                   departmental rates are not strictly comparable with the
-#                   national series, whose denominator is WPP (the sum of the
-#                   departments is compared with it below)
+#   population      DANE (retroprojection 1985-2017, projections of the 2018
+#                   census 2018-2023, the same file) scaled to WPP 2024 by
+#                   year, sex and age (138): DANE's distribution by department,
+#                   the national population of 42. Until 2026-12-30 it was DANE
+#                   as it is, with 400 thousand people at 80+ in 1985 (WPP
+#                   158): e0 came out 3-4 years over the national one in 1985
+#                   and 1.5-2 in 2019. The file keeps DANE's in pop_dane
 #   under five      UN IGME national m0 and 4m1 (41) times a departmental
 #                   index: the ratio of DANE's departmental to national nmx at
 #                   ages 0 and 1-4 in its abridged life tables 1985-2020
@@ -37,7 +39,11 @@
 #                   departmental values swing by 20-50 points) and held at
 #                   the 2019 value from 2020, where the model reads the
 #                   pandemic's extra deaths as better registration; capped
-#                   at 1. Then CALIBRATED to the national series: the
+#                   at 1. Then moved by HALF ITS GAP (log) WITH A GROWTH
+#                   BALANCE open to migration (136: 1985-1995, 1995-2005,
+#                   2005-2015), the rule of 133 and 137: alone, Adair-Lopez
+#                   gave Narino 0.93 in 1985, against the lowest of the country
+#                   in the balances. Then CALIBRATED to the national series: the
 #                   departmental omissions (1/c - 1) are scaled by k(year,
 #                   sex) so that the sum of the corrected non-violent deaths
 #                   at 5+ equals the national corrected deaths of 42; the
@@ -63,7 +69,11 @@
 #                   1985 nationally and the police jurisdictions are not
 #                   departments, so no other crisis deaths enter
 #
+# run after 33, 42, 51, 67 and 136; then 52, 62 and 137. With an argument (0 or
+# 1, weight of the balance) it only writes the sensitivity table.
+#
 # output: output/tables/dept_mortality_adjusted_components_1985-2023.csv
+#         output/tables/dept_adjusted_sensitivity_balance_<0,1>.csv
 #         output/tables/dept_mortality_adjusted_summary.csv
 #         output/tables/dept_completeness_applied_1985-2023.csv
 #         output/tables/dept_vs_national_adjusted_deaths.csv
@@ -74,7 +84,12 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 source("code/00_setup.R")
 source("code/48_violent_rule.R")
+source("code/138_population_to_wpp.R")
 library(arrow)
+# optional argument: weight of the growth balance in the completeness (0.5). with
+# any other value only output/tables/dept_adjusted_sensitivity_balance_<w>.csv is written
+arg <- commandArgs(TRUE)
+w_balance <- if (length(arg)) as.numeric(arg[1]) else 0.5
 dir.create("figures/07_departments", showWarnings = FALSE)
 
 years <- 1985:2023
@@ -102,6 +117,7 @@ comp <- raw |>
   filter(!is.na(age)) |> select(-pop) |>
   left_join(raw |> filter(!is.na(age)) |> select(cod, year, sex, age, pop), by = c("cod", "year", "sex", "age")) |>
   mutate(registered = natural + other_external + violent)
+comp <- comp |> rename(pop_dane = pop) |> mutate(pop = pop_dane) |> pop_to_wpp()   # 138: same factor for every department
 stopifnot(nrow(comp) == 29 * length(years) * 2 * 18, !anyNA(comp$pop), all(comp$pop > 0))
 cat(sprintf("registered deaths 1985-2023, sum of departments: %s (parquet all ages: %s)\n",
             format(round(sum(comp$registered)), big.mark = ","),
@@ -120,6 +136,15 @@ cc <- c_raw |>
     fit <- gam(y ~ s(year, k = 8, bs = "ps"), data = d |> filter(year <= last_smooth) |> mutate(y = qlogis(pmin(c_annual, 0.995))), method = "REML")
     d |> mutate(c_model = plogis(as.numeric(predict(fit, newdata = tibble(year = pmin(year, last_smooth))))), c_model = pmin(c_model, 1))
   }) |> ungroup()
+# second measure: growth balance open to migration (136). the log of the
+# completeness moves by half the gap between both, by department, straight line
+# between the middle of the three periods and constant outside them; the five
+# small units take the mean of their three gaps
+gap <- read_csv("output/tables/dept_growth_balance_open_1985-2015.csv", show_col_types = FALSE) |> distinct(cod, mid, small, gap_unit) |>
+  mutate(gap_unit = if_else(small, mean(gap_unit), gap_unit), .by = cod)
+stopifnot(setequal(gap$cod, names_tab$cod), nrow(gap) == 29 * 3)
+shift <- gap |> arrange(cod, mid) |> reframe(year = years, shift = w_balance * approx(mid, gap_unit, years, rule = 2)$y, .by = cod)
+cc <- cc |> left_join(shift, by = c("cod", "year")) |> mutate(c_adair = c_model, c_model = pmin(c_adair * exp(shift), 0.995))
 # calibration to the national series: the departmental omissions (1/c - 1) are
 # scaled by k(year, sex) so that the sum of the corrected non-violent deaths at
 # 5+ equals the national corrected deaths of 42 (registered / national
@@ -136,7 +161,7 @@ kk <- comp |> filter(age >= 5) |> summarise(R = sum(natural + other_external), .
   inner_join(nat_ctrl, by = c("year", "sex")) |>
   mutate(k = pmax((N - R) / omit, 0))
 cc <- cc |> inner_join(kk |> select(year, sex, k), by = c("year", "sex")) |> mutate(c = 1 / (1 + k * (1 / c_model - 1)))
-write_csv(cc |> left_join(names_tab, by = "cod") |> select(cod, unit, year, sex, completeness_annual = c_annual, completeness_model = c_model, k, completeness = c),
+if (w_balance == 0.5) write_csv(cc |> left_join(names_tab, by = "cod") |> select(cod, unit, year, sex, completeness_annual = c_annual, completeness_adair = c_adair, shift_balance = shift, completeness_model = c_model, k, completeness = c),
           "output/tables/dept_completeness_applied_1985-2023.csv")
 cat("\ncalibration factor k of the departmental omissions (1 = the departmental model already adds up to the national series):\n")
 print(kk |> filter(year %in% c(1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2023)) |> transmute(year, sex, k = round(k, 2)) |> pivot_wider(names_from = sex, values_from = k) |> as.data.frame())
@@ -239,11 +264,11 @@ adj <- d |> group_by(cod, sex) |> group_modify(function(dd, k) fit_unit(dd |> mu
          method_natural = case_when(age < 5 ~ "UN IGME x índice DANE departamental", age >= 65 ~ "modelo relacional 65+",
                                     year <= last_smooth ~ "corregida y suavizada", TRUE ~ "corregida, anual")) |>
   left_join(names_tab, by = "cod") |>
-  select(cod, unit, year, sex, age, pop, registered, mx_natural, mx_other_external, mx_violent, mx_crisis, mx_total, mx_registered,
+  select(cod, unit, year, sex, age, pop, pop_dane, registered, mx_natural, mx_other_external, mx_violent, mx_crisis, mx_total, mx_registered,
          completeness_natural = c, completeness_model = c_model, idx_u5, alpha_old = alpha, method_natural) |>
   arrange(cod, year, sex, age)
 stopifnot(!anyNA(adj$mx_total), all(adj$mx_total > 0), nrow(adj) == nrow(comp))
-write_csv(adj, "output/tables/dept_mortality_adjusted_components_1985-2023.csv")
+if (w_balance == 0.5) write_csv(adj, "output/tables/dept_mortality_adjusted_components_1985-2023.csv")
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # life tables and summaries ====
@@ -273,6 +298,11 @@ summ <- adj |>
   pivot_longer(all_of(unname(series)), names_to = "v", values_to = "mx") |>
   mutate(series = factor(names(series)[match(v, series)], names(series))) |>
   arrange(series, cod, year, sex, age) |> group_by(series, cod, unit, year, sex) |> indicators()
+if (w_balance != 0.5) {
+  write_csv(summ |> filter(series == "Ajustada por componentes") |> mutate(w_balance = w_balance, across(where(is.double), \(v) signif(v, 5))),
+            sprintf("output/tables/dept_adjusted_sensitivity_balance_%g.csv", w_balance))
+  quit(save = "no")
+}
 # DANE's own abridged life tables by period, for comparison
 dane_e0 <- dane_lt |> inner_join(dane_names |> select(cod, unit, area), by = "area") |>
   arrange(cod, mid, sex, age) |> group_by(cod, unit, year = mid, sex) |> rename(mx = nmx) |> indicators() |>
@@ -286,13 +316,13 @@ print(bind_rows(summ |> filter(series != "DANE (tablas abreviadas por quinquenio
         transmute(unit, series = c("Ajustada por componentes" = "ajustada", "Registradas" = "registrada", "DANE (tablas abreviadas por quinquenio)" = "dane")[as.character(series)], e0 = round(e0, 1)) |>
         pivot_wider(names_from = series, values_from = e0) |> mutate(aj_menos_dane = round(ajustada - dane, 1)) |> arrange(ajustada) |> as.data.frame())
 
-# sum of departments against the national adjusted series (WPP population there, DANE here)
+# sum of departments against the national adjusted series (same population since 2026-12-30)
 nat_adj <- read_csv("output/tables/mortality_adjusted_components_1950-2023.csv", show_col_types = FALSE) |>
   filter(year %in% years) |>
   summarise(nat_total = sum(mx_total * pop), nat_natural = sum(mx_natural * pop), nat_violent = sum(mx_violent * pop), nat_pop = sum(pop), .by = c(year, sex))
-cmp <- adj |> summarise(dep_total = sum(mx_total * pop), dep_natural = sum(mx_natural * pop), dep_violent = sum(mx_violent * pop), dep_registered = sum(registered), dep_pop = sum(pop), .by = c(year, sex)) |>
+cmp <- adj |> summarise(dep_total = sum(mx_total * pop), dep_natural = sum(mx_natural * pop), dep_violent = sum(mx_violent * pop), dep_registered = sum(registered), dep_pop_dane = sum(pop_dane), .by = c(year, sex)) |>
   inner_join(nat_adj, by = c("year", "sex")) |>
-  mutate(ratio_total = dep_total / nat_total, ratio_natural = dep_natural / nat_natural, ratio_violent = dep_violent / nat_violent, ratio_pop = dep_pop / nat_pop)
+  mutate(ratio_total = dep_total / nat_total, ratio_natural = dep_natural / nat_natural, ratio_violent = dep_violent / nat_violent, ratio_pop = dep_pop_dane / nat_pop)
 write_csv(cmp, "output/tables/dept_vs_national_adjusted_deaths.csv")
 cat("\nsum of departments / national adjusted series (deaths; population DANE / WPP):\n")
 print(cmp |> filter(year %in% c(1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2023)) |>
@@ -327,7 +357,7 @@ p <- cc |> left_join(names_tab, by = "cod") |> mutate(unit = factor(unit, ord), 
   scale_colour_manual(values = c(Hombres = "#1f5fa6", Mujeres = "#d6641a"), name = NULL) +
   scale_y_continuous(labels = scales::percent, limits = c(0, 1)) + scale_x_continuous(breaks = c(1990, 2010)) +
   labs(x = NULL, y = "Completitud del registro de defunciones no violentas",
-       title = "Completitud aplicada por departamento: Adair-Lopez modelo 1 anual (puntos), suavizada (punteada) y calibrada a la serie nacional (línea)",
+       title = "Completitud aplicada por departamento: Adair-Lopez modelo 1 anual (puntos), promedio con el balance de crecimiento (punteada) y calibrada a la serie nacional (línea)",
        subtitle = "Suavizado sobre 1985-2019 y mantenido desde 2020; la omisión departamental se escala para que la suma de los departamentos iguale la serie nacional") +
   theme_minimal(base_size = 9) + theme(legend.position = "bottom", panel.grid.minor = element_blank())
 ggsave("figures/07_departments/dept_completeness_applied.png", p, width = 14, height = 6, bg = "white", dpi = 150)
@@ -358,7 +388,7 @@ p <- cmp |> select(year, sex, ratio_total, ratio_natural, ratio_violent, ratio_p
   scale_colour_manual(values = c("#1f5fa6", "#7a7a7a", "#d6641a", "#2a9d8f"), name = NULL) +
   labs(x = NULL, y = "Suma de departamentos / serie nacional",
        title = "Suma de los departamentos frente a la serie nacional ajustada",
-       subtitle = "Las tasas departamentales usan la población DANE; la serie nacional, la de WPP 2024") +
+       subtitle = "Las dos series usan la población de WPP 2024; la línea de población compara la del DANE, antes de escalarla") +
   theme_minimal(base_size = 10) + theme(legend.position = "bottom", panel.grid.minor = element_blank())
 ggsave("figures/07_departments/dept_sum_vs_national.png", p, width = 10, height = 4.5, bg = "white", dpi = 150)
 cat("written: output/tables/dept_mortality_adjusted_*.csv, figures/07_departments/\n")
