@@ -1,0 +1,9 @@
+test,value,note,lo90,hi90
+"by name, all 1936-39",0.8045630750548783,sum / counts by name; median log error 0.48,NA,NA
+"by name, all 1936-46",1.061463733594881,sum / counts by name; median log error 0.29,NA,NA
+"by name, without Madrid 1936-39",0.6861822565942306,sum / counts by name; median log error 0.48,NA,NA
+"by name, without Madrid 1936-46",0.8640279942364807,sum / counts by name; median log error 0.27,NA,NA
+women: share of the war,0.9213865520598374,NA,0.7787362534509067,1.0782571598362722
+"age, three groups: share of the war",0.73,NA,0.6499999999999999,0.79
+"age, without soldiers: share of the war",0.467,NA,0.40695000000000003,0.5421000000000001
+"by province, without Madrid: share of the war",0.9031947387431642,NA,NA,NA
