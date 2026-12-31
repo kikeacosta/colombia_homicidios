@@ -301,7 +301,7 @@ Los resultados más novedosos son la separación entre hambre y violencia en la 
 
 ## Qué falta en el informe
 
-1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400. La diferencia está sobre todo en las ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra (sección 4.6). Salas parece contar como de la guerra ejecuciones de posguerra. Hace falta el libro.
+1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400. La diferencia está sobre todo en las ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra (sección 4.6). Salas casi seguro cuenta como de la guerra ejecuciones de posguerra: sin las inscritas en 1940–50, las 108.200 bajan a unas 93.900. Lo que falta sigue sin explicarse y hace falta el libro.
 2. **Acotar más cuánto más mató el hambre a los hombres jóvenes** que a las mujeres. Medido en 1939–1940, subió su mortalidad 1,5 veces más (1,4–1,8). El hambre de 1946 es compatible con ese valor, pero no le pone techo. Es lo que más mueve la cifra de 1940–1942.
 
 ## Mejoras posibles con los datos disponibles
