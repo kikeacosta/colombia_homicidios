@@ -277,7 +277,7 @@ Todo esto se puede hacer con los datos disponibles. La comparación con los mét
 
 ## Qué está hecho
 
-El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). El mismo día, una referencia de 1947–1950 explicó el exceso de hombres de 1943–1946, y la violencia de esos años quedó en 29.000 (sección 6.11 del informe). Con el hambre de 1946 y ese cambio del nivel normal, la violencia de 1940–1942 pasó de 65.000 a 60.000 (sección 6.12). El 31 de diciembre se repartieron por provincia las muertes de guerra inscritas tarde: diez provincias reúnen el 65 % (sección 4.6).
+El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). El mismo día, una referencia de 1947–1950 explicó el exceso de hombres de 1943–1946, y la violencia de esos años quedó en 29.000 (sección 6.11 del informe). Con el hambre de 1946 y ese cambio del nivel normal, la violencia de 1940–1942 pasó de 65.000 a 60.000 (sección 6.12). El 31 de diciembre se repartieron por provincia las muertes de guerra inscritas tarde: diez provincias reúnen el 65 % (sección 4.6). El mismo día se corrigió el exceso no violento de cada provincia por la población desplazada: cerca de un tercio del exceso del sureste republicano era más gente (sección 4.7).
 
 | Periodo | Resultado |
 |---|---|
@@ -299,7 +299,7 @@ Todos estos archivos están en `data_input/reference/`. El informe ya usa las mu
 
 | Datos ya transcritos | Para qué sirven |
 |---|---|
-| Censos de 1930 y 1940 por provincia, sexo y edad | Pasar de razones a tasas y detectar provincias infladas por refugiados |
+| Censos de 1930 y 1940 por provincia, sexo y edad | Pasar de razones a tasas. Las provincias infladas por refugiados en la guerra ya están corregidas con otros datos (sección 4.7) |
 | Provincia, sexo y edad, 1947–1950, y 44 causas por provincia, 1941–1950 | Extender la serie hasta 1950 y ver dónde y cuándo se inscribieron muertes atrasadas |
 | Causas violentas por edad, 1951–1979 | Fijar un nivel normal posterior. La inscripción tardía hasta 1961 ya está usada |
 | Muertes por mes, 1926–1940 | Fechar el inicio del exceso nacional en 1936 y 1939 |
@@ -351,7 +351,7 @@ La disponibilidad de estas fuentes viene de los inventarios del proyecto. No la 
 | Alta | Una muestra de libros del Registro Civil con fecha de muerte y de inscripción | Medir directamente la inscripción tardía |
 | Media | Memorias de la Dirección General de Prisiones | Contrastar las muertes en prisión |
 | Media | BOE de 1950–1953 | La caída sin explicar de 1951–1952 |
-| Media | Desplazados, refugiados y exilio por provincia | Provincias infladas del sureste |
+| Media | Recuentos de refugiados por provincia y exilio | Comprobar la corrección de la sección 4.7 y extenderla a 1939 |
 | Baja | *España en llamas* (2003) y el camino de Málaga a Almería | Víctimas de bombardeos |
 
 También hay que leer en original a Díez Nicolás (1985), Ortega y Silvestre (2006) y Del Arco Blanco (2021, 2025).

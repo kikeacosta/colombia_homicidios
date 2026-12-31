@@ -1,6 +1,6 @@
 # España 1936–1946: muertes violentas, hambre y exceso de mortalidad estimados con la razón de sexos de las defunciones
 
-*Versión integrada, 15 de diciembre de 2026; contrastada con la literatura el 16 de diciembre ([revisión de literatura](revision_literatura_demografia_historica_espana.html)); scripts 83, 87, 91, 93, 96, 97 y 99 corridos de nuevo el 24 de diciembre con los datos corregidos (sección 2); **ajuste por inscripción tardía rehecho el 28 de diciembre con las causas detalladas de 1940–1961 (sección 4.4): baja la cifra de la guerra; el mismo día, R medido con las causas de 1939–40 (sección 6.8) y muertes en prisión por provincia (sección 6.9): la violencia de 1940–42 pasa de 61.000 a 65.000, un cambio pequeño porque dos correcciones se compensan; el 30 de diciembre, el hambre y la enfermedad se descuentan también en 1936–39 (sección 4.5): la violencia de esos años pasa de 193.000 a 181.000, y la de la guerra, de 235.000–265.000 a 225.000–255.000; con el error de esa cifra, el rango de la guerra es 220.000–260.000 (sección 4.4); el mismo día, una referencia de 1947–50 explica el exceso de 1943–46 (sección 6.11): su violencia pasa de 40.000–45.000 a 29.000. Con el hambre de 1946 y ese mismo cambio del nivel normal, la violencia de 1940–42 pasa de 65.000 a 60.000 (sección 6.12). El 31 de diciembre, las muertes de guerra inscritas tarde se reparten por provincia (sección 4.6); las cifras del país no cambian**. Reúne todo el trabajo sobre España: scripts `code/79` a `99`, `113`, `118`, `119`, `132`, `134`, `135` y `139` (`intl_spain_*`) y la prueba ciega de `code/82`.*
+*Versión integrada, 15 de diciembre de 2026; contrastada con la literatura el 16 de diciembre ([revisión de literatura](revision_literatura_demografia_historica_espana.html)); scripts 83, 87, 91, 93, 96, 97 y 99 corridos de nuevo el 24 de diciembre con los datos corregidos (sección 2); **ajuste por inscripción tardía rehecho el 28 de diciembre con las causas detalladas de 1940–1961 (sección 4.4): baja la cifra de la guerra; el mismo día, R medido con las causas de 1939–40 (sección 6.8) y muertes en prisión por provincia (sección 6.9): la violencia de 1940–42 pasa de 61.000 a 65.000, un cambio pequeño porque dos correcciones se compensan; el 30 de diciembre, el hambre y la enfermedad se descuentan también en 1936–39 (sección 4.5): la violencia de esos años pasa de 193.000 a 181.000, y la de la guerra, de 235.000–265.000 a 225.000–255.000; con el error de esa cifra, el rango de la guerra es 220.000–260.000 (sección 4.4); el mismo día, una referencia de 1947–50 explica el exceso de 1943–46 (sección 6.11): su violencia pasa de 40.000–45.000 a 29.000. Con el hambre de 1946 y ese mismo cambio del nivel normal, la violencia de 1940–42 pasa de 65.000 a 60.000 (sección 6.12). El 31 de diciembre, las muertes de guerra inscritas tarde se reparten por provincia (sección 4.6) y el exceso no violento de cada provincia tiene en cuenta a los desplazados (sección 4.7); las cifras del país no cambian**. Reúne todo el trabajo sobre España: scripts `code/79` a `99`, `113`, `118`, `119`, `132`, `134`, `135`, `139` y `140` (`intl_spain_*`) y la prueba ciega de `code/82`.*
 
 ## Cómo leer este documento
 
@@ -10,7 +10,7 @@
 | 1. La pregunta | Qué se quiere medir y por qué es difícil |
 | 2. Los datos | Qué se transcribió del INE, cómo se verificó y qué falta |
 | 3. El método | La idea, la fórmula con un ejemplo numérico y sus extensiones |
-| 4. La guerra, 1936–1939 | Estimaciones, incertidumbre, provincias, y los ajustes por inscripción tardía y por hambre |
+| 4. La guerra, 1936–1939 | Estimaciones, incertidumbre, provincias, y los ajustes por inscripción tardía, hambre y desplazados |
 | 5. Cinco pruebas del método | Literatura, causas registradas, bombardeos, segundo modelo y prueba ciega en cinco países |
 | 6. La posguerra, 1940–1946 | Cómo se separó el hambre de la violencia |
 | 7. Las cifras finales | Una tabla con la mejor estimación y su rango |
@@ -24,6 +24,7 @@
 - **En los años de registro 1936–1939 hubo unas 181.000 muertes violentas** (intervalo del 90 %: 178.000–185.000; rango razonable: 160.000–225.000). Antes dábamos 193.000: esa cifra contaba como violencia a hombres jóvenes que murieron de hambre y enfermedad (sección 4.5). El resto del exceso de esos años, unas 180.000 muertes, es no violento: enfermedad, escasez y refugiados. La cifra cuenta las muertes **inscritas** en 1936–39, no las **ocurridas**: muchas muertes de la guerra se inscribieron después.
 - **Con las inscripciones tardías, la violencia de la guerra sube a unas 220.000–260.000** (provisional; 200.000–300.000 con todos los errores). Al menos 42.600 muertes de guerra se inscribieron entre 1940 y 1961, 35.000 de ellas en 1940–46. Lo que se suma a la guerra se resta de la posguerra, que queda en unas 25.000–55.000 muertes violentas en 1940–46 (sección 4.4). La primera versión daba 280.000–300.000 a partir de Salas, pero esas inscripciones no aparecen en el registro.
 - **La inscripción tardía se concentra en pocas provincias.** Diez reúnen el 65 %. En Jaén, Almería, Murcia y Alicante multiplica por 2,5 la violencia registrada de la guerra: de 6.500 a 16.400 muertes (sección 4.6).
+- **Parte del exceso no violento de la retaguardia republicana eran refugiados.** En esas mismas cuatro provincias, cerca de un tercio se debe a que había más gente. En Madrid, la evacuación tapaba parte de la crisis: es donde más subió la mortalidad no violenta, un 42 % sobre lo esperado (sección 4.7).
 - **El 88 % de esa violencia se inscribió como homicidio, guerra o ejecución:** 158.700 muertes de 1936–39. Otro 7 % está en muertes violentas de naturaleza desconocida y accidentes, y solo el 5 % (unas 9.500) quedó oculto en enfermedades. Estos porcentajes se refieren a la violencia **que dejó rastro en el registro**. Los estudios locales muestran que muchos asesinados nunca se inscribieron (en Sevilla, entre el 17 % y el 32 %). Esos no están en H, así que H es un piso donde hubo desapariciones masivas.
 - **En los años de registro 1940–1942 hubo unas 60.000 muertes violentas** (intervalo del 90 %: 56.000–64.000; de 52.000 a 72.000 con otros supuestos sobre el hambre). La versión anterior daba 65.000: tomaba como normal el nivel de muertes de antes de la guerra, que ya había subido (sección 6.12). Una parte son muertes de la guerra inscritas tarde (sección 4.4). Unas 52.000 figuran en el registro en causas violentas, y unas 8.000 están ocultas en enfermedades. Hubo además unas 45.000 muertes de hombres de más por hambre y enfermedad, la mayoría en 1941. El hambre tiene una huella por edad distinta de la de la violencia, y eso permite separarlas.
 - **En 1943–1946 hubo unas 29.000 muertes violentas** (27.000–33.000), más de la mitad de la guerra e inscritas tarde. Antes dábamos 40.000–45.000 hombres de más, con 13.000–18.000 sin explicar. No eran violencia: la razón de sexos normal había cambiado, y 1946 fue otro año de hambre, con unos 10.000 hombres de más (sección 6.11).
@@ -166,7 +167,7 @@ La simulación repite 2.000 veces el cálculo completo, cambiando en cada repeti
 ### 4.3 Provincias
 
 - **Mayormente violento en 1936–39:** Oviedo, Zaragoza, Vizcaya, Málaga y Badajoz (70–92 % del exceso).
-- **Mayormente no violento:** Jaén, Almería, Murcia y Alicante (10–26 % violento). Es la retaguardia republicana, con refugiados y escasez. En parte es también retraso del registro: ahí se inscribieron tarde unas 9.900 muertes de guerra (sección 4.6).
+- **Mayormente no violento:** Jaén, Almería, Murcia y Alicante (10–26 % violento). Es la retaguardia republicana, con refugiados y escasez. En parte es también retraso del registro: ahí se inscribieron tarde unas 9.900 muertes de guerra (sección 4.6). Con la población desplazada, la parte violenta es el 13–33 % (sección 4.7).
 
 ![División del exceso](../figures/09_international/spain_excess_split.png)
 
@@ -339,6 +340,49 @@ Separar ejecuciones y muertes de guerra es más difícil: el 28 % de las ejecuci
 - **Los intervalos son anchos.** Sirven para ver dónde se concentra la inscripción tardía, no para dar cifras exactas de una provincia. En diez provincias lo que se deduce de Salas queda fuera del intervalo, entre ellas Madrid, Zaragoza, Valencia y Badajoz.
 - **Un accidente grande o una ejecución pueden contarse como muerte de guerra** si cambiaron el reparto habitual de la provincia.
 - **El reparto de 1947–61 es un supuesto,** aunque son solo 7.600 muertes.
+
+### 4.7 Los desplazados por provincia (script 140)
+
+**El problema.** Las muertes esperadas de cada provincia suponen la población de antes de la guerra. Pero mucha gente huyó de unas provincias a otras. Donde llegó, parte del exceso es solo que había más personas. Donde se fue, o donde el frente cortó el registro, parte del exceso queda escondido. No hay ninguna tabla de población por provincia durante la guerra.
+
+**El cálculo.** Dos series del INE siguen a la población y casi no se parecen entre sí:
+- **Las muertes por cáncer.** En el país apenas cambiaron: entre 16.400 y 16.900 al año de 1933 a 1940. Si en una provincia suben, es que hay más gente.
+- **Los nacimientos,** que siguen a las mujeres jóvenes presentes.
+
+El índice de población es la media de las dos, comparada con 1933–35 y con el país, y acercada a 1 según el ruido de cada año. Con él se corrigen las muertes esperadas de 1936–38. La suma del país no cambia: la gente se mueve, no desaparece.
+
+*Ejemplo, Jaén, 1937–38.* Comparados con el país, el cáncer sube un 31 % y los nacimientos, un 28 % en 1937 y un 20 % en 1938. El índice da un 24 % más de población. En 1936–39 las muertes esperadas pasan de 47.900 a 53.900, y el exceso no violento baja de 20.000 a **14.000**.
+
+| 1936–39 | Violencia | Exceso no violento, antes | **Con la población desplazada** (90 %) | Exceso no violento sobre lo esperado |
+|---|---|---|---|---|
+| Jaén, Almería, Murcia y Alicante | 9.300 | 47.600 | **32.700** (29.600–35.700) | 33 % → 20 % |
+| Las cuatro anteriores más Albacete, Ciudad Real, Cuenca y Valencia | 26.600 | 83.800 | **56.600** (52.600–60.500) | 29 % → 18 % |
+| Toledo, Teruel, Huesca y Guadalajara | 17.500 | −15.000 | **100** (−1.000 a 1.100) | −20 % → 0 % |
+| Madrid | 23.000 | 27.900 | **33.600** (30.900–36.400) | 32 % → 42 % |
+| Barcelona | 13.000 | 35.400 | **35.500** (32.000–38.700) | 37 % → 37 % |
+
+*Violencia: estimador básico de cada provincia, sin descontar el hambre.*
+
+![Exceso no violento con y sin la población desplazada](../figures/09_international/spain_displaced_provinces.png)
+
+**Lo que muestra:**
+1. **En la retaguardia republicana, cerca de un tercio del exceso no violento era más gente.** Los otros dos tercios son mortalidad más alta de verdad. Siguen siendo provincias sobre todo no violentas: la violencia es el 13–33 % del exceso, en lugar del 10–26 %.
+2. **En Madrid pasa lo contrario.** La evacuación tapaba parte de la crisis: con menos población murieron un 42 % más de lo esperado por causas no violentas. Es la provincia donde más subió esa mortalidad, seguida de Barcelona.
+3. **Donde el frente partió la provincia, faltaba población.** En 1937–38 el registro de Toledo, Huesca y Teruel cubría entre el 58 % y el 67 % de la población de antes. Por eso daban un exceso no violento negativo, que no tenía sentido.
+4. **En total cambian de provincia unas 35.000 muertes esperadas.** Las cifras del país y la violencia de cada provincia no cambian.
+
+**Comprobaciones:**
+- **Los dos indicadores coinciden.** Su correlación entre provincias es de 0,83 en 1937 y 0,72 en 1938. Las diferencias son mayores que en paz: 17 %, frente al 8 % del cáncer y el 3 % de los nacimientos en 1934.
+- **Los excesos imposibles casi desaparecen.** La suma de los excesos no violentos negativos pasa de −23.300 a −7.800.
+- **El tamaño depende algo del indicador.** En las cuatro provincias del sureste quedan 38.200 solo con el cáncer, 30.100 solo con los nacimientos y 29.500 con cuatro causas estables en lugar del cáncer.
+- **La mortalidad infantil no decide.** No depende de cuánta gente haya, así que debería parecerse más al exceso corregido. En 1938 y 1939 se parece algo más; en 1937, algo menos.
+
+**Límites:**
+- **1939 no se corrige.** La gente volvía a casa y los nacimientos eran los concebidos en 1938. Los dos indicadores bajan casi un tercio en Barcelona, y el censo de 1940 no lo refleja. Con el índice de ese año los excesos imposibles se triplican. Usarlo cambia poco el sureste (33.300), pero sube Barcelona a 41.100 y Madrid a 36.900.
+- **El exilio no se mide.** El cálculo reparte a la gente entre provincias, pero no resta a quienes salieron del país en 1939.
+- **El cáncer pudo registrarse peor en algunas zonas** por falta de médicos. Ahí el índice se quedaría corto.
+- **La violencia podría estar algo baja donde llegaron refugiados.** Si eran sobre todo mujeres, niños y mayores, sus muertes bajan la razón de sexos.
+- **El intervalo solo recoge el error del índice.**
 
 ## 5. Cinco pruebas del método
 
@@ -891,7 +935,7 @@ Ninguna prueba contradice a las demás. La séptima no estrechó el rango: lo hi
 2. ~~La segunda lectura de los datos por edad y provincia~~: hecha; corrigió 19 de 42.000 celdas. ~~Las provincias con su propia forma por edad~~: hecho con las edades 15–44 de cada provincia (script 99).
 3. **Afinar L, las muertes de la guerra inscritas tarde** (sección 4.4). El total nacional ya tiene un mínimo observado (42.600) y un máximo (72.400). El reparto por provincia está hecho (sección 4.6). Falta saber cuántos homicidios y ejecuciones de 1940–46 eran de la guerra, y entender por qué las 108.200 que se deducen de Salas no aparecen. La diferencia está sobre todo en sus ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra. Parte de las 108.200 parecen ejecuciones de posguerra. Ayudarían el libro de Salas y una muestra de libros del Registro Civil.
 4. **Completar las muertes en prisión.** Ya están cruzadas con el exceso por provincia (sección 6.9): 17.300 en 1939–46, cerca del 13 % de los hombres de más de 1940–42. Es un orden parecido a las 20.000 que proyecta Rodríguez Teijeiro (2015), y es un mínimo: Málaga no informa en 1938–44. No consta si incluye hospitales, campos o ejecutados; en Córdoba, en 1939–40, parece incluir ejecutados. Tampoco hay datos de la provincia de origen, la edad ni la causa. Las Memorias de la Dirección General de Prisiones podrían darlos.
-5. **Desplazados, refugiados y exilio de 1939 por provincia.** Hoy inflan el exceso no violento de las provincias que recibieron gente (Jaén, Almería, Murcia, Alicante).
+5. **Desplazados y exilio de 1939.** El movimiento entre provincias está corregido en 1936–38 con las muertes por cáncer y los nacimientos (sección 4.7). Faltan 1939 y el exilio. Ayudarían los recuentos de refugiados por provincia de las autoridades republicanas.
 6. **Bombardeos:** la tabla por provincia de *España en llamas* (2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937). La corrección de Badajoz (+9 %) no tiene cifra de bombardeos que la respalde (puede reflejar mujeres de la represión de 1936), y la de Oviedo (+15 %) no tiene recuento del asedio. Las ~9.300 muertes publicadas son un mínimo: solo la Comunitat Valenciana suma 2.065.
 7. **Leer en el original** las fuentes que la revisión de literatura solo vio de segunda mano: Salas (1977), Díez Nicolás (1985), Ortega y Silvestre (2006), Del Arco Blanco (2021, 2025) y Ledesma y Leira-Castiñeira (2025, capítulo de pago; solo se leyó el resumen). La lista completa está en la [revisión de literatura](revision_literatura_demografia_historica_espana.html).
 
@@ -924,6 +968,7 @@ Hasta donde muestra la revisión de literatura (diciembre de 2026), estos result
 10. **Datos abiertos y verificados.** Defunciones por provincia y sexo (1926–46), causas violentas (1933–40), grupos de causas (1933–46), causa por edad (nacional) y edad 15–44 por provincia (leída dos veces a ciegas), todas verificadas contra los totales impresos. No encontramos ninguna base legible por máquina con estos datos. [Se confirma: la HMD solo tiene España a escala nacional y la HCD solo causas modernas; falta revisar las *Estadísticas históricas de España* de Carreras y Tafunell.]
 11. **La razón de sexos normal cambió con la guerra.** A los 15–44 años pasó de 107 a 116 hombres por cada 100 mujeres en las muertes no violentas, y en 1951–60 seguía en 113–114. Con una referencia posterior desaparece el exceso sin explicar de 1943–45, y 1946 queda como un segundo año de hambre. [Sin contrastar todavía en la revisión de literatura.]
 12. **Dónde se inscribieron tarde las muertes de la guerra.** Diez provincias reúnen el 65 % de las 42.600. En la retaguardia republicana de Jaén, Almería, Murcia y Alicante, las tardías superan a toda la violencia inscrita en 1936–39. [Coincide con lo que se deduce de Salas, correlación 0,85; la revisión de literatura no lo ha contrastado.]
+13. **Cuánto pesaron los desplazados en el exceso de cada provincia.** Las muertes por cáncer y los nacimientos, dos series independientes, señalan las mismas provincias llenas y vacías (correlación de 0,83 en 1937). Cerca de un tercio del exceso no violento del sureste republicano era más población, y en Madrid la crisis fue peor de lo que parecía. [Sin contrastar todavía en la revisión de literatura.]
 
 ### 9.3 Lo que no puede aportar
 
@@ -954,6 +999,7 @@ La parte más expuesta es la cifra de la guerra: comparte fuente con Salas y es 
 | Exceso por causa | 93 | `intl_spain_cause_*.csv` | `spain_cause_excess.png`, `spain_cause_male_excess.png` |
 | Inscripción tardía, prisiones y provincias por encima de Salas | 113 | `intl_spain_late_registration*.csv`, `intl_spain_provinces_above_salas_causes.csv` | `spain_late_registration.png` |
 | Inscripción tardía por provincia y diferencia con Salas | 139 | `intl_spain_late_registration_provinces*.csv`, `intl_spain_late_registration_salas_*.csv` | `spain_late_registration_provinces.png` |
+| Desplazados y exceso no violento por provincia | 140 | `intl_spain_displaced_provinces*.csv` | `spain_displaced_provinces.png` |
 | Datos disponibles | 94b | — | `spain_data_availability.png` |
 | Causa, sexo y edad | 96 | `intl_spain_cause_age_*.csv` | `spain_cause_age_excess.png`, `spain_cause_age_male_excess.png` |
 | Hambre y violencia 1940–42 | 97 | `intl_spain_hunger_violence_*.csv` | `spain_hunger_violence_provinces.png` |
