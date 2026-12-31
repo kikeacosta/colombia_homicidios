@@ -182,7 +182,8 @@ Theta es la parte del subregistro general que llega a los homicidios. Se mide co
 - **Efecto nacional:** las muertes violentas suben 0,6 % en 1969–1977, 0,7 % en 1978–1984 y 0,9 % en 1985–1997. Antes de 1969 y desde 1998 no cambian. La esperanza de vida de los hombres baja 0,04 años como máximo.
 - **Efecto por departamento, 1985–1997:** entre 3 % y 4 % más muertes violentas en el Caribe, los Territorios, Nariño y Cauca; 1,4 % o menos en los demás.
 - **Esperanza de vida por departamento:** cambia 0,1 años (mediana) en 1985–1997, y como máximo 0,7 en toda la serie (Putumayo, 2017). Una parte viene del método de Adair-Lopez, que ahora usa también la población corregida.
-- **Sin rehacer:** la comparación de modelos municipales del script 20, que usa las completitudes de antes.
+- **Modelos municipales (scripts 15 y 20), repetidos:** la conclusión no cambia. Añadir la completitud mejora el ajuste (AIC 88 puntos menor en el 15 y 201 en el 20), pero casi no la predicción: en el 20, la correlación en años no usados para ajustar sube entre 0,001 y 0,002. La razón de sexos no predice mejor donde el registro es más completo.
+- **Convergencia del script 15:** no convergía porque la tasa departamental entraba en una escala muy pequeña. Expresada por 1.000 habitantes, los cuatro modelos convergen. El coeficiente de la razón de sexos en 1998–2017 pasa de 0,89 a 0,87, igual que en 1985–1997 (0,87).
 
 Detalle en el [informe del criterio](criterio_subregistro_violentas.md), sección 4.
 

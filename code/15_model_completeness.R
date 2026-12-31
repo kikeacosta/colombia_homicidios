@@ -14,6 +14,9 @@
 # (completeness_deptos.rds), reliable department-years only. all models use
 # the same rows, so AICs are comparable.
 #
+# the departmental homicide rate enters per 1,000 (cdr_h_dpto_1000). as a rate
+# (about 0.0005) the fits did not converge: no AIC and no valid standard errors
+#
 # outputs: output/tables/model_completeness_*.csv
 
 rm(list = ls())
@@ -50,23 +53,27 @@ dat <-
   filter(pop > 0, is.finite(sex_r_log)) |>
   left_join(comp_dep, by = c("cod_dpto", "year")) |>
   drop_na(comp) |>
-  mutate(comp_c = comp - mean(comp), post = year >= 1998)
+  mutate(comp_c = comp - mean(comp), post = year >= 1998, cdr_h_dpto_1000 = 1000 * cdr_h_dpto)
 
 cat("rows:", nrow(dat), " municipalities:", n_distinct(dat$cod_munic),
     " pre-1998 rows:", sum(!dat$post), "\n")
 
-f0 <- dts_v ~ sex_r_log + exc_mx_log + cdr_h_dpto * w_pop + cdr_std +
+f0 <- dts_v ~ sex_r_log + exc_mx_log + cdr_h_dpto_1000 * w_pop + cdr_std +
   (1 | cod_dpto) + (1 | cod_munic) + offset(log(pop))
-f1 <- dts_v ~ sex_r_log * comp_c + exc_mx_log + cdr_h_dpto * w_pop + cdr_std +
+f1 <- dts_v ~ sex_r_log * comp_c + exc_mx_log + cdr_h_dpto_1000 * w_pop + cdr_std +
   (1 | cod_dpto) + (1 | cod_munic) + offset(log(pop))
 zi <- ~ sex_r_log + w_pop
 
-fit <- function(f, d) glmmTMB(f, ziformula = zi, data = d, family = nbinom2)
-
-m0 <- fit(f0, dat)
-m1 <- fit(f1, dat)
-m0_pre <- fit(f0, dat |> filter(!post))
-m0_post <- fit(f0, dat |> filter(post))
+# the four fits on two processes
+cl <- parallel::makeCluster(2)
+invisible(parallel::clusterEvalQ(cl, library(glmmTMB)))
+parallel::clusterExport(cl, "zi")
+fits <- parallel::parLapplyLB(cl, list(m0 = list(f0, dat), m1 = list(f1, dat), pre = list(f0, filter(dat, !post)), post = list(f0, filter(dat, post))),
+                              function(j) { m <- glmmTMB(j[[1]], ziformula = zi, data = j[[2]], family = nbinom2); list(fit = m, p = predict(m, type = "response")) },
+                              chunk.size = 1)
+parallel::stopCluster(cl)
+stopifnot(map_lgl(fits, \(x) isTRUE(x$fit$sdr$pdHess)))   # all four converged
+m0 <- fits$m0$fit; m1 <- fits$m1$fit; m0_pre <- fits$pre$fit; m0_post <- fits$post$fit
 
 cat("\nAIC M0:", AIC(m0), " M1:", AIC(m1), " (delta", AIC(m1) - AIC(m0), ")\n")
 print(summary(m1)$coefficients$cond[c("sex_r_log", "comp_c", "sex_r_log:comp_c"), ])
@@ -86,8 +93,8 @@ print(coefs |> filter(term %in% c("sex_r_log", "comp_c", "sex_r_log:comp_c")) |>
 
 # fit by period and completeness: correlation of predicted and observed
 # municipal violent-death rates (log scale, deaths + 0.5), pooled
-dat$p0 <- predict(m0, type = "response")
-dat$p1 <- predict(m1, type = "response")
+dat$p0 <- fits$m0$p
+dat$p1 <- fits$m1$p
 
 fitq <-
   dat |>
