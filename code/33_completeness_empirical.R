@@ -20,7 +20,9 @@
 #   registered deaths by year, department, sex, age group: the shared file
 #     output/deaths_pop_munic_age_1985_2023.parquet (deaths and DANE
 #     population 1985-2023) and data_inter/deaths_munic_age_1979-2023.rds
-#     for 1979-1984 (national only, population from WPP 2024)
+#     for 1979-1984 (national only, population from WPP 2024). since
+#     2026-12-31 the DANE population is scaled to WPP 2024 by year, sex and
+#     age (138): DANE has too many old people in the first years
 #   true 5q0, m0 and 4m1: WPP 2024 complete life tables (national, by sex);
 #     for departments the DANE abridged life tables 1985-2020 give the
 #     departmental pattern, scaled to the WPP national level of the same
@@ -107,7 +109,9 @@ dept_area <- c(`05` = "Antioquia", `08` = "Atlántico", `11` = "Bogotá D.C.", `
 # ---------------------------------------------------------------------------
 # registered deaths and population ====
 # ---------------------------------------------------------------------------
-pq <- read_parquet("output/deaths_pop_munic_age_1985_2023.parquet") |>
+source("code/138_population_to_wpp.R")
+pq <- read_parquet("output/deaths_pop_munic_age_1985_2023.parquet")
+pq <- bind_rows(pq |> filter(!is.na(age)) |> pop_to_wpp(), pq |> filter(is.na(age))) |>   # age NA: deaths of unknown age, no population
   mutate(dx_violent = dx_homicide + dx_undetermined + dx_legal,
          age_band = case_when(is.na(age) ~ "unknown", age == 0 ~ "a0", age == 1 ~ "a1_4", age >= 65 ~ "a65", TRUE ~ "other"))
 

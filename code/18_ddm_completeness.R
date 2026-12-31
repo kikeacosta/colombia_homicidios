@@ -11,10 +11,11 @@
 # inputs per department x sex x age (0, 1, 5, ..., 75, 80+):
 #   pop1, pop2: DANE population at the window's two ends (the 2018-census
 #               retroprojections used throughout; dates are 30 June, so
-#               year + 0.5)
+#               year + 0.5), scaled to WPP 2024 by year, sex and age (138)
+#               since 2026-12-31: DANE has too many old people in 1985
 #   deaths:     registered deaths, annual average over the window (half
 #               weight on the two end years)
-# the coverage estimates are relative to DANE's own population series; DDM
+# the coverage estimates are relative to that population series; DDM
 # estimates the coverage ratio delta between the two population counts and
 # corrects for it in the hybrid.
 #
@@ -27,6 +28,7 @@ rm(list = ls())
 gc()
 source("code/00_setup.R")
 library(DDM)
+source("code/138_population_to_wpp.R")
 
 pop <- read_rds("data_inter/pop_munic_1985-2017.rds")
 dx <- read_rds("data_inter/deaths_munic_age_1979-2023.rds")
@@ -40,8 +42,9 @@ p <-
   pop |>
   filter(sex %in% c("m", "f"), !is.na(age)) |>
   mutate(cod = pool(sprintf("%02d", as.integer(cod_dpto))), age = age80(age)) |>
-  filter(cod != "88") |>
-  summarise(pop = sum(pop), .by = c(cod, year, sex, age))
+  summarise(pop = sum(pop), .by = c(cod, year, sex, age)) |>
+  pop_to_wpp() |>   # needs the whole country: San Andres goes out after it
+  filter(cod != "88")
 
 # deaths, unknown ages distributed pro rata within department x year x sex
 d_all <-

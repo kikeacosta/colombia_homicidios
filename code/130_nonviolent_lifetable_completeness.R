@@ -14,7 +14,7 @@
 #      r growth between censuses, e net emigration, v violent death rate =
 #      registered violent deaths / C^theta / population. C, the completeness
 #      of the non-violent deaths, is the result, so it is iterated. theta =
-#      0.41 (67); 0 and 1 as sensitivity
+#      that of 67, two decimals (0.47); 0 and 1 as sensitivity
 #   2. a log-cubic model life table (HMD) gives the rest of the ages, from the
 #      probabilities of dying before 10 and before 50:
 #        child_igme   5q0 from UN IGME (41); 45q5 from the deaths over 5. the
@@ -155,6 +155,7 @@ estimate <- function(s, age, D, V, N1, g, q5, theta) {
 # 24 real HMD tables of men with e0 from 52 to 75, stable growth of 2 %,
 # violence of Colombian men (rates of 1991 by age, times 0 and 1);
 # non-violent deaths registered at 80 %, violent at 80 %^theta
+source("code/48_violent_rule.R"); theta_67 <- round(violent_theta(), 2)
 comp <- read_csv("output/tables/deaths_components_registered_1950-2023.csv", show_col_types = FALSE)
 groups <- sort(unique(comp$age))
 v91 <- comp |> filter(year == 1991, sex == "m") |> arrange(age); v91 <- approx(c(0, 3, seq(7.5, 82.5, 5)), v91$violent / v91$pop, 0:100 + 0.5, rule = 2)$y
@@ -165,8 +166,8 @@ grp_sum <- function(z) as.numeric(tapply(z, findInterval(0:100, groups), sum))
 sim_one <- function(id0, k, g = 0.02) {
   t0 <- hm |> filter(id == id0); m <- exp(approx(t0$x + c(diff(t0$x), 5) / 2, log(t0$mx), 0:100 + 0.5, rule = 2)$y); m[1] <- t0$mx[1]
   l <- exp(-cumsum(c(0, m + k * v91)))[1:101]; N <- l * exp(-(m + k * v91) / 2) * exp(-g * (0:100 + 0.5)) * 1e6
-  q5 <- 1 - exp(-sum(m[1:5])); D <- grp_sum(0.8 * m * N); V <- grp_sum(0.8^0.41 * k * v91 * N)
-  a <- estimate("m", groups, D, V, N, rep(g, 17), q5, 0.41); b <- estimate("m", groups, D + V, 0 * V, N, rep(g, 17), q5, 0)
+  q5 <- 1 - exp(-sum(m[1:5])); D <- grp_sum(0.8 * m * N); V <- grp_sum(0.8^theta_67 * k * v91 * N)
+  a <- estimate("m", groups, D, V, N, rep(g, 17), q5, theta_67); b <- estimate("m", groups, D + V, 0 * V, N, rep(g, 17), q5, 0)
   data.frame(table = id0, violence = k, true = 0.8, separate_10_49 = a$C, separate_15_64 = a$C1564, together_10_49 = b$C, together_15_64 = b$C1564)
 }
 cl <- makePSOCKcluster(max(1, min(6, detectCores() - 2)))
@@ -181,8 +182,8 @@ print(sim |> pivot_longer(separate_10_49:together_15_64, names_to = "method", va
 # ---- 1950-2017 -------------------------------------------------------------------------
 igme <- read_csv("output/tables/igme_child_mortality_1950-2023.csv", show_col_types = FALSE) |> select(year, sex, q5 = q5_igme)
 grid <- bind_rows(
-  expand.grid(p = names(pops), mig = c(TRUE, FALSE), child = "child_igme", theta = 0.41, stringsAsFactors = FALSE),
-  expand.grid(p = names(pops), mig = TRUE, child = "child_reg", theta = 0.41, stringsAsFactors = FALSE),
+  expand.grid(p = names(pops), mig = c(TRUE, FALSE), child = "child_igme", theta = theta_67, stringsAsFactors = FALSE),
+  expand.grid(p = names(pops), mig = TRUE, child = "child_reg", theta = theta_67, stringsAsFactors = FALSE),
   data.frame(p = "census_corrected", mig = TRUE, child = "child_igme", theta = c(0, 1)))
 one <- function(y, s, p, mig, child, theta) {
   d <- comp |> filter(year == y, sex == s) |> arrange(age); t <- y + 0.5
@@ -200,7 +201,7 @@ stopifnot(!anyNA(res), nrow(res) == 68 * 2 * nrow(grid))
 # ---- control -----------------------------------------------------------------------------
 lab_per <- c("1950-1957", "1958-1968", "1969-1977", "1978-1985", "1986-1997", "1998-2005", "2006-2017")
 period <- function(y) cut(y, c(1949, 1957, 1968, 1977, 1985, 1997, 2005, 2017), labels = lab_per)
-main <- res |> filter(child == "child_igme", migration, theta == 0.41)
+main <- res |> filter(child == "child_igme", migration, theta == theta_67)
 wide <- main |> mutate(per = period(year)) |>
   summarise(C = mean(completeness_10_49), .by = c(sex, per, population)) |> pivot_wider(names_from = population, values_from = C)
 other <- bind_rows(
@@ -226,11 +227,11 @@ base <- main |> filter(population == "census_corrected") |> select(year, sex, C0
 print(res |> filter(population == "census_corrected") |> left_join(base, by = c("year", "sex")) |>
         summarise(mean_abs_dif = round(mean(abs(completeness_10_49 - C0)), 3), .by = c(migration, child, theta)) |> as.data.frame())
 # only a reading for 1950-1961: what the factor of the violent deaths would be
-# with this C, for theta = 1 (the assumption of the paper) and 0.41
+# with this C, for theta = 1 (the assumption of the paper) and that of 67
 viol <- comp |> summarise(V = sum(violent), .by = c(year, sex))
 cat("\n1950-1961, factor of the registered violent deaths:\n")
 print(main |> filter(year <= 1961) |> left_join(viol, by = c("year", "sex")) |>
-        summarise(theta_1 = round(sum(V / completeness_10_49) / sum(V), 2), theta_041 = round(sum(V / completeness_10_49^0.41) / sum(V), 2), .by = population) |> as.data.frame())
+        summarise(theta_1 = round(sum(V / completeness_10_49) / sum(V), 2), theta_of_67 = round(sum(V / completeness_10_49^theta_67) / sum(V), 2), .by = population) |> as.data.frame())
 cat("\nmodelled / registered non-violent deaths, men 15-29 (129, all causes: 0.72 in 1991 and 0.61 in 2010 with WPP):\n")
 print(main |> filter(sex == "m", year %in% c(1958, 1991, 2000, 2010)) |> transmute(year, population, r = round(1 / `15-29`, 2)) |> pivot_wider(names_from = year, values_from = r) |> as.data.frame())
 

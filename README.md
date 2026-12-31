@@ -85,7 +85,7 @@ Session rules are in `CLAUDE.md`; pending work is in `documents/pendientes.md`.
 | `07_model_zinb.R` | zero-inflated negative binomial mixed model |
 | `08_model_validation.R` | observed vs predicted, maps, level-match statistics |
 | `09_sex_ratio_by_cause.R` | cause-specific decomposition of the sex ratio |
-| `10_registration_completeness.R` | GGB completeness by department, sex, period |
+| `10_registration_completeness.R` | GGB completeness by department, sex, period; DANE population scaled to WPP (138), as in 18 and 33 |
 | `11_shared_dataset.R` | municipal file of deaths by cause group and population, 1985-2023, for sharing |
 | `11b_shared_dataset_age.R` | the same by 5-year age group (parquet) |
 | `12_underregistration_test.R` | department-level test: correlation vs completeness |
@@ -158,7 +158,7 @@ Session rules are in `CLAUDE.md`; pending work is in `documents/pendientes.md`.
 | `133_dept_mortality_adjusted_1951_1964.R` | mortality adjusted component by component for 15 units by sex and age, 1951-1964 (as 50 for 1985-2023). Relative completeness = average of the index of 67 and a growth balance 1951-1964 open to migration (birthplace tables); national level of 42; under five from two child-mortality indices with the registered deaths as floor; violent deaths of option C. Ages of 1951-1956 estimated by raking. Run after 42 and 67 |
 | `137_dept_mortality_adjusted_1965_1984.R` | the adjustment of 133 for 1965-1984, between 133 and 50: index of 67 moved by half its gap with growth balances of 1951-1964, 1964-1973, 1973-1985 and 1985-1995; 12 unit-years with departments missing from the tables are completed. Measures the joints, which are not forced: up to 1.3 years of e0 in 1964 and 1.8 in 1985. Needs the migration tables of the main folder; run after 42, 50, 67, 133 and 136 |
 | `136_dept_growth_balance_open.R` | growth balance open to migration for the 29 units of 50, 1985-1995, 1995-2005 and 2005-2015: completeness relative to the country, the second measure that 50 averages with Adair-Lopez (33). Needs the migration tables of the main folder; run after 33 and before 50 |
-| `138_population_to_wpp.R` | function (sourced by 50 and 136): scales DANE's population by department to WPP 2024 by year, sex and age; DANE has 400 thousand people at 80+ in 1985 and WPP 158 |
+| `138_population_to_wpp.R` | function (sourced by 10, 18, 33, 50 and 136): scales DANE's population by department to WPP 2024 by year, sex and age; DANE has 400 thousand people at 80+ in 1985 and WPP 158 |
 | `76_intl_us_wonder_panel.R` | United States 1968-2020 by state and year for 72: microdata of 74 to 2004 and CDC WONDER tables from 2005 (state totals of violent deaths without sex, so that no suppressed count can be derived); narrow definition of violent deaths (no undetermined intent); states with suppressed counts dropped |
 | `77_intl_ecuador_panel.R` | Ecuador: deaths by province, year, sex, age band and cause group, 1990-2024, from the INEC SPSS files in `D:/data/ecuador_mortality`; the provinces created after 1990 stay within their province of origin (21 stable units) |
 | `75_intl_brazil_top4_figure.R` | figure only: observed and predicted violent deaths in the four Brazilian states with the highest share of violent deaths |

@@ -169,8 +169,8 @@ long[, metodo := fcase(
   causa == "todas", paste0("suma de componentes; natural: ", method_natural, "; completitud: ", metodo_comp, "; menores de 5 años: tasa total UN IGME + crisis"),
   causa == "natural", paste0(method_natural, "; completitud: ", metodo_comp),
   causa == "otras_externas", paste0("registradas / completitud natural (supuesto); completitud: ", metodo_comp),
-  causa == "violenta", fifelse(anio %in% mse_years, "regla de code/48: máximo por sexo y edad entre registradas x factor nacional de subregistro (theta 0,41 de 67; factor 1 desde 1998) y homicidios del conflicto de la MSE, más desapariciones",
-                                fifelse(anio <= 1997, "regla de code/48: registradas x factor nacional de subregistro (theta 0,41 de 67)", "registradas (violentas, dx_v); factor 1 desde 1998")),
+  causa == "violenta", fifelse(anio %in% mse_years, "regla de code/48: máximo por sexo y edad entre registradas x factor nacional de subregistro (theta 0,47 de 67; factor 1 desde 1998) y homicidios del conflicto de la MSE, más desapariciones",
+                                fifelse(anio <= 1997, "regla de code/48: registradas x factor nacional de subregistro (theta 0,47 de 67)", "registradas (violentas, dx_v); factor 1 desde 1998")),
   causa == "crisis", "pisos Policía Nacional / La Violencia (Romero-Prieto y Meisel-Roca 2019, sin suicidios) sobre el componente violenta (regla de code/48) + Armero 1985")]
 long[nivel == "departamental" & causa == "violenta" & anio %in% mse_years,
      metodo := "regla de code/48 por departamento: máximo por sexo y edad entre registradas x completitud^(-theta) de su unidad (67; factor 1 desde 1998) y registradas + exceso de homicidios de la MSE (51), más desapariciones (51); lo añadido se calibra por año al nacional"]

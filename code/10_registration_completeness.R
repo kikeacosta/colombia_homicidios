@@ -30,12 +30,15 @@ source("code/00_setup.R")
 #   - the "population" here is the DANE municipal projection, not a census
 #     count, so what is estimated is completeness *relative to DANE's own
 #     projected population*. that is the relevant quantity for this project,
-#     since the same denominators are used for the rates.
+#     since the same denominators are used for the rates. since 2026-12-31 the
+#     projection is scaled to WPP 2024 by year, sex and age (138), like the
+#     series of 42 and 50: DANE has too many old people in 1985.
 #   - results move with the age range used for the fit; see the sensitivity
 #     block at the end before trusting any single number.
 #   - for a fuller treatment (SEG, GGB-SEG hybrid, age-trimming diagnostics)
 #     see the DDM package, timriffe/DDM on github.
 
+source("code/138_population_to_wpp.R")
 pop <- read_rds("data_inter/pop_munic_1985-2017.rds")
 dt <- read_rds("data_inter/micro_1979_2023.rds")
 
@@ -53,7 +56,8 @@ pop_dpto <-
     cod_dpto = str_sub(cod_munic, 1, 2),
     age = case_when(age < 5 ~ 0, age >= age_open ~ age_open, TRUE ~ age)
   ) |>
-  summarise(pop = sum(pop), .by = c(cod_dpto, dpto, year, sex, age))
+  summarise(pop = sum(pop), .by = c(cod_dpto, dpto, year, sex, age)) |>
+  pop_to_wpp()
 
 dptos <-
   pop_dpto |>
@@ -197,6 +201,7 @@ comp_ggb |>
   print(n = 40)
 
 write_rds(comp_ggb, "data_inter/completeness_ggb.rds")
+write_csv(comp_ggb, "output/tables/completeness_ggb.csv") # read by 67 and 124
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # GGB diagnostic plot: the fitted balance lines themselves ====

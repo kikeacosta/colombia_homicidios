@@ -33,8 +33,8 @@ header-includes: |
 ## Qué está hecho
 
 - **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1957–1964 (1957 por departamento, en parte estimado), los homicidios de 1915–1930, los de Bogotá de 1934–1961, el total nacional de 1950, los de Valle 1959 y Tolima 1961, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
-- **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,1; Naciones Unidas (WPP 2024) da 62,4. Desde el 29 de diciembre, 1950–1952 usa las causas de muerte impresas en el anuario (3.227, 3.608 y 4.670 homicidios) y no una interpolación (4.032, 4.099 y 3.853). La edad y el sexo son los observados en 1951 y 1952; 1950 toma los de 1951, porque solo tiene el total impreso; la esperanza de vida cambia 0,2 años o menos.
-- **Un solo criterio para el subregistro de muertes violentas** (opción C, 30 de diciembre), en la serie nacional y por departamento. Detalle en el [informe del criterio](criterio_subregistro_violentas.md). Cambia las muertes violentas nacionales: 1950–1961 −4,9 % y 1962–1968 −10,8 %, porque la cifra externa incluía suicidios que ya se contaban aparte; 1970–1978 +3 % y 1985–1997 +5 %.
+- **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,0; Naciones Unidas (WPP 2024) da 62,4. Desde el 29 de diciembre, 1950–1952 usa las causas de muerte impresas en el anuario (3.227, 3.608 y 4.670 homicidios) y no una interpolación (4.032, 4.099 y 3.853). La edad y el sexo son los observados en 1951 y 1952; 1950 toma los de 1951, porque solo tiene el total impreso; la esperanza de vida cambia 0,2 años o menos.
+- **Un solo criterio para el subregistro de muertes violentas** (opción C, 30 de diciembre), en la serie nacional y por departamento. Detalle en el [informe del criterio](criterio_subregistro_violentas.md). Cambia las muertes violentas nacionales: 1950–1961 −4,9 % y 1962–1968 −10,8 %, porque la cifra externa incluía suicidios que ya se contaban aparte; 1970–1978 +4 % y 1985–1997 +6 %. El 31 de diciembre se recalculó theta, de 0,41 a 0,47 (ver más abajo).
 - **Serie ajustada por departamento 1951–2023:** 15 unidades hasta 1984 y 29 desde 1985. La de 1985–2023 se corrigió el 30 de diciembre (ver más abajo).
 - **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
 
@@ -48,9 +48,8 @@ header-includes: |
 
 ## Mejoras posibles con los datos disponibles
 
-1. **Recalcular theta con los balances corregidos.** Theta es la parte del subregistro general que llega a los homicidios. Con la población corregida pasaría de 0,41 a 0,43–0,47, dentro de su intervalo (0,25–0,68). Cambiaría todas las cifras de homicidios totales de 1950–1997, así que es una decisión aparte.
-2. **Usar la población reconstruida como denominador de las tasas de homicidio.** Los censos omiten entre 4 % y 12 % de la población y hoy no se corrige.
-3. **Usar la mortalidad por causa de LAMBdA (1953–2009)** como contraste en los años sin datos de la OMS.
+1. **Usar la población reconstruida como denominador de las tasas de homicidio.** Los censos omiten entre 4 % y 12 % de la población y hoy no se corrige.
+2. **Usar la mortalidad por causa de LAMBdA (1953–2009)** como contraste en los años sin datos de la OMS.
 
 ## Ajuste departamental de 1951–1964 (30 de diciembre, script 133)
 
@@ -65,18 +64,18 @@ El nivel nacional es el del script 42. Las dos medidas ordenan parecido a las un
 
 | Unidad | Completitud a los 5 años o más, 1951–1964 | Esperanza de vida 1961, hombres | Mujeres |
 |---|---|---|---|
-| Bolívar + Córdoba + Sucre | 0,47 | 56,7 (54,9–60,3) | 58,5 (56,6–62,4) |
-| Magdalena + Cesar | 0,53 | 56,1 (54,1–59,6) | 58,6 (56,3–62,3) |
-| Territorios | 0,58 | 51,1 (48,7–54,3) | 54,6 (52,0–58,2) |
+| Bolívar + Córdoba + Sucre | 0,47 | 56,6 (54,9–60,3) | 58,5 (56,6–62,4) |
+| Magdalena + Cesar | 0,53 | 56,0 (54,0–59,5) | 58,6 (56,3–62,3) |
+| Territorios | 0,58 | 51,0 (48,7–54,2) | 54,6 (52,0–58,2) |
 | Tolima | 0,73 | 50,4 (48,2–53,0) | 53,4 (50,8–56,4) |
 | Cauca | 0,74 | 47,3 (44,6–49,9) | 49,4 (46,0–52,3) |
 | Nariño | 0,77 | 50,8 (48,0–53,1) | 52,1 (49,3–54,7) |
 | Boyacá | 0,80 | 55,4 (53,0–57,2) | 57,8 (55,3–59,9) |
 | Huila | 0,81 | 53,1 (50,9–55,1) | 55,0 (52,6–57,5) |
-| Antioquia | 0,89 | 55,0 (52,9–55,7) | 58,8 (56,7–59,5) |
+| Antioquia | 0,89 | 55,0 (52,9–55,7) | 58,8 (56,7–59,6) |
 | Atlántico | 0,91 | 60,7 (58,6–62,3) | 63,6 (61,5–65,2) |
-| Santander | 0,92 | 52,7 (50,5–53,1) | 57,5 (55,4–58,0) |
-| Caldas + Quindío + Risaralda | 0,93 | 51,1 (49,2–51,3) | 55,0 (52,7–55,4) |
+| Santander | 0,92 | 52,7 (50,6–53,1) | 57,5 (55,4–58,0) |
+| Caldas + Quindío + Risaralda | 0,93 | 51,1 (49,3–51,3) | 55,0 (52,7–55,4) |
 | Valle del Cauca | 0,97 | 52,8 (51,3–52,8) | 58,3 (56,3–58,3) |
 | Norte de Santander | 0,98 | 53,2 (50,7–53,2) | 57,6 (55,0–57,8) |
 | Cundinamarca + Bogotá | 0,99 | 56,8 (55,1–56,9) | 60,0 (58,3–60,0) |
@@ -108,20 +107,20 @@ Sigue el método de 1951–1964, con las mismas 15 unidades. La completitud rela
 
 | Unidad | Completitud 1965–1974 | Completitud 1975–1984 | Hombres 1966 | Hombres 1984 | Mujeres 1966 | Mujeres 1984 |
 |---|---|---|---|---|---|---|
-| Bolívar + Córdoba + Sucre | 0,63 | 0,55 | 59,1 (57,7–61,6) | 66,9 (65,6–69,0) | 61,5 (60,2–64,1) | 71,7 (70,4–73,9) |
-| Magdalena + Cesar | 0,69 | 0,59 | 58,5 (57,1–61,0) | 64,0 (62,7–66,3) | 62,0 (60,5–64,6) | 70,9 (69,5–73,4) |
-| Territorios | 0,77 | 0,67 | 53,4 (51,3–55,7) | 59,6 (58,1–61,6) | 58,1 (55,8–60,8) | 68,2 (66,6–70,4) |
-| Nariño | 0,85 | 0,68 | 53,0 (51,6–54,5) | 64,8 (63,2–66,7) | 54,8 (53,3–56,5) | 69,2 (67,6–71,3) |
-| Tolima | 0,89 | 0,81 | 54,0 (52,3–55,7) | 63,4 (61,9–65,1) | 57,8 (56,1–59,7) | 69,1 (67,7–71,0) |
-| Cauca | 0,95 | 0,83 | 50,5 (49,0–52,1) | 60,3 (58,9–62,0) | 52,8 (51,1–54,3) | 67,0 (65,5–68,8) |
-| Boyacá | 0,89 | 0,88 | 57,1 (55,5–58,4) | 63,9 (62,4–65,6) | 59,6 (58,2–60,9) | 70,9 (69,4–72,6) |
+| Bolívar + Córdoba + Sucre | 0,63 | 0,55 | 59,1 (57,7–61,6) | 66,9 (65,5–69,0) | 61,5 (60,1–64,1) | 71,7 (70,4–73,9) |
+| Magdalena + Cesar | 0,69 | 0,59 | 58,5 (57,0–61,0) | 63,9 (62,6–66,2) | 62,0 (60,5–64,6) | 70,8 (69,5–73,4) |
+| Territorios | 0,77 | 0,67 | 53,3 (51,2–55,7) | 59,5 (58,0–61,5) | 58,1 (55,8–60,8) | 68,2 (66,6–70,4) |
+| Nariño | 0,85 | 0,68 | 53,0 (51,6–54,5) | 64,7 (63,1–66,7) | 54,8 (53,3–56,5) | 69,2 (67,6–71,3) |
+| Tolima | 0,89 | 0,81 | 54,0 (52,3–55,7) | 63,3 (61,9–65,1) | 57,8 (56,1–59,7) | 69,1 (67,7–71,0) |
+| Cauca | 0,95 | 0,83 | 50,5 (49,0–52,1) | 60,3 (58,9–61,9) | 52,8 (51,1–54,3) | 67,0 (65,5–68,8) |
+| Boyacá | 0,89 | 0,88 | 57,2 (55,5–58,4) | 63,9 (62,4–65,6) | 59,6 (58,2–60,9) | 70,9 (69,4–72,6) |
 | Norte de Santander | 1,00 | 0,90 | 55,0 (53,9–55,0) | 65,5 (64,1–67,3) | 59,8 (58,8–59,8) | 72,7 (71,2–74,6) |
 | Huila | 0,91 | 0,92 | 54,6 (53,2–55,9) | 63,7 (62,3–64,9) | 58,6 (56,9–60,1) | 69,7 (68,2–70,9) |
 | Valle del Cauca | 0,99 | 0,93 | 57,5 (56,3–57,5) | 65,3 (64,0–66,4) | 61,3 (60,1–61,5) | 72,0 (70,7–73,0) |
-| Caldas + Quindío + Risaralda | 0,99 | 0,95 | 54,1 (53,1–54,1) | 64,1 (62,8–64,9) | 57,6 (56,4–57,7) | 70,2 (69,0–71,1) |
+| Caldas + Quindío + Risaralda | 0,99 | 0,95 | 54,1 (53,1–54,2) | 64,0 (62,8–64,9) | 57,7 (56,4–57,7) | 70,2 (69,0–71,1) |
 | Antioquia | 0,97 | 0,99 | 57,4 (55,8–57,5) | 62,9 (62,0–63,2) | 61,1 (59,6–61,3) | 70,1 (69,2–70,4) |
-| Atlántico | 0,96 | 0,99 | 62,1 (60,4–63,1) | 67,1 (65,7–67,6) | 65,9 (64,2–66,8) | 73,9 (72,3–74,6) |
-| Santander | 0,99 | 0,99 | 54,9 (53,3–54,9) | 64,3 (62,5–64,7) | 60,1 (58,5–60,3) | 71,7 (70,0–72,1) |
+| Atlántico | 0,96 | 0,99 | 62,1 (60,4–63,0) | 67,1 (65,7–67,6) | 65,9 (64,2–66,8) | 73,9 (72,3–74,6) |
+| Santander | 0,99 | 0,99 | 54,9 (53,3–55,0) | 64,3 (62,5–64,7) | 60,1 (58,5–60,3) | 71,7 (70,0–72,1) |
 | Cundinamarca + Bogotá | 1,00 | 1,00 | 58,5 (57,6–58,7) | 66,7 (66,0–67,2) | 62,3 (61,3–62,3) | 72,5 (71,7–72,8) |
 
 Completitud a los 5 años o más; esperanza de vida al nacer en años, con intervalo de 90 %. El intervalo no incluye la incertidumbre del nivel nacional, de la población ni de las muertes violentas.
@@ -141,7 +140,7 @@ Completitud a los 5 años o más; esperanza de vida al nacer en años, con inter
 - **Saltos de un año:** en 1973 y 1983 las muertes registradas del Caribe suben entre 16 % y 44 % a todas las edades. Se tomó como un cambio del registro, no de la mortalidad.
 - **Migración de 1973–1985:** no hay fuente. Es el promedio de 1964–1973 y 1985–1990.
 
-**El empalme de 1985.** La diferencia con el ajuste de 1985–2023 es de 0,8 años (mediana) y como máximo de 1,8, en los dos sentidos. Antes de corregir ese ajuste era de 0,6 a 10 años, siempre hacia arriba. Las series no se fuerzan a coincidir.
+**El empalme de 1985.** La diferencia con el ajuste de 1985–2023 es de 0,6 años (mediana) y como máximo de 1,9, en los dos sentidos. Antes de corregir ese ajuste era de 0,6 a 10 años, siempre hacia arriba. Las series no se fuerzan a coincidir.
 
 **Límite principal.** En 1972–1976 la serie nacional supone un registro casi completo, y eso sube la esperanza de vida de Bolívar y Magdalena hacia 1974. Si esa completitud es alta, como sugiere el script 131, el abombamiento es artificial.
 
@@ -150,11 +149,11 @@ Completitud a los 5 años o más; esperanza de vida al nacer en años, con inter
 La esperanza de vida por departamento estaba sobrestimada en unos 2 años (mediana), y hasta en 9 en 1985. Había dos causas:
 
 1. **La población de mayores del DANE.** La retroproyección tiene 400.000 personas de 80 y más en 1985; WPP, 158.000. Ahora la población de cada departamento se multiplica por la razón WPP/DANE del país, por año, sexo y edad (script 138).
-2. **La completitud de algunos departamentos.** El método de Adair-Lopez daba 0,93 a Nariño en 1985. Ahora se promedia con un balance de crecimiento que tiene en cuenta la migración (script 136), como en 1951–1984. Nariño queda en 0,71, y Cauca pasa de 0,96 a 0,77.
+2. **La completitud de algunos departamentos.** El método de Adair-Lopez daba 0,93 a Nariño en 1985. Ahora se promedia con un balance de crecimiento que tiene en cuenta la migración (script 136), como en 1951–1984. Nariño queda en 0,70, y Cauca pasa de 0,96 a 0,76.
 
 | Esperanza de vida del país | Serie nacional | Suma de departamentos, antes | Suma de departamentos, ahora |
 |---|---|---|---|
-| Hombres, 1985 | 63,6 | 68,0 | 63,5 |
+| Hombres, 1985 | 63,6 | 68,0 | 63,4 |
 | Hombres, 2000 | 66,4 | 68,4 | 66,4 |
 | Hombres, 2019 | 74,6 | 76,2 | 74,6 |
 | Mujeres, 1985 | 70,7 | 73,8 | 70,4 |
@@ -167,13 +166,25 @@ Sin las muertes de Armero.
 
 - **La suma de los departamentos** da entre 0,994 y 1,02 veces las defunciones nacionales, y la esperanza de vida difiere como máximo en 0,3 años.
 - **Las tablas de vida del DANE quedan más cerca:** la correlación entre departamentos sube en los siete quinquenios (de 0,84 a 0,93 en 2005–2010).
-- **Usar una sola medida de completitud** mueve la esperanza de vida entre 0,3 y 0,6 años (mediana) en los departamentos grandes. El máximo es de 7 años, en La Guajira, donde las dos medidas no coinciden.
-- **Las muertes violentas no cambian.** Tampoco la conclusión sobre la razón de sexos y los homicidios del conflicto (script 52).
+- **Usar una sola medida de completitud** mueve la esperanza de vida entre 0,3 y 0,7 años (mediana) en los departamentos grandes. El máximo es de 7 años, en La Guajira, donde las dos medidas no coinciden.
+- **Las muertes violentas no cambian con esta corrección** (sí con la de theta, abajo). Tampoco la conclusión sobre la razón de sexos y los homicidios del conflicto (script 52).
 
 **Límites**
 
 - **Unidades pequeñas:** Amazonía, Chocó y La Guajira siguen siendo poco fiables. En la Amazonía las mujeres salen con 87 años en 1995, un valor imposible.
 - **El balance no es del todo independiente del DANE,** porque usa su población proyectada y sus saldos migratorios.
+
+## Theta recalculada: de 0,41 a 0,47 (31 de diciembre, scripts 10, 18, 33 y 67)
+
+Theta es la parte del subregistro general que llega a los homicidios. Se mide comparando la Policía y el registro entre departamentos, según su completitud. Dos de las tres medidas de completitud usaban la población del DANE sin corregir; ahora las tres usan la escalada a WPP.
+
+- **Valor:** 0,47, con intervalo de 0,30 a 0,85 (antes 0,41, de 0,25 a 0,68). La completitud se sigue limitando a 1; sin ese tope daría 0,43. Los datos no distinguen entre los dos valores.
+- **Efecto nacional:** las muertes violentas suben 0,6 % en 1969–1977, 0,7 % en 1978–1984 y 0,9 % en 1985–1997. Antes de 1969 y desde 1998 no cambian. La esperanza de vida de los hombres baja 0,04 años como máximo.
+- **Efecto por departamento, 1985–1997:** entre 3 % y 4 % más muertes violentas en el Caribe, los Territorios, Nariño y Cauca; 1,4 % o menos en los demás.
+- **Esperanza de vida por departamento:** cambia 0,1 años (mediana) en 1985–1997, y como máximo 0,7 en toda la serie (Putumayo, 2017). Una parte viene del método de Adair-Lopez, que ahora usa también la población corregida.
+- **Sin rehacer:** la comparación de modelos municipales del script 20, que usa las completitudes de antes.
+
+Detalle en el [informe del criterio](criterio_subregistro_violentas.md), sección 4.
 
 # 3. Componente 2: homicidios de Colombia
 
