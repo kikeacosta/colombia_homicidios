@@ -120,15 +120,15 @@ Theta compara, entre departamentos, la razón Policía/registro con la completit
 
 | Periodo | Solo lo registrado | A. Anterior | B. Regla del 67 | C. Combinada |
 |---|---|---|---|---|
-| 1950-1961 | 51,23 / 54,50 | 50,93 / 54,46 | 51,15 / 54,49 | 50,93 / 54,46 |
-| 1962-1968 | 56,74 / 60,07 | 56,37 / 60,02 | 56,68 / 60,06 | 56,37 / 60,02 |
-| 1969-1977 | 60,78 / 65,19 | 60,78 / 65,19 | 60,74 / 65,18 | 60,74 / 65,18 |
-| 1978-1984 | 63,91 / 69,75 | 63,81 / 69,74 | 63,80 / 69,74 | 63,77 / 69,73 |
-| 1985-1997 | 64,90 / 72,74 | 64,60 / 72,69 | 64,69 / 72,72 | 64,40 / 72,67 |
-| 1998-2018 | 70,95 / 77,91 | 70,45 / 77,75 | 70,95 / 77,91 | 70,45 / 77,75 |
-| 2019-2023 | 73,24 / 79,35 | 73,24 / 79,35 | 73,24 / 79,35 | 73,24 / 79,35 |
+| 1950-1961 | 50,14 / 53,32 | 49,84 / 53,28 | 50,05 / 53,31 | 49,84 / 53,29 |
+| 1962-1968 | 55,85 / 59,13 | 55,49 / 59,08 | 55,79 / 59,12 | 55,49 / 59,08 |
+| 1969-1977 | 60,29 / 64,65 | 60,29 / 64,65 | 60,25 / 64,64 | 60,25 / 64,64 |
+| 1978-1984 | 63,82 / 69,65 | 63,72 / 69,63 | 63,71 / 69,63 | 63,69 / 69,63 |
+| 1985-1997 | 64,89 / 72,72 | 64,59 / 72,67 | 64,68 / 72,70 | 64,39 / 72,65 |
+| 1998-2018 | 70,90 / 77,86 | 70,39 / 77,69 | 70,90 / 77,86 | 70,39 / 77,69 |
+| 2019-2023 | 73,16 / 79,28 | 73,16 / 79,28 | 73,16 / 79,28 | 73,16 / 79,28 |
 
-En todas las opciones solo cambian las muertes violentas; las demás causas y la mortalidad de menores de cinco años siguen igual. Armero (1985) está en la esperanza de vida, pero no en las muertes violentas.
+En todas las opciones solo cambian las muertes violentas; las demás causas y la mortalidad de menores de cinco años son iguales en todas. Desde el 31 de diciembre, la mortalidad de 1-4 años está corregida por subregistro y la de menores de 1 año es la de UN IGME sin rebajas; eso baja la esperanza de vida de todas las opciones por igual. Armero (1985) está en la esperanza de vida, pero no en las muertes violentas.
 
 ![Tasas y esperanza de vida según la opción](../figures/06_components/violent_underreg_options.png)
 
@@ -283,7 +283,7 @@ La opción C solo cambia las muertes violentas. Las demás partes siguen como en
 
 | Parte | Qué se hace |
 |---|---|
-| Menores de cinco años | Tasa total de UN IGME. Las violentas se descuentan de ella y no la aumentan, salvo lo que se añade en el paso 4 y Armero |
+| Menores de cinco años | Tasa total de UN IGME; a 1-4 años, las muertes registradas corregidas donde son más. Las violentas se descuentan de ella y no la aumentan, salvo lo que se añade en el paso 4 y Armero |
 | Muertes naturales, 5-64 años | Registradas divididas por la completitud, y suavizadas hasta 2019 |
 | Muertes naturales, 65 años y más | Nivel de las muertes corregidas, con el patrón de edad de Naciones Unidas |
 | Accidentes, suicidios y otras externas | Registradas divididas por la completitud |

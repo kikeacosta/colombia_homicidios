@@ -166,7 +166,7 @@ long[, calidad := fcase(
   causa == "todas", "escalada")]
 
 long[, metodo := fcase(
-  causa == "todas", paste0("suma de componentes; natural: ", method_natural, "; completitud: ", metodo_comp, "; menores de 5 años: tasa total UN IGME + crisis"),
+  causa == "todas", paste0("suma de componentes; natural: ", method_natural, "; completitud: ", metodo_comp, "; menores de 5 años: tasa total UN IGME (1-4 años: registradas corregidas si son más) + crisis"),
   causa == "natural", paste0(method_natural, "; completitud: ", metodo_comp),
   causa == "otras_externas", paste0("registradas / completitud natural (supuesto); completitud: ", metodo_comp),
   causa == "violenta", fifelse(anio %in% mse_years, "regla de code/48: máximo por sexo y edad entre registradas x factor nacional de subregistro (theta 0,47 de 67; factor 1 desde 1998) y homicidios del conflicto de la MSE, más desapariciones",
@@ -175,12 +175,12 @@ long[, metodo := fcase(
 long[nivel == "departamental" & causa == "violenta" & anio %in% mse_years,
      metodo := "regla de code/48 por departamento: máximo por sexo y edad entre registradas x completitud^(-theta) de su unidad (67; factor 1 desde 1998) y registradas + exceso de homicidios de la MSE (51), más desapariciones (51); lo añadido se calibra por año al nacional"]
 long[nivel == "departamental" & causa == "crisis", metodo := "Armero 1985 (22 654 muertes: 1 100 a Caldas, el resto a Tolima; supuesto); sin otras muertes de crisis desde 1985"]
-long[nivel == "departamental" & causa == "todas" , metodo := sub("menores de 5 años: tasa total UN IGME + crisis", "menores de 5 años: tasa total UN IGME x índice DANE departamental + crisis", metodo, fixed = TRUE)]
+long[nivel == "departamental" & causa == "todas" , metodo := sub("menores de 5 años: tasa total UN IGME (1-4 años: registradas corregidas si son más) + crisis", "menores de 5 años: tasa total nacional x índice DANE departamental + crisis", metodo, fixed = TRUE)]
 
 def_violenta <- "homicidio + intención no determinada + intervención legal (CIE-9 E960-E978; CIE-10 X85-Y09, Y10-Y34 intención no determinada, Y35-Y36 intervención legal; antes de 1979 las violentas de la OMS: A149 'homicidio y operaciones de guerra' en CIE-7, A148+A149 en CIE-8) registradas, corregidas por subregistro hasta 1997 (factor menor que el de las muertes naturales), o los homicidios del conflicto de la MSE donde son más (1985-2018), más las desapariciones forzadas; regla de code/48; NO es la categoría CIE de homicidio"
 nota_base <- c(
   todas = "todas = natural + otras_externas + violenta + crisis. def_ajustadas = tasa_ajustada x poblacion; total = hombres + mujeres",
-  natural = "causas no externas, incluidas las mal definidas (supuesto: son naturales); registradas / completitud, suavizadas (5-79) o modelo relacional (80+); menores de 5 años: UN IGME todas las causas menos otras externas y violentas",
+  natural = "causas no externas, incluidas las mal definidas (supuesto: son naturales); registradas / completitud, suavizadas (5-79) o modelo relacional (80+); menores de 5 años: tasa total (UN IGME; a 1-4 años, las registradas corregidas si son más) menos otras externas y violentas",
   otras_externas = "accidentes, suicidio y demás causas externas excepto las violentas; registradas / la misma completitud de las naturales (supuesto sin evidencia propia)",
   violenta = paste0("violenta = ", def_violenta),
   crisis = "muertes que el registro nunca vio, de conteos externos (47): pisos sobre las violentas ya corregidas: Policía Nacional (desde 1962) y La Violencia 1950-1963 (Romero-Prieto y Meisel-Roca 2019, sin los suicidios que incluye su cifra), y Armero 1985; repartidas con el patrón de edad de las violentas registradas")
@@ -191,7 +191,7 @@ long[causa == "violenta" & is.na(def_registradas) & nivel == "nacional", nota :=
 long[causa == "violenta" & nivel == "departamental", nota := paste0(nota, ". def_registradas no disponible por departamento en estos archivos")]
 long[causa == "violenta" & q30 %in% "interpolated", nota := paste0(nota, ". Violentas registradas interpoladas por el proyecto (1970, 1971: sin causas por edad)")]
 long[causa == "violenta" & anio == 1950, nota := paste0(nota, ". 1950: total registrado impreso en el anuario (3.227), con el reparto por sexo y edad de 1951")]
-long[causa %in% c("natural", "otras_externas") & age < 5, nota := paste0(nota, ". Menores de 5 años: completitud no aplicada (UN IGME)")]
+long[causa %in% c("natural", "otras_externas") & age < 5, nota := paste0(nota, ". Menores de 5 años: la natural es la tasa total menos las externas; la completitud solo entra en la tasa total de 1-4 años")]
 long[anio_malo %in% TRUE & causa %in% c("natural", "todas"), nota := paste0(nota, ". Año de colapso del registro (1969-1971, 1978-1979): natural 5+ toma el valor ajustado del suavizado")]
 long[nivel == "departamental" & anio == 1985 & cod %in% c("73", "17") & causa %in% c("todas", "crisis"), nota := paste0(nota, ". Incluye Armero (1985)")]
 long[nivel == "departamental" & causa %in% c("natural", "otras_externas") & anio >= 2020 & age >= 5, nota := paste0(nota, ". Completitud fijada en el valor de 2019 por el modelo departamental, luego calibrada")]

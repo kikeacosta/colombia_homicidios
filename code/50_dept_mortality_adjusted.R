@@ -20,7 +20,7 @@
 #                   as it is, with 400 thousand people at 80+ in 1985 (WPP
 #                   158): e0 came out 3-4 years over the national one in 1985
 #                   and 1.5-2 in 2019. The file keeps DANE's in pop_dane
-#   under five      UN IGME national m0 and 4m1 (41) times a departmental
+#   under five      the national m0 and 4m1 of 42 times a departmental
 #                   index: the ratio of DANE's departmental to national nmx at
 #                   ages 0 and 1-4 in its abridged life tables 1985-2020
 #                   (13), interpolated between period midpoints and held
@@ -51,7 +51,7 @@
 #                   omission, the national series its level. Applied to the
 #                   natural and other external deaths. Likewise the under-five
 #                   index is rescaled so that its population-weighted mean is
-#                   IGME's national rate
+#                   the national rate of 42
 #   other external  registered / completeness
 #   violent         the rule of 48 with the factor of each department:
 #                   registered homicide, undetermined intent and legal
@@ -170,9 +170,10 @@ print(cc |> filter(sex == "m", year %in% c(1985, 1995, 2005, 2015, 2023)) |> lef
         transmute(unit, year, c = round(c, 2)) |> pivot_wider(names_from = year, values_from = c) |> as.data.frame())
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# under five: IGME national times the DANE departmental index ====
+# under five: national of 42 times the DANE departmental index ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-child <- read_csv("output/tables/igme_child_mortality_1950-2023.csv", show_col_types = FALSE) |> filter(year %in% years) |> select(year, sex, m0, m1_4)
+child <- read_csv("output/tables/mortality_adjusted_components_1950-2023.csv", show_col_types = FALSE) |> filter(year %in% years, age < 5) |>
+  mutate(m = mx_total - mx_crisis, age = if_else(age == 0, "m0", "m1_4")) |> select(year, sex, age, m) |> pivot_wider(names_from = age, values_from = m)
 dane_names <- names_tab |> mutate(area = case_when(cod == "11" ~ "Bogotá D.C.", cod == "88" ~ "San Andrés", cod == "9X" ~ "Grupo Amazonía", TRUE ~ unit))
 dane_lt <- read_csv("data_input/reference/dane_lifetables_nmx_1985_2020.csv", show_col_types = FALSE) |>
   mutate(mid = as.numeric(substr(period, 1, 4)) + 2.5)
@@ -184,12 +185,12 @@ idx_pts <- dane_lt |> filter(age <= 1) |>
 idx <- expand_grid(cod = names_tab$cod, sex = c("m", "f"), age = c(0, 1), year = years) |>
   left_join(idx_pts |> nest(pts = c(mid, idx)), by = c("cod", "sex", "age")) |>
   mutate(idx = map2_dbl(pts, year, function(p, y) approx(p$mid, p$idx, xout = y, rule = 2)$y)) |> select(-pts)
-# the index is rescaled so that the population-weighted mean of the departments is IGME's national rate
+# the index is rescaled so that the population-weighted mean of the departments is the national rate of 42
 idx <- idx |> inner_join(comp |> filter(age <= 1) |> select(cod, year, sex, age, pop), by = c("cod", "year", "sex", "age")) |>
   mutate(idx = idx * sum(pop) / sum(pop * idx), .by = c(year, sex, age)) |> select(-pop)
 u5 <- idx |> left_join(child, by = c("year", "sex")) |>
   transmute(cod, year, sex, age, m_u5 = if_else(age == 0, m0, m1_4) * idx, idx_u5 = idx)
-cat("\nunder-five index (DANE departmental / national nmx, rescaled to IGME), age 0, men, 2017: range",
+cat("\nunder-five index (DANE departmental / national nmx, rescaled to 42), age 0, men, 2017: range",
     paste(round(range(idx$idx[idx$age == 0 & idx$sex == "m" & idx$year == 2017]), 2), collapse = "-"), "\n")
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -261,7 +262,7 @@ adj <- d |> group_by(cod, sex) |> group_modify(function(dd, k) fit_unit(dd |> mu
          mx_natural = case_when(age < 5 ~ pmax(m_u5 - mx_other_external - mx_violent, 0), age >= 65 ~ mx_nat_old, TRUE ~ mx_nat),
          mx_total = if_else(age < 5, m_u5 + mx_crisis, mx_natural + mx_other_external + mx_violent + mx_crisis),
          mx_registered = registered / pop,
-         method_natural = case_when(age < 5 ~ "UN IGME x índice DANE departamental", age >= 65 ~ "modelo relacional 65+",
+         method_natural = case_when(age < 5 ~ "tasa nacional x índice DANE departamental", age >= 65 ~ "modelo relacional 65+",
                                     year <= last_smooth ~ "corregida y suavizada", TRUE ~ "corregida, anual")) |>
   left_join(names_tab, by = "cod") |>
   select(cod, unit, year, sex, age, pop, pop_dane, registered, mx_natural, mx_other_external, mx_violent, mx_crisis, mx_total, mx_registered,

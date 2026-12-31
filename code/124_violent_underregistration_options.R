@@ -31,7 +31,7 @@
 # Armero (1985) is a disaster, not violence: it stays in e0 in every option but
 # is not in the violent deaths. f is the same for every sex and age. Rates and
 # e0 use the WPP population of 42; the life table is that of 42. Under five the
-# total is IGME plus crisis, as in 42.
+# total is that of 42 (it includes crisis).
 #
 # inputs   output/tables/: mortality_adjusted_components_1950-2023.csv and
 #          mortality_adjusted_summary.csv (42), deaths_components_registered_

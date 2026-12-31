@@ -64,21 +64,21 @@ El nivel nacional es el del script 42. Las dos medidas ordenan parecido a las un
 
 | Unidad | Completitud a los 5 años o más, 1951–1964 | Esperanza de vida 1961, hombres | Mujeres |
 |---|---|---|---|
-| Bolívar + Córdoba + Sucre | 0,47 | 56,6 (54,9–60,3) | 58,5 (56,6–62,4) |
-| Magdalena + Cesar | 0,53 | 56,0 (54,0–59,5) | 58,6 (56,3–62,3) |
-| Territorios | 0,58 | 51,0 (48,7–54,2) | 54,6 (52,0–58,2) |
-| Tolima | 0,73 | 50,4 (48,2–53,0) | 53,4 (50,8–56,4) |
-| Cauca | 0,74 | 47,3 (44,6–49,9) | 49,4 (46,0–52,3) |
-| Nariño | 0,77 | 50,8 (48,0–53,1) | 52,1 (49,3–54,7) |
-| Boyacá | 0,80 | 55,4 (53,0–57,2) | 57,8 (55,3–59,9) |
-| Huila | 0,81 | 53,1 (50,9–55,1) | 55,0 (52,6–57,5) |
-| Antioquia | 0,89 | 55,0 (52,9–55,7) | 58,8 (56,7–59,6) |
-| Atlántico | 0,91 | 60,7 (58,6–62,3) | 63,6 (61,5–65,2) |
-| Santander | 0,92 | 52,7 (50,6–53,1) | 57,5 (55,4–58,0) |
-| Caldas + Quindío + Risaralda | 0,93 | 51,1 (49,3–51,3) | 55,0 (52,7–55,4) |
-| Valle del Cauca | 0,97 | 52,8 (51,3–52,8) | 58,3 (56,3–58,3) |
-| Norte de Santander | 0,98 | 53,2 (50,7–53,2) | 57,6 (55,0–57,8) |
-| Cundinamarca + Bogotá | 0,99 | 56,8 (55,1–56,9) | 60,0 (58,3–60,0) |
+| Bolívar + Córdoba + Sucre | 0,47 | 55,8 (54,0–59,4) | 57,6 (55,7–61,5) |
+| Magdalena + Cesar | 0,53 | 55,1 (53,1–58,6) | 57,6 (55,4–61,4) |
+| Territorios | 0,58 | 49,8 (47,4–53,2) | 53,3 (50,7–57,0) |
+| Tolima | 0,73 | 49,6 (47,3–52,4) | 52,4 (49,9–55,7) |
+| Cauca | 0,74 | 46,8 (43,7–49,5) | 48,4 (44,9–51,7) |
+| Nariño | 0,77 | 49,7 (46,9–52,5) | 51,1 (48,2–54,0) |
+| Boyacá | 0,80 | 54,6 (52,2–56,6) | 57,0 (54,4–59,2) |
+| Huila | 0,81 | 52,6 (50,3–54,8) | 54,4 (51,9–57,1) |
+| Antioquia | 0,89 | 54,3 (52,1–55,7) | 58,1 (55,7–59,5) |
+| Atlántico | 0,91 | 60,3 (58,2–61,9) | 63,1 (60,9–64,9) |
+| Santander | 0,92 | 52,3 (50,0–53,1) | 57,4 (54,9–58,0) |
+| Caldas + Quindío + Risaralda | 0,93 | 51,1 (49,1–51,3) | 55,0 (52,6–55,4) |
+| Valle del Cauca | 0,97 | 52,8 (51,1–52,8) | 58,0 (56,0–58,3) |
+| Norte de Santander | 0,98 | 52,7 (50,0–53,2) | 57,3 (54,4–57,8) |
+| Cundinamarca + Bogotá | 0,99 | 56,5 (54,6–56,8) | 59,8 (57,8–60,0) |
 
 Entre paréntesis, el intervalo de 90 %. No incluye la incertidumbre del nivel nacional, de los censos ni de las muertes violentas.
 
@@ -88,7 +88,7 @@ Entre paréntesis, el intervalo de 90 %. No incluye la incertidumbre del nivel n
 
 **Qué se comprobó**
 
-- **Suma frente a la serie nacional:** las muertes naturales a los 5 años o más quedan entre 0,97 y 1,01 de la nacional, y las violentas coinciden. El total queda entre 1 % y 6 % por encima, por los menores de 5.
+- **Suma frente a la serie nacional:** las muertes naturales a los 5 años o más quedan entre 0,97 y 1,01 de la nacional, y las violentas coinciden. El total queda entre 0,4 % por debajo y 2,6 % por encima, por los menores de 5.
 - **Menores de 5:** el registro de cada unidad, medido aparte, ordena a las unidades casi igual que la completitud a los 5 años o más: Bolívar, Magdalena y los Territorios al final.
 - **Cambiar de medida:** usar solo el índice o solo el balance mueve la esperanza de vida 0,8 o 0,9 años (mediana), pero hasta 5 años en los Territorios.
 
@@ -96,7 +96,7 @@ Entre paréntesis, el intervalo de 90 %. No incluye la incertidumbre del nivel n
 
 - **1951–1956 no tienen edades por departamento.** Se conoce el total por sexo; el reparto por edad es estimado.
 - **Los Territorios son la unidad menos segura:** el índice da 0,48 y el balance 1,00 respecto del país.
-- **La serie nacional es baja a los 1–4 años.** Ahí el script 42 usa como mínimo lo registrado, y casi siempre se queda en él. No puede ser completa si Bolívar o Magdalena registran la mitad. Por eso no se forzó la suma a esa edad.
+- **Los menores de 5 años no se forzaron a sumar el total nacional**, porque dejaría a las unidades con buen registro por debajo de sus propias muertes registradas. Los departamentos suman 2 % más que el país (mediana; como máximo, 4 %).
 - **La cobertura distinta de los censos por unidad no se corrige**, y la completitud nacional puede ser alta desde 1958 (ver [pendientes](pendientes.md)).
 
 **Error encontrado en el camino.** El censo de 1951 tenía mal leídas varias filas de Valle del Cauca. Corregirlo baja sus muertes violentas de 1950–1968 de 20.490 a 18.791 y sube las demás unidades entre 1 % y 3 %; los totales nacionales no cambian.
@@ -107,21 +107,21 @@ Sigue el método de 1951–1964, con las mismas 15 unidades. La completitud rela
 
 | Unidad | Completitud 1965–1974 | Completitud 1975–1984 | Hombres 1966 | Hombres 1984 | Mujeres 1966 | Mujeres 1984 |
 |---|---|---|---|---|---|---|
-| Bolívar + Córdoba + Sucre | 0,63 | 0,55 | 59,1 (57,7–61,6) | 66,9 (65,5–69,0) | 61,5 (60,1–64,1) | 71,7 (70,4–73,9) |
-| Magdalena + Cesar | 0,69 | 0,59 | 58,5 (57,0–61,0) | 63,9 (62,6–66,2) | 62,0 (60,5–64,6) | 70,8 (69,5–73,4) |
-| Territorios | 0,77 | 0,67 | 53,3 (51,2–55,7) | 59,5 (58,0–61,5) | 58,1 (55,8–60,8) | 68,2 (66,6–70,4) |
-| Nariño | 0,85 | 0,68 | 53,0 (51,6–54,5) | 64,7 (63,1–66,7) | 54,8 (53,3–56,5) | 69,2 (67,6–71,3) |
-| Tolima | 0,89 | 0,81 | 54,0 (52,3–55,7) | 63,3 (61,9–65,1) | 57,8 (56,1–59,7) | 69,1 (67,7–71,0) |
-| Cauca | 0,95 | 0,83 | 50,5 (49,0–52,1) | 60,3 (58,9–61,9) | 52,8 (51,1–54,3) | 67,0 (65,5–68,8) |
-| Boyacá | 0,89 | 0,88 | 57,2 (55,5–58,4) | 63,9 (62,4–65,6) | 59,6 (58,2–60,9) | 70,9 (69,4–72,6) |
-| Norte de Santander | 1,00 | 0,90 | 55,0 (53,9–55,0) | 65,5 (64,1–67,3) | 59,8 (58,8–59,8) | 72,7 (71,2–74,6) |
-| Huila | 0,91 | 0,92 | 54,6 (53,2–55,9) | 63,7 (62,3–64,9) | 58,6 (56,9–60,1) | 69,7 (68,2–70,9) |
-| Valle del Cauca | 0,99 | 0,93 | 57,5 (56,3–57,5) | 65,3 (64,0–66,4) | 61,3 (60,1–61,5) | 72,0 (70,7–73,0) |
-| Caldas + Quindío + Risaralda | 0,99 | 0,95 | 54,1 (53,1–54,2) | 64,0 (62,8–64,9) | 57,7 (56,4–57,7) | 70,2 (69,0–71,1) |
-| Antioquia | 0,97 | 0,99 | 57,4 (55,8–57,5) | 62,9 (62,0–63,2) | 61,1 (59,6–61,3) | 70,1 (69,2–70,4) |
-| Atlántico | 0,96 | 0,99 | 62,1 (60,4–63,0) | 67,1 (65,7–67,6) | 65,9 (64,2–66,8) | 73,9 (72,3–74,6) |
-| Santander | 0,99 | 0,99 | 54,9 (53,3–55,0) | 64,3 (62,5–64,7) | 60,1 (58,5–60,3) | 71,7 (70,0–72,1) |
-| Cundinamarca + Bogotá | 1,00 | 1,00 | 58,5 (57,6–58,7) | 66,7 (66,0–67,2) | 62,3 (61,3–62,3) | 72,5 (71,7–72,8) |
+| Bolívar + Córdoba + Sucre | 0,63 | 0,55 | 58,4 (57,0–60,9) | 66,9 (65,5–69,0) | 60,6 (59,2–63,3) | 71,7 (70,4–73,9) |
+| Magdalena + Cesar | 0,68 | 0,59 | 57,7 (56,2–60,3) | 63,9 (62,6–66,2) | 61,0 (59,5–63,8) | 70,8 (69,5–73,4) |
+| Territorios | 0,77 | 0,67 | 52,3 (50,1–54,8) | 59,6 (58,1–61,5) | 56,9 (54,5–59,7) | 68,2 (66,6–70,4) |
+| Nariño | 0,86 | 0,68 | 52,7 (51,2–54,3) | 64,7 (63,1–66,7) | 54,5 (52,9–56,3) | 69,2 (67,6–71,3) |
+| Tolima | 0,89 | 0,81 | 53,2 (51,4–55,1) | 63,3 (61,9–65,1) | 56,8 (55,0–58,9) | 69,1 (67,7–71,0) |
+| Cauca | 0,95 | 0,83 | 50,0 (48,2–51,7) | 60,3 (58,9–61,9) | 52,1 (50,2–53,8) | 67,0 (65,5–68,9) |
+| Boyacá | 0,89 | 0,88 | 56,5 (54,8–58,2) | 63,9 (62,4–65,6) | 59,3 (57,7–60,7) | 70,9 (69,3–72,6) |
+| Norte de Santander | 1,00 | 0,90 | 54,7 (53,3–55,0) | 65,5 (64,1–67,2) | 59,7 (58,3–59,8) | 72,7 (71,1–74,6) |
+| Huila | 0,91 | 0,92 | 54,2 (52,5–55,8) | 63,7 (62,3–64,9) | 57,9 (56,0–59,8) | 69,7 (68,2–70,9) |
+| Valle del Cauca | 0,99 | 0,93 | 57,1 (55,5–57,5) | 65,3 (64,0–66,4) | 60,9 (59,2–61,3) | 72,0 (70,7–73,0) |
+| Caldas + Quindío + Risaralda | 0,99 | 0,95 | 54,1 (53,0–54,1) | 64,0 (62,7–64,9) | 57,6 (56,2–57,7) | 70,2 (69,0–71,1) |
+| Antioquia | 0,97 | 0,99 | 56,7 (55,1–57,5) | 62,9 (61,9–63,2) | 60,5 (58,8–61,3) | 70,1 (69,1–70,4) |
+| Atlántico | 0,96 | 0,99 | 61,5 (59,7–62,6) | 67,0 (65,7–67,6) | 65,2 (63,4–66,3) | 73,9 (72,2–74,6) |
+| Santander | 0,99 | 0,99 | 54,6 (52,9–54,9) | 64,2 (62,5–64,7) | 59,8 (58,1–60,3) | 71,7 (70,0–72,1) |
+| Cundinamarca + Bogotá | 1,00 | 1,00 | 58,3 (57,3–58,6) | 66,7 (65,9–67,2) | 62,1 (61,0–62,3) | 72,5 (71,6–72,8) |
 
 Completitud a los 5 años o más; esperanza de vida al nacer en años, con intervalo de 90 %. El intervalo no incluye la incertidumbre del nivel nacional, de la población ni de las muertes violentas.
 
@@ -131,7 +131,7 @@ Completitud a los 5 años o más; esperanza de vida al nacer en años, con inter
 
 - **Las dos medidas coinciden más que antes.** La correlación entre el índice y el balance es de 0,79 en 1964–1973, 0,89 en 1973–1985 y 0,91 en 1985–1995 (0,59 en 1951–1964).
 - **El empalme de 1964 es bueno:** menos de 0,9 años de diferencia, salvo en las mujeres de los Territorios (1,3).
-- **Suma frente a la serie nacional:** entre 0,98 y 1,01 en las muertes naturales a los 5 años o más. El total queda 2 % por encima, por los menores de 5.
+- **Suma frente a la serie nacional:** entre 0,98 y 1,01 en las muertes naturales a los 5 años o más. El total queda 1 % por encima (mediana), por los menores de 5.
 - **Cambiar de medida:** mueve la esperanza de vida unos 0,2 años (mediana), y hasta 4 en los Territorios.
 
 **Problemas de los datos**
@@ -185,6 +185,42 @@ Theta es la parte del subregistro general que llega a los homicidios. Se mide co
 - **Sin rehacer:** la comparación de modelos municipales del script 20, que usa las completitudes de antes.
 
 Detalle en el [informe del criterio](criterio_subregistro_violentas.md), sección 4.
+
+## Mortalidad de menores de 5 años corregida (31 de diciembre, scripts 41 y 42)
+
+Cambiaron dos reglas de la serie nacional:
+
+1. **1–4 años.** La serie usaba lo registrado casi todos los años de 1951 a 1977, como si a esa edad no faltara ninguna muerte. Ahora divide esas muertes por la misma completitud que se aplica desde los 5 años, y usa el resultado cuando supera a UN IGME.
+2. **Menores de 1 año.** Se usa la tasa de UN IGME. Antes se rebajaba entre 9 % y 13 % en 1955–1977 para que, con lo registrado a 1–4 años, el total de menores de 5 siguiera siendo el de UN IGME.
+
+**Por qué**
+
+- La encuesta de fecundidad de 1976 y NRC 1982 dan más mortalidad a 1–4 años que el registro en casi todos los años de 1951 a 1964.
+- El registro de menores de 1 año queda en 0,83 (1955–1959) y 0,86 (1960–1964), como el de 5 años y más. Con la rebaja salía en 0,92 y 0,97.
+- Los departamentos suman ahora 2 % más muertes de menores de 5 que el país en 1951–1964 (mediana). Antes sumaban 7 % más.
+
+**Efecto en la serie nacional** (promedios)
+
+| Periodo | Menores de 1 año | 1–4 años | Menores de 5 frente a UN IGME | Esperanza de vida (años) |
+|---|---|---|---|---|
+| 1950–1954 | +2 % | +28 % | +10 % | −1,1 |
+| 1955–1959 | +11 % | +22 % | +13 % | −1,2 |
+| 1960–1964 | +12 % | +16 % | +13 % | −1,0 |
+| 1965–1969 | +14 % | +12 % | +13 % | −0,9 |
+| 1970–1977 | +11 % | +7 % | +9 % | −0,5 |
+| 1978–1984 | 0 % | +11 % | +2 % | −0,1 |
+| 1985–2023 | +3 % | +7 % | +4 % | −0,04 |
+
+- **Por departamento:** la esperanza de vida baja hasta 1,9 años en 1951–1964 (Territorios y Nariño) y hasta 1,5 en 1965–1984. Desde 1985 el cambio mediano es de −0,04 años. Solo 1991 sube, hasta 0,8 (ver abajo).
+- **No cambian** theta (0,47) ni las muertes violentas (menos de 0,1 % en el país y 0,5 % como máximo en un departamento).
+- **1991 tiene un error de edad en el registro:** muchas muertes de menores de 1 año están anotadas en edades mayores. La tasa registrada de menores de 1 año baja a la mitad y la de 1–4 se duplica, solo ese año. Por eso 1991 usa UN IGME en los dos grupos.
+
+**Límites**
+
+- Se supone que a 1–4 años se registraba igual que desde los 5, y eso no se puede comprobar directamente.
+- **Las fuentes no coinciden en el total de menores de 5.** El de la serie se acerca a NRC 1982 y supera a UN IGME, a la encuesta de 1976 y al censo de 1973, que coinciden entre sí. NRC advierte que en el censo se omitieron hijos fallecidos.
+
+La serie con las reglas anteriores está en `output/tables/mortality_adjusted_child_variant.csv`.
 
 # 3. Componente 2: homicidios de Colombia
 

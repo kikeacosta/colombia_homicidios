@@ -79,27 +79,33 @@ child <- bind_rows(back, est) |> arrange(sex, year)
 # registered deaths as a lower bound. IGME's 4q1 falls below the rate of the
 # registered deaths at 1-4 in most years (0.37 against 0.61 per 1,000 for
 # boys in 2018), and around 1960 the registered 5q0 itself is slightly above
-# IGME's. Rule: 5q0 is IGME's unless the registered one is higher; within it,
-# neither age may fall below its registered rate, and the other age follows
-# by difference. (The registered rates use the WPP population, so a few per
+# IGME's. Rule since 2026-12-31: each age takes the higher of IGME's rate and
+# the registered one, and 5q0 follows. Until then 5q0 was held at IGME's and a
+# higher rate at 1-4 was taken out of the infants (10-12 % in 1955-1977): 42 now
+# corrects the registered deaths at 1-4 for under-registration, so 5q0 is over
+# IGME's anyway. In 1991 the registry has infant deaths at older ages (the rate
+# under one halves and those at 1-4 and 5-9 double, that year only): IGME is
+# used at both ages. The rates of the old rule stay in the columns *_held. (The registered rates use the WPP population, so a few per
 # cent of the excess may be denominator error.)
 child <-
   child |>
   rename(q5_igme = q5, q0_igme = q0, q1_4_igme = q1_4, m0_igme = m0, m1_4_igme = m1_4) |>
   left_join(other |> filter(source == "Registradas") |> select(year, sex, q0_reg = q0, q1_4_reg = q1_4, q5_reg = q5), by = c("year", "sex")) |>
-  mutate(q5 = pmax(q5_igme, q5_reg),
-         q1_4 = pmax(q1_4_igme, q1_4_reg), q0 = 1 - (1 - q5) / (1 - q1_4),
-         low0 = q0 < q0_reg, q0 = if_else(low0, q0_reg, q0), q1_4 = if_else(low0, 1 - (1 - q5) / (1 - q0), q1_4),
-         rule = case_when(q5_reg > q5_igme ~ "5q0 registrada", q1_4 > q1_4_igme + 1e-9 ~ "5q0 IGME, 1-4 registrada", low0 ~ "5q0 IGME, 0 registrada", TRUE ~ "UN IGME"),
+  mutate(q5_held = pmax(q5_igme, q5_reg),   # the old rule
+         q1_4_held = pmax(q1_4_igme, q1_4_reg), q0_held = 1 - (1 - q5_held) / (1 - q1_4_held),
+         low0 = q0_held < q0_reg, q0_held = if_else(low0, q0_reg, q0_held), q1_4_held = if_else(low0, 1 - (1 - q5_held) / (1 - q0_held), q1_4_held),
+         m0_held = q0_held / (1 - (1 - a0_q(q0_held, sex)) * q0_held), m1_4_held = q1_4_held / (4 - (4 - a1_m0(m0_held, sex)) * q1_4_held),
+         across(c(q0_reg, q1_4_reg), ~ if_else(year == 1991, 0, .x)),   # age errors
+         q0 = pmax(q0_igme, q0_reg), q1_4 = pmax(q1_4_igme, q1_4_reg), q5 = 1 - (1 - q0) * (1 - q1_4),
+         rule = case_when(q0_reg > q0_igme & q1_4_reg > q1_4_igme ~ "registradas", q0_reg > q0_igme ~ "0 registrada, 1-4 IGME", q1_4_reg > q1_4_igme ~ "0 IGME, 1-4 registrada", TRUE ~ "UN IGME"),
          m0 = q0 / (1 - (1 - a0_q(q0, sex)) * q0), m1_4 = q1_4 / (4 - (4 - a1_m0(m0, sex)) * q1_4)) |>
-  select(year, sex, q5, q5_lo, q5_hi, q0, q1_4, m0, m1_4, rule, q5_igme, q0_igme, q1_4_igme, m0_igme, m1_4_igme, source)
+  select(year, sex, q5, q5_lo, q5_hi, q0, q1_4, m0, m1_4, rule, q5_igme, q0_igme, q1_4_igme, m0_igme, m1_4_igme, m0_held, m1_4_held, source)
 stopifnot(all(child$q0 > 0), all(child$q1_4 > 0))
 cat("\nrule applied to the under-five rates, number of years by sex:\n")
 print(child |> count(sex, rule) |> pivot_wider(names_from = sex, values_from = n) |> as.data.frame())
-cat("years with the registered 5q0 above IGME's:", paste(sort(unique(child$year[child$rule == "5q0 registrada"])), collapse = " "), "\n")
 write_csv(child, "output/tables/igme_child_mortality_1950-2023.csv")
 
-cmp <- child |> select(year, sex, igme = q5) |>
+cmp <- child |> select(year, sex, igme = q5_igme) |>
   left_join(other |> select(year, sex, source, q5) |> pivot_wider(names_from = source, values_from = q5), by = c("year", "sex"))
 cat("\n5q0 per 1,000: UN IGME, WPP 2024 and registered deaths, and registered / IGME:\n")
 print(cmp |> filter(year %in% c(1950, 1955, 1960, 1970, 1980, 1990, 2000, 2010, 2020)) |>
@@ -111,7 +117,7 @@ print(cmp |> filter(year %in% c(1950, 1955, 1960, 1970, 1980, 1990, 2000, 2010, 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 lab_sex <- \(s) factor(s, c("m", "f"), c("Hombres", "Mujeres"))
 cols <- c("UN IGME" = "#2a78d6", "WPP 2024" = "#0b0b0b", "Registradas" = "#8a8983")
-bind_rows(child |> transmute(year, sex, series = "UN IGME", q5, q5_lo, q5_hi),
+bind_rows(child |> transmute(year, sex, series = "UN IGME", q5 = q5_igme, q5_lo, q5_hi),
           other |> transmute(year, sex, series = if_else(source == "WPP", "WPP 2024", source), q5)) |>
   mutate(sex = lab_sex(sex), series = factor(series, names(cols))) |>
   ggplot(aes(year, 1000 * q5, col = series)) +

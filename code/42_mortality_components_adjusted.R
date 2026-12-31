@@ -4,8 +4,19 @@
 # The registered deaths are adjusted component by component (40) and then
 # added up, instead of adjusting total mortality in one go:
 #
-#   under five      all causes from UN IGME (41): m0 and 4m1
-#                   (kept over NRC 1982, whose 5q0 is 12 % higher in 1959-1970:
+#   under one       all causes from UN IGME (41): m0
+#   1-4             4m1 of 41, which is the higher of UN IGME and of the
+#                   registered rate, or the registered deaths corrected like
+#                   those at 5+ (completeness, and the rule of 48 for the
+#                   violent ones) where they are more. Since 2026-12-31: the
+#                   registered rate alone took registration at 1-4 as complete.
+#                   5q0 goes over IGME, by 9 to 13 % before 1970: m0 is
+#                   no longer lowered to hold 5q0 at IGME (41). 1991 takes
+#                   IGME: infant deaths are registered at older ages
+#                   The survey of 1976 (direct) and NRC 1982 also have more
+#                   deaths at 1-4 than the registry. The series with
+#                   the old rules at 0 and 1-4 is in mortality_adjusted_child_variant.csv
+#                   (IGME is kept over NRC 1982, whose 5q0 is 12 % higher in 1959-1970:
 #                   the Brass estimates of the 1973 census side with IGME, 45)
 #   natural, 5-64   registered natural deaths / completeness (see below),
 #                   then smoothed over age and time with a tensor P-spline
@@ -81,6 +92,7 @@
 #         output/tables/mortality_adjusted_summary.csv
 #         output/tables/mortality_adjusted_completeness_variants.csv
 #         output/tables/mortality_adjusted_variants_summary.csv
+#         output/tables/mortality_adjusted_child_variant.csv
 #         figures/06_components/natural_mortality_model.png
 #         figures/06_components/old_age_model.png
 #         figures/06_components/adjusted_vs_wpp.png
@@ -181,12 +193,13 @@ build <- function(cc, verbose = FALSE) {
     left_join(old, by = c("year", "sex", "age")) |>
     left_join(child |> select(year, sex, m0, m1_4), by = c("year", "sex")) |>
     mutate(mx_other_external = oext_c / pop, mx_violent = viol_adj / pop, mx_crisis = crisis / pop,
+           m1_4_before = m1_4, m1_4 = if_else(age == 1 & year != 1991, pmax(m1_4, nat_c / pop + mx_other_external + mx_violent), m1_4),
            mx_natural = case_when(age == 0 ~ pmax(m0 - mx_other_external - mx_violent, 0), age == 1 ~ pmax(m1_4 - mx_other_external - mx_violent, 0),
                                   age >= 65 ~ mx_nat_old, TRUE ~ mx_nat),
-           # under five the total is IGME's plus the crisis deaths; the other external rates are capped by IGME
+           # under one the total is IGME's plus the crisis deaths; at 1-4, that of 41 or the corrected registered one
            mx_total = case_when(age == 0 ~ m0 + mx_crisis, age == 1 ~ m1_4 + mx_crisis, TRUE ~ mx_natural + mx_other_external + mx_violent + mx_crisis),
            mx_registered = registered / pop, mx_wpp = wpp_total / pop, mx_wpp_mse = expected / pop,
-           method_natural = case_when(age < 5 ~ "UN IGME (todas las causas)", age >= 65 ~ "modelo relacional 65+",
+           method_natural = case_when(age == 1 & m1_4 > m1_4_before ~ "registradas / completitud (1-4 años)", age < 5 ~ "UN IGME (todas las causas)", age >= 65 ~ "modelo relacional 65+",
                                       year <= last_smooth ~ "corregida y suavizada", TRUE ~ "corregida, anual"),
            method_completeness = if_else(year < 1970, "anclada (NRC 1982 y WPP 2024)", "empírica (Adair-Lopez)")) |>
     select(year, sex, age, pop, mx_natural, mx_other_external, mx_violent, mx_crisis, mx_total, mx_registered, mx_wpp, mx_wpp_mse,
@@ -235,6 +248,20 @@ vsumm <- imap_dfr(res, \(r, v) r$adj |> transmute(variant = v, year, sex, age, m
   mutate(variant = factor(variant, variants)) |>
   arrange(variant, year, sex, age) |> group_by(variant, year, sex) |> indicators()
 write_csv(vsumm, "output/tables/mortality_adjusted_variants_summary.csv")
+
+# the central series with the rules until 2026-12-31: 5q0 held at IGME, registered rate as floor at 1-4
+child_var <- adj |> left_join(child |> select(year, sex, m0_held, m1_4_held), by = c("year", "sex")) |>
+  transmute(year, sex, age, corrected = mx_total, uncorrected = case_when(age == 0 ~ m0_held + mx_crisis, age == 1 ~ m1_4_held + mx_crisis, TRUE ~ mx_total)) |>
+  pivot_longer(c(corrected, uncorrected), names_to = "rule", values_to = "mx") |> arrange(rule, year, sex, age)
+child_var <- child_var |> filter(age < 5) |> mutate(age = if_else(age == 0, "m0", "m1_4")) |> pivot_wider(names_from = age, values_from = mx) |>
+  left_join(child_var |> group_by(rule, year, sex) |> indicators() |> select(rule, year, sex, q5, e0), by = c("rule", "year", "sex")) |>
+  pivot_wider(names_from = rule, values_from = c(m0, m1_4, q5, e0)) |>
+  left_join(child |> select(year, sex, q5_igme), by = c("year", "sex"))
+write_csv(child_var, "output/tables/mortality_adjusted_child_variant.csv")
+cat("\nnew rules under five: rates at 0 and 1-4 over the old ones, 5q0 over IGME and change of e0:\n")
+print(child_var |> mutate(period = cut(year, c(1949, 1954, 1959, 1964, 1969, 1977, 1984, 1997, 2010, 2023), c("1950-54", "1955-59", "1960-64", "1965-69", "1970-77", "1978-84", "1985-97", "1998-2010", "2011-23"))) |>
+        summarise(rate0 = round(mean(m0_corrected / m0_uncorrected), 3), rate1_4 = round(mean(m1_4_corrected / m1_4_uncorrected), 3), q5_igme = round(mean(q5_corrected / q5_igme), 3),
+                  d_e0 = round(mean(e0_corrected - e0_uncorrected), 2), d_e0_max = round(min(e0_corrected - e0_uncorrected), 2), .by = c(period, sex)) |> as.data.frame())
 
 cat("\ncompleteness applied at ages 5+, by variant:\n")
 print(completeness |> filter(year %in% c(1950, 1955, 1960, 1965, 1969, 1970, 1975)) |>

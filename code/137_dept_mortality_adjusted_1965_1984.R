@@ -276,7 +276,7 @@ cat("\ncalibration factor k of the omissions by year:\n"); show(cc |> distinct(y
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 4. rates by component ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-child <- tab("igme_child_mortality_1950-2023.csv") |> filter(year %in% years) |> select(year, sex, m0, m1_4)
+child <- m42 |> filter(age < 5) |> mutate(m = mx_total - mx_crisis, age = if_else(age == 0, "m0", "m1_4")) |> select(year, sex, age, m) |> pivot_wider(names_from = age, values_from = m)   # national rates under five of 42
 level <- tab("child_mortality_census1973_departments.csv") |> filter(zone == "total") |> mutate(unit = unit_of(unit)) |>
   summarise(dane = weighted.mean(q5_dane_1985_1990, women * !is.na(q5_dane_1985_1990), na.rm = TRUE), census1973 = weighted.mean(q5_index, women), .by = unit)
 stopifnot(nrow(level) == 15, !anyNA(level))
@@ -433,7 +433,7 @@ p1 <- bind_rows(all133, joint |> filter(year %in% out_years) |> mutate(src = "19
   ggplot(aes(year, e0, colour = src, group = interaction(sex, src), linetype = sex)) + geom_line(linewidth = 0.6) + facet_wrap(~unit_label, ncol = 5) +
   scale_colour_manual(values = c("#7a7a7a", "#1f5fa6", "#d6641a"), name = NULL) + scale_linetype_manual(values = c(f = "solid", m = "22"), labels = c("Mujeres", "Hombres"), name = NULL) +
   scale_x_continuous(breaks = c(1955, 1975, 1995)) +
-  labs(x = NULL, y = "esperanza de vida al nacer (años)", title = "Esperanza de vida ajustada por unidad, 1951-2000", subtitle = "Las tres series no están forzadas a coincidir: en 1985 quedan diferencias de método de hasta 1,8 años. Sin Armero") +
+  labs(x = NULL, y = "esperanza de vida al nacer (años)", title = "Esperanza de vida ajustada por unidad, 1951-2000", subtitle = "Las tres series no están forzadas a coincidir: en 1985 quedan diferencias de método de hasta 1,9 años. Sin Armero") +
   theme_minimal(base_size = 11) + theme(legend.position = "bottom", panel.grid.minor = element_blank(), plot.title.position = "plot")
 ggsave("figures/07_departments/dept_1951-2000_e0.png", p1, width = 12, height = 7.5, bg = "white", dpi = 150)
 cat("\ndone\n")
