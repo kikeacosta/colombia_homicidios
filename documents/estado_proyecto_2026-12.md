@@ -328,7 +328,7 @@ El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripci
 
 | Periodo | Resultado |
 |---|---|
-| 1936–1939 | 181.000 muertes violentas (178.000–185.000; de 160.000 a 225.000 con otros errores); el 88 % estaba registrado como homicidio, guerra o ejecución |
+| 1936–1939 | 181.000 muertes violentas (178.000–185.000; de 160.000 a 225.000 con otros errores); el 88 % estaba registrado como homicidio, guerra o ejecución. Aparte, unos 12.400 hombres con edades de soldado murieron de enfermedad (sección 4.9) |
 | 1940–1942 | 60.000 violentas (56.000–64.000; de 52.000 a 69.000 con otros supuestos) y unos 45.000 hombres de más por hambre y enfermedad |
 | 1943–1946 | 29.000 violentas (27.000–33.000), más de la mitad de la guerra e inscritas tarde, y unos 10.000 hombres de más por el hambre de 1946 |
 | Con la inscripción tardía (provisional) | Guerra, 239.000 (225.000–250.000; 205.000–290.000 con todos los errores); posguerra (1940–1946), 39.000 (25.000–55.000) |
