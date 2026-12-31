@@ -293,7 +293,7 @@ El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripci
 | Periodo | Resultado |
 |---|---|
 | 1936–1939 | 181.000 muertes violentas (178.000–185.000; de 160.000 a 225.000 con otros errores); el 88 % estaba registrado como homicidio, guerra o ejecución |
-| 1940–1942 | 60.000 violentas (56.000–64.000; de 52.000 a 72.000 con otros supuestos) y unos 45.000 hombres de más por hambre y enfermedad |
+| 1940–1942 | 60.000 violentas (56.000–64.000; de 52.000 a 69.000 con otros supuestos) y unos 45.000 hombres de más por hambre y enfermedad |
 | 1943–1946 | 29.000 violentas (27.000–33.000), más de la mitad de la guerra e inscritas tarde, y unos 10.000 hombres de más por el hambre de 1946 |
 | Con la inscripción tardía (provisional) | Guerra, 239.000 (225.000–250.000; 205.000–290.000 con todos los errores); posguerra (1940–1946), 39.000 (25.000–55.000) |
 
@@ -302,7 +302,7 @@ Los resultados más novedosos son la separación entre hambre y violencia en la 
 ## Qué falta en el informe
 
 1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400. La diferencia está sobre todo en las ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra (sección 4.6). Salas casi seguro cuenta como de la guerra ejecuciones de posguerra: sin las inscritas en 1940–50, las 108.200 bajan a unas 93.900. Lo que falta sigue sin explicarse y hace falta el libro.
-2. **Acotar más cuánto más mató el hambre a los hombres jóvenes** que a las mujeres. Medido en 1939–1940, subió su mortalidad 1,5 veces más (1,4–1,8). El hambre de 1946 es compatible con ese valor, pero no le pone techo. Es lo que más mueve la cifra de 1940–1942.
+2. **Acotar más cuánto más mató el hambre a los hombres jóvenes** que a las mujeres. Medido en 1939–1940, subió su mortalidad 1,5 veces más (1,4–1,8). El hambre de 1946 es compatible con ese valor, pero no le pone techo. La edad de los muertos de 1940–1942 respalda las 60.000 y baja el extremo alto de 72.000 a 69.000 (sección 6.13). Es lo que más mueve esa cifra, y acotarlo más pide datos nuevos: la edad y la causa de los muertos en prisión.
 
 ## Mejoras posibles con los datos disponibles
 
