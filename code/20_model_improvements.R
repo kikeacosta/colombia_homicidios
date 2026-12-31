@@ -30,6 +30,8 @@
 #       rescaling to the observed department total, departments with >= 5
 #       municipalities, as gain over the null model
 #
+# the 26 models are independent and are fitted on 4 processes
+#
 # outputs: output/tables/model_improvements_*.csv, figures/02_model/*
 
 rm(list = ls())
@@ -184,14 +186,14 @@ desc <- list(
   D6_comp  = list(ff(paste("sr_within * era + sr_within:comp_c + comp_c + sr_mean +", core, "+", re)), ~ sr_within + w_pop),
   D7_spl   = list(ff(paste("sr_within * ns(year, df = 4) + sr_mean +", core, "+", re)), ~ sr_within + w_pop)
 )
-dfits <- list()
-for (nm in names(desc)) {
-  say("descriptive:", nm)
-  fit <- fit_one(desc[[nm]][[1]], desc[[nm]][[2]], A, nm)
-  if (is.null(fit)) next
-  dfits[[nm]] <- fit
-  say("   logLik", round(as.numeric(logLik(fit)), 1), " pdHess", fit$sdr$pdHess, " elapsed", round(difftime(Sys.time(), t0, units = "mins"), 1), "min")
-}
+# formulas carry no data: they are rebuilt in the global environment of each worker
+cl <- parallel::makeCluster(4)
+invisible(parallel::clusterEvalQ(cl, suppressPackageStartupMessages({library(tidyverse); library(glmmTMB); library(splines)})))
+parallel::clusterExport(cl, c("A", "ctl", "ff", "re", "core", "fit_one", "desc", "say"))
+dfits <- parallel::parLapplyLB(cl, setNames(nm = names(desc)), function(nm) fit_one(desc[[nm]][[1]], desc[[nm]][[2]], A, nm), chunk.size = 1)
+dfits <- compact(dfits)
+for (nm in names(dfits)) say("descriptive:", nm, " logLik", round(as.numeric(logLik(dfits[[nm]])), 1), " pdHess", dfits[[nm]]$sdr$pdHess)
+say("descriptive models done, elapsed", round(difftime(Sys.time(), t0, units = "mins"), 1), "min")
 dev <- imap_dfr(dfits, \(fit, nm) tibble(model = nm, df = attr(logLik(fit), "df"), logLik = as.numeric(logLik(fit)),
                                          aic = AIC(fit), bic = BIC(fit), pdHess = isTRUE(fit$sdr$pdHess)))
 dev$daic_vs_D1 <- dev$aic - dev$aic[dev$model == "D1_sr"]
@@ -257,22 +259,21 @@ score <- function(fit, test, tag) {
 res <- list()
 # (a) transfer: fit 1998-2019, predict 1985-97
 train <- A |> filter(era == "post1998"); test <- A |> filter(era == "pre1998")
-for (nm in names(pred)) {
-  say("transfer fit:", nm)
-  fit <- fit_one(pred[[nm]][[1]], pred[[nm]][[2]], train, nm)
-  if (!is.null(fit)) res[[paste("transfer", nm)]] <- score(fit, test, "transfer 1998-2019 to 1985-97") |> mutate(model = nm, pdHess = isTRUE(fit$sdr$pdHess))
-}
 # (b) 3-fold CV by blocks of years
 folds <- list(1985:1995, 1996:2007, 2008:2019)
-for (k in seq_along(folds)) {
-  tr <- A |> filter(!year %in% folds[[k]]); te <- A |> filter(year %in% folds[[k]])
-  for (nm in names(pred)) {
-    say("cv fold", k, nm)
-    fit <- fit_one(pred[[nm]][[1]], pred[[nm]][[2]], tr, nm)
-    if (!is.null(fit)) res[[paste("cv", k, nm)]] <- score(fit, te, "block CV") |> mutate(model = nm, fold = k, pdHess = isTRUE(fit$sdr$pdHess))
-  }
-  saveRDS(bind_rows(res), "data_inter/model_variants/oos_scores_partial.rds")
-}
+parallel::clusterExport(cl, c("train", "test", "folds", "pred", "score"))
+jobs <- expand_grid(k = 0:3, nm = names(pred))   # k = 0 is the transfer
+res <- parallel::clusterMap(cl, function(k, nm) {
+  tr <- if (k == 0) train else A |> filter(!year %in% folds[[k]])
+  te <- if (k == 0) test else A |> filter(year %in% folds[[k]])
+  fit <- fit_one(pred[[nm]][[1]], pred[[nm]][[2]], tr, nm)
+  if (is.null(fit)) return(NULL)
+  score(fit, te, if (k == 0) "transfer 1998-2019 to 1985-97" else "block CV") |>
+    mutate(model = nm, fold = if (k == 0) NA_integer_ else k, pdHess = isTRUE(fit$sdr$pdHess))
+}, jobs$k, jobs$nm, .scheduling = "dynamic")
+parallel::stopCluster(cl)
+say("out-of-sample models done, elapsed", round(difftime(Sys.time(), t0, units = "mins"), 1), "min; without a clean Hessian:",
+    sum(map_lgl(res, \(x) !is.null(x) && !x$pdHess[1])), "of", length(res))
 oos <- bind_rows(res)
 saveRDS(oos, "data_inter/model_variants/oos_scores.rds")
 
