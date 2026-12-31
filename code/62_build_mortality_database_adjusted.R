@@ -6,7 +6,7 @@
 # and 2 (output/mortalidad_colombia/). Nothing is re-estimated here: the
 # columns are read from the outputs of
 #   42_mortality_components_adjusted.R   national 1950-2023 (WPP population)
-#   50_dept_mortality_adjusted.R         departmental 1985-2023 (DANE population)
+#   50_dept_mortality_adjusted.R         departmental 1985-2023 (DANE population scaled to WPP)
 # with the components natural, other external, violent (rule of 48 since
 # 2026-12-29: registered x the factor of under-registration of 67 until 1997,
 # or the MSE conflict homicides if more, + disappearances, 27/51) and crisis (47), and the registered deaths of
@@ -186,7 +186,7 @@ nota_base <- c(
   crisis = "muertes que el registro nunca vio, de conteos externos (47): pisos sobre las violentas ya corregidas: Policía Nacional (desde 1962) y La Violencia 1950-1963 (Romero-Prieto y Meisel-Roca 2019, sin los suicidios que incluye su cifra), y Armero 1985; repartidas con el patrón de edad de las violentas registradas")
 long[, nota := nota_base[causa]]
 long[nivel == "nacional", nota := paste0(nota, ". Población WPP 2024")]
-long[nivel == "departamental", nota := paste0(nota, ". Población DANE (retroproyección 1985-2017, proyecciones del censo 2018); Amazonía agrupada ('9X')")]
+long[nivel == "departamental", nota := paste0(nota, ". Población DANE (retroproyección 1985-2017, proyecciones del censo 2018) escalada a WPP 2024 por año, sexo y edad; Amazonía agrupada ('9X')")]
 long[causa == "violenta" & is.na(def_registradas) & nivel == "nacional", nota := paste0(nota, ". def_registradas no disponible (antes de 1953)")]
 long[causa == "violenta" & nivel == "departamental", nota := paste0(nota, ". def_registradas no disponible por departamento en estos archivos")]
 long[causa == "violenta" & q30 %in% "interpolated", nota := paste0(nota, ". Violentas registradas interpoladas por el proyecto (1970, 1971: sin causas por edad)")]
@@ -216,7 +216,7 @@ long[, `:=`(causa = factor(causa, cause_ord), sexo = factor(sexo, c("total", "ho
 setorder(long, nivel, cod, anio, causa, sexo, edad_inicio)
 long[, `:=`(causa = as.character(causa), sexo = as.character(sexo))]
 final <- long[, .(nivel, cod, unidad, anio, causa, sexo, edad, edad_inicio, edad_fin,
-                  poblacion = round(poblacion), tasa_ajustada = signif(tasa_ajustada, 10), def_ajustadas = signif(def_ajustadas, 10),
+                  poblacion = signif(poblacion, 10), tasa_ajustada = signif(tasa_ajustada, 10), def_ajustadas = signif(def_ajustadas, 10),
                   def_registradas, def_registradas_proyecto = signif(def_registradas_proyecto, 10), fuente_registradas,
                   completitud = signif(completitud, 8), completitud_modelo = signif(completitud_modelo, 8),
                   incluye_mse, incluye_crisis, anio_registro_colapsado, escenario, metodo, fuente_id, archivo, calidad, nota)]
@@ -310,7 +310,7 @@ fwrite(dn[, .(anio, causa, sexo, edad, dep, nac, rel)][order(causa, sexo, anio, 
 cm <- dn[causa == "todas" & sexo != "total", .(dep = sum(dep), nac = sum(nac)), by = .(anio, sexo)][, ratio := dep / nac]
 cm <- merge(cm, cmp_script[, .(anio = year, sexo = sex_lab[sex], ratio_script = ratio_total, ratio_pop, dep_total_script = dep_total, nat_total_script = nat_total)], by = c("anio", "sexo"))
 add("5b razón dep/nac (año x sexo, todas las edades) = ratio_total de dept_vs_national_adjusted_deaths.csv", nrow(cm), sum(abs(cm$ratio - cm$ratio_script) > 1e-9),
-    sprintf("dif. máxima %s; razón de muertes %s a %s; razón de población DANE/WPP %s a %s (la diferencia entre ambas es sobre todo población, no ajuste)",
+    sprintf("dif. máxima %s; razón de muertes %s a %s; razón de población DANE (sin escalar) / WPP %s a %s; las tasas usan la población escalada a WPP",
             f3(max(abs(cm$ratio - cm$ratio_script))), f3(min(cm$ratio)), f3(max(cm$ratio)), f3(min(cm$ratio_pop)), f3(max(cm$ratio_pop))))
 # the same with deaths per unit of population (rates), to take the population denominator out
 rt <- merge(final[nivel == "departamental" & causa == "todas", .(dep_pop = sum(poblacion)), by = .(anio, sexo, edad)],
@@ -381,7 +381,7 @@ add("8e violentas registradas del script 40 (base de 42) vs violent_reg del scri
             f3(min(m8e$viol_reg40 / m8e$viol_reg30 - 1)), f3(max(m8e$viol_reg40 / m8e$viol_reg30 - 1))))
 
 add("9 violenta departamental (suma) vs nacional, años MSE, por año x sexo", nrow(m9), sum(abs(m9$rel) > 0.05),
-    sprintf("dif. relativa min %s, max %s (población y registradas DANE vs WPP; 51 calibra el déficit MSE al nacional)", f3(min(m9$rel)), f3(max(m9$rel))))
+    sprintf("dif. relativa min %s, max %s (misma población; 51 calibra el déficit MSE al nacional)", f3(min(m9$rel)), f3(max(m9$rel))))
 add("9b déficit MSE departamental (51) suma al nacional", nrow(mse_dep), 0, sprintf("suma mse_added 1985-2018 = %s muertes", format(round(sum(mse_dep$mse_added)), big.mark = ",")))
 
 ver <- rbindlist(ver)

@@ -334,6 +334,8 @@ La suma no es idéntica en todos los periodos porque el 67 parte de los registra
 
 **Cuánto cambia el script 50 en 1985-1997**
 
+Medido antes del 30 de diciembre, cuando se corrigieron la población y la completitud del script 50. Las muertes violentas no cambiaron con esa corrección; el efecto en la esperanza de vida es aproximado.
+
 | Departamento | Muertes violentas | Esperanza de vida, hombres (promedio, años) |
 |---|---|---|
 | Magdalena | +33 % | −0,65 |

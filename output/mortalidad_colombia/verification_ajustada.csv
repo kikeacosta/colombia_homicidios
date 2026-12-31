@@ -1,16 +1,16 @@
 check,n,n_failing,note
 "1 clave única (nivel,cod,anio,causa,sexo,edad)",325350,0,""
 1b clave única incluye escenario,325350,0,""
-2 todas = natural + otras_externas + violenta + crisis (tol 1e-6 rel.),65070,41,max dif. relativa 2.12; fallan: departamental 1-4
+2 todas = natural + otras_externas + violenta + crisis (tol 1e-6 rel.),65070,39,max dif. relativa 2.28; fallan: departamental 1-4
 "2b total = hombres + mujeres (def_ajustadas, todas)",21690,0,""
 2c tasa_ajustada = def_ajustadas / poblacion,325350,0,""
-3 e0 recalculada de tasa_ajustada (tabla abreviada de 42) = e0 de los resúmenes (tol 0.05 años),2410,0,"dif. máxima absoluta nacional 3.38e-09, departamental 3.15e-09 años"
-"4 def_ajustadas >= def_registradas (fase 2), todas, por celda",65016,9988,fallan por nivel: departamental 9834; nacional 154
-"4b def_ajustadas >= def_registradas_proyecto (registradas del proyecto, edad desconocida repartida), todas",65016,10535,fallan por nivel: departamental 10369; nacional 166
-4c años con fallas (detalle en verification_ajustada_def_menor_registradas.csv),91,91,"departamental: 39 años (1985-2023), 9834 celdas fase 2, 10369 celdas proyecto | nacional: 52 años (1957-2023), 154 celdas fase 2, 166 celdas proyecto"
-"5 suma de departamentos vs nacional, def_ajustadas por año x sexo x edad x causa",10530,1683,"dif. relativa dep/nac-1: mediana 0.00286, p5 -0.14, p95 0.0987, min -0.41, max 0.824 (n_failing = celdas con |dif| > 5%); solo todas: mediana 0.00398, rango -0.377 a 0.781"
-"5b razón dep/nac (año x sexo, todas las edades) = ratio_total de dept_vs_national_adjusted_deaths.csv",78,0,"dif. máxima 1.24e-10; razón de muertes 0.982 a 1.04; razón de población DANE/WPP 0.975 a 1.05 (la diferencia entre ambas es sobre todo población, no ajuste)"
-"5c suma de departamentos vs nacional en TASA (def/poblacion), todas, por año x sexo x edad",2106,1286,"dif. relativa de tasas: mediana -1.24e-10, min -0.505, max 0.233"
+3 e0 recalculada de tasa_ajustada (tabla abreviada de 42) = e0 de los resúmenes (tol 0.05 años),2410,0,"dif. máxima absoluta nacional 3.38e-09, departamental 3.35e-09 años"
+"4 def_ajustadas >= def_registradas (fase 2), todas, por celda",65016,7879,fallan por nivel: departamental 7725; nacional 154
+"4b def_ajustadas >= def_registradas_proyecto (registradas del proyecto, edad desconocida repartida), todas",65016,8430,fallan por nivel: departamental 8264; nacional 166
+4c años con fallas (detalle en verification_ajustada_def_menor_registradas.csv),91,91,"departamental: 39 años (1985-2023), 7725 celdas fase 2, 8264 celdas proyecto | nacional: 52 años (1957-2023), 154 celdas fase 2, 166 celdas proyecto"
+"5 suma de departamentos vs nacional, def_ajustadas por año x sexo x edad x causa",10530,688,"dif. relativa dep/nac-1: mediana 0.00139, p5 -0.0269, p95 0.062, min -0.122, max 0.355 (n_failing = celdas con |dif| > 5%); solo todas: mediana 2.34e-10, rango -0.0619 a 0.249"
+"5b razón dep/nac (año x sexo, todas las edades) = ratio_total de dept_vs_national_adjusted_deaths.csv",78,0,dif. máxima 1.19e-10; razón de muertes 0.994 a 1.02; razón de población DANE (sin escalar) / WPP 0.975 a 1.05; las tasas usan la población escalada a WPP
+"5c suma de departamentos vs nacional en TASA (def/poblacion), todas, por año x sexo x edad",2106,113,"dif. relativa de tasas: mediana 2.32e-10, min -0.0619, max 0.249"
 "6 razón def_ajustadas / def_registradas nacional, todas, total, 1950s",10,0,"fase 2: min  1.1, max 1.31, mediana 1.21; registradas del proyecto: min  1.1, max  1.3, mediana  1.2; mediana 1/completitud natural (5+, ambos sexos) 1.26; n_failing = años con razón < 1"
 "6 razón def_ajustadas / def_registradas nacional, todas, total, 1960s",10,0,"fase 2: min 1.06, max 1.18, mediana 1.09; registradas del proyecto: min 1.06, max 1.17, mediana 1.09; mediana 1/completitud natural (5+, ambos sexos) 1.13; n_failing = años con razón < 1"
 "6 razón def_ajustadas / def_registradas nacional, todas, total, 1970s",10,0,"fase 2: min 1.05, max 1.49, mediana 1.12; registradas del proyecto: min 1.04, max 1.31, mediana 1.11; mediana 1/completitud natural (5+, ambos sexos) 1.07; n_failing = años con razón < 1"
@@ -27,5 +27,5 @@ check,n,n_failing,note
 "8c violenta + crisis vs violent_adj de 30 (años sin MSE 1953-1984), la misma regla (48) en los dos",32,3,"dif. relativa min -0.0893, max 0.218; n_failing = años con |dif| > 5%. Queda la diferencia entre las registradas de 40 (base de 42) y las de 30"
 "8d violenta (42) = violent_reg40 (script 40, registradas) x factor de 48, todos los años sin MSE",40,0,"factor aplicado (violenta / registradas - 1): min -4.81e-11, max 0.0887"
 "8e violentas registradas del script 40 (base de 42) vs violent_reg del script 30, años MSE",34,32,"dif. relativa min 6.18e-05, max 0.0619: 30 usa EEVV con edad conocida (dx_v), 40 reparte la edad desconocida y aplica participaciones por causa a las registradas de 22; explica la diferencia de 8a"
-"9 violenta departamental (suma) vs nacional, años MSE, por año x sexo",68,0,"dif. relativa min -0.000213, max 0.0132 (población y registradas DANE vs WPP; 51 calibra el déficit MSE al nacional)"
+"9 violenta departamental (suma) vs nacional, años MSE, por año x sexo",68,0,"dif. relativa min -0.000213, max 0.0132 (misma población; 51 calibra el déficit MSE al nacional)"
 9b déficit MSE departamental (51) suma al nacional,31552,0,"suma mse_added 1985-2018 = 145,017 muertes"

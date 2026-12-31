@@ -12,7 +12,7 @@ header-includes: |
 
 # 1. En breve
 
-- **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y a la reconstrucción demográfica le falta el ajuste departamental antes de 1985.
+- **Los cuatro componentes tienen resultados completos, pero solo dos están cerca de poder publicarse:** la validación del método en América y el análisis de España. Los homicidios de Colombia siguen en prototipo, y la reconstrucción demográfica ya tiene mortalidad ajustada por departamento desde 1951, pero su nivel de 1958–1985 está en duda.
 - **Hay más datos transcritos que datos usados.** Las defunciones de Colombia por departamento, sexo y edad de 1923–1931, 1943–1944 y 1957–1964 (1957, en parte estimado) y las municipales de 1951–1953 y 1961–1967 ya están en la base de mortalidad. De ellas, solo las defunciones por edad entran en un modelo, el departamental de homicidios. Tampoco buena parte de lo nuevo de España.
 - **El modelo de homicidios de Colombia ya usa la razón de sexos de las muertes de 15–44 años,** desde el 29 de diciembre. Al ocultarle los homicidios, el error mediano baja de 21 % a 18 % en 1954–1965 y de 20 % a 15 % en 1979–1984 (sección 3.2). También lee los homicidios transcritos en diciembre.
 - **En España, la cifra de la guerra bajó con dos correcciones:** la inscripción tardía la llevó de 280.000–300.000 a 235.000–265.000 muertes violentas, y descontar el hambre de 1936–1939, a 225.000–255.000. Con el error de esa cifra, el rango es 220.000–260.000. Queda sin explicar la diferencia con Salas (sección 5).
@@ -20,7 +20,7 @@ header-includes: |
 
 | Componente | Estado | Lo que más falta |
 |---|---|---|
-| 1. Reconstrucción demográfica de Colombia | Completa a nivel nacional (1950–2023); por departamento solo desde 1985 | Ajuste departamental antes de 1985 |
+| 1. Reconstrucción demográfica de Colombia | Completa: país 1950–2023, departamentos 1951–2023 | Revisar la completitud nacional de 1958–1985 |
 | 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Resolver 1966–1978; 1950 por departamento |
 | 3. Validación en América | Terminada en lo esencial, ya fuera de muestra | Comparar con métodos publicados; quitar el sesgo hacia atrás |
 | 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Explicar la diferencia con Salas; repartir por provincia la inscripción tardía |
@@ -35,7 +35,7 @@ header-includes: |
 - **Base de mortalidad** (`output/mortalidad_colombia/`): defunciones por nivel, sexo, edad y causa, con las fuentes comparadas y un diccionario por archivo. El 28 de diciembre se añadieron las edades de 1915–1931, 1940–1944 y 1957–1964 (1957 por departamento, en parte estimado), los homicidios de 1915–1930, los de Bogotá de 1934–1961, el total nacional de 1950, los de Valle 1959 y Tolima 1961, los de 1966–1977 que dan los anuarios departamentales (Bogotá, Santander, Norte de Santander, Risaralda y Valle) y las muertes municipales de 1951–1953 y 1961–1967.
 - **Serie nacional ajustada 1950–2023** por sexo, edad y componente (natural, otras externas, violenta, crisis). La esperanza de vida de los hombres en 1985 pasa de 66,5 años con lo registrado a 62,1; Naciones Unidas (WPP 2024) da 62,4. Desde el 29 de diciembre, 1950–1952 usa las causas de muerte impresas en el anuario (3.227, 3.608 y 4.670 homicidios) y no una interpolación (4.032, 4.099 y 3.853). La edad y el sexo son los observados en 1951 y 1952; 1950 toma los de 1951, porque solo tiene el total impreso; la esperanza de vida cambia 0,2 años o menos.
 - **Un solo criterio para el subregistro de muertes violentas** (opción C, 30 de diciembre), en la serie nacional y por departamento. Detalle en el [informe del criterio](criterio_subregistro_violentas.md). Cambia las muertes violentas nacionales: 1950–1961 −4,9 % y 1962–1968 −10,8 %, porque la cifra externa incluía suicidios que ya se contaban aparte; 1970–1978 +3 % y 1985–1997 +5 %.
-- **Serie ajustada por departamento 1985–2023**, en 29 unidades.
+- **Serie ajustada por departamento 1951–2023:** 15 unidades hasta 1984 y 29 desde 1985. La de 1985–2023 se corrigió el 30 de diciembre (ver más abajo).
 - **Completitud del registro** con varios métodos. Explica por qué el modelo municipal fallaba en el Caribe antes de 1998: allí faltaban muertes por registrar.
 
 ## Qué falta
@@ -48,7 +48,7 @@ header-includes: |
 
 ## Mejoras posibles con los datos disponibles
 
-1. **Unir el ajuste departamental de 1951–1964 con el de 1985–2023.** El primero ya está (sección siguiente); faltan 1965–1984. Hay defunciones por edad hasta 1978 y el censo de 1973.
+1. **Recalcular theta con los balances corregidos.** Theta es la parte del subregistro general que llega a los homicidios. Con la población corregida pasaría de 0,41 a 0,43–0,47, dentro de su intervalo (0,25–0,68). Cambiaría todas las cifras de homicidios totales de 1950–1997, así que es una decisión aparte.
 2. **Usar la población reconstruida como denominador de las tasas de homicidio.** Los censos omiten entre 4 % y 12 % de la población y hoy no se corrige.
 3. **Usar la mortalidad por causa de LAMBdA (1953–2009)** como contraste en los años sin datos de la OMS.
 
@@ -101,6 +101,79 @@ Entre paréntesis, el intervalo de 90 %. No incluye la incertidumbre del nivel n
 - **La cobertura distinta de los censos por unidad no se corrige**, y la completitud nacional puede ser alta desde 1958 (ver [pendientes](pendientes.md)).
 
 **Error encontrado en el camino.** El censo de 1951 tenía mal leídas varias filas de Valle del Cauca. Corregirlo baja sus muertes violentas de 1950–1968 de 20.490 a 18.791 y sube las demás unidades entre 1 % y 3 %; los totales nacionales no cambian.
+
+## Ajuste departamental de 1965–1984 (30 de diciembre, script 137)
+
+Sigue el método de 1951–1964, con las mismas 15 unidades. La completitud relativa combina el índice del script 67 con cuatro balances de crecimiento: 1951–1964, 1964–1973, 1973–1985 y 1985–1995.
+
+| Unidad | Completitud 1965–1974 | Completitud 1975–1984 | Hombres 1966 | Hombres 1984 | Mujeres 1966 | Mujeres 1984 |
+|---|---|---|---|---|---|---|
+| Bolívar + Córdoba + Sucre | 0,63 | 0,55 | 59,1 (57,7–61,6) | 66,9 (65,6–69,0) | 61,5 (60,2–64,1) | 71,7 (70,4–73,9) |
+| Magdalena + Cesar | 0,69 | 0,59 | 58,5 (57,1–61,0) | 64,0 (62,7–66,3) | 62,0 (60,5–64,6) | 70,9 (69,5–73,4) |
+| Territorios | 0,77 | 0,67 | 53,4 (51,3–55,7) | 59,6 (58,1–61,6) | 58,1 (55,8–60,8) | 68,2 (66,6–70,4) |
+| Nariño | 0,85 | 0,68 | 53,0 (51,6–54,5) | 64,8 (63,2–66,7) | 54,8 (53,3–56,5) | 69,2 (67,6–71,3) |
+| Tolima | 0,89 | 0,81 | 54,0 (52,3–55,7) | 63,4 (61,9–65,1) | 57,8 (56,1–59,7) | 69,1 (67,7–71,0) |
+| Cauca | 0,95 | 0,83 | 50,5 (49,0–52,1) | 60,3 (58,9–62,0) | 52,8 (51,1–54,3) | 67,0 (65,5–68,8) |
+| Boyacá | 0,89 | 0,88 | 57,1 (55,5–58,4) | 63,9 (62,4–65,6) | 59,6 (58,2–60,9) | 70,9 (69,4–72,6) |
+| Norte de Santander | 1,00 | 0,90 | 55,0 (53,9–55,0) | 65,5 (64,1–67,3) | 59,8 (58,8–59,8) | 72,7 (71,2–74,6) |
+| Huila | 0,91 | 0,92 | 54,6 (53,2–55,9) | 63,7 (62,3–64,9) | 58,6 (56,9–60,1) | 69,7 (68,2–70,9) |
+| Valle del Cauca | 0,99 | 0,93 | 57,5 (56,3–57,5) | 65,3 (64,0–66,4) | 61,3 (60,1–61,5) | 72,0 (70,7–73,0) |
+| Caldas + Quindío + Risaralda | 0,99 | 0,95 | 54,1 (53,1–54,1) | 64,1 (62,8–64,9) | 57,6 (56,4–57,7) | 70,2 (69,0–71,1) |
+| Antioquia | 0,97 | 0,99 | 57,4 (55,8–57,5) | 62,9 (62,0–63,2) | 61,1 (59,6–61,3) | 70,1 (69,2–70,4) |
+| Atlántico | 0,96 | 0,99 | 62,1 (60,4–63,1) | 67,1 (65,7–67,6) | 65,9 (64,2–66,8) | 73,9 (72,3–74,6) |
+| Santander | 0,99 | 0,99 | 54,9 (53,3–54,9) | 64,3 (62,5–64,7) | 60,1 (58,5–60,3) | 71,7 (70,0–72,1) |
+| Cundinamarca + Bogotá | 1,00 | 1,00 | 58,5 (57,6–58,7) | 66,7 (66,0–67,2) | 62,3 (61,3–62,3) | 72,5 (71,7–72,8) |
+
+Completitud a los 5 años o más; esperanza de vida al nacer en años, con intervalo de 90 %. El intervalo no incluye la incertidumbre del nivel nacional, de la población ni de las muertes violentas.
+
+![Esperanza de vida por unidad, 1951-2000](../figures/07_departments/dept_1951-2000_e0.png)
+
+**Qué se comprobó**
+
+- **Las dos medidas coinciden más que antes.** La correlación entre el índice y el balance es de 0,79 en 1964–1973, 0,89 en 1973–1985 y 0,91 en 1985–1995 (0,59 en 1951–1964).
+- **El empalme de 1964 es bueno:** menos de 0,9 años de diferencia, salvo en las mujeres de los Territorios (1,3).
+- **Suma frente a la serie nacional:** entre 0,98 y 1,01 en las muertes naturales a los 5 años o más. El total queda 2 % por encima, por los menores de 5.
+- **Cambiar de medida:** mueve la esperanza de vida unos 0,2 años (mediana), y hasta 4 en los Territorios.
+
+**Problemas de los datos**
+
+- **Huecos:** en 12 casos (unidad y año) faltan departamentos enteros en las tablas por edad, como Caldas, Santander y Norte de Santander en 1979, o Cauca, Nariño y Valle en 1970. Se usó el total del script 67 con las edades de los años vecinos.
+- **Saltos de un año:** en 1973 y 1983 las muertes registradas del Caribe suben entre 16 % y 44 % a todas las edades. Se tomó como un cambio del registro, no de la mortalidad.
+- **Migración de 1973–1985:** no hay fuente. Es el promedio de 1964–1973 y 1985–1990.
+
+**El empalme de 1985.** La diferencia con el ajuste de 1985–2023 es de 0,8 años (mediana) y como máximo de 1,8, en los dos sentidos. Antes de corregir ese ajuste era de 0,6 a 10 años, siempre hacia arriba. Las series no se fuerzan a coincidir.
+
+**Límite principal.** En 1972–1976 la serie nacional supone un registro casi completo, y eso sube la esperanza de vida de Bolívar y Magdalena hacia 1974. Si esa completitud es alta, como sugiere el script 131, el abombamiento es artificial.
+
+## Corrección del ajuste departamental de 1985–2023 (30 de diciembre, script 50)
+
+La esperanza de vida por departamento estaba sobrestimada en unos 2 años (mediana), y hasta en 9 en 1985. Había dos causas:
+
+1. **La población de mayores del DANE.** La retroproyección tiene 400.000 personas de 80 y más en 1985; WPP, 158.000. Ahora la población de cada departamento se multiplica por la razón WPP/DANE del país, por año, sexo y edad (script 138).
+2. **La completitud de algunos departamentos.** El método de Adair-Lopez daba 0,93 a Nariño en 1985. Ahora se promedia con un balance de crecimiento que tiene en cuenta la migración (script 136), como en 1951–1984. Nariño queda en 0,71, y Cauca pasa de 0,96 a 0,77.
+
+| Esperanza de vida del país | Serie nacional | Suma de departamentos, antes | Suma de departamentos, ahora |
+|---|---|---|---|
+| Hombres, 1985 | 63,6 | 68,0 | 63,5 |
+| Hombres, 2000 | 66,4 | 68,4 | 66,4 |
+| Hombres, 2019 | 74,6 | 76,2 | 74,6 |
+| Mujeres, 1985 | 70,7 | 73,8 | 70,4 |
+| Mujeres, 2000 | 75,6 | 77,1 | 75,6 |
+| Mujeres, 2019 | 80,2 | 82,4 | 80,2 |
+
+Sin las muertes de Armero.
+
+**Qué se comprobó**
+
+- **La suma de los departamentos** da entre 0,994 y 1,02 veces las defunciones nacionales, y la esperanza de vida difiere como máximo en 0,3 años.
+- **Las tablas de vida del DANE quedan más cerca:** la correlación entre departamentos sube en los siete quinquenios (de 0,84 a 0,93 en 2005–2010).
+- **Usar una sola medida de completitud** mueve la esperanza de vida entre 0,3 y 0,6 años (mediana) en los departamentos grandes. El máximo es de 7 años, en La Guajira, donde las dos medidas no coinciden.
+- **Las muertes violentas no cambian.** Tampoco la conclusión sobre la razón de sexos y los homicidios del conflicto (script 52).
+
+**Límites**
+
+- **Unidades pequeñas:** Amazonía, Chocó y La Guajira siguen siendo poco fiables. En la Amazonía las mujeres salen con 87 años en 1995, un valor imposible.
+- **El balance no es del todo independiente del DANE,** porque usa su población proyectada y sus saldos migratorios.
 
 # 3. Componente 2: homicidios de Colombia
 
@@ -296,7 +369,7 @@ También hay que leer en original a Díez Nicolás (1985), Ortega y Silvestre (2
 | 4 | ~~Corregir los intervalos del modelo 65 y hacer la validación fuera de muestra~~ | Hecho | Terminado el 29 de diciembre |
 | 5 | ~~Actualizar la base de mortalidad (scripts 60, 61 y 53)~~ | Hecho | Terminado el 28 de diciembre |
 | 6 | ~~Estimar el efecto del hambre en España con la tabla de 1933–1940~~ | Hecho | Terminado el 28 de diciembre; la incertidumbre de 1940–1942 sigue dependiendo de ese efecto |
-| 7 | Extender el ajuste departamental a 1965–1984 (1951–1964 ya está) | Alto | Permite pasar de homicidios registrados a totales |
+| 7 | ~~Ajuste departamental de 1951–2023~~ | Hecho | Terminado el 30 de diciembre |
 | 8 | Buscar homicidios de 1950 y 1966–1978 | Incierto | Resultado no garantizado, pero sin sustituto |
 
 **Primera publicación.** Recomiendo empezar por el artículo de método y validación en América. Es el componente que menos depende de datos por buscar, y da respaldo a los de España y Colombia. España sería el segundo, después de cotejar las cifras con el libro de Salas.

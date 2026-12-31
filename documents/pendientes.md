@@ -10,7 +10,7 @@ Estado al 30 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - **En espera:** extracto del censo de 1985 en IPUMS International (variable `MORTMOT`, si la madre sigue viva, preguntada a todas las personas), que el usuario va a pedir. Mediría la mortalidad de las mujeres adultas hacia 1971-1978. Guardarlo en `data_input/micro/ipums_co1985/` de la carpeta principal, sin subirlo a git. Ningún otro censo de Colombia tiene esa variable en IPUMS.
    - **Al recibirlo:** revisar la calidad (falta de respuesta, y si la proporción con madre viva baja con la edad; el módulo se aplicó en una muestra ampliada), estimar la mortalidad y compararla con el 42, el 131 y WPP.
 4. **La mortalidad nacional de 1-4 años de 1951-1964 es un mínimo.** En el script 42 es casi siempre igual a la registrada, pero Bolívar y Magdalena registran cerca de la mitad de lo esperable. Las unidades del script 133 suman 7 % más que la nacional en menores de 5. Decidir si se sube la nacional.
-5. **Ajuste departamental de 1965-1984.** Falta para unir el script 133 (1951-1964) con el 50 (1985-2023).
+5. **Decidir si se recalcula theta con la población corregida.** La población de mayores del DANE, demasiado grande, baja los balances de los scripts 10 y 18: el DDM de hombres de 1985-1993 pasa de 0,63 a 0,89 (mediana) al escalarla a WPP con la función del script 138. Theta pasaría de 0,41 a 0,47, o a 0,43 si no se limita la completitud a 1; las dos caben en su intervalo (0,25-0,68). El 33 apenas cambia. El 50 y el 137 ya usan la población corregida; el 10, el 18, el 33 y el 67, no. Al cambiarlo hay que repetir 10, 18, 33, 136, 67, 47, 42, 53, 50, 30, 62, 124, 67, 133 y 137, y revisar los informes del criterio y del modelo.
 
 ## Datos
 
