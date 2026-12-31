@@ -23,7 +23,7 @@ header-includes: |
 | 1. Reconstrucción demográfica de Colombia | Completa: país 1950–2023, departamentos 1951–2023 | Revisar la completitud nacional de 1958–1985 |
 | 2. Homicidios de Colombia, 1915–2019 | Prototipo que corre completo; usa la edad desde el 29 de diciembre | Resolver 1966–1978; 1950 por departamento |
 | 3. Validación en América | Terminada en lo esencial, ya fuera de muestra | Comparar con métodos publicados; quitar el sesgo hacia atrás |
-| 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Explicar la diferencia con Salas; repartir por provincia la inscripción tardía |
+| 4. España, 1926–1950 | Informe completo, corregido el 28 de diciembre | Explicar la diferencia con Salas |
 | 5. Datos y biblioteca del DANE | Muy avanzada | Unos 170 PDF por descargar |
 
 **Cómo leer este documento.** Los errores, coberturas y totales vienen de los informes del proyecto. Lo que comprobé hoy en los archivos es qué datos lee cada script, la cobertura de los anuarios, la prueba de 15–44 años y el estado de la biblioteca del DANE. No volví a correr los modelos, salvo el de homicidios de Colombia, rehecho el 29 de diciembre.
@@ -277,7 +277,7 @@ Todo esto se puede hacer con los datos disponibles. La comparación con los mét
 
 ## Qué está hecho
 
-El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). El mismo día, una referencia de 1947–1950 explicó el exceso de hombres de 1943–1946, y la violencia de esos años quedó en 29.000 (sección 6.11 del informe). Con el hambre de 1946 y ese cambio del nivel normal, la violencia de 1940–1942 pasó de 65.000 a 60.000 (sección 6.12).
+El informe está completo. El 28 de diciembre se rehízo el ajuste por inscripción tardía con las causas detalladas de 1940–1961. El mismo día se midió aparte cuánto más mató el hambre a los hombres que a las mujeres, y se cruzaron las muertes en prisión por provincia. La violencia de 1940–1942 pasó de 61.000 a 65.000. Es un cambio pequeño, en parte por coincidencia: dos correcciones se compensan (sección 6.8 del informe). El 30 de diciembre se descontaron también el hambre y la enfermedad de 1936–1939, y la violencia de esos años pasó de 193.000 a 181.000 (sección 4.5 del informe). El mismo día, una referencia de 1947–1950 explicó el exceso de hombres de 1943–1946, y la violencia de esos años quedó en 29.000 (sección 6.11 del informe). Con el hambre de 1946 y ese cambio del nivel normal, la violencia de 1940–1942 pasó de 65.000 a 60.000 (sección 6.12). El 31 de diciembre se repartieron por provincia las muertes de guerra inscritas tarde: diez provincias reúnen el 65 % (sección 4.6).
 
 | Periodo | Resultado |
 |---|---|
@@ -290,9 +290,8 @@ Los resultados más novedosos son la separación entre hambre y violencia en la 
 
 ## Qué falta en el informe
 
-1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400.
+1. **Explicar la diferencia con Salas.** De sus tablas se deducen unas 108.200 muertes de la guerra inscritas después de 1939. En el registro hay entre 42.600 y 72.400. La diferencia está sobre todo en las ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra (sección 4.6). Salas parece contar como de la guerra ejecuciones de posguerra. Hace falta el libro.
 2. **Acotar más cuánto más mató el hambre a los hombres jóvenes** que a las mujeres. Medido en 1939–1940, subió su mortalidad 1,5 veces más (1,4–1,8). El hambre de 1946 es compatible con ese valor, pero no le pone techo. Es lo que más mueve la cifra de 1940–1942.
-3. **Repartir por provincia la inscripción tardía.** La lista detallada de causas solo existe para el país entero.
 
 ## Mejoras posibles con los datos disponibles
 
