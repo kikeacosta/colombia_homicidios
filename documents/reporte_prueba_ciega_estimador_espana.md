@@ -1,6 +1,6 @@
 # España 1936–1946: muertes violentas, hambre y exceso de mortalidad estimados con la razón de sexos de las defunciones
 
-*Versión integrada, 15 de diciembre de 2026; contrastada con la literatura el 16 de diciembre ([revisión de literatura](revision_literatura_demografia_historica_espana.html)); scripts 83, 87, 91, 93, 96, 97 y 99 corridos de nuevo el 24 de diciembre con los datos corregidos (sección 2); **ajuste por inscripción tardía rehecho el 28 de diciembre con las causas detalladas de 1940–1961 (sección 4.4): baja la cifra de la guerra; el mismo día, R medido con las causas de 1939–40 (sección 6.8) y muertes en prisión por provincia (sección 6.9): la violencia de 1940–42 pasa de 61.000 a 65.000, un cambio pequeño porque dos correcciones se compensan; el 30 de diciembre, el hambre y la enfermedad se descuentan también en 1936–39 (sección 4.5): la violencia de esos años pasa de 193.000 a 181.000, y la de la guerra, de 235.000–265.000 a 225.000–255.000; con el error de esa cifra, el rango de la guerra es 220.000–260.000 (sección 4.4); el mismo día, una referencia de 1947–50 explica el exceso de 1943–46 (sección 6.11): su violencia pasa de 40.000–45.000 a 29.000. Con el hambre de 1946 y ese mismo cambio del nivel normal, la violencia de 1940–42 pasa de 65.000 a 60.000 (sección 6.12). El 31 de diciembre, las muertes de guerra inscritas tarde se reparten por provincia (sección 4.6) y el exceso no violento de cada provincia tiene en cuenta a los desplazados (sección 4.7); las cifras del país no cambian. El mismo día, las 57.662 ejecuciones "en zona nacional" de Salas se cotejan con las 22.641 ejecuciones judiciales de 1939–50 (sección 4.6)**. Reúne todo el trabajo sobre España: scripts `code/79` a `99`, `113`, `118`, `119`, `132`, `134`, `135`, `139` y `140` (`intl_spain_*`) y la prueba ciega de `code/82`.*
+*Versión integrada, 15 de diciembre de 2026; contrastada con la literatura el 16 de diciembre ([revisión de literatura](revision_literatura_demografia_historica_espana.html)); scripts 83, 87, 91, 93, 96, 97 y 99 corridos de nuevo el 24 de diciembre con los datos corregidos (sección 2); **ajuste por inscripción tardía rehecho el 28 de diciembre con las causas detalladas de 1940–1961 (sección 4.4): baja la cifra de la guerra; el mismo día, R medido con las causas de 1939–40 (sección 6.8) y muertes en prisión por provincia (sección 6.9): la violencia de 1940–42 pasa de 61.000 a 65.000, un cambio pequeño porque dos correcciones se compensan; el 30 de diciembre, el hambre y la enfermedad se descuentan también en 1936–39 (sección 4.5): la violencia de esos años pasa de 193.000 a 181.000, y la de la guerra, de 235.000–265.000 a 225.000–255.000; con el error de esa cifra, el rango de la guerra es 220.000–260.000 (sección 4.4); el mismo día, una referencia de 1947–50 explica el exceso de 1943–46 (sección 6.11): su violencia pasa de 40.000–45.000 a 29.000. Con el hambre de 1946 y ese mismo cambio del nivel normal, la violencia de 1940–42 pasa de 65.000 a 60.000 (sección 6.12). El 31 de diciembre, las muertes de guerra inscritas tarde se reparten por provincia (sección 4.6) y el exceso no violento de cada provincia tiene en cuenta a los desplazados (sección 4.7); las cifras del país no cambian. El mismo día, las 57.662 ejecuciones "en zona nacional" de Salas se cotejan con las 22.641 ejecuciones judiciales de 1939–50 (sección 4.6), y mirar rubro por rubro lo inscrito en 1940–46 estrecha el rango de la guerra a 225.000–250.000, con 239.000 como valor central (sección 4.8)**. Reúne todo el trabajo sobre España: scripts `code/79` a `99`, `113`, `118`, `119`, `132`, `134`, `135`, `139`, `140` y `141` (`intl_spain_*`) y la prueba ciega de `code/82`.*
 
 ## Cómo leer este documento
 
@@ -22,7 +22,7 @@
 
 - **El exceso de muertes de 1936–1942 suma unas 590.000.** Se obtiene con solo las defunciones registradas por provincia, sexo y año (INE, 1926–1946), y coincide con las tres estimaciones publicadas (540.000–567.000).
 - **En los años de registro 1936–1939 hubo unas 181.000 muertes violentas** (intervalo del 90 %: 178.000–185.000; rango razonable: 160.000–225.000). Antes dábamos 193.000: esa cifra contaba como violencia a hombres jóvenes que murieron de hambre y enfermedad (sección 4.5). El resto del exceso de esos años, unas 180.000 muertes, es no violento: enfermedad, escasez y refugiados. La cifra cuenta las muertes **inscritas** en 1936–39, no las **ocurridas**: muchas muertes de la guerra se inscribieron después.
-- **Con las inscripciones tardías, la violencia de la guerra sube a unas 220.000–260.000** (provisional; 200.000–300.000 con todos los errores). Al menos 42.600 muertes de guerra se inscribieron entre 1940 y 1961, 35.000 de ellas en 1940–46. Lo que se suma a la guerra se resta de la posguerra, que queda en unas 25.000–55.000 muertes violentas en 1940–46 (sección 4.4). La primera versión daba 280.000–300.000 a partir de Salas, pero esas inscripciones no aparecen en el registro.
+- **Con las inscripciones tardías, la violencia de la guerra sube a unas 239.000 (225.000–250.000)** (provisional; 205.000–290.000 con todos los errores). Al menos 42.600 muertes de guerra se inscribieron entre 1940 y 1961, 35.000 de ellas en 1940–46. A ellas se suma la mayoría de los homicidios inscritos en esos años, casi todos en provincias que fueron republicanas (sección 4.8). Lo que se suma a la guerra se resta de la posguerra, que queda en unas 39.000 muertes violentas en 1940–46 (25.000–55.000). La primera versión daba 280.000–300.000 a partir de Salas, pero esas inscripciones no aparecen en el registro.
 - **La inscripción tardía se concentra en pocas provincias.** Diez reúnen el 65 %. En Jaén, Almería, Murcia y Alicante multiplica por 2,5 la violencia registrada de la guerra: de 6.500 a 16.400 muertes (sección 4.6).
 - **Parte del exceso no violento de la retaguardia republicana eran refugiados.** En esas mismas cuatro provincias, cerca de un tercio se debe a que había más gente. En Madrid, la evacuación tapaba parte de la crisis: es donde más subió la mortalidad no violenta, un 42 % sobre lo esperado (sección 4.7).
 - **El 88 % de esa violencia se inscribió como homicidio, guerra o ejecución:** 158.700 muertes de 1936–39. Otro 7 % está en muertes violentas de naturaleza desconocida y accidentes, y solo el 5 % (unas 9.500) quedó oculto en enfermedades. Estos porcentajes se refieren a la violencia **que dejó rastro en el registro**. Los estudios locales muestran que muchos asesinados nunca se inscribieron (en Sevilla, entre el 17 % y el 32 %). Esos no están en H, así que H es un piso donde hubo desapariciones masivas.
@@ -221,7 +221,7 @@ Según la regla de reparto, quedan 224.000–253.000 en la guerra y 25.000–55.
 | **Más el intervalo del 90 % de 1936–39** (178.000–185.000) | **220.000** | **258.000** |
 | Más el rango razonable de 1936–39 (160.000–225.000) | 201.000 | 299.000 |
 
-Rango provisional de la guerra: **220.000–260.000, y 200.000–300.000 con todos los errores conocidos**. *Ejemplo:* el piso es lo registrado como violento en 1936–39 más lo inscrito después como muerte de guerra, 158.700 + 42.600 = 201.300. El techo suma el error de la prueba ciega (25 %) y el máximo de inscripciones tardías: 181.100 × 1,25 + 72.400 = 298.700. Son sumas de extremos, así que los bordes son poco probables. Ninguno incluye las muertes nunca inscritas.
+Rango con estas dos reglas: **220.000–260.000, y 200.000–300.000 con todos los errores conocidos**. La sección 4.8 lo estrecha a 225.000–250.000 mirando cada rubro. *Ejemplo:* el piso es lo registrado como violento en 1936–39 más lo inscrito después como muerte de guerra, 158.700 + 42.600 = 201.300. El techo suma el error de la prueba ciega (25 %) y el máximo de inscripciones tardías: 181.100 × 1,25 + 72.400 = 298.700. Son sumas de extremos, así que los bordes son poco probables. Ninguno incluye las muertes nunca inscritas.
 
 La posguerra tiene el mismo problema. Con el intervalo del 90 % de 1940–42 y el rango de 1943–46, las 25.000–55.000 pasan a 18.000–62.000; con los otros valores de R (sección 6.12), a 14.000–70.000.
 
@@ -241,7 +241,7 @@ La sección 4.6 localiza la diferencia: está sobre todo en las ejecuciones, no 
 
 **Lo que ningún ajuste ve.** Las muertes de la guerra nunca inscritas, y las inscritas tarde con causa falsa después de 1942. Por eso la cifra de la guerra es conservadora. Las 13.000–18.000 muertes de hombres de más de 1943–46 que antes quedaban fuera ya están explicadas, y casi ninguna es violencia (sección 6.11).
 
-**Qué falta para que no sea provisional.** Saber cuántos homicidios y ejecuciones de 1940–46 eran de la guerra. El reparto por provincia ya está estimado (sección 4.6). Una muestra de libros del Registro Civil, con fecha de muerte y de inscripción, lo mediría directamente.
+**Qué falta para que no sea provisional.** Medir directamente cuántas muertes se inscribieron tarde. El reparto por provincia ya está estimado (sección 4.6), y también cuántos homicidios y ejecuciones de 1940–46 eran de la guerra (sección 4.8). Una muestra de libros del Registro Civil, con fecha de muerte y de inscripción, lo mediría directamente.
 
 **Consecuencia para la comparación con Salas (sección 5.1).** Los 194.700 de Salas (frente y ejecuciones en zona nacional, por año de ocurrencia, con inscripciones tardías, sin causas falsas) y nuestros 193.500 (toda la violencia, por año de registro 1936–39, con causas falsas) **no miden lo mismo**. Que coincidan en el total es en parte casualidad: las causas falsas y el hambre que H añade se compensan con las inscripciones tardías que Salas añade. Sin el hambre, nuestra cifra es de 181.000. La correlación entre provincias (0,93) sí es informativa, porque las dos series reflejan dónde hubo violencia.
 
@@ -387,6 +387,54 @@ El índice de población es la media de las dos, comparada con 1933–35 y con e
 - **El cáncer pudo registrarse peor en algunas zonas** por falta de médicos. Ahí el índice se quedaría corto.
 - **La violencia podría estar algo baja donde llegaron refugiados.** Si eran sobre todo mujeres, niños y mayores, sus muertes bajan la razón de sexos.
 - **El intervalo solo recoge el error del índice.**
+
+### 4.8 Cuántos homicidios y ejecuciones de 1940–46 eran de la guerra (script 141)
+
+**El problema.** La sección 4.4 deja la guerra entre dos reglas muy alejadas: contar como tardío solo lo inscrito como muerte de guerra (35.000 en 1940–46), o todo menos las ejecuciones judiciales (64.800). Aquí se mira cada rubro por separado.
+
+| Inscritas en 1940–46 | Muertes | De la guerra: mínimo | Central | Máximo |
+|---|---|---|---|---|
+| Muerte de guerra | 35.000 | 100 % | 100 % | 100 % |
+| Ejecución de civiles por los ejércitos (1940) | 2.100 | 55 % | 77 % | 100 % |
+| Homicidio, por encima del nivel de 1933–35 | 11.400 | 41 % | 83 % | 100 % |
+| Ejecución judicial | 14.000 | 0 % | 15 % | 31 % |
+| Violenta sin causa definida, por encima de lo normal | 4.700 | 0 % | 45 % | 90 % |
+| Homicidio corriente y otros accidentes | 11.500 | 0 % | 0 % | 0 % |
+| **Total de la guerra inscrito en 1940–46** | **78.800** | **40.900** | **50.400** | **57.100** |
+
+**Los homicidios: la mayoría eran víctimas de la zona republicana, inscritas tarde.** Cuatro pruebas apuntan ahí, y una quinta lo matiza:
+1. **Dónde.** En las 22 provincias que siempre fueron zona nacional no hay ninguno de más. El 82 % está en las 14 que fueron republicanas hasta 1938–39.
+2. **Cuántos.** Los homicidios de 1936–46, sin los corrientes, suman 49.100. Los recuentos nominales de la represión republicana dan 49.272 (Ledesma). Coincidir tan bien es en parte suerte: Madrid inscribe casi el doble de su recuento, y otras provincias, menos. Sin Madrid, el registro llega al 69 % de los recuentos con lo inscrito hasta 1939 y al 86 % con lo inscrito hasta 1946.
+3. **Las mujeres.** Son el 4,3 % de los homicidios tardíos, como en los de 1936–39 (4,5 %). En las ejecuciones judiciales son el 1,5 %. Eso da un 92 % de la guerra (78–100 %).
+4. **Provincia por provincia,** sin Madrid, los tardíos siguen a la represión republicana y no a las ejecuciones de posguerra (90 % frente a 10 %).
+5. **La edad rebaja la cifra.** Los tardíos son más jóvenes: el 34 % tenía de 15 a 29 años, frente al 23 % en 1936–39. Se explica si, además de víctimas como las de antes, hay soldados (23 %) y ejecutados de posguerra (27 %). Eso deja un 73 % de la guerra (65–79 %). Sin soldados en la mezcla, solo un 47 % (41–54 %).
+
+El valor central es la media de las mujeres y la edad (83 %). El mínimo es el extremo bajo de la edad sin soldados.
+
+![Homicidios por encima de lo normal, por zona y año de inscripción](../figures/09_international/spain_late_homicides.png)
+
+**Las ejecuciones judiciales: casi todas de posguerra donde se puede comprobar.** En las 14 provincias republicanas hasta 1938–39 el registro tiene 15.900 en 1939–46, y los recuentos nominales, 22.300. No sobra sitio para ejecuciones de la guerra. En las otras 36 hay 4.300 inscritas en 1940–46 que nada permite separar: van de ninguna a todas. Platón (sección 4.6) calcula unas 15.000 de posguerra, 7.600 menos que las inscritas en 1939–50. Parte de esa diferencia puede estar en los primeros meses de 1939.
+
+**Fusilados de posguerra con otra etiqueta.** Guadalajara y Toledo inscribieron en 1940 973 "ejecuciones de civiles por los ejércitos" y solo 9 ejecuciones judiciales. Jaén pasó de 27 muertes violentas "de naturaleza desconocida" en 1936–38 a 847 en 1939–40. En las tres hubo una represión de posguerra muy superior a sus ejecuciones judiciales inscritas. El mínimo no cuenta esas muertes como de la guerra.
+
+**Cómo quedan la guerra y la posguerra:**
+
+| | Mínimo | **Central** | Máximo | Con el error del 90 % |
+|---|---|---|---|---|
+| **Violencia de la guerra** | 230.000 | **239.000** | 246.000 | **225.000–250.000** (antes 220.000–260.000) |
+| **Violencia de la posguerra, 1940–46** | 49.000 | **39.000** | 32.000 | **25.000–55.000** (antes 18.000–62.000) |
+
+*Ejemplo del valor central: 181.100 de 1936–39 + 50.400 inscritas en 1940–46 + 7.600 inscritas después = 239.100.*
+
+Con todos los errores conocidos, la guerra va de 205.000 a 290.000. Con otros valores de R, la posguerra va de 22.000 a 64.000.
+
+**Límites:**
+- **Los rangos son extremos de reglas, no intervalos estadísticos.** Lo que no se puede separar entra a medias en el valor central.
+- **Tres decisiones se tomaron después de ver los datos:** incluir a los soldados en la prueba de la edad, y separar Guadalajara y Toledo, y Jaén. Las tres están en el script.
+- **La edad también cambia si unos se inscriben antes que otros.** Una viuda tenía más motivos para inscribir pronto a su marido que unos padres a un hijo soltero.
+- **La "guerra" incluye todo 1939,** también las ejecuciones de abril a diciembre. Las judiciales de ese año son 8.300.
+- **Las 35.000 "muertes de guerra" se aceptan como están.** Si alguna provincia puso ahí a fusilados de posguerra, el mínimo baja.
+- **El reparto por provincia (sección 4.6) no cambia.** Usa los dos extremos de la sección 4.4.
 
 ## 5. Cinco pruebas del método
 
@@ -916,7 +964,7 @@ Ninguna prueba contradice a las demás. La séptima no estrechó el rango: lo hi
 | Hambre y enfermedad: hombres de más | 22.300 | 44.800 | ~10.000 (1946) |
 | Muertes en prisión (ya incluidas arriba; no se suman) | 4.900 | 11.500 | 2.200 |
 | Exceso no violento (ambos sexos) | 179.000 | 133.000 + la parte de hambre que el estimador básico contaba como violencia | — |
-| **Muertes violentas por año de ocurrencia, con inscripciones tardías (provisional, sección 4.4)** | **220.000–260.000** (guerra; 200.000–300.000 con todos los errores) | **25.000–55.000** (posguerra, 1940–46 juntos; 14.000–70.000 con otros valores de R) | |
+| **Muertes violentas por año de ocurrencia, con inscripciones tardías (provisional, sección 4.8)** | **239.000; 225.000–250.000** (guerra; 205.000–290.000 con todos los errores) | **39.000; 25.000–55.000** (posguerra, 1940–46 juntos; 22.000–64.000 con otros valores de R) | |
 | Inscritas como muerte de guerra | 81.300 | 18.600 | 16.500 (y 7.600 en 1947–61) |
 
 *La fila en negrita con inscripciones tardías va por año de **ocurrencia**; las demás, por año de **registro**. Guerra más posguerra suma 278.000 por año de ocurrencia y 271.000 por año de registro (1936–46). La diferencia son las 7.600 inscritas después de 1946.*
@@ -937,7 +985,7 @@ Ninguna prueba contradice a las demás. La séptima no estrechó el rango: lo hi
 **Lo que falta, por orden de importancia:**
 1. **Acotar más R, cuánto más mató el hambre a los hombres jóvenes que a las mujeres.** En 1936–39 pesa poco (sección 4.5). En 1940–42, medido con la tabla XXIII en 1939–40: 1,5 (1,4–1,8) en causas ligadas al hambre. El hambre de 1946 es compatible con ese valor, pero no le pone techo en las causas amplias (sección 6.12). Sigue siendo lo que más mueve la cifra de 1940–42: 60.000, entre 52.000 y 72.000 según cómo se mida. Ayudaría saber la edad y la causa de los muertos en prisión, para separar la custodia del hambre.
 2. ~~La segunda lectura de los datos por edad y provincia~~: hecha; corrigió 19 de 42.000 celdas. ~~Las provincias con su propia forma por edad~~: hecho con las edades 15–44 de cada provincia (script 99).
-3. **Afinar L, las muertes de la guerra inscritas tarde** (sección 4.4). El total nacional ya tiene un mínimo observado (42.600) y un máximo (72.400). El reparto por provincia está hecho (sección 4.6). Falta saber cuántos homicidios y ejecuciones de 1940–46 eran de la guerra, y entender por qué no aparecen las que se deducen de Salas (108.200, o unas 93.900 sin las ejecuciones de posguerra). La diferencia está sobre todo en sus ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra. Parte de las 108.200 parecen ejecuciones de posguerra. Ayudarían el libro de Salas y una muestra de libros del Registro Civil.
+3. **Afinar L, las muertes de la guerra inscritas tarde** (sección 4.4). El total nacional ya tiene un mínimo observado (42.600) y un máximo (72.400). El reparto por provincia está hecho (sección 4.6). Los homicidios y ejecuciones de 1940–46 ya están repartidos entre la guerra y la posguerra (sección 4.8); lo menos seguro son las 4.300 ejecuciones judiciales fuera de la retaguardia republicana y 4.700 muertes sin causa definida. Falta entender por qué no aparecen las que se deducen de Salas (108.200, o unas 93.900 sin las ejecuciones de posguerra). La diferencia está sobre todo en sus ejecuciones: faltan al menos 22.700, frente a 13.000 muertes de guerra. Parte de las 108.200 parecen ejecuciones de posguerra. Ayudarían el libro de Salas y una muestra de libros del Registro Civil.
 4. **Completar las muertes en prisión.** Ya están cruzadas con el exceso por provincia (sección 6.9): 17.300 en 1939–46, cerca del 13 % de los hombres de más de 1940–42. Es un orden parecido a las 20.000 que proyecta Rodríguez Teijeiro (2015), y es un mínimo: Málaga no informa en 1938–44. No consta si incluye hospitales, campos o ejecutados; en Córdoba, en 1939–40, parece incluir ejecutados. Tampoco hay datos de la provincia de origen, la edad ni la causa. Las Memorias de la Dirección General de Prisiones podrían darlos.
 5. **Desplazados y exilio de 1939.** El movimiento entre provincias está corregido en 1936–38 con las muertes por cáncer y los nacimientos (sección 4.7). Faltan 1939 y el exilio. Ayudarían los recuentos de refugiados por provincia de las autoridades republicanas.
 6. **Bombardeos:** la tabla por provincia de *España en llamas* (2003), que no está en línea, y una cifra para el camino de Málaga a Almería (1937). La corrección de Badajoz (+9 %) no tiene cifra de bombardeos que la respalde (puede reflejar mujeres de la represión de 1936), y la de Oviedo (+15 %) no tiene recuento del asedio. Las ~9.300 muertes publicadas son un mínimo: solo la Comunitat Valenciana suma 2.065.
@@ -960,7 +1008,7 @@ Ninguna prueba contradice a las demás. La séptima no estrechó el rango: lo hi
 
 Hasta donde muestra la revisión de literatura (diciembre de 2026), estos resultados no se conocían. Entre corchetes, el veredicto de la revisión.
 
-1. **Una estimación de la violencia de la guerra por provincia y año que no depende de la causa inscrita.** El exceso de hombres de 1936–39 suma 193.000 y ordena las provincias como Salas (correlación 0,93). Sin el hambre y la enfermedad, la violencia del país es de 181.000; ese paso sí usa las causas. Sumando las muertes de guerra inscritas después de 1939, la violencia de la guerra queda en 220.000–260.000 (provisional): hasta donde muestra la revisión, es la primera estimación que corrige a la vez las causas falsas, el hambre y el retraso de la inscripción. Comparte con Salas el punto ciego de las muertes nunca inscritas. [Complementa.]
+1. **Una estimación de la violencia de la guerra por provincia y año que no depende de la causa inscrita.** El exceso de hombres de 1936–39 suma 193.000 y ordena las provincias como Salas (correlación 0,93). Sin el hambre y la enfermedad, la violencia del país es de 181.000; ese paso sí usa las causas. Sumando las muertes de guerra inscritas después de 1939, la violencia de la guerra queda en unas 239.000 (225.000–250.000, provisional): hasta donde muestra la revisión, es la primera estimación que corrige a la vez las causas falsas, el hambre y el retraso de la inscripción. Comparte con Salas el punto ciego de las muertes nunca inscritas. [Complementa.]
 2. **Qué parte de la violencia registrada se inscribió como violenta, con incertidumbre.** El 88 % en 1936–39, una vez descontada el hambre (82 % sin descontarla), al menos el 64 % en 1940 y al menos cerca de la mitad en 1941–46. No es la cobertura de toda la violencia: los estudios locales dan entre el 17 % y el 51 % de los asesinados inscritos alguna vez. [Choca con la lectura original, que hablaba de "cobertura del registro"; reformulado.]
 3. **La separación de hambre y violencia en la posguerra.** De los ~105.000 hombres de más de 1940–42, unos 60.000 (56.000–64.000; 52.000–72.000 con otros supuestos) murieron por violencia (52.000 inscritos en causas violentas y ~8.000 ocultos en enfermedades) y unos 45.000 por hambre y enfermedad, la mayoría en 1941. Antes solo se podía decir que la cifra estaba entre lo inscrito y el exceso de hombres. Las ~8.000 ocultas incluyen el hambre en prisión. [Complementa; sin precedente: Del Arco escribe que nadie ha dado una cifra de muertes debidas solo al hambre.]
 4. **La huella por edad del hambre y de la violencia en España.** La violencia inscrita pone siempre el 37–39 % de su exceso de hombres en 25–34 años; el exceso de 1941 en enfermedades crece con la edad. En las causas ligadas al hambre, la mortalidad de los hombres de 15–44 años subió 1,5 veces más que la de las mujeres (1,4–1,8) en 1939–40. A los 45–59 años la desventaja creció en cada episodio: 1,0 en 1939–40, 1,3 en 1941–42 y 2,4 o más en 1946. [Complementa: sin antecedente español, coherente con la síntesis de 25 hambrunas de Spears, Conley y Mazurana (2021) y con Grecia 1941–42.]
@@ -973,6 +1021,7 @@ Hasta donde muestra la revisión de literatura (diciembre de 2026), estos result
 11. **La razón de sexos normal cambió con la guerra.** A los 15–44 años pasó de 107 a 116 hombres por cada 100 mujeres en las muertes no violentas, y en 1951–60 seguía en 113–114. Con una referencia posterior desaparece el exceso sin explicar de 1943–45, y 1946 queda como un segundo año de hambre. [Sin contrastar todavía en la revisión de literatura.]
 12. **Dónde se inscribieron tarde las muertes de la guerra.** Diez provincias reúnen el 65 % de las 42.600. En la retaguardia republicana de Jaén, Almería, Murcia y Alicante, las tardías superan a toda la violencia inscrita en 1936–39. [Coincide con lo que se deduce de Salas, correlación 0,85; la revisión de literatura no lo ha contrastado.]
 13. **Cuánto pesaron los desplazados en el exceso de cada provincia.** Las muertes por cáncer y los nacimientos, dos series independientes, señalan las mismas provincias llenas y vacías (correlación de 0,83 en 1937). Cerca de un tercio del exceso no violento del sureste republicano era más población, y en Madrid la crisis fue peor de lo que parecía. [Sin contrastar todavía en la revisión de literatura.]
+14. **De quién eran los homicidios inscritos en la posguerra.** La zona, los recuentos nominales, el sexo y la edad indican que la mayoría eran víctimas de la zona republicana inscritas tarde, no violencia de posguerra. [Sin contrastar todavía en la revisión de literatura.]
 
 ### 9.3 Lo que no puede aportar
 
@@ -1004,6 +1053,7 @@ La parte más expuesta es la cifra de la guerra: comparte fuente con Salas y es 
 | Inscripción tardía, prisiones y provincias por encima de Salas | 113 | `intl_spain_late_registration*.csv`, `intl_spain_provinces_above_salas_causes.csv` | `spain_late_registration.png` |
 | Inscripción tardía por provincia y diferencia con Salas | 139 | `intl_spain_late_registration_provinces*.csv`, `intl_spain_late_registration_salas_*.csv` | `spain_late_registration_provinces.png` |
 | Desplazados y exceso no violento por provincia | 140 | `intl_spain_displaced_provinces*.csv` | `spain_displaced_provinces.png` |
+| Homicidios y ejecuciones de la guerra inscritos en 1940–46 | 141 | `intl_spain_late_homicides*.csv` | `spain_late_homicides.png` |
 | Datos disponibles | 94b | — | `spain_data_availability.png` |
 | Causa, sexo y edad | 96 | `intl_spain_cause_age_*.csv` | `spain_cause_age_excess.png`, `spain_cause_age_male_excess.png` |
 | Hambre y violencia 1940–42 | 97 | `intl_spain_hunger_violence_*.csv` | `spain_hunger_violence_provinces.png` |
