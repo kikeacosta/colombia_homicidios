@@ -1,0 +1,27 @@
+cod,unit,est_A,est_B,est_C,reg,note
+00,Total nacional,71793,NA,69007,39305,NA
+DD,Total departamentos,69570,63998,66784,38213,NA
+05,Antioquia,8525,10814,9669,5565,NA
+08,Atlántico,3218,1557,2388,1760,NA
+11,Bogotá D.E.,5104,3532,4318,4021,NA
+13,Bolívar,4008,2053,3030,1223,NA
+15,Boyacá,4245,3349,3797,1909,NA
+17,Caldas,2360,2291,2326,1923,NA
+19,Cauca,2393,3453,2922,1965,NA
+20,Cesar,1674,1774,1724,861,NA
+23,Córdoba,3224,2556,2890,247,NA
+25,Cundinamarca,3910,2340,3125,2020,C: printed 2975; mean of A and B; the column then adds up
+27,Chocó,908,1946,1427,575,NA
+41,Huila,1832,2050,1941,1211,C: printed 1212; printed crossed with La Guajira: mean of A and B
+44,La Guajira,811,592,702,90,C: printed 1431; printed crossed with Huila: mean of A and B (701.5)
+47,Magdalena,2641,1899,2270,658,NA
+50,Meta,1102,1250,1176,779,NA
+52,Nariño,3030,4363,3696,1691,NA
+54,Norte de Santander,2608,1999,2304,1636,NA
+63,Quindío,1083,792,937,697,NA
+66,Risaralda,1524,1336,1430,1046,NA
+68,Santander,4362,3320,3841,2121,NA
+70,Sucre,1770,1097,1434,242,NA
+73,Tolima,3486,2930,3208,2028,reg: printed 2048; Cuadro 10 of the yearbook 1970-1978 prints 2028; the column then adds up
+76,Valle del Cauca,5752,6705,6229,3945,NA
+IC,Intendencias y comisarías,2223,NA,2223,1092,NA

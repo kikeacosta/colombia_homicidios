@@ -142,7 +142,27 @@ Completitud a los 5 años o más; esperanza de vida al nacer en años, con inter
 
 **El empalme de 1985.** La diferencia con el ajuste de 1985–2023 es de 0,6 años (mediana) y como máximo de 1,9, en los dos sentidos. Antes de corregir ese ajuste era de 0,6 a 10 años, siempre hacia arriba. Las series no se fuerzan a coincidir.
 
-**Límite principal.** En 1972–1976 la serie nacional supone un registro casi completo, y eso sube la esperanza de vida de Bolívar y Magdalena hacia 1974. Si esa completitud es alta, como sugiere el script 131, el abombamiento es artificial.
+**Límite principal.** En 1972–1976 la serie nacional supone un registro casi completo, y eso sube la esperanza de vida de Bolívar y Magdalena hacia 1974. Si esa completitud es alta, como sugiere el script 131, el abombamiento es artificial. El contraste con el DANE (siguiente apartado) lo respalda.
+
+## Completitud de 1973 frente a las estimaciones del DANE (31 de diciembre, scripts 144 y 145)
+
+El boletín 314 del DANE (1977) publica cuatro estimaciones de las muertes de 1973, por departamento, y las tablas de vida de Bayona para 1964 y 1973. Es una prueba: nada de esto entra en las series.
+
+**A los 10–49 años, el resultado queda entre los dos scripts**
+
+| Completitud de las muertes no violentas | Hombres | Mujeres |
+|---|---|---|
+| Script 42 (la que usa la serie), 1973 | 0,95 | 0,96 |
+| Tabla de Bayona, 1973 | 0,90 | 0,86 |
+| Script 131 (saltos entre censos), 1973 | 0,78 | 0,74 |
+
+- **En 1964, Bayona y el 42 coinciden:** sus muertes a esas edades difieren en 2 %. En 1973, Bayona da 5 % más en hombres y 13 % más en mujeres. La diferencia aparece justo cuando el 42 pasa a usar el método empírico de Adair y Lopez (desde 1970).
+- **Todas las edades:** las cuatro estimaciones dan un registro de 66 a 73 %, frente a 91 % en el 42. Buena parte de la diferencia son los menores de 5 años: aquellas suponen unas 70.000 muertes infantiles, y nosotros, con IGME, 49.500.
+- **Caribe:** en Bolívar, Córdoba y Sucre, nuestro ajuste da 6,4 muertes por mil habitantes, menos que en Cundinamarca y Bogotá (6,9). Las cuatro estimaciones dan entre 11 y 14. En Magdalena y Cesar pasa lo mismo: 6,6 frente a 10–12. Nuestra mortalidad del Caribe en esos años es demasiado baja.
+
+**Qué significa.** La completitud del 42 en los años setenta es probablemente alta, pero la del 131 parece demasiado baja. La orfandad materna de 1978 también quedaba en medio, para 1965–1966.
+
+**Límites.** Bayona usa tablas modelo y un nivel de mortalidad infantil que hoy se considera alto, y eso puede subir también la de los adultos. Otras dos estimaciones parten del propio registro. Por eso no cambio la serie: el censo de 1985 (IPUMS) sigue siendo la prueba que puede fijar el valor.
 
 ## Corrección del ajuste departamental de 1985–2023 (30 de diciembre, script 50)
 
@@ -371,7 +391,6 @@ Todos estos archivos están en `data_input/reference/`. El informe ya usa las mu
 | Omisión del censo de 1973 por edad y sexo, y por departamento (boletines 308 y 355) | Corregir denominadores |
 | Nacimientos 1973–1984 por departamento y municipio, con retraso del registro | Mortalidad infantil y subregistro |
 | Nacimientos 1915–1931 por departamento | Reconstruir la población antes de 1950 |
-| Defunciones registradas y estimadas por departamento, 1970–1975 (boletín 314) | Contraste directo de la completitud |
 | Causas por edad 1987–1988, con estimación del subregistro (boletín 447) | Calibrar los años ochenta |
 
 # 7. Datos adicionales que convendría buscar
