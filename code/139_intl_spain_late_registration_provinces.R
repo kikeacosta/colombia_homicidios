@@ -41,7 +41,7 @@
 #        spain_ine_deaths_violent_causes_detailed_national_*.csv, spain_literature_deaths_province.csv
 #        output/tables: intl_spain_late_registration.csv and _bounds.csv (113), intl_spain_state_space.csv (87), intl_spain_hunger_violence_1940_1942.csv (97),
 #        intl_spain_violence_1936_1939_provinces.csv (132), intl_spain_excess_male_1936-1946.csv (80)
-# output output/tables/intl_spain_late_registration_provinces.csv, _provinces_test.csv, _provinces_salas.csv, _salas_gap.csv, _salas_executions.csv
+# output output/tables/intl_spain_late_registration_provinces.csv, _provinces_test.csv, _provinces_salas.csv, _salas_gap.csv, _salas_executions.csv, _salas_postwar.csv
 #        figures/09_international/spain_late_registration_provinces.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 rm(list = ls()); suppressMessages(library(tidyverse))
@@ -149,6 +149,14 @@ gap <- tibble(deaths = c("war wounds", "killings and executions"), salas = c(sum
   mutate(not_found_1936_1939 = salas - registered_1936_1939, not_found = not_found_1936_1939 - registered_later)
 stopifnot(abs(sum(gap$not_found_1936_1939) - (vb$salas_late[1] + 19)) < 2)                       # 113 rounds the total of Salas to 266,900
 write_csv(gap, "output/tables/intl_spain_late_registration_salas_gap.csv"); print(as.data.frame(gap))
+# Salas counted 22,641 judicial executions in 1939-1950 (M. Platon, interview in Revue Conflits, not the book). They
+# are the series of the INE. If his 57,662 of the Nationalist zone hold them, what is left is the war (35,500 in the
+# other version of his tables). Both sides are then compared without them; those of 1939 are inside 1936-39.
+ex3950 <- lw(1939:1950, "execution"); stopifnot(ex3950 == 22641); ex39 <- lw(1939, "execution")
+pw <- tibble(executions_1939_1950 = ex3950, executions_1940_1950 = ex3950 - ex39, nationalist_war = 57662 - ex3950, late_all = sum(gap$not_found_1936_1939),
+  late_without_postwar = late_all - executions_1940_1950, killings_not_found_1936_1939 = gap$not_found_1936_1939[2] - executions_1940_1950,
+  killings_not_found_min = killings_not_found_1936_1939 - lw(1940:1946, "homicide") - lw(1940, "execution_civilians"))
+write_csv(pw, "output/tables/intl_spain_late_registration_salas_postwar.csv"); cat("\n== the postwar executions inside Salas ==\n"); print(as.data.frame(pw))
 
 rear <- c("28", "08", "43", "17", "25", "12", "46", "03", "30", "04", "23", "13", "02", "16"); i <- match(rear, P)       # Republican until 1938-39
 xs <- tibble(province_code = rear, province = o$province[i], salas_nationalist = exn[i], executions_1936_1938 = kn(1936:1938, 198, both)[i], executions_1939 = kn(1939, 198, both)[i], executions_1940 = ex40[i],
