@@ -39,10 +39,10 @@
 #   under five    national rate of 42 x index of the unit (geometric mean of
 #                 DANE 1985-1990 and the 1973 census), never under the
 #                 registered rate. it is NOT forced to add up to the country:
-#                 the national rate at 1-4 is itself a floor (the registered
-#                 one in most of these years), and forcing the sum pushes the
-#                 units with good registration under their own registered
-#                 deaths. the excess is in the checks; the forced version is a
+#                 forcing the sum pushes the units with good registration under
+#                 their own registered deaths. the national rate at 1-4 is the
+#                 registered one corrected by the completeness at 5+ since
+#                 2026-12-31 (before, the registered one itself). the excess is in the checks; the forced version is a
 #                 sensitivity
 #   natural 5-64  registered / completeness, smoothed over age and year
 #   natural 65+   relational model on the national rates of 42, smoothed
@@ -286,7 +286,7 @@ cat("\ncalibration factor k of the omissions, range:", paste(round(range(cc$k), 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # 5. rates by component ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-child <- tab("igme_child_mortality_1950-2023.csv") |> filter(year %in% years) |> select(year, sex, m0, m1_4)
+child <- m42 |> filter(age < 5) |> mutate(m = mx_total - mx_crisis, age = if_else(age == 0, "m0", "m1_4")) |> select(year, sex, age, m) |> pivot_wider(names_from = age, values_from = m)   # national rates under five of 42
 level <- tab("child_mortality_census1973_departments.csv") |> filter(zone == "total") |> mutate(unit = unit_of(unit)) |>
   summarise(dane = weighted.mean(q5_dane_1985_1990, women * !is.na(q5_dane_1985_1990), na.rm = TRUE), census1973 = weighted.mean(q5_index, women), .by = unit)
 stopifnot(nrow(level) == 15, !anyNA(level))
