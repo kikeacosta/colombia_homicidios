@@ -1,64 +1,64 @@
 bloque,periodo,item,medida,valor
 descomposicion 42 y 67,1950-1961,nacional,serie_42,69970.1753
-descomposicion 42 y 67,1950-1961,nacional,serie_67,58673.2055
-descomposicion 42 y 67,1950-1961,nacional,factor_67,6.0208
-descomposicion 42 y 67,1950-1961,nacional,dif_pct,19.2541
-descomposicion 42 y 67,1950-1961,nacional,criterio_theta,-5.6789
+descomposicion 42 y 67,1950-1961,nacional,serie_67,59275.9845
+descomposicion 42 y 67,1950-1961,nacional,factor_67,7.11
+descomposicion 42 y 67,1950-1961,nacional,dif_pct,18.0414
+descomposicion 42 y 67,1950-1961,nacional,criterio_theta,-6.638
 descomposicion 42 y 67,1950-1961,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1950-1961,nacional,desapariciones,0
 descomposicion 42 y 67,1950-1961,nacional,piso_policia,0
-descomposicion 42 y 67,1950-1961,nacional,piso_rm,24.2345
-descomposicion 42 y 67,1950-1961,nacional,base_registrada,0.6984
+descomposicion 42 y 67,1950-1961,nacional,piso_rm,23.9881
+descomposicion 42 y 67,1950-1961,nacional,base_registrada,0.6913
 descomposicion 42 y 67,1950-1961,nacional,tasa_42,42.3459
-descomposicion 42 y 67,1950-1961,nacional,tasa_67,36.4751
+descomposicion 42 y 67,1950-1961,nacional,tasa_67,36.8499
 descomposicion 42 y 67,1962-1968,nacional,serie_42,43093.7484
-descomposicion 42 y 67,1962-1968,nacional,serie_67,34396.5213
-descomposicion 42 y 67,1962-1968,nacional,factor_67,4.3552
-descomposicion 42 y 67,1962-1968,nacional,dif_pct,25.2852
-descomposicion 42 y 67,1962-1968,nacional,criterio_theta,-4.1734
+descomposicion 42 y 67,1962-1968,nacional,serie_67,34653.0899
+descomposicion 42 y 67,1962-1968,nacional,factor_67,5.1336
+descomposicion 42 y 67,1962-1968,nacional,dif_pct,24.3576
+descomposicion 42 y 67,1962-1968,nacional,criterio_theta,-4.8829
 descomposicion 42 y 67,1962-1968,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1962-1968,nacional,desapariciones,0
-descomposicion 42 y 67,1962-1968,nacional,piso_policia,25.8602
-descomposicion 42 y 67,1962-1968,nacional,piso_rm,6.2208
-descomposicion 42 y 67,1962-1968,nacional,base_registrada,-2.6224
+descomposicion 42 y 67,1962-1968,nacional,piso_policia,25.6687
+descomposicion 42 y 67,1962-1968,nacional,piso_rm,6.1748
+descomposicion 42 y 67,1962-1968,nacional,base_registrada,-2.603
 descomposicion 42 y 67,1962-1968,nacional,tasa_42,33.8722
-descomposicion 42 y 67,1962-1968,nacional,tasa_67,27.7201
+descomposicion 42 y 67,1962-1968,nacional,tasa_67,27.9269
 descomposicion 42 y 67,1969-1977,nacional,serie_42,54051.0131
-descomposicion 42 y 67,1969-1977,nacional,serie_67,54440.7398
-descomposicion 42 y 67,1969-1977,nacional,factor_67,3.3817
-descomposicion 42 y 67,1969-1977,nacional,dif_pct,-0.7159
-descomposicion 42 y 67,1969-1977,nacional,criterio_theta,-3.2711
+descomposicion 42 y 67,1969-1977,nacional,serie_67,54759.2696
+descomposicion 42 y 67,1969-1977,nacional,factor_67,3.9866
+descomposicion 42 y 67,1969-1977,nacional,dif_pct,-1.2934
+descomposicion 42 y 67,1969-1977,nacional,criterio_theta,-3.8338
 descomposicion 42 y 67,1969-1977,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1969-1977,nacional,desapariciones,0
-descomposicion 42 y 67,1969-1977,nacional,piso_policia,0.0643
+descomposicion 42 y 67,1969-1977,nacional,piso_policia,0.0639
 descomposicion 42 y 67,1969-1977,nacional,piso_rm,0
-descomposicion 42 y 67,1969-1977,nacional,base_registrada,2.491
+descomposicion 42 y 67,1969-1977,nacional,base_registrada,2.4765
 descomposicion 42 y 67,1969-1977,nacional,tasa_42,26.8913
-descomposicion 42 y 67,1969-1977,nacional,tasa_67,28.7237
+descomposicion 42 y 67,1969-1977,nacional,tasa_67,28.8918
 descomposicion 42 y 67,1978-1984,nacional,serie_42,66337
-descomposicion 42 y 67,1978-1984,nacional,serie_67,67313.7164
-descomposicion 42 y 67,1978-1984,nacional,factor_67,6.3254
-descomposicion 42 y 67,1978-1984,nacional,dif_pct,-1.451
-descomposicion 42 y 67,1978-1984,nacional,criterio_theta,-5.9491
+descomposicion 42 y 67,1978-1984,nacional,serie_67,68034.3518
+descomposicion 42 y 67,1978-1984,nacional,factor_67,7.4637
+descomposicion 42 y 67,1978-1984,nacional,dif_pct,-2.4948
+descomposicion 42 y 67,1978-1984,nacional,criterio_theta,-6.9453
 descomposicion 42 y 67,1978-1984,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1978-1984,nacional,desapariciones,0
-descomposicion 42 y 67,1978-1984,nacional,piso_policia,6.0414
+descomposicion 42 y 67,1978-1984,nacional,piso_policia,5.9774
 descomposicion 42 y 67,1978-1984,nacional,piso_rm,0
-descomposicion 42 y 67,1978-1984,nacional,base_registrada,-1.5433
+descomposicion 42 y 67,1978-1984,nacional,base_registrada,-1.5269
 descomposicion 42 y 67,1978-1984,nacional,tasa_42,35.4264
-descomposicion 42 y 67,1978-1984,nacional,tasa_67,35.9111
+descomposicion 42 y 67,1978-1984,nacional,tasa_67,36.2956
 descomposicion 42 y 67,1985-1997,nacional,serie_42,348657.067
-descomposicion 42 y 67,1985-1997,nacional,serie_67,335767.7118
-descomposicion 42 y 67,1985-1997,nacional,factor_67,5.7938
-descomposicion 42 y 67,1985-1997,nacional,dif_pct,3.8388
-descomposicion 42 y 67,1985-1997,nacional,criterio_theta,-5.4765
-descomposicion 42 y 67,1985-1997,nacional,faltan_homicidios_mse,0.4488
-descomposicion 42 y 67,1985-1997,nacional,desapariciones,9.1529
+descomposicion 42 y 67,1985-1997,nacional,serie_67,339162.9611
+descomposicion 42 y 67,1985-1997,nacional,factor_67,6.8636
+descomposicion 42 y 67,1985-1997,nacional,dif_pct,2.7993
+descomposicion 42 y 67,1985-1997,nacional,criterio_theta,-6.4228
+descomposicion 42 y 67,1985-1997,nacional,faltan_homicidios_mse,0.4443
+descomposicion 42 y 67,1985-1997,nacional,desapariciones,9.0613
 descomposicion 42 y 67,1985-1997,nacional,piso_policia,0
 descomposicion 42 y 67,1985-1997,nacional,piso_rm,0
-descomposicion 42 y 67,1985-1997,nacional,base_registrada,-0.2864
+descomposicion 42 y 67,1985-1997,nacional,base_registrada,-0.2836
 descomposicion 42 y 67,1985-1997,nacional,tasa_42,80.9305
-descomposicion 42 y 67,1985-1997,nacional,tasa_67,76.2318
+descomposicion 42 y 67,1985-1997,nacional,tasa_67,77.0026
 descomposicion 42 y 67,1998-2018,nacional,serie_42,570791.0082
 descomposicion 42 y 67,1998-2018,nacional,serie_67,460277.4999
 descomposicion 42 y 67,1998-2018,nacional,factor_67,0
@@ -84,581 +84,581 @@ descomposicion 42 y 67,2019-2019,nacional,base_registrada,-0.1873
 descomposicion 42 y 67,2019-2019,nacional,tasa_42,30.6131
 descomposicion 42 y 67,2019-2019,nacional,tasa_67,31.0699
 descomposicion 42 y 67,1950,nacional,serie_42,4067.5794
-descomposicion 42 y 67,1950,nacional,serie_67,3592.0141
-descomposicion 42 y 67,1950,nacional,factor_67,7.9548
-descomposicion 42 y 67,1950,nacional,dif_pct,13.2395
-descomposicion 42 y 67,1950,nacional,criterio_theta,-7.3687
+descomposicion 42 y 67,1950,nacional,serie_67,3640.6789
+descomposicion 42 y 67,1950,nacional,factor_67,9.4174
+descomposicion 42 y 67,1950,nacional,dif_pct,11.7258
+descomposicion 42 y 67,1950,nacional,criterio_theta,-8.6069
 descomposicion 42 y 67,1950,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1950,nacional,desapariciones,0
 descomposicion 42 y 67,1950,nacional,piso_policia,0
-descomposicion 42 y 67,1950,nacional,piso_rm,23.4013
-descomposicion 42 y 67,1950,nacional,base_registrada,-2.7932
+descomposicion 42 y 67,1950,nacional,piso_rm,23.0885
+descomposicion 42 y 67,1950,nacional,base_registrada,-2.7558
 descomposicion 42 y 67,1950,nacional,tasa_42,34.5677
-descomposicion 42 y 67,1950,nacional,tasa_67,31.8073
+descomposicion 42 y 67,1950,nacional,tasa_67,32.2382
 descomposicion 42 y 67,1951,nacional,serie_42,4406.1546
-descomposicion 42 y 67,1951,nacional,serie_67,4112.5722
-descomposicion 42 y 67,1951,nacional,factor_67,8.866
-descomposicion 42 y 67,1951,nacional,dif_pct,7.1387
-descomposicion 42 y 67,1951,nacional,criterio_theta,-8.1439
+descomposicion 42 y 67,1951,nacional,serie_67,4174.1042
+descomposicion 42 y 67,1951,nacional,factor_67,10.4948
+descomposicion 42 y 67,1951,nacional,dif_pct,5.5593
+descomposicion 42 y 67,1951,nacional,criterio_theta,-9.498
 descomposicion 42 y 67,1951,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1951,nacional,desapariciones,0
 descomposicion 42 y 67,1951,nacional,piso_policia,0
-descomposicion 42 y 67,1951,nacional,piso_rm,19.4077
-descomposicion 42 y 67,1951,nacional,base_registrada,-4.1251
+descomposicion 42 y 67,1951,nacional,piso_rm,19.1216
+descomposicion 42 y 67,1951,nacional,base_registrada,-4.0643
 descomposicion 42 y 67,1951,nacional,tasa_42,36.4783
-descomposicion 42 y 67,1951,nacional,tasa_67,35.6123
+descomposicion 42 y 67,1951,nacional,tasa_67,36.1452
 descomposicion 42 y 67,1952,nacional,serie_42,6202.7706
-descomposicion 42 y 67,1952,nacional,serie_67,4540.3595
-descomposicion 42 y 67,1952,nacional,factor_67,7.9761
-descomposicion 42 y 67,1952,nacional,dif_pct,36.6141
-descomposicion 42 y 67,1952,nacional,criterio_theta,-7.3869
+descomposicion 42 y 67,1952,nacional,serie_67,4601.6658
+descomposicion 42 y 67,1952,nacional,factor_67,9.4341
+descomposicion 42 y 67,1952,nacional,dif_pct,34.794
+descomposicion 42 y 67,1952,nacional,criterio_theta,-8.6208
 descomposicion 42 y 67,1952,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1952,nacional,desapariciones,0
 descomposicion 42 y 67,1952,nacional,piso_policia,0
-descomposicion 42 y 67,1952,nacional,piso_rm,33.7588
-descomposicion 42 y 67,1952,nacional,base_registrada,10.2422
+descomposicion 42 y 67,1952,nacional,piso_rm,33.309
+descomposicion 42 y 67,1952,nacional,base_registrada,10.1058
 descomposicion 42 y 67,1952,nacional,tasa_42,49.9988
-descomposicion 42 y 67,1952,nacional,tasa_67,38.1015
+descomposicion 42 y 67,1952,nacional,tasa_67,38.6159
 descomposicion 42 y 67,1953,nacional,serie_42,4843.6628
-descomposicion 42 y 67,1953,nacional,serie_67,4083.1138
-descomposicion 42 y 67,1953,nacional,factor_67,7.7857
-descomposicion 42 y 67,1953,nacional,dif_pct,18.6267
-descomposicion 42 y 67,1953,nacional,criterio_theta,-7.2233
+descomposicion 42 y 67,1953,nacional,serie_67,4136.8418
+descomposicion 42 y 67,1953,nacional,factor_67,9.204
+descomposicion 42 y 67,1953,nacional,dif_pct,17.086
+descomposicion 42 y 67,1953,nacional,criterio_theta,-8.4283
 descomposicion 42 y 67,1953,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1953,nacional,desapariciones,0
 descomposicion 42 y 67,1953,nacional,piso_policia,0
-descomposicion 42 y 67,1953,nacional,piso_rm,26.2462
-descomposicion 42 y 67,1953,nacional,base_registrada,-0.3962
+descomposicion 42 y 67,1953,nacional,piso_rm,25.9053
+descomposicion 42 y 67,1953,nacional,base_registrada,-0.3911
 descomposicion 42 y 67,1953,nacional,tasa_42,38.0013
-descomposicion 42 y 67,1953,nacional,tasa_67,33.2025
+descomposicion 42 y 67,1953,nacional,tasa_67,33.6394
 descomposicion 42 y 67,1954,nacional,serie_42,4176.3739
-descomposicion 42 y 67,1954,nacional,serie_67,3461.0025
-descomposicion 42 y 67,1954,nacional,factor_67,7.3998
-descomposicion 42 y 67,1954,nacional,dif_pct,20.6695
-descomposicion 42 y 67,1954,nacional,criterio_theta,-6.8899
+descomposicion 42 y 67,1954,nacional,serie_67,3504.5682
+descomposicion 42 y 67,1954,nacional,factor_67,8.7517
+descomposicion 42 y 67,1954,nacional,dif_pct,19.1694
+descomposicion 42 y 67,1954,nacional,criterio_theta,-8.0474
 descomposicion 42 y 67,1954,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1954,nacional,desapariciones,0
 descomposicion 42 y 67,1954,nacional,piso_policia,0
-descomposicion 42 y 67,1954,nacional,piso_rm,30.4933
-descomposicion 42 y 67,1954,nacional,base_registrada,-2.9339
+descomposicion 42 y 67,1954,nacional,piso_rm,30.1142
+descomposicion 42 y 67,1954,nacional,base_registrada,-2.8974
 descomposicion 42 y 67,1954,nacional,tasa_42,31.8786
-descomposicion 42 y 67,1954,nacional,tasa_67,27.2691
+descomposicion 42 y 67,1954,nacional,tasa_67,27.6124
 descomposicion 42 y 67,1955,nacional,serie_42,5210.9812
-descomposicion 42 y 67,1955,nacional,serie_67,4423.8999
-descomposicion 42 y 67,1955,nacional,factor_67,6.4015
-descomposicion 42 y 67,1955,nacional,dif_pct,17.7916
-descomposicion 42 y 67,1955,nacional,criterio_theta,-6.0163
+descomposicion 42 y 67,1955,nacional,serie_67,4471.7815
+descomposicion 42 y 67,1955,nacional,factor_67,7.5531
+descomposicion 42 y 67,1955,nacional,dif_pct,16.5303
+descomposicion 42 y 67,1955,nacional,criterio_theta,-7.0227
 descomposicion 42 y 67,1955,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1955,nacional,desapariciones,0
 descomposicion 42 y 67,1955,nacional,piso_policia,0
-descomposicion 42 y 67,1955,nacional,piso_rm,23.8473
-descomposicion 42 y 67,1955,nacional,base_registrada,-0.0394
+descomposicion 42 y 67,1955,nacional,piso_rm,23.592
+descomposicion 42 y 67,1955,nacional,base_registrada,-0.039
 descomposicion 42 y 67,1955,nacional,tasa_42,38.677
-descomposicion 42 y 67,1955,nacional,tasa_67,33.7698
+descomposicion 42 y 67,1955,nacional,tasa_67,34.1353
 descomposicion 42 y 67,1956,nacional,serie_42,6489.6226
-descomposicion 42 y 67,1956,nacional,serie_67,5301.0083
-descomposicion 42 y 67,1956,nacional,factor_67,6.352
-descomposicion 42 y 67,1956,nacional,dif_pct,22.4224
-descomposicion 42 y 67,1956,nacional,criterio_theta,-5.9726
+descomposicion 42 y 67,1956,nacional,serie_67,5357.2446
+descomposicion 42 y 67,1956,nacional,factor_67,7.4802
+descomposicion 42 y 67,1956,nacional,dif_pct,21.1373
+descomposicion 42 y 67,1956,nacional,criterio_theta,-6.9596
 descomposicion 42 y 67,1956,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1956,nacional,desapariciones,0
 descomposicion 42 y 67,1956,nacional,piso_policia,0
-descomposicion 42 y 67,1956,nacional,piso_rm,24.5731
-descomposicion 42 y 67,1956,nacional,base_registrada,3.8219
+descomposicion 42 y 67,1956,nacional,piso_rm,24.3152
+descomposicion 42 y 67,1956,nacional,base_registrada,3.7818
 descomposicion 42 y 67,1956,nacional,tasa_42,46.8165
-descomposicion 42 y 67,1956,nacional,tasa_67,39.201
+descomposicion 42 y 67,1956,nacional,tasa_67,39.6169
 descomposicion 42 y 67,1957,nacional,serie_42,6684.6866
-descomposicion 42 y 67,1957,nacional,serie_67,5824.1791
-descomposicion 42 y 67,1957,nacional,factor_67,5.3046
-descomposicion 42 y 67,1957,nacional,dif_pct,14.7747
-descomposicion 42 y 67,1957,nacional,criterio_theta,-5.0374
+descomposicion 42 y 67,1957,nacional,serie_67,5876.8209
+descomposicion 42 y 67,1957,nacional,factor_67,6.2564
+descomposicion 42 y 67,1957,nacional,dif_pct,13.7466
+descomposicion 42 y 67,1957,nacional,criterio_theta,-5.888
 descomposicion 42 y 67,1957,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1957,nacional,desapariciones,0
 descomposicion 42 y 67,1957,nacional,piso_policia,0
-descomposicion 42 y 67,1957,nacional,piso_rm,20.8388
-descomposicion 42 y 67,1957,nacional,base_registrada,-1.0267
+descomposicion 42 y 67,1957,nacional,piso_rm,20.6521
+descomposicion 42 y 67,1957,nacional,base_registrada,-1.0175
 descomposicion 42 y 67,1957,nacional,tasa_42,46.8434
-descomposicion 42 y 67,1957,nacional,tasa_67,41.7208
+descomposicion 42 y 67,1957,nacional,tasa_67,42.0979
 descomposicion 42 y 67,1958,nacional,serie_42,8985.6256
-descomposicion 42 y 67,1958,nacional,serie_67,6950.2891
-descomposicion 42 y 67,1958,nacional,factor_67,4.5382
-descomposicion 42 y 67,1958,nacional,dif_pct,29.2842
-descomposicion 42 y 67,1958,nacional,criterio_theta,-4.3412
+descomposicion 42 y 67,1958,nacional,serie_67,7004.1056
+descomposicion 42 y 67,1958,nacional,factor_67,5.3476
+descomposicion 42 y 67,1958,nacional,dif_pct,28.2908
+descomposicion 42 y 67,1958,nacional,criterio_theta,-5.0762
 descomposicion 42 y 67,1958,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1958,nacional,desapariciones,0
 descomposicion 42 y 67,1958,nacional,piso_policia,0
-descomposicion 42 y 67,1958,nacional,piso_rm,29.0582
-descomposicion 42 y 67,1958,nacional,base_registrada,4.5672
+descomposicion 42 y 67,1958,nacional,piso_rm,28.8349
+descomposicion 42 y 67,1958,nacional,base_registrada,4.5321
 descomposicion 42 y 67,1958,nacional,tasa_42,61.1546
-descomposicion 42 y 67,1958,nacional,tasa_67,48.2241
+descomposicion 42 y 67,1958,nacional,tasa_67,48.5975
 descomposicion 42 y 67,1959,nacional,serie_42,6854.8532
-descomposicion 42 y 67,1959,nacional,serie_67,5843.7682
-descomposicion 42 y 67,1959,nacional,factor_67,4.5654
-descomposicion 42 y 67,1959,nacional,dif_pct,17.3019
-descomposicion 42 y 67,1959,nacional,criterio_theta,-4.3661
+descomposicion 42 y 67,1959,nacional,serie_67,5889.4949
+descomposicion 42 y 67,1959,nacional,factor_67,5.3836
+descomposicion 42 y 67,1959,nacional,dif_pct,16.3912
+descomposicion 42 y 67,1959,nacional,criterio_theta,-5.1086
 descomposicion 42 y 67,1959,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1959,nacional,desapariciones,0
 descomposicion 42 y 67,1959,nacional,piso_policia,0
-descomposicion 42 y 67,1959,nacional,piso_rm,22.9621
-descomposicion 42 y 67,1959,nacional,base_registrada,-1.2941
+descomposicion 42 y 67,1959,nacional,piso_rm,22.7838
+descomposicion 42 y 67,1959,nacional,base_registrada,-1.284
 descomposicion 42 y 67,1959,nacional,tasa_42,45.2877
-descomposicion 42 y 67,1959,nacional,tasa_67,39.2699
+descomposicion 42 y 67,1959,nacional,tasa_67,39.5772
 descomposicion 42 y 67,1960,nacional,serie_42,5741.9721
-descomposicion 42 y 67,1960,nacional,serie_67,5112.7495
-descomposicion 42 y 67,1960,nacional,factor_67,4.631
-descomposicion 42 y 67,1960,nacional,dif_pct,12.3069
-descomposicion 42 y 67,1960,nacional,criterio_theta,-4.426
+descomposicion 42 y 67,1960,nacional,serie_67,5153.546
+descomposicion 42 y 67,1960,nacional,factor_67,5.4659
+descomposicion 42 y 67,1960,nacional,dif_pct,11.4179
+descomposicion 42 y 67,1960,nacional,criterio_theta,-5.1826
 descomposicion 42 y 67,1960,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1960,nacional,desapariciones,0
 descomposicion 42 y 67,1960,nacional,piso_policia,0
-descomposicion 42 y 67,1960,nacional,piso_rm,18.4435
-descomposicion 42 y 67,1960,nacional,base_registrada,-1.7106
+descomposicion 42 y 67,1960,nacional,piso_rm,18.2975
+descomposicion 42 y 67,1960,nacional,base_registrada,-1.697
 descomposicion 42 y 67,1960,nacional,tasa_42,36.7928
-descomposicion 42 y 67,1960,nacional,tasa_67,33.2729
+descomposicion 42 y 67,1960,nacional,tasa_67,33.5384
 descomposicion 42 y 67,1961,nacional,serie_42,6305.8927
-descomposicion 42 y 67,1961,nacional,serie_67,5428.2493
-descomposicion 42 y 67,1961,nacional,factor_67,3.9101
-descomposicion 42 y 67,1961,nacional,dif_pct,16.1681
-descomposicion 42 y 67,1961,nacional,criterio_theta,-3.763
+descomposicion 42 y 67,1961,nacional,serie_67,5465.132
+descomposicion 42 y 67,1961,nacional,factor_67,4.6162
+descomposicion 42 y 67,1961,nacional,dif_pct,15.3841
+descomposicion 42 y 67,1961,nacional,criterio_theta,-4.4125
 descomposicion 42 y 67,1961,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1961,nacional,desapariciones,0
 descomposicion 42 y 67,1961,nacional,piso_policia,0
-descomposicion 42 y 67,1961,nacional,piso_rm,19.2492
-descomposicion 42 y 67,1961,nacional,base_registrada,0.6819
+descomposicion 42 y 67,1961,nacional,piso_rm,19.1193
+descomposicion 42 y 67,1961,nacional,base_registrada,0.6773
 descomposicion 42 y 67,1961,nacional,tasa_42,39.1787
-descomposicion 42 y 67,1961,nacional,tasa_67,34.208
+descomposicion 42 y 67,1961,nacional,tasa_67,34.4404
 descomposicion 42 y 67,1962,nacional,serie_42,6593.8308
-descomposicion 42 y 67,1962,nacional,serie_67,5423.2973
-descomposicion 42 y 67,1962,nacional,factor_67,4.2087
-descomposicion 42 y 67,1962,nacional,dif_pct,21.5834
-descomposicion 42 y 67,1962,nacional,criterio_theta,-4.0387
+descomposicion 42 y 67,1962,nacional,serie_67,5462.4759
+descomposicion 42 y 67,1962,nacional,factor_67,4.9615
+descomposicion 42 y 67,1962,nacional,dif_pct,20.7114
+descomposicion 42 y 67,1962,nacional,criterio_theta,-4.727
 descomposicion 42 y 67,1962,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1962,nacional,desapariciones,0
 descomposicion 42 y 67,1962,nacional,piso_policia,0
-descomposicion 42 y 67,1962,nacional,piso_rm,22.1421
-descomposicion 42 y 67,1962,nacional,base_registrada,3.4801
+descomposicion 42 y 67,1962,nacional,piso_rm,21.9833
+descomposicion 42 y 67,1962,nacional,base_registrada,3.4551
 descomposicion 42 y 67,1962,nacional,tasa_42,39.7242
-descomposicion 42 y 67,1962,nacional,tasa_67,33.0923
+descomposicion 42 y 67,1962,nacional,tasa_67,33.3314
 descomposicion 42 y 67,1963,nacional,serie_42,6402.9177
-descomposicion 42 y 67,1963,nacional,serie_67,5173.9287
-descomposicion 42 y 67,1963,nacional,factor_67,4.4368
-descomposicion 42 y 67,1963,nacional,dif_pct,23.7535
-descomposicion 42 y 67,1963,nacional,criterio_theta,-4.2483
+descomposicion 42 y 67,1963,nacional,serie_67,5213.1948
+descomposicion 42 y 67,1963,nacional,factor_67,5.2294
+descomposicion 42 y 67,1963,nacional,dif_pct,22.8214
+descomposicion 42 y 67,1963,nacional,criterio_theta,-4.9695
 descomposicion 42 y 67,1963,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1963,nacional,desapariciones,0
-descomposicion 42 y 67,1963,nacional,piso_policia,7.9823
-descomposicion 42 y 67,1963,nacional,piso_rm,18.1471
-descomposicion 42 y 67,1963,nacional,base_registrada,1.8724
+descomposicion 42 y 67,1963,nacional,piso_policia,7.9222
+descomposicion 42 y 67,1963,nacional,piso_rm,18.0104
+descomposicion 42 y 67,1963,nacional,base_registrada,1.8583
 descomposicion 42 y 67,1963,nacional,tasa_42,37.4137
-descomposicion 42 y 67,1963,nacional,tasa_67,30.5664
+descomposicion 42 y 67,1963,nacional,tasa_67,30.7983
 descomposicion 42 y 67,1964,nacional,serie_42,5892
-descomposicion 42 y 67,1964,nacional,serie_67,4797.0939
-descomposicion 42 y 67,1964,nacional,factor_67,4.2781
-descomposicion 42 y 67,1964,nacional,dif_pct,22.8244
-descomposicion 42 y 67,1964,nacional,criterio_theta,-4.1026
+descomposicion 42 y 67,1964,nacional,serie_67,4832.3439
+descomposicion 42 y 67,1964,nacional,factor_67,5.0444
+descomposicion 42 y 67,1964,nacional,dif_pct,21.9284
+descomposicion 42 y 67,1964,nacional,criterio_theta,-4.8022
 descomposicion 42 y 67,1964,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1964,nacional,desapariciones,0
-descomposicion 42 y 67,1964,nacional,piso_policia,29.8723
+descomposicion 42 y 67,1964,nacional,piso_policia,29.6543
 descomposicion 42 y 67,1964,nacional,piso_rm,0
-descomposicion 42 y 67,1964,nacional,base_registrada,-2.9453
+descomposicion 42 y 67,1964,nacional,base_registrada,-2.9238
 descomposicion 42 y 67,1964,nacional,tasa_42,33.4063
-descomposicion 42 y 67,1964,nacional,tasa_67,27.4363
+descomposicion 42 y 67,1964,nacional,tasa_67,27.6379
 descomposicion 42 y 67,1965,nacional,serie_42,5728
-descomposicion 42 y 67,1965,nacional,serie_67,4760.0206
-descomposicion 42 y 67,1965,nacional,factor_67,4.4129
-descomposicion 42 y 67,1965,nacional,dif_pct,20.3356
-descomposicion 42 y 67,1965,nacional,criterio_theta,-4.2264
+descomposicion 42 y 67,1965,nacional,serie_67,4796.1356
+descomposicion 42 y 67,1965,nacional,factor_67,5.2051
+descomposicion 42 y 67,1965,nacional,dif_pct,19.4295
+descomposicion 42 y 67,1965,nacional,criterio_theta,-4.9476
 descomposicion 42 y 67,1965,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1965,nacional,desapariciones,0
-descomposicion 42 y 67,1965,nacional,piso_policia,23.9285
+descomposicion 42 y 67,1965,nacional,piso_policia,23.7483
 descomposicion 42 y 67,1965,nacional,piso_rm,0
-descomposicion 42 y 67,1965,nacional,base_registrada,0.6335
+descomposicion 42 y 67,1965,nacional,base_registrada,0.6288
 descomposicion 42 y 67,1965,nacional,tasa_42,31.5261
-descomposicion 42 y 67,1965,nacional,tasa_67,26.725
+descomposicion 42 y 67,1965,nacional,tasa_67,26.9278
 descomposicion 42 y 67,1966,nacional,serie_42,5612
-descomposicion 42 y 67,1966,nacional,serie_67,4416.908
-descomposicion 42 y 67,1966,nacional,factor_67,4.3763
-descomposicion 42 y 67,1966,nacional,dif_pct,27.0572
-descomposicion 42 y 67,1966,nacional,criterio_theta,-4.1928
+descomposicion 42 y 67,1966,nacional,serie_67,4449.8887
+descomposicion 42 y 67,1966,nacional,factor_67,5.1556
+descomposicion 42 y 67,1966,nacional,dif_pct,26.1155
+descomposicion 42 y 67,1966,nacional,criterio_theta,-4.9029
 descomposicion 42 y 67,1966,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1966,nacional,desapariciones,0
-descomposicion 42 y 67,1966,nacional,piso_policia,37.5602
+descomposicion 42 y 67,1966,nacional,piso_policia,37.2818
 descomposicion 42 y 67,1966,nacional,piso_rm,0
-descomposicion 42 y 67,1966,nacional,base_registrada,-6.3102
+descomposicion 42 y 67,1966,nacional,base_registrada,-6.2634
 descomposicion 42 y 67,1966,nacional,tasa_42,30.0064
-descomposicion 42 y 67,1966,nacional,tasa_67,24.3413
+descomposicion 42 y 67,1966,nacional,tasa_67,24.5231
 descomposicion 42 y 67,1967,nacional,serie_42,6077
-descomposicion 42 y 67,1967,nacional,serie_67,4686.4771
-descomposicion 42 y 67,1967,nacional,factor_67,4.3969
-descomposicion 42 y 67,1967,nacional,dif_pct,29.671
-descomposicion 42 y 67,1967,nacional,criterio_theta,-4.2117000000000004
+descomposicion 42 y 67,1967,nacional,serie_67,4721.7145
+descomposicion 42 y 67,1967,nacional,factor_67,5.1819
+descomposicion 42 y 67,1967,nacional,dif_pct,28.7033
+descomposicion 42 y 67,1967,nacional,criterio_theta,-4.9266
 descomposicion 42 y 67,1967,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1967,nacional,desapariciones,0
-descomposicion 42 y 67,1967,nacional,piso_policia,41.4384
+descomposicion 42 y 67,1967,nacional,piso_policia,41.1291
 descomposicion 42 y 67,1967,nacional,piso_rm,0
-descomposicion 42 y 67,1967,nacional,base_registrada,-7.5557
+descomposicion 42 y 67,1967,nacional,base_registrada,-7.4993
 descomposicion 42 y 67,1967,nacional,tasa_42,31.5924
-descomposicion 42 y 67,1967,nacional,tasa_67,25.348
+descomposicion 42 y 67,1967,nacional,tasa_67,25.5386
 descomposicion 42 y 67,1968,nacional,serie_42,6788
-descomposicion 42 y 67,1968,nacional,serie_67,5138.7958
-descomposicion 42 y 67,1968,nacional,factor_67,4.3901
-descomposicion 42 y 67,1968,nacional,dif_pct,32.0932
-descomposicion 42 y 67,1968,nacional,criterio_theta,-4.2055
+descomposicion 42 y 67,1968,nacional,serie_67,5177.3365
+descomposicion 42 y 67,1968,nacional,factor_67,5.173
+descomposicion 42 y 67,1968,nacional,dif_pct,31.1099
+descomposicion 42 y 67,1968,nacional,criterio_theta,-4.9186
 descomposicion 42 y 67,1968,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1968,nacional,desapariciones,0
-descomposicion 42 y 67,1968,nacional,piso_policia,44.9327
+descomposicion 42 y 67,1968,nacional,piso_policia,44.5982
 descomposicion 42 y 67,1968,nacional,piso_rm,0
-descomposicion 42 y 67,1968,nacional,base_registrada,-8.634
+descomposicion 42 y 67,1968,nacional,base_registrada,-8.5698
 descomposicion 42 y 67,1968,nacional,tasa_42,34.3404
-descomposicion 42 y 67,1968,nacional,tasa_67,27.2761
+descomposicion 42 y 67,1968,nacional,tasa_67,27.4807
 descomposicion 42 y 67,1969,nacional,serie_42,4565
-descomposicion 42 y 67,1969,nacional,serie_67,4363.7418
-descomposicion 42 y 67,1969,nacional,factor_67,4.1759
-descomposicion 42 y 67,1969,nacional,dif_pct,4.6121
-descomposicion 42 y 67,1969,nacional,criterio_theta,-4.0085
+descomposicion 42 y 67,1969,nacional,serie_67,4394.9664
+descomposicion 42 y 67,1969,nacional,factor_67,4.9213
+descomposicion 42 y 67,1969,nacional,dif_pct,3.8688
+descomposicion 42 y 67,1969,nacional,criterio_theta,-4.6905
 descomposicion 42 y 67,1969,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1969,nacional,desapariciones,0
 descomposicion 42 y 67,1969,nacional,piso_policia,0
 descomposicion 42 y 67,1969,nacional,piso_rm,0
-descomposicion 42 y 67,1969,nacional,base_registrada,8.6206
+descomposicion 42 y 67,1969,nacional,base_registrada,8.5593
 descomposicion 42 y 67,1969,nacional,tasa_42,22.4966
-descomposicion 42 y 67,1969,nacional,tasa_67,22.7279
+descomposicion 42 y 67,1969,nacional,tasa_67,22.8905
 descomposicion 42 y 67,1970,nacional,serie_42,4520
-descomposicion 42 y 67,1970,nacional,serie_67,4743.1243
-descomposicion 42 y 67,1970,nacional,factor_67,3.7759
-descomposicion 42 y 67,1970,nacional,dif_pct,-4.7042
-descomposicion 42 y 67,1970,nacional,criterio_theta,-3.6385
+descomposicion 42 y 67,1970,nacional,serie_67,4774.1272
+descomposicion 42 y 67,1970,nacional,factor_67,4.4542
+descomposicion 42 y 67,1970,nacional,dif_pct,-5.323
+descomposicion 42 y 67,1970,nacional,criterio_theta,-4.2642
 descomposicion 42 y 67,1970,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1970,nacional,desapariciones,0
-descomposicion 42 y 67,1970,nacional,piso_policia,0.7379
+descomposicion 42 y 67,1970,nacional,piso_policia,0.7331
 descomposicion 42 y 67,1970,nacional,piso_rm,0
-descomposicion 42 y 67,1970,nacional,base_registrada,-1.8036
+descomposicion 42 y 67,1970,nacional,base_registrada,-1.7919
 descomposicion 42 y 67,1970,nacional,tasa_42,21.7185
-descomposicion 42 y 67,1970,nacional,tasa_67,24.238
+descomposicion 42 y 67,1970,nacional,tasa_67,24.3964
 descomposicion 42 y 67,1971,nacional,serie_42,5024.0131
-descomposicion 42 y 67,1971,nacional,serie_67,5287.4554
-descomposicion 42 y 67,1971,nacional,factor_67,3.1697
-descomposicion 42 y 67,1971,nacional,dif_pct,-4.9824
-descomposicion 42 y 67,1971,nacional,criterio_theta,-3.0723
+descomposicion 42 y 67,1971,nacional,serie_67,5316.6142
+descomposicion 42 y 67,1971,nacional,factor_67,3.7386
+descomposicion 42 y 67,1971,nacional,dif_pct,-5.5035
+descomposicion 42 y 67,1971,nacional,criterio_theta,-3.6039
 descomposicion 42 y 67,1971,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1971,nacional,desapariciones,0
 descomposicion 42 y 67,1971,nacional,piso_policia,0
 descomposicion 42 y 67,1971,nacional,piso_rm,0
-descomposicion 42 y 67,1971,nacional,base_registrada,-1.9101
+descomposicion 42 y 67,1971,nacional,base_registrada,-1.8996
 descomposicion 42 y 67,1971,nacional,tasa_42,23.5658
-descomposicion 42 y 67,1971,nacional,tasa_67,26.5073
+descomposicion 42 y 67,1971,nacional,tasa_67,26.6535
 descomposicion 42 y 67,1972,nacional,serie_42,5769
-descomposicion 42 y 67,1972,nacional,serie_67,5772.5619
-descomposicion 42 y 67,1972,nacional,factor_67,3.1379
-descomposicion 42 y 67,1972,nacional,dif_pct,-0.0617
-descomposicion 42 y 67,1972,nacional,criterio_theta,-3.0425
+descomposicion 42 y 67,1972,nacional,serie_67,5804.1882
+descomposicion 42 y 67,1972,nacional,factor_67,3.703
+descomposicion 42 y 67,1972,nacional,dif_pct,-0.6063
+descomposicion 42 y 67,1972,nacional,criterio_theta,-3.5708
 descomposicion 42 y 67,1972,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1972,nacional,desapariciones,0
 descomposicion 42 y 67,1972,nacional,piso_policia,0
 descomposicion 42 y 67,1972,nacional,piso_rm,0
-descomposicion 42 y 67,1972,nacional,base_registrada,2.9808
+descomposicion 42 y 67,1972,nacional,base_registrada,2.9645
 descomposicion 42 y 67,1972,nacional,tasa_42,26.4396
-descomposicion 42 y 67,1972,nacional,tasa_67,28.3876
+descomposicion 42 y 67,1972,nacional,tasa_67,28.5432
 descomposicion 42 y 67,1973,nacional,serie_42,6167
-descomposicion 42 y 67,1973,nacional,serie_67,6089.8061
-descomposicion 42 y 67,1973,nacional,factor_67,3.2471
-descomposicion 42 y 67,1973,nacional,dif_pct,1.2676
-descomposicion 42 y 67,1973,nacional,criterio_theta,-3.145
+descomposicion 42 y 67,1973,nacional,serie_67,6124.2674
+descomposicion 42 y 67,1973,nacional,factor_67,3.8314
+descomposicion 42 y 67,1973,nacional,dif_pct,0.6978
+descomposicion 42 y 67,1973,nacional,criterio_theta,-3.69
 descomposicion 42 y 67,1973,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1973,nacional,desapariciones,0
 descomposicion 42 y 67,1973,nacional,piso_policia,0
 descomposicion 42 y 67,1973,nacional,piso_rm,0
-descomposicion 42 y 67,1973,nacional,base_registrada,4.4126
+descomposicion 42 y 67,1973,nacional,base_registrada,4.3878
 descomposicion 42 y 67,1973,nacional,tasa_42,27.6233
-descomposicion 42 y 67,1973,nacional,tasa_67,29.3738
+descomposicion 42 y 67,1973,nacional,tasa_67,29.54
 descomposicion 42 y 67,1974,nacional,serie_42,6657
-descomposicion 42 y 67,1974,nacional,serie_67,6582.175
-descomposicion 42 y 67,1974,nacional,factor_67,2.865
-descomposicion 42 y 67,1974,nacional,dif_pct,1.1368
-descomposicion 42 y 67,1974,nacional,criterio_theta,-2.7852
+descomposicion 42 y 67,1974,nacional,serie_67,6614.8899
+descomposicion 42 y 67,1974,nacional,factor_67,3.3763
+descomposicion 42 y 67,1974,nacional,dif_pct,0.6366
+descomposicion 42 y 67,1974,nacional,criterio_theta,-3.266
 descomposicion 42 y 67,1974,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1974,nacional,desapariciones,0
 descomposicion 42 y 67,1974,nacional,piso_policia,0
 descomposicion 42 y 67,1974,nacional,piso_rm,0
-descomposicion 42 y 67,1974,nacional,base_registrada,3.922
+descomposicion 42 y 67,1974,nacional,base_registrada,3.9026
 descomposicion 42 y 67,1974,nacional,tasa_42,29.1546
-descomposicion 42 y 67,1974,nacional,tasa_67,30.7723
+descomposicion 42 y 67,1974,nacional,tasa_67,30.9253
 descomposicion 42 y 67,1975,nacional,serie_42,6589
-descomposicion 42 y 67,1975,nacional,serie_67,6727.4671
-descomposicion 42 y 67,1975,nacional,factor_67,3.1886
-descomposicion 42 y 67,1975,nacional,dif_pct,-2.0582
-descomposicion 42 y 67,1975,nacional,criterio_theta,-3.0901
+descomposicion 42 y 67,1975,nacional,serie_67,6764.4105
+descomposicion 42 y 67,1975,nacional,factor_67,3.7553
+descomposicion 42 y 67,1975,nacional,dif_pct,-2.5931
+descomposicion 42 y 67,1975,nacional,criterio_theta,-3.6193
 descomposicion 42 y 67,1975,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1975,nacional,desapariciones,0
 descomposicion 42 y 67,1975,nacional,piso_policia,0
 descomposicion 42 y 67,1975,nacional,piso_rm,0
-descomposicion 42 y 67,1975,nacional,base_registrada,1.0318
+descomposicion 42 y 67,1975,nacional,base_registrada,1.0262
 descomposicion 42 y 67,1975,nacional,tasa_42,28.2249
-descomposicion 42 y 67,1975,nacional,tasa_67,30.4803
+descomposicion 42 y 67,1975,nacional,tasa_67,30.6477
 descomposicion 42 y 67,1976,nacional,serie_42,7248
-descomposicion 42 y 67,1976,nacional,serie_67,7304.8421
-descomposicion 42 y 67,1976,nacional,factor_67,3.3261
-descomposicion 42 y 67,1976,nacional,dif_pct,-0.7781
-descomposicion 42 y 67,1976,nacional,criterio_theta,-3.219
+descomposicion 42 y 67,1976,nacional,serie_67,7346.9348
+descomposicion 42 y 67,1976,nacional,factor_67,3.9215
+descomposicion 42 y 67,1976,nacional,dif_pct,-1.3466
+descomposicion 42 y 67,1976,nacional,criterio_theta,-3.7735
 descomposicion 42 y 67,1976,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1976,nacional,desapariciones,0
 descomposicion 42 y 67,1976,nacional,piso_policia,0
 descomposicion 42 y 67,1976,nacional,piso_rm,0
-descomposicion 42 y 67,1976,nacional,base_registrada,2.4409
+descomposicion 42 y 67,1976,nacional,base_registrada,2.4269
 descomposicion 42 y 67,1976,nacional,tasa_42,30.3787
-descomposicion 42 y 67,1976,nacional,tasa_67,32.0699
+descomposicion 42 y 67,1976,nacional,tasa_67,32.2547
 descomposicion 42 y 67,1977,nacional,serie_42,7512
-descomposicion 42 y 67,1977,nacional,serie_67,7569.5662
-descomposicion 42 y 67,1977,nacional,factor_67,3.8036
-descomposicion 42 y 67,1977,nacional,dif_pct,-0.7605
-descomposicion 42 y 67,1977,nacional,criterio_theta,-3.6642
+descomposicion 42 y 67,1977,nacional,serie_67,7618.871
+descomposicion 42 y 67,1977,nacional,factor_67,4.4798
+descomposicion 42 y 67,1977,nacional,dif_pct,-1.4027
+descomposicion 42 y 67,1977,nacional,criterio_theta,-4.2877
 descomposicion 42 y 67,1977,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1977,nacional,desapariciones,0
 descomposicion 42 y 67,1977,nacional,piso_policia,0
 descomposicion 42 y 67,1977,nacional,piso_rm,0
-descomposicion 42 y 67,1977,nacional,base_registrada,2.9037
+descomposicion 42 y 67,1977,nacional,base_registrada,2.885
 descomposicion 42 y 67,1977,nacional,tasa_42,30.7951
-descomposicion 42 y 67,1977,nacional,tasa_67,32.1973
+descomposicion 42 y 67,1977,nacional,tasa_67,32.407
 descomposicion 42 y 67,1978,nacional,serie_42,7060
-descomposicion 42 y 67,1978,nacional,serie_67,7590.7263
-descomposicion 42 y 67,1978,nacional,factor_67,6.5539
-descomposicion 42 y 67,1978,nacional,dif_pct,-6.9918
-descomposicion 42 y 67,1978,nacional,criterio_theta,-6.1508
+descomposicion 42 y 67,1978,nacional,serie_67,7673.9107
+descomposicion 42 y 67,1978,nacional,factor_67,7.7216
+descomposicion 42 y 67,1978,nacional,dif_pct,-8
+descomposicion 42 y 67,1978,nacional,criterio_theta,-7.1681
 descomposicion 42 y 67,1978,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1978,nacional,desapariciones,0
-descomposicion 42 y 67,1978,nacional,piso_policia,2.9378
+descomposicion 42 y 67,1978,nacional,piso_policia,2.9059
 descomposicion 42 y 67,1978,nacional,piso_rm,0
-descomposicion 42 y 67,1978,nacional,base_registrada,-3.7788
+descomposicion 42 y 67,1978,nacional,base_registrada,-3.7378
 descomposicion 42 y 67,1978,nacional,tasa_42,28.2962
-descomposicion 42 y 67,1978,nacional,tasa_67,31.2778
+descomposicion 42 y 67,1978,nacional,tasa_67,31.6206
 descomposicion 42 y 67,1979,nacional,serie_42,8054
-descomposicion 42 y 67,1979,nacional,serie_67,7778.7716
-descomposicion 42 y 67,1979,nacional,factor_67,5.5754
-descomposicion 42 y 67,1979,nacional,dif_pct,3.5382
-descomposicion 42 y 67,1979,nacional,criterio_theta,-5.281
+descomposicion 42 y 67,1979,nacional,serie_67,7852.3399
+descomposicion 42 y 67,1979,nacional,factor_67,6.5739
+descomposicion 42 y 67,1979,nacional,dif_pct,2.5682
+descomposicion 42 y 67,1979,nacional,criterio_theta,-6.1684
 descomposicion 42 y 67,1979,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1979,nacional,desapariciones,0
-descomposicion 42 y 67,1979,nacional,piso_policia,10.6385
+descomposicion 42 y 67,1979,nacional,piso_policia,10.5389
 descomposicion 42 y 67,1979,nacional,piso_rm,0
-descomposicion 42 y 67,1979,nacional,base_registrada,-1.8194
+descomposicion 42 y 67,1979,nacional,base_registrada,-1.8023
 descomposicion 42 y 67,1979,nacional,tasa_42,31.565
-descomposicion 42 y 67,1979,nacional,tasa_67,31.0466
+descomposicion 42 y 67,1979,nacional,tasa_67,31.3402
 descomposicion 42 y 67,1980,nacional,serie_42,9187
-descomposicion 42 y 67,1980,nacional,serie_67,8836.4738
-descomposicion 42 y 67,1980,nacional,factor_67,6.3912
-descomposicion 42 y 67,1980,nacional,dif_pct,3.9668
-descomposicion 42 y 67,1980,nacional,criterio_theta,-6.0072
+descomposicion 42 y 67,1980,nacional,serie_67,8932.3011
+descomposicion 42 y 67,1980,nacional,factor_67,7.5449
+descomposicion 42 y 67,1980,nacional,dif_pct,2.8514
+descomposicion 42 y 67,1980,nacional,criterio_theta,-7.0156
 descomposicion 42 y 67,1980,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1980,nacional,desapariciones,0
-descomposicion 42 y 67,1980,nacional,piso_policia,14.9442
+descomposicion 42 y 67,1980,nacional,piso_policia,14.7839
 descomposicion 42 y 67,1980,nacional,piso_rm,0
-descomposicion 42 y 67,1980,nacional,base_registrada,-4.9702
+descomposicion 42 y 67,1980,nacional,base_registrada,-4.9169
 descomposicion 42 y 67,1980,nacional,tasa_42,35.1932
-descomposicion 42 y 67,1980,nacional,tasa_67,34.1566
+descomposicion 42 y 67,1980,nacional,tasa_67,34.527
 descomposicion 42 y 67,1981,nacional,serie_42,10805
-descomposicion 42 y 67,1981,nacional,serie_67,10644.5878
-descomposicion 42 y 67,1981,nacional,factor_67,5.3642
-descomposicion 42 y 67,1981,nacional,dif_pct,1.507
-descomposicion 42 y 67,1981,nacional,criterio_theta,-5.0911
+descomposicion 42 y 67,1981,nacional,serie_67,10741.7106
+descomposicion 42 y 67,1981,nacional,factor_67,6.3256
+descomposicion 42 y 67,1981,nacional,dif_pct,0.5892
+descomposicion 42 y 67,1981,nacional,criterio_theta,-5.9493
 descomposicion 42 y 67,1981,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1981,nacional,desapariciones,0
-descomposicion 42 y 67,1981,nacional,piso_policia,6.256
+descomposicion 42 y 67,1981,nacional,piso_policia,6.1995
 descomposicion 42 y 67,1981,nacional,piso_rm,0
-descomposicion 42 y 67,1981,nacional,base_registrada,0.3421
+descomposicion 42 y 67,1981,nacional,base_registrada,0.339
 descomposicion 42 y 67,1981,nacional,tasa_42,40.4481
-descomposicion 42 y 67,1981,nacional,tasa_67,39.844
+descomposicion 42 y 67,1981,nacional,tasa_67,40.2075
 descomposicion 42 y 67,1982,nacional,serie_42,10679
-descomposicion 42 y 67,1982,nacional,serie_67,10918.4178
-descomposicion 42 y 67,1982,nacional,factor_67,6.3082
-descomposicion 42 y 67,1982,nacional,dif_pct,-2.1928
-descomposicion 42 y 67,1982,nacional,criterio_theta,-5.9338
+descomposicion 42 y 67,1982,nacional,serie_67,11035.152
+descomposicion 42 y 67,1982,nacional,factor_67,7.4447
+descomposicion 42 y 67,1982,nacional,dif_pct,-3.2274
+descomposicion 42 y 67,1982,nacional,criterio_theta,-6.9289
 descomposicion 42 y 67,1982,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1982,nacional,desapariciones,0
-descomposicion 42 y 67,1982,nacional,piso_policia,3.0652
+descomposicion 42 y 67,1982,nacional,piso_policia,3.0327
 descomposicion 42 y 67,1982,nacional,piso_rm,0
-descomposicion 42 y 67,1982,nacional,base_registrada,0.6759
+descomposicion 42 y 67,1982,nacional,base_registrada,0.6687
 descomposicion 42 y 67,1982,nacional,tasa_42,39.0624
-descomposicion 42 y 67,1982,nacional,tasa_67,39.571
+descomposicion 42 y 67,1982,nacional,tasa_67,39.9941
 descomposicion 42 y 67,1983,nacional,serie_42,9807
-descomposicion 42 y 67,1983,nacional,serie_67,10384.1162
-descomposicion 42 y 67,1983,nacional,factor_67,7.1789
-descomposicion 42 y 67,1983,nacional,dif_pct,-5.5577
-descomposicion 42 y 67,1983,nacional,criterio_theta,-6.698
+descomposicion 42 y 67,1983,nacional,serie_67,10510.2876
+descomposicion 42 y 67,1983,nacional,factor_67,8.4812
+descomposicion 42 y 67,1983,nacional,dif_pct,-6.6914
+descomposicion 42 y 67,1983,nacional,criterio_theta,-7.8181
 descomposicion 42 y 67,1983,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1983,nacional,desapariciones,0
-descomposicion 42 y 67,1983,nacional,piso_policia,1.5644
+descomposicion 42 y 67,1983,nacional,piso_policia,1.5456
 descomposicion 42 y 67,1983,nacional,piso_rm,0
-descomposicion 42 y 67,1983,nacional,base_registrada,-0.424
+descomposicion 42 y 67,1983,nacional,base_registrada,-0.4189
 descomposicion 42 y 67,1983,nacional,tasa_42,35.0398
-descomposicion 42 y 67,1983,nacional,tasa_67,36.4347
+descomposicion 42 y 67,1983,nacional,tasa_67,36.8774
 descomposicion 42 y 67,1984,nacional,serie_42,10745
-descomposicion 42 y 67,1984,nacional,serie_67,11160.623
-descomposicion 42 y 67,1984,nacional,factor_67,6.8012
-descomposicion 42 y 67,1984,nacional,dif_pct,-3.724
-descomposicion 42 y 67,1984,nacional,criterio_theta,-6.3681
+descomposicion 42 y 67,1984,nacional,serie_67,11288.6498
+descomposicion 42 y 67,1984,nacional,factor_67,8.0264
+descomposicion 42 y 67,1984,nacional,dif_pct,-4.8159
+descomposicion 42 y 67,1984,nacional,criterio_theta,-7.43
 descomposicion 42 y 67,1984,nacional,faltan_homicidios_mse,0
 descomposicion 42 y 67,1984,nacional,desapariciones,0
-descomposicion 42 y 67,1984,nacional,piso_policia,4.7717
+descomposicion 42 y 67,1984,nacional,piso_policia,4.7176
 descomposicion 42 y 67,1984,nacional,piso_rm,0
-descomposicion 42 y 67,1984,nacional,base_registrada,-2.1276
+descomposicion 42 y 67,1984,nacional,base_registrada,-2.1035
 descomposicion 42 y 67,1984,nacional,tasa_42,37.5139
-descomposicion 42 y 67,1984,nacional,tasa_67,37.9061
+descomposicion 42 y 67,1984,nacional,tasa_67,38.341
 descomposicion 42 y 67,1985,nacional,serie_42,16227.1974
-descomposicion 42 y 67,1985,nacional,serie_67,15310.0822
-descomposicion 42 y 67,1985,nacional,factor_67,6.2888
-descomposicion 42 y 67,1985,nacional,dif_pct,5.9903
-descomposicion 42 y 67,1985,nacional,criterio_theta,-5.9167
-descomposicion 42 y 67,1985,nacional,faltan_homicidios_mse,0.0663
-descomposicion 42 y 67,1985,nacional,desapariciones,11.5674
+descomposicion 42 y 67,1985,nacional,serie_67,15472.8058
+descomposicion 42 y 67,1985,nacional,factor_67,7.4184
+descomposicion 42 y 67,1985,nacional,dif_pct,4.8756
+descomposicion 42 y 67,1985,nacional,criterio_theta,-6.9061
+descomposicion 42 y 67,1985,nacional,faltan_homicidios_mse,0.0656
+descomposicion 42 y 67,1985,nacional,desapariciones,11.4457
 descomposicion 42 y 67,1985,nacional,piso_policia,0
 descomposicion 42 y 67,1985,nacional,piso_rm,0
-descomposicion 42 y 67,1985,nacional,base_registrada,0.2732
+descomposicion 42 y 67,1985,nacional,base_registrada,0.2704
 descomposicion 42 y 67,1985,nacional,tasa_42,55.4426
-descomposicion 42 y 67,1985,nacional,tasa_67,50.3292
+descomposicion 42 y 67,1985,nacional,tasa_67,50.8641
 descomposicion 42 y 67,1986,nacional,serie_42,17808.9018
-descomposicion 42 y 67,1986,nacional,serie_67,17216.1429
-descomposicion 42 y 67,1986,nacional,factor_67,5.5934
-descomposicion 42 y 67,1986,nacional,dif_pct,3.443
-descomposicion 42 y 67,1986,nacional,criterio_theta,-5.2971
+descomposicion 42 y 67,1986,nacional,serie_67,17380.6206
+descomposicion 42 y 67,1986,nacional,factor_67,6.6022
+descomposicion 42 y 67,1986,nacional,dif_pct,2.4641
+descomposicion 42 y 67,1986,nacional,criterio_theta,-6.1933
 descomposicion 42 y 67,1986,nacional,faltan_homicidios_mse,0
-descomposicion 42 y 67,1986,nacional,desapariciones,8.889
+descomposicion 42 y 67,1986,nacional,desapariciones,8.8049
 descomposicion 42 y 67,1986,nacional,piso_policia,0
 descomposicion 42 y 67,1986,nacional,piso_rm,0
-descomposicion 42 y 67,1986,nacional,base_registrada,-0.1488
+descomposicion 42 y 67,1986,nacional,base_registrada,-0.1474
 descomposicion 42 y 67,1986,nacional,tasa_42,59.6032
-descomposicion 42 y 67,1986,nacional,tasa_67,55.5703
+descomposicion 42 y 67,1986,nacional,tasa_67,56.1012
 descomposicion 42 y 67,1987,nacional,serie_42,19212.5205
-descomposicion 42 y 67,1987,nacional,serie_67,18809.0112
-descomposicion 42 y 67,1987,nacional,factor_67,5.4305
-descomposicion 42 y 67,1987,nacional,dif_pct,2.1453
-descomposicion 42 y 67,1987,nacional,criterio_theta,-5.1508
-descomposicion 42 y 67,1987,nacional,faltan_homicidios_mse,0.2645
-descomposicion 42 y 67,1987,nacional,desapariciones,7.8713
+descomposicion 42 y 67,1987,nacional,serie_67,18985.1974
+descomposicion 42 y 67,1987,nacional,factor_67,6.4181
+descomposicion 42 y 67,1987,nacional,dif_pct,1.1974
+descomposicion 42 y 67,1987,nacional,criterio_theta,-6.031
+descomposicion 42 y 67,1987,nacional,faltan_homicidios_mse,0.262
+descomposicion 42 y 67,1987,nacional,desapariciones,7.7983
 descomposicion 42 y 67,1987,nacional,piso_policia,0
 descomposicion 42 y 67,1987,nacional,piso_rm,0
-descomposicion 42 y 67,1987,nacional,base_registrada,-0.8397
+descomposicion 42 y 67,1987,nacional,base_registrada,-0.8319
 descomposicion 42 y 67,1987,nacional,tasa_42,62.9929
-descomposicion 42 y 67,1987,nacional,tasa_67,59.6163
+descomposicion 42 y 67,1987,nacional,tasa_67,60.1747
 descomposicion 42 y 67,1988,nacional,serie_42,22817.8977
-descomposicion 42 y 67,1988,nacional,serie_67,21714.6902
-descomposicion 42 y 67,1988,nacional,factor_67,5.8913
-descomposicion 42 y 67,1988,nacional,dif_pct,5.0805
-descomposicion 42 y 67,1988,nacional,criterio_theta,-5.5635
-descomposicion 42 y 67,1988,nacional,faltan_homicidios_mse,1.3805
-descomposicion 42 y 67,1988,nacional,desapariciones,9.4116
+descomposicion 42 y 67,1988,nacional,serie_67,21935.1738
+descomposicion 42 y 67,1988,nacional,factor_67,6.9665
+descomposicion 42 y 67,1988,nacional,dif_pct,4.0242000000000004
+descomposicion 42 y 67,1988,nacional,criterio_theta,-6.5128
+descomposicion 42 y 67,1988,nacional,faltan_homicidios_mse,1.3666
+descomposicion 42 y 67,1988,nacional,desapariciones,9.317
 descomposicion 42 y 67,1988,nacional,piso_policia,0
 descomposicion 42 y 67,1988,nacional,piso_rm,0
-descomposicion 42 y 67,1988,nacional,base_registrada,-0.1481
+descomposicion 42 y 67,1988,nacional,base_registrada,-0.1467
 descomposicion 42 y 67,1988,nacional,tasa_42,73.2975
-descomposicion 42 y 67,1988,nacional,tasa_67,67.5961
+descomposicion 42 y 67,1988,nacional,tasa_67,68.2825
 descomposicion 42 y 67,1989,nacional,serie_42,24966.3632
-descomposicion 42 y 67,1989,nacional,serie_67,24564.2739
-descomposicion 42 y 67,1989,nacional,factor_67,5.4606
-descomposicion 42 y 67,1989,nacional,dif_pct,1.6369
-descomposicion 42 y 67,1989,nacional,criterio_theta,-5.1779
-descomposicion 42 y 67,1989,nacional,faltan_homicidios_mse,0.0326
-descomposicion 42 y 67,1989,nacional,desapariciones,7.6975
+descomposicion 42 y 67,1989,nacional,serie_67,24797.1333
+descomposicion 42 y 67,1989,nacional,factor_67,6.4603
+descomposicion 42 y 67,1989,nacional,dif_pct,0.6825
+descomposicion 42 y 67,1989,nacional,criterio_theta,-6.0683
+descomposicion 42 y 67,1989,nacional,faltan_homicidios_mse,0.0323
+descomposicion 42 y 67,1989,nacional,desapariciones,7.6252
 descomposicion 42 y 67,1989,nacional,piso_policia,0
 descomposicion 42 y 67,1989,nacional,piso_rm,0
-descomposicion 42 y 67,1989,nacional,base_registrada,-0.9153
+descomposicion 42 y 67,1989,nacional,base_registrada,-0.9067
 descomposicion 42 y 67,1989,nacional,tasa_42,78.5692
-descomposicion 42 y 67,1989,nacional,tasa_67,75.125
+descomposicion 42 y 67,1989,nacional,tasa_67,75.8372
 descomposicion 42 y 67,1990,nacional,serie_42,27093.1331
-descomposicion 42 y 67,1990,nacional,serie_67,26266.0301
-descomposicion 42 y 67,1990,nacional,factor_67,5.4266
-descomposicion 42 y 67,1990,nacional,dif_pct,3.1489
-descomposicion 42 y 67,1990,nacional,criterio_theta,-5.1473
-descomposicion 42 y 67,1990,nacional,faltan_homicidios_mse,0.2145
-descomposicion 42 y 67,1990,nacional,desapariciones,8.9949
+descomposicion 42 y 67,1990,nacional,serie_67,26514.9619
+descomposicion 42 y 67,1990,nacional,factor_67,6.4258
+descomposicion 42 y 67,1990,nacional,dif_pct,2.1805
+descomposicion 42 y 67,1990,nacional,criterio_theta,-6.0378
+descomposicion 42 y 67,1990,nacional,faltan_homicidios_mse,0.2125
+descomposicion 42 y 67,1990,nacional,desapariciones,8.9104
 descomposicion 42 y 67,1990,nacional,piso_policia,0
 descomposicion 42 y 67,1990,nacional,piso_rm,0
-descomposicion 42 y 67,1990,nacional,base_registrada,-0.9131
+descomposicion 42 y 67,1990,nacional,base_registrada,-0.9046
 descomposicion 42 y 67,1990,nacional,tasa_42,83.5175
-descomposicion 42 y 67,1990,nacional,tasa_67,78.9525
+descomposicion 42 y 67,1990,nacional,tasa_67,79.7007
 descomposicion 42 y 67,1991,nacional,serie_42,31888.31
-descomposicion 42 y 67,1991,nacional,serie_67,31480.7295
-descomposicion 42 y 67,1991,nacional,factor_67,5.5022
-descomposicion 42 y 67,1991,nacional,dif_pct,1.2947
-descomposicion 42 y 67,1991,nacional,criterio_theta,-5.2153
-descomposicion 42 y 67,1991,nacional,faltan_homicidios_mse,0.1107
-descomposicion 42 y 67,1991,nacional,desapariciones,6.018
+descomposicion 42 y 67,1991,nacional,serie_67,31782.7105
+descomposicion 42 y 67,1991,nacional,factor_67,6.5143
+descomposicion 42 y 67,1991,nacional,dif_pct,0.3323
+descomposicion 42 y 67,1991,nacional,criterio_theta,-6.1159
+descomposicion 42 y 67,1991,nacional,faltan_homicidios_mse,0.1096
+descomposicion 42 y 67,1991,nacional,desapariciones,5.9608
 descomposicion 42 y 67,1991,nacional,piso_policia,0
 descomposicion 42 y 67,1991,nacional,piso_rm,0
-descomposicion 42 y 67,1991,nacional,base_registrada,0.3813
+descomposicion 42 y 67,1991,nacional,base_registrada,0.3777
 descomposicion 42 y 67,1991,nacional,tasa_42,96.344
-descomposicion 42 y 67,1991,nacional,tasa_67,93.0254
+descomposicion 42 y 67,1991,nacional,tasa_67,93.9178
 descomposicion 42 y 67,1992,nacional,serie_42,32737.048
-descomposicion 42 y 67,1992,nacional,serie_67,32023.5675
-descomposicion 42 y 67,1992,nacional,factor_67,5.2558
-descomposicion 42 y 67,1992,nacional,dif_pct,2.228
-descomposicion 42 y 67,1992,nacional,criterio_theta,-4.9933
-descomposicion 42 y 67,1992,nacional,faltan_homicidios_mse,0.0413
-descomposicion 42 y 67,1992,nacional,desapariciones,7.0403
+descomposicion 42 y 67,1992,nacional,serie_67,32319.0632
+descomposicion 42 y 67,1992,nacional,factor_67,6.227
+descomposicion 42 y 67,1992,nacional,dif_pct,1.2933
+descomposicion 42 y 67,1992,nacional,criterio_theta,-5.862
+descomposicion 42 y 67,1992,nacional,faltan_homicidios_mse,0.0409
+descomposicion 42 y 67,1992,nacional,desapariciones,6.976
 descomposicion 42 y 67,1992,nacional,piso_policia,0
 descomposicion 42 y 67,1992,nacional,piso_rm,0
-descomposicion 42 y 67,1992,nacional,base_registrada,0.1397
+descomposicion 42 y 67,1992,nacional,base_registrada,0.1384
 descomposicion 42 y 67,1992,nacional,tasa_42,96.9683
-descomposicion 42 y 67,1992,nacional,tasa_67,93.0217
+descomposicion 42 y 67,1992,nacional,tasa_67,93.88
 descomposicion 42 y 67,1993,nacional,serie_42,31924.1119
-descomposicion 42 y 67,1993,nacional,serie_67,31472.375
-descomposicion 42 y 67,1993,nacional,factor_67,5.4325
-descomposicion 42 y 67,1993,nacional,dif_pct,1.4353
-descomposicion 42 y 67,1993,nacional,criterio_theta,-5.1526
-descomposicion 42 y 67,1993,nacional,faltan_homicidios_mse,0.0241
-descomposicion 42 y 67,1993,nacional,desapariciones,6.7177
+descomposicion 42 y 67,1993,nacional,serie_67,31772.7319
+descomposicion 42 y 67,1993,nacional,factor_67,6.4387
+descomposicion 42 y 67,1993,nacional,dif_pct,0.4764
+descomposicion 42 y 67,1993,nacional,criterio_theta,-6.0492
+descomposicion 42 y 67,1993,nacional,faltan_homicidios_mse,0.0239
+descomposicion 42 y 67,1993,nacional,desapariciones,6.6542
 descomposicion 42 y 67,1993,nacional,piso_policia,0
 descomposicion 42 y 67,1993,nacional,piso_rm,0
-descomposicion 42 y 67,1993,nacional,base_registrada,-0.1538
+descomposicion 42 y 67,1993,nacional,base_registrada,-0.1524
 descomposicion 42 y 67,1993,nacional,tasa_42,92.6909
-descomposicion 42 y 67,1993,nacional,tasa_67,89.8381
+descomposicion 42 y 67,1993,nacional,tasa_67,90.6955
 descomposicion 42 y 67,1994,nacional,serie_42,31310.5533
-descomposicion 42 y 67,1994,nacional,serie_67,30366.6845
-descomposicion 42 y 67,1994,nacional,factor_67,5.7823
-descomposicion 42 y 67,1994,nacional,dif_pct,3.1082
-descomposicion 42 y 67,1994,nacional,criterio_theta,-5.4662
-descomposicion 42 y 67,1994,nacional,faltan_homicidios_mse,0.0189
-descomposicion 42 y 67,1994,nacional,desapariciones,8.8756
+descomposicion 42 y 67,1994,nacional,serie_67,30676.4969
+descomposicion 42 y 67,1994,nacional,factor_67,6.8615
+descomposicion 42 y 67,1994,nacional,dif_pct,2.0669
+descomposicion 42 y 67,1994,nacional,criterio_theta,-6.4209
+descomposicion 42 y 67,1994,nacional,faltan_homicidios_mse,0.0187
+descomposicion 42 y 67,1994,nacional,desapariciones,8.7859
 descomposicion 42 y 67,1994,nacional,piso_policia,0
 descomposicion 42 y 67,1994,nacional,piso_rm,0
-descomposicion 42 y 67,1994,nacional,base_registrada,-0.32
+descomposicion 42 y 67,1994,nacional,base_registrada,-0.3168
 descomposicion 42 y 67,1994,nacional,tasa_42,89.1342
-descomposicion 42 y 67,1994,nacional,tasa_67,85.2298
+descomposicion 42 y 67,1994,nacional,tasa_67,86.0994
 descomposicion 42 y 67,1995,nacional,serie_42,29365.2041
-descomposicion 42 y 67,1995,nacional,serie_67,28044.0414
-descomposicion 42 y 67,1995,nacional,factor_67,5.8341
-descomposicion 42 y 67,1995,nacional,dif_pct,4.711
-descomposicion 42 y 67,1995,nacional,criterio_theta,-5.5125
-descomposicion 42 y 67,1995,nacional,faltan_homicidios_mse,0.0463
-descomposicion 42 y 67,1995,nacional,desapariciones,10.7988
+descomposicion 42 y 67,1995,nacional,serie_67,28332.689
+descomposicion 42 y 67,1995,nacional,factor_67,6.9234
+descomposicion 42 y 67,1995,nacional,dif_pct,3.6443
+descomposicion 42 y 67,1995,nacional,criterio_theta,-6.4751
+descomposicion 42 y 67,1995,nacional,faltan_homicidios_mse,0.0458
+descomposicion 42 y 67,1995,nacional,desapariciones,10.6888
 descomposicion 42 y 67,1995,nacional,piso_policia,0
 descomposicion 42 y 67,1995,nacional,piso_rm,0
-descomposicion 42 y 67,1995,nacional,base_registrada,-0.6215
+descomposicion 42 y 67,1995,nacional,base_registrada,-0.6152
 descomposicion 42 y 67,1995,nacional,tasa_42,82.015
-descomposicion 42 y 67,1995,nacional,tasa_67,77.4059
+descomposicion 42 y 67,1995,nacional,tasa_67,78.2027
 descomposicion 42 y 67,1996,nacional,serie_42,31305.4828
-descomposicion 42 y 67,1996,nacional,serie_67,29534.4416
-descomposicion 42 y 67,1996,nacional,factor_67,6.5
-descomposicion 42 y 67,1996,nacional,dif_pct,5.9965
-descomposicion 42 y 67,1996,nacional,criterio_theta,-6.1033
-descomposicion 42 y 67,1996,nacional,faltan_homicidios_mse,0.1814
-descomposicion 42 y 67,1996,nacional,desapariciones,12.1185
+descomposicion 42 y 67,1996,nacional,serie_67,29871.6766
+descomposicion 42 y 67,1996,nacional,factor_67,7.716
+descomposicion 42 y 67,1996,nacional,dif_pct,4.7999
+descomposicion 42 y 67,1996,nacional,criterio_theta,-7.1633
+descomposicion 42 y 67,1996,nacional,faltan_homicidios_mse,0.1794
+descomposicion 42 y 67,1996,nacional,desapariciones,11.9817
 descomposicion 42 y 67,1996,nacional,piso_policia,0
 descomposicion 42 y 67,1996,nacional,piso_rm,0
-descomposicion 42 y 67,1996,nacional,base_registrada,-0.2002
+descomposicion 42 y 67,1996,nacional,base_registrada,-0.1979
 descomposicion 42 y 67,1996,nacional,tasa_42,85.8561
-descomposicion 42 y 67,1996,nacional,tasa_67,80.19
+descomposicion 42 y 67,1996,nacional,tasa_67,81.1057
 descomposicion 42 y 67,1997,nacional,serie_42,32000.3429
-descomposicion 42 y 67,1997,nacional,serie_67,28965.6418
-descomposicion 42 y 67,1997,nacional,factor_67,7.0155
-descomposicion 42 y 67,1997,nacional,dif_pct,10.4769
-descomposicion 42 y 67,1997,nacional,criterio_theta,-6.5556
-descomposicion 42 y 67,1997,nacional,faltan_homicidios_mse,3.2968
-descomposicion 42 y 67,1997,nacional,desapariciones,14.1115
+descomposicion 42 y 67,1997,nacional,serie_67,29321.7004
+descomposicion 42 y 67,1997,nacional,factor_67,8.3309
+descomposicion 42 y 67,1997,nacional,dif_pct,9.1354
+descomposicion 42 y 67,1997,nacional,criterio_theta,-7.6903
+descomposicion 42 y 67,1997,nacional,faltan_homicidios_mse,3.2568
+descomposicion 42 y 67,1997,nacional,desapariciones,13.9401
 descomposicion 42 y 67,1997,nacional,piso_policia,0
 descomposicion 42 y 67,1997,nacional,piso_rm,0
-descomposicion 42 y 67,1997,nacional,base_registrada,-0.3758
+descomposicion 42 y 67,1997,nacional,base_registrada,-0.3713
 descomposicion 42 y 67,1997,nacional,tasa_42,86.2051
-descomposicion 42 y 67,1997,nacional,tasa_67,77.3933
+descomposicion 42 y 67,1997,nacional,tasa_67,78.3447
 descomposicion 42 y 67,1998,nacional,serie_42,32379.3783
 descomposicion 42 y 67,1998,nacional,serie_67,27349.9164
 descomposicion 42 y 67,1998,nacional,factor_67,0
@@ -923,58 +923,58 @@ descomposicion 42 y 67,2019,nacional,piso_rm,0
 descomposicion 42 y 67,2019,nacional,base_registrada,-0.1873
 descomposicion 42 y 67,2019,nacional,tasa_42,30.6131
 descomposicion 42 y 67,2019,nacional,tasa_67,31.0699
-theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",theta,0.4063
-theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",se,0.1148
-theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",lo,0.2534
-theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",hi,0.6776
-theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_min,0.3582
-theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_max,0.5427
-theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",theta,0.1376
-theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",se,0.1134
-theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",lo,-0.072
-theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",hi,0.2964
-theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_min,0.1159
-theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_max,0.1669
-theta,1985-1997,Policía / EEVV (solo homicidio),theta,0.3473
-theta,1985-1997,Policía / EEVV (solo homicidio),se,0.1211
-theta,1985-1997,Policía / EEVV (solo homicidio),lo,0.1798
-theta,1985-1997,Policía / EEVV (solo homicidio),hi,0.6426
-theta,1985-1997,Policía / EEVV (solo homicidio),jk_min,0.303
-theta,1985-1997,Policía / EEVV (solo homicidio),jk_max,0.472
-theta,1998-2002,Policía / EEVV (solo homicidio),theta,0.1268
-theta,1998-2002,Policía / EEVV (solo homicidio),se,0.1246
-theta,1998-2002,Policía / EEVV (solo homicidio),lo,-0.0473
-theta,1998-2002,Policía / EEVV (solo homicidio),hi,0.3992
-theta,1998-2002,Policía / EEVV (solo homicidio),jk_min,0.0927
-theta,1998-2002,Policía / EEVV (solo homicidio),jk_max,0.1644
-theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,theta,0.1148
-theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,se,0.0883
-theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,lo,-0.0012
-theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,hi,0.3085
-theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,jk_min,0.0737
-theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,jk_max,0.24
-theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,theta,0.3728
-theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,se,0.2083
-theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,lo,0.2016
-theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,hi,0.839
-theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,jk_min,0.3224
-theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,jk_max,0.6774
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",departamentos,13
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",c,0.8314
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",eevv,1.0041
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",policia,0.9371
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",relativo,1.0715
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",esperado_theta,1.0779
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",esperado_theta1,1.2028
-salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",theta_implicita,0.7715
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",departamentos,10
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",c,0.534
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",eevv,1.5092
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",policia,1.001
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",relativo,1.5078
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",esperado_theta,1.2903
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",esperado_theta1,1.8727
-salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",theta_implicita,0.7715
+theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",theta,0.4709
+theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",se,0.156
+theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",lo,0.2959
+theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",hi,0.8523
+theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_min,0.417
+theta,1985-1997,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_max,0.6822
+theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",theta,0.1815
+theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",se,0.1372
+theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",lo,-0.0778
+theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",hi,0.3774
+theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_min,0.1523
+theta,1998-2002,"Policía / EEVV (homicidio + indeterminada + legal), como en 67",jk_max,0.214
+theta,1985-1997,Policía / EEVV (solo homicidio),theta,0.4251
+theta,1985-1997,Policía / EEVV (solo homicidio),se,0.1567
+theta,1985-1997,Policía / EEVV (solo homicidio),lo,0.2461
+theta,1985-1997,Policía / EEVV (solo homicidio),hi,0.8065
+theta,1985-1997,Policía / EEVV (solo homicidio),jk_min,0.3786
+theta,1985-1997,Policía / EEVV (solo homicidio),jk_max,0.6305
+theta,1998-2002,Policía / EEVV (solo homicidio),theta,0.1689
+theta,1998-2002,Policía / EEVV (solo homicidio),se,0.1493
+theta,1998-2002,Policía / EEVV (solo homicidio),lo,-0.0457
+theta,1998-2002,Policía / EEVV (solo homicidio),hi,0.4874
+theta,1998-2002,Policía / EEVV (solo homicidio),jk_min,0.1276
+theta,1998-2002,Policía / EEVV (solo homicidio),jk_max,0.2177
+theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,theta,0.1328
+theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,se,0.1157
+theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,lo,-6e-4
+theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,hi,0.3904
+theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,jk_min,0.0861
+theta,1985-1997,(EEVV + faltantes del MSE) / EEVV,jk_max,0.3097
+theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,theta,0.4232
+theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,se,0.2583
+theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,lo,0.2166
+theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,hi,1.0253
+theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,jk_min,0.3654
+theta,1998-2002,(EEVV + faltantes del MSE) / EEVV,jk_max,0.7956
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",departamentos,17
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",c,0.9574
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",eevv,1.0377
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",policia,0.9451
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",relativo,1.0979
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",esperado_theta,1.0207
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",esperado_theta1,1.0445
+salto de 1998,1995-97 a 1998-2000,"completitud >= 0,7",theta_implicita,0.7038
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",departamentos,6
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",c,0.5722
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",eevv,1.5313
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",policia,0.9709
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",relativo,1.5772
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",esperado_theta,1.3006
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",esperado_theta1,1.7476
+salto de 1998,1995-97 a 1998-2000,"completitud < 0,7",theta_implicita,0.7038
 conteos nacionales / registradas,1950-1961,nacional,rm_v,1.255
 conteos nacionales / registradas,1950-1961,nacional,f1,1.1787
 conteos nacionales / registradas,1962-1968,nacional,pol_v,1.2697
@@ -1048,226 +1048,226 @@ MSE,1998-2018,nacional,dsp,96138.2634
 MSE,1998-2018,nacional,conflicto_sobre_registradas,91.6978
 unidades,1985-1997,Magdalena + Cesar,completitud,0.4267
 unidades,1985-1997,Magdalena + Cesar,registradas,8131
-unidades,1985-1997,Magdalena + Cesar,serie_53,14270.383
+unidades,1985-1997,Magdalena + Cesar,serie_53,14761.0436
 unidades,1985-1997,Magdalena + Cesar,actual,10272.2249
-unidades,1985-1997,Magdalena + Cesar,regla_67,11582.5751
-unidades,1985-1997,Magdalena + Cesar,combinada,13494.8875
+unidades,1985-1997,Magdalena + Cesar,regla_67,12253.5594
+unidades,1985-1997,Magdalena + Cesar,combinada,14165.8719
 unidades,1985-1997,Magdalena + Cesar,x_actual,1.2633
-unidades,1985-1997,Magdalena + Cesar,x_serie_53,1.7551
-unidades,1985-1997,Magdalena + Cesar,x_67,1.4245
-unidades,1985-1997,Magdalena + Cesar,x_combinada,1.6597
+unidades,1985-1997,Magdalena + Cesar,x_serie_53,1.8154
+unidades,1985-1997,Magdalena + Cesar,x_67,1.507
+unidades,1985-1997,Magdalena + Cesar,x_combinada,1.7422
 unidades,1985-1997,Bolívar + Córdoba + Sucre,completitud,0.4432
 unidades,1985-1997,Bolívar + Córdoba + Sucre,registradas,7351
-unidades,1985-1997,Bolívar + Córdoba + Sucre,serie_53,12355.0279
+unidades,1985-1997,Bolívar + Córdoba + Sucre,serie_53,12821.3839
 unidades,1985-1997,Bolívar + Córdoba + Sucre,actual,9735.8657
-unidades,1985-1997,Bolívar + Córdoba + Sucre,regla_67,10212.505
-unidades,1985-1997,Bolívar + Córdoba + Sucre,combinada,12395.3849
+unidades,1985-1997,Bolívar + Córdoba + Sucre,regla_67,10760.3141
+unidades,1985-1997,Bolívar + Córdoba + Sucre,combinada,12943.194
 unidades,1985-1997,Bolívar + Córdoba + Sucre,x_actual,1.3244
-unidades,1985-1997,Bolívar + Córdoba + Sucre,x_serie_53,1.6807
-unidades,1985-1997,Bolívar + Córdoba + Sucre,x_67,1.3893
-unidades,1985-1997,Bolívar + Córdoba + Sucre,x_combinada,1.6862
+unidades,1985-1997,Bolívar + Córdoba + Sucre,x_serie_53,1.7442
+unidades,1985-1997,Bolívar + Córdoba + Sucre,x_67,1.4638
+unidades,1985-1997,Bolívar + Córdoba + Sucre,x_combinada,1.7607
 unidades,1985-1997,Territorios,completitud,0.512
 unidades,1985-1997,Territorios,registradas,20304
-unidades,1985-1997,Territorios,serie_53,33483.1305
+unidades,1985-1997,Territorios,serie_53,34569.5562
 unidades,1985-1997,Territorios,actual,27236.7518
-unidades,1985-1997,Territorios,regla_67,26709.851
-unidades,1985-1997,Territorios,combinada,33298.2257
+unidades,1985-1997,Territorios,regla_67,27900.3667
+unidades,1985-1997,Territorios,combinada,34488.7414
 unidades,1985-1997,Territorios,x_actual,1.3414
-unidades,1985-1997,Territorios,x_serie_53,1.6491
-unidades,1985-1997,Territorios,x_67,1.3155
-unidades,1985-1997,Territorios,x_combinada,1.64
+unidades,1985-1997,Territorios,x_serie_53,1.7026
+unidades,1985-1997,Territorios,x_67,1.3741
+unidades,1985-1997,Territorios,x_combinada,1.6986
 unidades,1985-1997,Nariño,completitud,0.5361
 unidades,1985-1997,Nariño,registradas,3725
-unidades,1985-1997,Nariño,serie_53,5406.8321
+unidades,1985-1997,Nariño,serie_53,5595.9645
 unidades,1985-1997,Nariño,actual,4125.8577
-unidades,1985-1997,Nariño,regla_67,4838.7939
-unidades,1985-1997,Nariño,combinada,5224.4598
+unidades,1985-1997,Nariño,regla_67,5044.5232
+unidades,1985-1997,Nariño,combinada,5430.1891
 unidades,1985-1997,Nariño,x_actual,1.1076
-unidades,1985-1997,Nariño,x_serie_53,1.4515
-unidades,1985-1997,Nariño,x_67,1.299
-unidades,1985-1997,Nariño,x_combinada,1.4025
-unidades,1985-1997,Cauca,completitud,0.5965
+unidades,1985-1997,Nariño,x_serie_53,1.5023
+unidades,1985-1997,Nariño,x_67,1.3542
+unidades,1985-1997,Nariño,x_combinada,1.4578
+unidades,1985-1997,Cauca,completitud,0.5966
 unidades,1985-1997,Cauca,registradas,8062
-unidades,1985-1997,Cauca,serie_53,10448.3638
+unidades,1985-1997,Cauca,serie_53,10797.838
 unidades,1985-1997,Cauca,actual,8814.0588
-unidades,1985-1997,Cauca,regla_67,9935.0425
-unidades,1985-1997,Cauca,combinada,10637.8926
+unidades,1985-1997,Cauca,regla_67,10276.6267
+unidades,1985-1997,Cauca,combinada,10979.4769
 unidades,1985-1997,Cauca,x_actual,1.0933
-unidades,1985-1997,Cauca,x_serie_53,1.296
-unidades,1985-1997,Cauca,x_67,1.2323
-unidades,1985-1997,Cauca,x_combinada,1.3195
+unidades,1985-1997,Cauca,x_serie_53,1.3393
+unidades,1985-1997,Cauca,x_67,1.2747
+unidades,1985-1997,Cauca,x_combinada,1.3619
 unidades,1985-1997,Tolima,completitud,0.7689
 unidades,1985-1997,Tolima,registradas,6632
-unidades,1985-1997,Tolima,serie_53,8176.9924
+unidades,1985-1997,Tolima,serie_53,8291.3955
 unidades,1985-1997,Tolima,actual,7310.8991
-unidades,1985-1997,Tolima,regla_67,7371.3087
-unidades,1985-1997,Tolima,combinada,8035.7471
+unidades,1985-1997,Tolima,regla_67,7496.1745
+unidades,1985-1997,Tolima,combinada,8160.6129
 unidades,1985-1997,Tolima,x_actual,1.1024
-unidades,1985-1997,Tolima,x_serie_53,1.233
-unidades,1985-1997,Tolima,x_67,1.1115
-unidades,1985-1997,Tolima,x_combinada,1.2117
+unidades,1985-1997,Tolima,x_serie_53,1.2502
+unidades,1985-1997,Tolima,x_67,1.1303
+unidades,1985-1997,Tolima,x_combinada,1.2305
 unidades,1985-1997,Norte de Santander,completitud,0.8824
 unidades,1985-1997,Norte de Santander,registradas,9215
-unidades,1985-1997,Norte de Santander,serie_53,10350.4231
+unidades,1985-1997,Norte de Santander,serie_53,10442.0755
 unidades,1985-1997,Norte de Santander,actual,9987.9961
-unidades,1985-1997,Norte de Santander,regla_67,9719.4277
-unidades,1985-1997,Norte de Santander,combinada,10469.3063
+unidades,1985-1997,Norte de Santander,regla_67,9802.2128
+unidades,1985-1997,Norte de Santander,combinada,10552.0914
 unidades,1985-1997,Norte de Santander,x_actual,1.0839
-unidades,1985-1997,Norte de Santander,x_serie_53,1.1232
-unidades,1985-1997,Norte de Santander,x_67,1.0547
-unidades,1985-1997,Norte de Santander,x_combinada,1.1361
+unidades,1985-1997,Norte de Santander,x_serie_53,1.1332
+unidades,1985-1997,Norte de Santander,x_67,1.0637
+unidades,1985-1997,Norte de Santander,x_combinada,1.1451
 unidades,1985-1997,Boyacá,completitud,0.8856
 unidades,1985-1997,Boyacá,registradas,6095
-unidades,1985-1997,Boyacá,serie_53,6994.2229
+unidades,1985-1997,Boyacá,serie_53,7031.0472
 unidades,1985-1997,Boyacá,actual,6639.2286
-unidades,1985-1997,Boyacá,regla_67,6398.0639
-unidades,1985-1997,Boyacá,combinada,6939.8496
+unidades,1985-1997,Boyacá,regla_67,6447.7168
+unidades,1985-1997,Boyacá,combinada,6989.5025
 unidades,1985-1997,Boyacá,x_actual,1.0893
-unidades,1985-1997,Boyacá,x_serie_53,1.1475
-unidades,1985-1997,Boyacá,x_67,1.0497
-unidades,1985-1997,Boyacá,x_combinada,1.1386
+unidades,1985-1997,Boyacá,x_serie_53,1.1536
+unidades,1985-1997,Boyacá,x_67,1.0579
+unidades,1985-1997,Boyacá,x_combinada,1.1468
 unidades,1985-1997,Huila,completitud,0.8862
 unidades,1985-1997,Huila,registradas,4202
-unidades,1985-1997,Huila,serie_53,4865.9408
+unidades,1985-1997,Huila,serie_53,4906.6781
 unidades,1985-1997,Huila,actual,4747.7019
-unidades,1985-1997,Huila,regla_67,4418.5016
-unidades,1985-1997,Huila,combinada,4950.3137
+unidades,1985-1997,Huila,regla_67,4454.0022
+unidades,1985-1997,Huila,combinada,4985.8143
 unidades,1985-1997,Huila,x_actual,1.1299
-unidades,1985-1997,Huila,x_serie_53,1.158
-unidades,1985-1997,Huila,x_67,1.0515
-unidades,1985-1997,Huila,x_combinada,1.1781
+unidades,1985-1997,Huila,x_serie_53,1.1677
+unidades,1985-1997,Huila,x_67,1.06
+unidades,1985-1997,Huila,x_combinada,1.1865
 unidades,1985-1997,Valle del Cauca,completitud,0.9604
 unidades,1985-1997,Valle del Cauca,registradas,44527
-unidades,1985-1997,Valle del Cauca,serie_53,46843.1786
+unidades,1985-1997,Valle del Cauca,serie_53,47005.4662
 unidades,1985-1997,Valle del Cauca,actual,46881.7064
-unidades,1985-1997,Valle del Cauca,regla_67,45222.227
-unidades,1985-1997,Valle del Cauca,combinada,47575.1911
+unidades,1985-1997,Valle del Cauca,regla_67,45333.9862
+unidades,1985-1997,Valle del Cauca,combinada,47686.9503
 unidades,1985-1997,Valle del Cauca,x_actual,1.0529
-unidades,1985-1997,Valle del Cauca,x_serie_53,1.052
-unidades,1985-1997,Valle del Cauca,x_67,1.0156
-unidades,1985-1997,Valle del Cauca,x_combinada,1.0685
+unidades,1985-1997,Valle del Cauca,x_serie_53,1.0557
+unidades,1985-1997,Valle del Cauca,x_67,1.0181
+unidades,1985-1997,Valle del Cauca,x_combinada,1.071
 unidades,1985-1997,Atlántico,completitud,0.9725
 unidades,1985-1997,Atlántico,registradas,6183
-unidades,1985-1997,Atlántico,serie_53,6752.7262
+unidades,1985-1997,Atlántico,serie_53,6765.3478
 unidades,1985-1997,Atlántico,actual,6394.1151
-unidades,1985-1997,Atlántico,regla_67,6248.1122
-unidades,1985-1997,Atlántico,combinada,6456.2912
+unidades,1985-1997,Atlántico,regla_67,6258.5655
+unidades,1985-1997,Atlántico,combinada,6466.7444
 unidades,1985-1997,Atlántico,x_actual,1.0341
-unidades,1985-1997,Atlántico,x_serie_53,1.0921
-unidades,1985-1997,Atlántico,x_67,1.0105
-unidades,1985-1997,Atlántico,x_combinada,1.0442
+unidades,1985-1997,Atlántico,x_serie_53,1.0942
+unidades,1985-1997,Atlántico,x_67,1.0122
+unidades,1985-1997,Atlántico,x_combinada,1.0459
 unidades,1985-1997,Caldas + Quindío + Risaralda,completitud,0.988
 unidades,1985-1997,Caldas + Quindío + Risaralda,registradas,23916
-unidades,1985-1997,Caldas + Quindío + Risaralda,serie_53,26114.6586
+unidades,1985-1997,Caldas + Quindío + Risaralda,serie_53,26156.825
 unidades,1985-1997,Caldas + Quindío + Risaralda,actual,25100.6085
-unidades,1985-1997,Caldas + Quindío + Risaralda,regla_67,24049.5673
-unidades,1985-1997,Caldas + Quindío + Risaralda,combinada,25226.2508
+unidades,1985-1997,Caldas + Quindío + Risaralda,regla_67,24070.935
+unidades,1985-1997,Caldas + Quindío + Risaralda,combinada,25246.761
 unidades,1985-1997,Caldas + Quindío + Risaralda,x_actual,1.0495
-unidades,1985-1997,Caldas + Quindío + Risaralda,x_serie_53,1.0919
-unidades,1985-1997,Caldas + Quindío + Risaralda,x_67,1.0056
-unidades,1985-1997,Caldas + Quindío + Risaralda,x_combinada,1.0548
+unidades,1985-1997,Caldas + Quindío + Risaralda,x_serie_53,1.0937
+unidades,1985-1997,Caldas + Quindío + Risaralda,x_67,1.0065
+unidades,1985-1997,Caldas + Quindío + Risaralda,x_combinada,1.0556
 unidades,1985-1997,Santander,completitud,0.9925
 unidades,1985-1997,Santander,registradas,11751
-unidades,1985-1997,Santander,serie_53,13632.484
+unidades,1985-1997,Santander,serie_53,13655.4806
 unidades,1985-1997,Santander,actual,13795.4589
-unidades,1985-1997,Santander,regla_67,11791.4655
-unidades,1985-1997,Santander,combinada,13829.5512
+unidades,1985-1997,Santander,regla_67,11797.9341
+unidades,1985-1997,Santander,combinada,13836.0197
 unidades,1985-1997,Santander,x_actual,1.174
-unidades,1985-1997,Santander,x_serie_53,1.1601
-unidades,1985-1997,Santander,x_67,1.0034
-unidades,1985-1997,Santander,x_combinada,1.1769
+unidades,1985-1997,Santander,x_serie_53,1.1621
+unidades,1985-1997,Santander,x_67,1.004
+unidades,1985-1997,Santander,x_combinada,1.1774
 unidades,1985-1997,Cundinamarca + Bogotá,completitud,0.9964
 unidades,1985-1997,Cundinamarca + Bogotá,registradas,48844
-unidades,1985-1997,Cundinamarca + Bogotá,serie_53,49939.9592
+unidades,1985-1997,Cundinamarca + Bogotá,serie_53,50004.9504
 unidades,1985-1997,Cundinamarca + Bogotá,actual,50358.5344
-unidades,1985-1997,Cundinamarca + Bogotá,regla_67,48896.6094
-unidades,1985-1997,Cundinamarca + Bogotá,combinada,50406.3551
+unidades,1985-1997,Cundinamarca + Bogotá,regla_67,48905.0132
+unidades,1985-1997,Cundinamarca + Bogotá,combinada,50414.7589
 unidades,1985-1997,Cundinamarca + Bogotá,x_actual,1.031
-unidades,1985-1997,Cundinamarca + Bogotá,x_serie_53,1.0224
-unidades,1985-1997,Cundinamarca + Bogotá,x_67,1.0011
-unidades,1985-1997,Cundinamarca + Bogotá,x_combinada,1.032
+unidades,1985-1997,Cundinamarca + Bogotá,x_serie_53,1.0238
+unidades,1985-1997,Cundinamarca + Bogotá,x_67,1.0012
+unidades,1985-1997,Cundinamarca + Bogotá,x_combinada,1.0322
 unidades,1985-1997,Antioquia,completitud,1
 unidades,1985-1997,Antioquia,registradas,108830
-unidades,1985-1997,Antioquia,serie_53,116779.7249
+unidades,1985-1997,Antioquia,serie_53,116917.8356
 unidades,1985-1997,Antioquia,actual,118606.4408
-unidades,1985-1997,Antioquia,regla_67,108830.1873
+unidades,1985-1997,Antioquia,regla_67,108830.2236
 unidades,1985-1997,Antioquia,combinada,118606.4408
 unidades,1985-1997,Antioquia,x_actual,1.0898
-unidades,1985-1997,Antioquia,x_serie_53,1.073
+unidades,1985-1997,Antioquia,x_serie_53,1.0743
 unidades,1985-1997,Antioquia,x_67,1
 unidades,1985-1997,Antioquia,x_combinada,1.0898
-robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_central,1.6862
-robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_theta_lo,1.5245
-robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_theta_hi,2.0274
-robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_indice_sin_nivel,1.6793
-robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_indice_censo1973,1.6331
-robustez de C por unidad,1985-1997,Magdalena + Cesar,c_central,1.6597
-robustez de C por unidad,1985-1997,Magdalena + Cesar,c_theta_lo,1.4819
-robustez de C por unidad,1985-1997,Magdalena + Cesar,c_theta_hi,2.0404
-robustez de C por unidad,1985-1997,Magdalena + Cesar,c_indice_sin_nivel,1.6231
-robustez de C por unidad,1985-1997,Magdalena + Cesar,c_indice_censo1973,1.5913
-robustez de C por unidad,1985-1997,Territorios,c_central,1.64
-robustez de C por unidad,1985-1997,Territorios,c_theta_lo,1.5109
-robustez de C por unidad,1985-1997,Territorios,c_theta_hi,1.9047
-robustez de C por unidad,1985-1997,Territorios,c_indice_sin_nivel,1.5037
-robustez de C por unidad,1985-1997,Territorios,c_indice_censo1973,1.545
-robustez de C por unidad,1985-1997,Nariño,c_central,1.4025
-robustez de C por unidad,1985-1997,Nariño,c_theta_lo,1.2806
-robustez de C por unidad,1985-1997,Nariño,c_theta_hi,1.6512
-robustez de C por unidad,1985-1997,Nariño,c_indice_sin_nivel,1.3287
-robustez de C por unidad,1985-1997,Nariño,c_indice_censo1973,1.3812
-robustez de C por unidad,1985-1997,Cauca,c_central,1.3195
-robustez de C por unidad,1985-1997,Cauca,c_theta_lo,1.2255
-robustez de C por unidad,1985-1997,Cauca,c_theta_hi,1.5092
-robustez de C por unidad,1985-1997,Cauca,c_indice_sin_nivel,1.2125
-robustez de C por unidad,1985-1997,Cauca,c_indice_censo1973,1.2513
-robustez de C por unidad,1985-1997,Tolima,c_central,1.2117
-robustez de C por unidad,1985-1997,Tolima,c_theta_lo,1.1683
-robustez de C por unidad,1985-1997,Tolima,c_theta_hi,1.293
-robustez de C por unidad,1985-1997,Tolima,c_indice_sin_nivel,1.1721
-robustez de C por unidad,1985-1997,Tolima,c_indice_censo1973,1.1891
-robustez de C por unidad,1985-1997,Huila,c_central,1.1781
-robustez de C por unidad,1985-1997,Huila,c_theta_lo,1.1584
-robustez de C por unidad,1985-1997,Huila,c_theta_hi,1.2141
-robustez de C por unidad,1985-1997,Huila,c_indice_sin_nivel,1.1573
-robustez de C por unidad,1985-1997,Huila,c_indice_censo1973,1.1752
-robustez de C por unidad,1985-1997,Santander,c_central,1.1769
-robustez de C por unidad,1985-1997,Santander,c_theta_lo,1.1756
-robustez de C por unidad,1985-1997,Santander,c_theta_hi,1.1792
-robustez de C por unidad,1985-1997,Santander,c_indice_sin_nivel,1.2003
-robustez de C por unidad,1985-1997,Santander,c_indice_censo1973,1.2009
-robustez de C por unidad,1985-1997,Boyacá,c_central,1.1386
-robustez de C por unidad,1985-1997,Boyacá,c_theta_lo,1.1196
-robustez de C por unidad,1985-1997,Boyacá,c_theta_hi,1.1733
-robustez de C por unidad,1985-1997,Boyacá,c_indice_sin_nivel,1.1582
-robustez de C por unidad,1985-1997,Boyacá,c_indice_censo1973,1.1445
-robustez de C por unidad,1985-1997,Norte de Santander,c_central,1.1361
-robustez de C por unidad,1985-1997,Norte de Santander,c_theta_lo,1.1152
-robustez de C por unidad,1985-1997,Norte de Santander,c_theta_hi,1.1744
-robustez de C por unidad,1985-1997,Norte de Santander,c_indice_sin_nivel,1.1536
-robustez de C por unidad,1985-1997,Norte de Santander,c_indice_censo1973,1.1631
+robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_central,1.7607
+robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_theta_lo,1.5675
+robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_theta_hi,2.2902
+robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_indice_sin_nivel,1.7523
+robustez de C por unidad,1985-1997,Bolívar + Córdoba + Sucre,c_indice_censo1973,1.6961
+robustez de C por unidad,1985-1997,Magdalena + Cesar,c_central,1.7422
+robustez de C por unidad,1985-1997,Magdalena + Cesar,c_theta_lo,1.529
+robustez de C por unidad,1985-1997,Magdalena + Cesar,c_theta_hi,2.3382
+robustez de C por unidad,1985-1997,Magdalena + Cesar,c_indice_sin_nivel,1.6974
+robustez de C por unidad,1985-1997,Magdalena + Cesar,c_indice_censo1973,1.6586
+robustez de C por unidad,1985-1997,Territorios,c_central,1.6986
+robustez de C por unidad,1985-1997,Territorios,c_theta_lo,1.5455
+robustez de C por unidad,1985-1997,Territorios,c_theta_hi,2.1028
+robustez de C por unidad,1985-1997,Territorios,c_indice_sin_nivel,1.535
+robustez de C por unidad,1985-1997,Territorios,c_indice_censo1973,1.5843
+robustez de C por unidad,1985-1997,Nariño,c_central,1.4578
+robustez de C por unidad,1985-1997,Nariño,c_theta_lo,1.3133
+robustez de C por unidad,1985-1997,Nariño,c_theta_hi,1.8361
+robustez de C por unidad,1985-1997,Nariño,c_indice_sin_nivel,1.369
+robustez de C por unidad,1985-1997,Nariño,c_indice_censo1973,1.432
+robustez de C por unidad,1985-1997,Cauca,c_central,1.3619
+robustez de C por unidad,1985-1997,Cauca,c_theta_lo,1.2507
+robustez de C por unidad,1985-1997,Cauca,c_theta_hi,1.649
+robustez de C por unidad,1985-1997,Cauca,c_indice_sin_nivel,1.2345
+robustez de C por unidad,1985-1997,Cauca,c_indice_censo1973,1.2805
+robustez de C por unidad,1985-1997,Tolima,c_central,1.2305
+robustez de C por unidad,1985-1997,Tolima,c_theta_lo,1.1802
+robustez de C por unidad,1985-1997,Tolima,c_theta_hi,1.3484
+robustez de C por unidad,1985-1997,Tolima,c_indice_sin_nivel,1.184
+robustez de C por unidad,1985-1997,Tolima,c_indice_censo1973,1.204
+robustez de C por unidad,1985-1997,Huila,c_central,1.1865
+robustez de C por unidad,1985-1997,Huila,c_theta_lo,1.1638
+robustez de C por unidad,1985-1997,Huila,c_theta_hi,1.238
+robustez de C por unidad,1985-1997,Huila,c_indice_sin_nivel,1.1622
+robustez de C por unidad,1985-1997,Huila,c_indice_censo1973,1.1831
+robustez de C por unidad,1985-1997,Santander,c_central,1.1774
+robustez de C por unidad,1985-1997,Santander,c_theta_lo,1.1759
+robustez de C por unidad,1985-1997,Santander,c_theta_hi,1.1807
+robustez de C por unidad,1985-1997,Santander,c_indice_sin_nivel,1.2048
+robustez de C por unidad,1985-1997,Santander,c_indice_censo1973,1.2055
+robustez de C por unidad,1985-1997,Boyacá,c_central,1.1468
+robustez de C por unidad,1985-1997,Boyacá,c_theta_lo,1.1248
+robustez de C por unidad,1985-1997,Boyacá,c_theta_hi,1.1963
+robustez de C por unidad,1985-1997,Boyacá,c_indice_sin_nivel,1.1697
+robustez de C por unidad,1985-1997,Boyacá,c_indice_censo1973,1.1536
+robustez de C por unidad,1985-1997,Norte de Santander,c_central,1.1451
+robustez de C por unidad,1985-1997,Norte de Santander,c_theta_lo,1.1209
+robustez de C por unidad,1985-1997,Norte de Santander,c_theta_hi,1.1998
+robustez de C por unidad,1985-1997,Norte de Santander,c_indice_sin_nivel,1.1656
+robustez de C por unidad,1985-1997,Norte de Santander,c_indice_censo1973,1.1767
 robustez de C por unidad,1985-1997,Antioquia,c_central,1.0898
 robustez de C por unidad,1985-1997,Antioquia,c_theta_lo,1.0898
 robustez de C por unidad,1985-1997,Antioquia,c_theta_hi,1.0898
-robustez de C por unidad,1985-1997,Antioquia,c_indice_sin_nivel,1.0925
-robustez de C por unidad,1985-1997,Antioquia,c_indice_censo1973,1.1195
-robustez de C por unidad,1985-1997,Valle del Cauca,c_central,1.0685
-robustez de C por unidad,1985-1997,Valle del Cauca,c_theta_lo,1.0625
-robustez de C por unidad,1985-1997,Valle del Cauca,c_theta_hi,1.0791
-robustez de C por unidad,1985-1997,Valle del Cauca,c_indice_sin_nivel,1.0853
-robustez de C por unidad,1985-1997,Valle del Cauca,c_indice_censo1973,1.1061
-robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_central,1.0548
-robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_theta_lo,1.0528
-robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_theta_hi,1.0584
-robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_indice_sin_nivel,1.0562
-robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_indice_censo1973,1.113
-robustez de C por unidad,1985-1997,Atlántico,c_central,1.0442
-robustez de C por unidad,1985-1997,Atlántico,c_theta_lo,1.0402
-robustez de C por unidad,1985-1997,Atlántico,c_theta_hi,1.0513
-robustez de C por unidad,1985-1997,Atlántico,c_indice_sin_nivel,1.1085
-robustez de C por unidad,1985-1997,Atlántico,c_indice_censo1973,1.0679
-robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_central,1.032
-robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_theta_lo,1.0316
-robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_theta_hi,1.0327
-robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_indice_sin_nivel,1.0486
+robustez de C por unidad,1985-1997,Antioquia,c_indice_sin_nivel,1.093
+robustez de C por unidad,1985-1997,Antioquia,c_indice_censo1973,1.125
+robustez de C por unidad,1985-1997,Valle del Cauca,c_central,1.071
+robustez de C por unidad,1985-1997,Valle del Cauca,c_theta_lo,1.0642
+robustez de C por unidad,1985-1997,Valle del Cauca,c_theta_hi,1.0859
+robustez de C por unidad,1985-1997,Valle del Cauca,c_indice_sin_nivel,1.0906
+robustez de C por unidad,1985-1997,Valle del Cauca,c_indice_censo1973,1.1148
+robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_central,1.0556
+robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_theta_lo,1.0533
+robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_theta_hi,1.0608
+robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_indice_sin_nivel,1.0574
+robustez de C por unidad,1985-1997,Caldas + Quindío + Risaralda,c_indice_censo1973,1.1236
+robustez de C por unidad,1985-1997,Atlántico,c_central,1.0459
+robustez de C por unidad,1985-1997,Atlántico,c_theta_lo,1.0413
+robustez de C por unidad,1985-1997,Atlántico,c_theta_hi,1.056
+robustez de C por unidad,1985-1997,Atlántico,c_indice_sin_nivel,1.1209
+robustez de C por unidad,1985-1997,Atlántico,c_indice_censo1973,1.0735
+robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_central,1.0322
+robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_theta_lo,1.0317
+robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_theta_hi,1.0332
+robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_indice_sin_nivel,1.0514
 robustez de C por unidad,1985-1997,Cundinamarca + Bogotá,c_indice_censo1973,1.031

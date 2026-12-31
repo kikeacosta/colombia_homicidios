@@ -99,16 +99,17 @@ wpp_y <- sort(unique(wpp$year)); wpp5 <- lapply(wpp_y, function(y) { z <- wpp[wp
 cen_wpp <- lapply(cen_t, function(t) sapply(sexes, function(s) sapply(1:17, function(i) exp(approx(wpp_y + 0.5, log(sapply(wpp5, function(x) x[i, s])), t)$y))))
 migr <- read_rds("data_inter/ddm_census_inputs.rds")$migr
 mig5 <- lapply(paste(cen_y[-7], cen_y[-1], sep = "-"), function(w) sapply(sexes, function(s) { z <- migr |> filter(cod == w, sex == s); to5(z$age, z$emig - z$immig) }))
+source("code/48_violent_rule.R"); theta_67 <- round(violent_theta(), 2)
 comp <- read_csv("output/tables/deaths_components_registered_1950-2023.csv", show_col_types = FALSE)
 igme <- read_csv("output/tables/igme_child_mortality_1950-2023.csv", show_col_types = FALSE) |> select(year, sex, q5 = q5_igme)
 groups <- sort(unique(comp$age)); win_of <- function(y) findInterval(y + 0.5, cen_t)
 
-# ---- completeness at 10-49 of one year, as in 130 (theta 0.41, 5q0 given) ----------
+# ---- completeness at 10-49 of one year, as in 130 (theta of 67, 5q0 given) ----------
 # two rounds are enough: the violent rate hardly depends on the completeness
 estimate <- function(s, D, V, N1, g, q5) {
   D5 <- to5(groups, D); V5 <- to5(groups, V); N5 <- to5(0:100, N1); C <- 0.85; a <- groups >= 10 & groups < 50
   for (it in 1:2) {
-    h <- g + V5 / C^0.41 / N5; dx <- cumprod(c(1, D5[-1] / D5[-17] * exp(2.5 * (h[-1] + h[-17])))); u <- dx[-1] / sum(dx[-1])
+    h <- g + V5 / C^theta_67 / N5; dx <- cumprod(c(1, D5[-1] / D5[-17] * exp(2.5 * (h[-1] + h[-17])))); u <- dx[-1] / sum(dx[-1])
     tab <- match_table(model[[s]], 1 - (1 - q5) * (1 - u[1]), 1 - (1 - q5) * (1 - sum(u[1:9])))
     C <- sum(D[a]) / sum((tab$m * N1)[11:50])
   }
@@ -220,8 +221,8 @@ print(cover |> summarise(mad = round(mean(abs(coverage - dane)), 3), r = round(c
 gap <- per |> filter(spec %in% c("main", "wpp_population")) |> pivot_wider(names_from = spec, values_from = C)
 cat("\nlargest difference between the two populations by period:", round(max(abs(gap$main - gap$wpp_population)), 3), "\n"); print(table(raw_over_1 = ser$C_raw[ser$spec == "main"] > 1))
 v <- ser |> filter(spec == "main") |> left_join(u42 |> select(sex, year, C42 = C), by = c("sex", "year")) |> mutate(per = period(year))
-cat("\nmain against 42, and what it would mean for the deaths corrected with theta 0.41 and 1:\n")
-print(v |> summarise(ours = mean(C), used_42 = mean(C42), years_42_inside_95 = mean(C42 >= lo & C42 <= hi), nonviolent = mean(C42 / C), violent_theta_041 = mean((C42 / C)^0.41), .by = c(sex, per)) |> mutate(across(where(is.double), \(x) round(x, 2))) |> as.data.frame())
+cat("\nmain against 42, and what it would mean for the deaths corrected with theta", theta_67, "and 1:\n")
+print(v |> summarise(ours = mean(C), used_42 = mean(C42), years_42_inside_95 = mean(C42 >= lo & C42 <= hi), nonviolent = mean(C42 / C), violent_theta_67 = mean((C42 / C)^theta_67), .by = c(sex, per)) |> mutate(across(where(is.double), \(x) round(x, 2))) |> as.data.frame())
 
 # ---- tables and figure -------------------------------------------------------------------------
 rd <- function(d) d |> mutate(across(where(is.double) & !any_of("year"), \(x) round(x, 4)))

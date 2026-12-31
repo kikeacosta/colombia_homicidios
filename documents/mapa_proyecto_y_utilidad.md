@@ -65,7 +65,7 @@ Conviene separar las dos. La tabla da un veredicto por componente: alto, medio, 
 | Componente | Scripts | ¿Mejora el ajuste del modelo de Colombia? | ¿Corrige el nivel de sus estimaciones? | Valor como producto propio | Veredicto para el conjunto |
 |---|---|---|---|---|---|
 | Anuarios y censos transcritos | `historical/` | **Alto.** Son los datos con que `65` aprende antes de 1979 | — | Alto: datos abiertos únicos | **Alto** |
-| Completitud del registro | `10`–`19`, `33`, `36` | **Nulo.** Añadirla al modelo municipal mueve la correlación en 0,001 o menos | **Medio.** +3 a 12 % en el país, ~+40 % en el Caribe (`67`) | Alto: explica por qué falla antes de 1998 | **Medio** |
+| Completitud del registro | `10`–`19`, `33`, `36` | **Nulo.** Añadirla al modelo municipal mueve la correlación en 0,002 o menos | **Medio.** +3 a 10 % en el país, ~+45 % en el Caribe (`67`) | Alto: explica por qué falla antes de 1998 | **Medio** |
 | Reconstrucción y base de mortalidad | `21`–`47`, `60`–`63` | **Nulo.** `65` no la lee | **Indirecto.** Aporta las tasas ajustadas y la mortalidad infantil del índice de `67` | Alto: serie demográfica propia | **Medio** (por su valor propio) |
 | Modelo municipal | `07`, `08`, `15` | — (es otro modelo) | — | Medio: municipios 1985–2017 | **Medio** |
 | Modelo de estados ocultos | `65`, `67`, `69` | Es el núcleo | Sí, con `67` | Alto | **Alto** |
@@ -82,14 +82,14 @@ Conviene separar las dos. La tabla da un veredicto por componente: alto, medio, 
 **La reconstrucción ni entrena el modelo de Colombia ni mejora su ajuste.** El modelo de estados ocultos (`65`) lee los anuarios transcritos, la Policía, la OMS y las estadísticas vitales. No lee la base `mortalidad_colombia` ni la reconstrucción por cohortes. Su único uso es posterior a la estimación:
 
 - `65` estima los homicidios entre las defunciones *registradas*.
-- Luego `67` los lleva a homicidios *totales* con la fórmula total = registrados × completitud^(−θ), con θ = 0,41 estimado contra la Policía.
+- Luego `67` los lleva a homicidios *totales* con la fórmula total = registrados × completitud^(−θ), con θ = 0,47 estimado contra la Policía.
 - El índice de completitud anterior a 1985 se construye con las tasas nacionales ajustadas (`42`), la mortalidad infantil por departamento y los censos. Eso sí sale del proyecto de reconstrucción.
 
 Se probó la alternativa de ajustar los datos antes de estimar. El total nacional de 1950–1997 cambia 0,1 % y cada unidad menos de 1 % (`modelo_homicidios_departamental.md`, §6), así que no hay ganancia en ese camino.
 
 **Dónde podría aportar más la reconstrucción.** Las tasas de homicidio de `65` usan la población de los censos sin corregir por omisión, que va de 4 % a 12 % según el censo. Usar la población reconstruida como denominador corregiría ese sesgo. Ese uso no está implementado.
 
-**La completitud no mejora el ajuste, pero sí explica la falla anterior a 1998.** Con la completitud y su interacción con la razón de sexos (`15`), la correlación entre lo observado y lo predicho pasa, por ejemplo, de 0,861 a 0,862 en los departamentos con completitud menor de 0,5 en 1985–1997. Su valor es explicativo: la falla de los años noventa en el Caribe es de subregistro, no de mala codificación de las causas. También permite corregir el nivel.
+**La completitud no mejora el ajuste, pero sí explica la falla anterior a 1998.** Con la completitud y su interacción con la razón de sexos (`15`), la correlación entre lo observado y lo predicho pasa, por ejemplo, de 0,8687 a 0,8694 en los departamentos con completitud menor de 0,5 en 1985–1997. Su valor es explicativo: la falla de los años noventa en el Caribe es de subregistro, no de mala codificación de las causas. También permite corregir el nivel.
 
 **La validación en las Américas no cambia las cifras de Colombia, pero cambia cuánto confiar en ellas:**
 - La razón de sexos ayuda cuando la violencia supera ~10 % de las muertes, como en Colombia en 1979–2019. Antes de 1966 la violencia pesa 2–3 %, así que la serie de La Violencia descansa en los anuarios y no en la razón de sexos.

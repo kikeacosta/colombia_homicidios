@@ -12,7 +12,7 @@
 #       department   f_d = C_d^(-theta)
 #       country      f   = sum(H_d C_d^(-theta)) / sum(H_d)
 #     C_d is the completeness of the non-violent deaths and H_d the registered
-#     homicides of the 15 units of 65; theta (0.41) is the part of the general
+#     homicides of the 15 units of 65; theta (0.47) is the part of the general
 #     under-registration that reaches homicides. All three come from the tables
 #     of 67. A department takes the completeness of its unit (Cordoba and Sucre
 #     that of Bolivar + Cordoba + Sucre): decision of the user, 2026-12-29
@@ -33,7 +33,13 @@
 #          The rule does not touch the natural and other external rates at ages
 #          5+, and 67 leaves out the violent and the crisis deaths, so the loop
 #          is harmless: after a new run of 65, run 67, 47, 42, 53, 50, 30, 62
-#          and 124, and 67 once more (its totals should not move)
+#          and 124, and 67 once more (its totals should not move).
+#          If theta itself changes, repeat 67, 47 and 42 before 53: under age 5
+#          the non-violent rate is total - violent, so the index moves a little
+#
+# theta    0.41 until 2026-12-31. 10, 18 and 33 now scale the DANE population to
+#          WPP (138); completeness is still capped at 1 (0.43 without the cap):
+#          decision of the user, 2026-12-31
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 violent_theta_last <- 1997   # after the 1998 certificate the test of 67 finds no relation with completeness
 

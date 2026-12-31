@@ -1,6 +1,6 @@
 ---
 title: "Modelo de homicidios por departamento, 1915-2019: qué es y cómo funciona"
-date: 2026-12-30
+date: 2026-12-31
 lang: es
 maxwidth: 62em
 header-includes: |
@@ -703,13 +703,13 @@ Está escrita en `code/48_violent_rule.R` y explicada paso a paso en el
 |---|---|---|---|
 | 1950-1961 | 55.341 | 69.970 | 1,26 |
 | 1962-1968 | 32.961 | 43.094 | 1,31 |
-| 1969-1977 | 52.660 | 54.604 | 1,04 |
-| 1978-1984 | 63.309 | 68.100 | 1,08 |
-| 1985-1997 | 317.379 | 367.630 | 1,16 |
+| 1969-1977 | 52.660 | 54.891 | 1,04 |
+| 1978-1984 | 63.309 | 68.554 | 1,08 |
+| 1985-1997 | 317.379 | 370.990 | 1,17 |
 | 1998-2019 | 475.585 | 588.362 | 1,24 |
 
-- **La corrección es muy desigual.** En 1985-1997 va de 1,03 en Cundinamarca + Bogotá a 1,70 en Bolívar + Córdoba + Sucre, 1,68 en
-  Magdalena + Cesar y 1,65 en los Territorios.
+- **La corrección es muy desigual.** En 1985-1997 va de 1,03 en Cundinamarca + Bogotá a 1,78 en Bolívar + Córdoba + Sucre, 1,76 en
+  Magdalena + Cesar y 1,71 en los Territorios.
 - **Antes de 1969 el total del país lo fija un conteo externo.** Se reparte entre las unidades subiendo todas en la misma proporción,
   así que en esos años la opción C dice más del país que de cada unidad.
 - **La caída del factor de 1968 a 1969 es en buena parte un artefacto:** en 1964-1968 el total sale de la Policía, y en 1969 deja de hacerlo.
@@ -720,9 +720,10 @@ La Policía cuenta homicidios sin depender del registro de defunciones. Si los h
 siempre, la razón Policía/EEVV no dependería de qué tan bueno es el registro general de un departamento. Si se
 perdieran como cualquier otra muerte, se movería uno a uno con él. Entre departamentos:
 
-- **1985-1997:** la razón sube con el subregistro general a un 41 % del ritmo uno a uno (pendientes de 0,38 a
-  0,42 con tres medidas de completitud; error estándar cerca de 0,1).
-- **1998-2002:** la pendiente cae a entre 0,05 y 0,26. Con el certificado de defunción de 1998, el registro de
+- **1985-1997:** la razón sube con el subregistro general a un 47 % del ritmo uno a uno (pendientes de 0,43 a
+  0,49 con tres medidas de completitud; error estándar cerca de 0,1). Era un 41 % hasta el 31 de diciembre, cuando se
+  corrigió la población con que se mide la completitud.
+- **1998-2002:** la pendiente cae a entre 0,09 y 0,27. Con el certificado de defunción de 1998, el registro de
   homicidios deja de depender de la completitud general.
 
 ![Prueba contra la Policía](../figures/08_backcast/underreg_theta.png)
@@ -744,7 +745,7 @@ tres escenarios con esta fórmula (más abajo hay un cuarto, que no usa el índi
 | Escenario | $\theta$ | Factor nacional, 1950-1997 | Bolívar + Córdoba + Sucre | Magdalena + Cesar |
 |---|---|---|---|---|
 | Sin corrección | 0 | 1,00 | 1,00 | 1,00 |
-| Central (paso 1 de la opción C) | 0,41 | 1,03 a 1,09 | 1,40 | 1,38 |
+| Central (paso 1 de la opción C) | 0,47 | 1,03 a 1,10 | 1,47 | 1,46 |
 | Como cualquier defunción | 1 | 1,08 a 1,27 | 2,28 | 2,23 |
 
 Desde 1998 estos escenarios son el conteo registrado; la opción C no, porque suma el conflicto y las desapariciones hasta 2018.
@@ -759,7 +760,7 @@ Dos señales respaldan el escenario central:
 - La pendiente de la prueba es parecida en otros periodos: 0,36 en 1962-1965 y 0,46 en 1979-1984, aunque con
   errores estándar grandes (0,21 a 0,22).
 - En las cinco unidades con completitud menor de 0,7, los homicidios registrados saltan 51 % entre 1995-1997 y
-  1998-2000. Con el escenario central el salto es de 11 %, y con el escenario alto la serie cae 29 %. En las otras
+  1998-2000. Con el escenario central el salto es de 6 %, y con el escenario alto la serie cae 29 %. En las otras
   diez unidades el salto es de 27 % en los registrados y de 23 % en el central. El central corrige quizá algo de más, pero queda mucho
   más cerca que el alto. Son medianas entre unidades.
 
@@ -781,21 +782,21 @@ Este escenario solo existe para 1962-1997, los años en que el modelo usa la Pol
 | Periodo | Factor nacional, escenario Policía | Factor nacional, escenario central |
 |---|---|---|
 | 1962-1965 | 1,19 | 1,05 |
-| 1966-1978 | 1,12 | 1,04 |
-| 1979-1984 | 1,10 | 1,06 |
-| 1985-1997 | 1,05 | 1,06 |
+| 1966-1978 | 1,12 | 1,05 |
+| 1979-1984 | 1,10 | 1,07 |
+| 1985-1997 | 1,05 | 1,07 |
 
 - **Los dos caminos coinciden en dónde faltan homicidios.** La correlación entre unidades de las dos
-  correcciones es 0,87. En 1962-1997, Magdalena + Cesar sube 51 % con la Policía y 38 % con el central;
-  Bolívar + Córdoba + Sucre, 40 % y 39 %. En 1985-1997 el factor nacional es casi el mismo.
+  correcciones es 0,87. En 1962-1997, Magdalena + Cesar sube 51 % con la Policía y 45 % con el central;
+  Bolívar + Córdoba + Sucre, 40 % y 46 %. En 1985-1997 el factor nacional es casi el mismo.
 - **Difieren donde el índice y la Policía dicen cosas distintas.** En Cauca el índice da mal registro (el
-  central sube 16 %) pero la Policía cuenta menos que las vitales (sube 4 %). En Tolima y Nariño pasa lo
-  contrario: 25 % y 41 % con la Policía, 10 % y 25 % con el central.
+  central sube 19 %) pero la Policía cuenta menos que las vitales (sube 4 %). En Tolima y Nariño pasa lo
+  contrario: 25 % y 41 % con la Policía, 11 % y 29 % con el central.
 - **Hereda los quiebres de la Policía.** El factor nacional es de 1,27 a 1,33 en 1964-1968, cae a 1,11 en
   1969 y queda entre 1,06 y 1,08 en 1970-1972. Esa caída está en la serie policial y no en la de la OMS, así que el escalón de
   1969 es en buena parte un artefacto.
 - **Empalma peor en 1998.** En las unidades con completitud menor de 0,7 deja un salto de 33 % entre
-  1995-1997 y 1998-2000, frente a 11 % del escenario central.
+  1995-1997 y 1998-2000, frente a 6 % del escenario central.
 - **No cubre antes de 1962**, que es cuando el registro era peor.
 
 Sirve como contraste independiente del escenario central más que como reemplazo: confirma su tamaño donde se
@@ -857,7 +858,7 @@ municipio equivocado baja de 20,5 % a 18,6 %.
 - **La serie de totales empieza en 1950.** El conflicto y las desapariciones solo están en 1985-2018, los años de las estimaciones de
   sistemas múltiples, y solo en la opción C.
 - **El índice de completitud anterior a 1985 es una aproximación.** Ordena bien las unidades frente al método
-  de balance de crecimiento de 1985-1995 (correlación 0,87), pero da valores más altos (0,79 frente a 0,71 en
+  de balance de crecimiento de 1985-1995 (correlación 0,91), pero da valores más bajos (0,79 frente a 0,86 en
   promedio).
 - **Los totales no tienen intervalo.** Los de la sección 5 son de los homicidios registrados y no incluyen la incertidumbre de la
   corrección por subregistro.
