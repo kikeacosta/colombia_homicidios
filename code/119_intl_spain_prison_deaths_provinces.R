@@ -11,7 +11,7 @@
 #    and the rest. 1941-1950 have both sexes together: the share of men of
 #    1939-1940 (97 %) is applied.
 # 2. provinces, 1939-1942 and 1940-1942: the same, with the hidden violence and
-#    the hunger of each province from the R of 118 (own deaths at 15-44; this
+#    the hunger of each province from the R of 135 (own deaths at 15-44; this
 #    replaces the split of 99, which had maternal deaths in the women).
 # 3. where are they registered? Between provinces, the excess of men in each
 #    cause block and age on the deaths in prison, controlling for the excess of
@@ -25,7 +25,7 @@
 #        spain_ine_deaths_province_sex_age_cause_1933-1940.csv, spain_ine_deaths_province_sex_age_1933-1946.csv,
 #        spain_ine_deaths_province_cause44_sex_1941-1946.csv, spain_ine_deaths_cause_sex_agegroup_national_1933-1946.csv
 #        output/tables: intl_spain_excess_male_1936-1946.csv (80), intl_spain_hunger_violence_*.csv (97),
-#        intl_spain_nonviolent_excess_provinces.csv, intl_spain_violence_1940_1942_ratio.csv (118)
+#        intl_spain_nonviolent_excess_provinces.csv (118), intl_spain_violence_1940_1942_main.csv (135)
 # output output/tables/intl_spain_prison_national.csv, intl_spain_prison_provinces.csv, intl_spain_prison_regression.csv
 #        figures/09_international/spain_prison_provinces.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -63,14 +63,14 @@ for (p in list(1939:1942, 1940:1942, 1943:1946)) with(nat |> filter(year %in% p)
   "->", round(100 * sum(prison_extra) / sum(excess_men), 1), "% | not registered as violent", round(sum(rest)), "->", round(100 * sum(prison_extra) / sum(rest), 1), "%\n"))
 
 # 2. provinces -----------------------------------------------------------------
-R <- tab("intl_spain_violence_1940_1942_ratio.csv") |> filter(R_from == "1939-1940", set == "C", provinces == "Todas", factor == "common") |> pull(R); stopifnot(length(R) == 1)
-Vm <- tab("intl_spain_violence_1940_1942_ratio.csv") |> filter(R_from == "1939-1940", set == "C", provinces == "Todas", factor == "common")
+Vm <- tab("intl_spain_violence_1940_1942_main.csv"); stopifnot(nrow(Vm) == 3); R <- Vm$R[1]   # R and normal level of 135 (118 until 30 Dec 2026)
 sy <- tab("intl_spain_hunger_violence_national.csv") |> filter(grepl("joint", ages)) |> select(year, s)
 xw <- tab("intl_spain_nonviolent_excess_provinces.csv")
 nn <- as_tibble(data.table::fread("data_input/reference/spain_ine_deaths_cause_sex_agegroup_national_1933-1946.csv", encoding = "UTF-8", colClasses = list(character = "cause_no")))
 su <- nn |> filter(cause_no == "40", sex == "male", age_group %in% young, year %in% c(1933, 1935, 1940:1942)) |> summarise(d = sum(deaths), .by = year)
 su <- su |> filter(year >= 1940) |> transmute(year, su = d - mean(su$d[su$year < 1940]))    # men's suicides above peace, shared out by expected deaths
-hid <- xw |> filter(year >= 1940) |> left_join(sy, by = "year") |> left_join(su, by = "year") |> left_join(ex |> select(year, province_code, denom), by = c("year", "province_code")) |>
+hid <- xw |> filter(year >= 1940) |> left_join(sy, by = "year") |> left_join(su, by = "year") |> left_join(Vm |> select(year, factor_male, factor_female), by = "year") |>
+  mutate(X_male = X_male + E_male * (1 - factor_male), E_male = E_male * factor_male, X_female = X_female + E_female * (1 - factor_female), E_female = E_female * factor_female) |> left_join(ex |> select(year, province_code, denom), by = c("year", "province_code")) |>
   mutate(hidden = (X_male + su * E_male / sum(E_male) - R * X_female / E_female * E_male) / s / denom, .by = year) |> select(year, province_code, hidden)
 z <- z |> left_join(hid, by = c("year", "province_code"))
 agg <- function(yy) z |> filter(year %in% yy) |> summarise(across(c(K, H, reg_men, violent, prison, prison_extra, hidden), sum), .by = c(province_code, province)) |>
@@ -82,8 +82,8 @@ cat("\n== provinces with most deaths in prison, 1939-1942 (men) ==\n"); sh(p42 |
 top <- p42 |> arrange(-prison); cat("the ten first hold", round(100 * sum(top$prison[1:10]) / sum(top$prison)), "% of the prison deaths and", round(100 * sum(top$K[1:10]) / sum(top$K)), "% of the excess of men\n")
 w <- p42 |> filter(!no_return); cat("correlation between provinces (47), 1939-1942: prison with excess of men", round(cor(w$prison, w$K), 2), "| Spearman", round(cor(w$prison, w$K, method = "spearman"), 2),
                                     "| with the part not registered as violent", round(cor(w$prison, w$rest_men), 2), "| Spearman", round(cor(w$prison, w$rest_men, method = "spearman"), 2), "\n")
-cat("\n== hidden violence with the R of 118 (", round(R, 2), "), provinces with their own ages, 1940-1942 ==\n", sep = "")
-cat("sum of the provinces:", round(sum(q42$hidden)), "| country (118):", round(Vm$hidden), "\n")
+cat("\n== hidden violence with the R of 135 (", round(R, 2), "), provinces with their own ages, 1940-1942 ==\n", sep = "")
+cat("sum of the provinces:", round(sum(q42$hidden)), "| country (135):", round(Vm$hidden[1]), "\n")
 sh(q42 |> mutate(region = ifelse(province_code %in% sw, "southwest", "rest")) |> summarise(H = sum(H), violence = sum(violence), hidden = sum(hidden), prison = sum(prison), prison_extra = sum(prison_extra), K = sum(K), .by = region) |>
      mutate(share_violence = violence / H, share_prison = prison_extra / K))
 sh(q42 |> arrange(-H) |> transmute(province, H, violent, hidden, violence, share_violence, prison, share_prison = prison_extra / K) |> head(15))

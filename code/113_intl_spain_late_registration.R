@@ -17,7 +17,7 @@
 #
 # 3. Bounds. Registered as violent in 1940-1946 = V (the figure of the report:
 #    97 for 1940-1942, 87 for 1943-1946); hidden = violence of 1940-1942 under
-#    disease (118; the figure of 97 until 28 Dec 2026) and of 1943-1946 (134).
+#    disease (135; the figure of 118 until 30 Dec 2026) and of 1943-1946 (134).
 #      L low   = deaths registered as war after 1939
 #      L high  = V - judicial executions of 1940-1946 + war after 1946
 #      ceiling = V + war after 1946 (no violence at all after the war)
@@ -67,7 +67,7 @@ print(as.data.frame(chk)); cat("1941-46:", round(sum(chk$war + chk$execution)), 
 
 # 3. bounds --------------------------------------------------------------------
 ss <- tab("intl_spain_state_space_national.csv"); hv <- tab("intl_spain_hunger_violence_1940_1942.csv") |> filter(ages == "joint 15-44 + 45-59")
-hv$hidden <- tab("intl_spain_violence_1940_1942_ratio.csv") |> filter(R_from == "1939-1940", set == "C", provinces == "Todas", factor == "common") |> pull(hidden)   # R of 118, not that of 97
+m42 <- tab("intl_spain_violence_1940_1942_main.csv")[1, ]; hv$hidden <- m42$hidden   # 135 (118 until 30 Dec 2026)
 H <- tab("intl_spain_violence_1936_1939.csv") |> filter(R_from == "1937-1939", set == "C", factor == "common", men_1936 == "as the women")   # hunger taken out (132); H_direct of 87 until 29 Dec 2026
 stopifnot(nrow(H) == 1); H90 <- c(H$lo, H$hi); H <- H$violence
 V <- hv$V_reg + ss$registered[ss$period == "1943-1946"]
@@ -82,10 +82,9 @@ bounds <- tibble(bound = names(L46), L_1940_1946 = L46, L_after_1946 = after, L 
 # (what was registered as violent; the 25 % error of the blind test, 82). The ends of both add up, so it is an envelope, not an interval.
 reg36 <- ss$registered[ss$period == "1936-1939"]; blind <- 0.25
 bounds <- bounds |> mutate(war_lo90 = H90[1] + L, war_hi90 = H90[2] + L, war_floor = reg36 + L, war_blind = H * (1 + blind) + L)
-# the same for the postwar years, with the interval of 118 and its other values of R
-v42 <- tab("intl_spain_violence_1940_1942_ratio.csv"); m42 <- v42 |> filter(R_from == "1939-1940", set == "C", provinces == "Todas", factor == "common"); stopifnot(nrow(m42) == 1)
+# the same for the postwar years, with the interval of 135 and other values of R
 bounds <- bounds |> mutate(postwar_lo90 = postwar - h43 + m42$lo - m42$violence, postwar_hi90 = postwar - h43 + h43_hi + m42$hi - m42$violence,
-                           postwar_low_R = postwar - h43 - m42$hidden, postwar_high_R = postwar - h43 + h43_hi + max(v42$violence) - m42$violence)
+                           postwar_low_R = postwar - h43 - m42$hidden, postwar_high_R = postwar - h43 + h43_hi + m42$high_other - m42$violence)
 write_csv(bounds, "output/tables/intl_spain_late_registration_bounds.csv")
 with(bounds, cat("war, from the low to the high rule:", round(war[1]), "-", round(war[2]), "| with the 90 % interval:", round(war_lo90[1]), "-", round(war_hi90[2]),
                  "| with the reasonable range:", round(war_floor[1]), "-", round(war_blind[2]), "\npostwar:", round(postwar[2]), "-", round(postwar[1]), "| 90 %:", round(postwar_lo90[2]), "-", round(postwar_hi90[1]),
