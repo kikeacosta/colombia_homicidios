@@ -42,7 +42,7 @@ La tabla resume el veredicto. "Se confirma" quiere decir que la literatura dice 
 | π = 0,95 | **Se confirma** | TC (Cataluña), SEC (represión, Irak) | El 99,87 % de los muertos en combate catalanes eran hombres; las mujeres son el 2–9 % de la represión |
 | Inscripción tardía de muertes de guerra en 1939–41 y 1943–44 | **Se confirma** | TC (1939–41), datos del INE (1940–50) | La HMD habla de retrasos hasta 1941. Un decreto de 1936 exigía cinco años para inscribir a un desaparecido como muerto. La lista detallada del INE muestra un segundo pico en 1944 |
 | Sevilla: 32 % de los asesinados en el registro (García Márquez) | **Se confirma**, con matiz | TC | Es el acumulado de 1936 a 2006. Dentro de 1936–46 la proporción es mucho menor |
-| Exceso no violento en la retaguardia republicana por refugiados (Jaén, Almería, Murcia, Alicante) | **Sin evidencia** cuantitativa | TC (BOE 2025) | Los flujos están documentados (200.000–300.000 huidos de Málaga). Su mortalidad no |
+| Exceso no violento en la retaguardia republicana por refugiados (Jaén, Almería, Murcia, Alicante) | **Sin evidencia** cuantitativa | TC (BOE 2025) | Los flujos están documentados (200.000–300.000 huidos de Málaga). Su mortalidad no. *Nota del 31 de diciembre de 2026:* con las muertes por cáncer y los nacimientos, el informe estima que cerca de un tercio de ese exceso era más población (sección 4.7) |
 
 ## La violencia de la guerra: el método coincide con Salas, pero los dos ven el mismo registro
 

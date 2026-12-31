@@ -1,0 +1,17 @@
+check,year,before,after
+"deaths of women over the expected against infant mortality, r",1936,0.501458232531724,0.50382032506838
+"deaths of women over the expected against infant mortality, r",1937,0.4406702878352807,0.36609543141363865
+"deaths of women over the expected against infant mortality, r",1938,0.614625384850178,0.6328742910270435
+"deaths of women over the expected against infant mortality, r",1939,0.6617319628914489,0.7400331352462262
+"spread in peace, 1934: cancer",1934,0.08331496247729943,NA
+"spread in peace, 1934: births",1934,0.029765466338074545,NA
+spread in 1937-38: cancer,1937-1938,0.1744047769115656,NA
+spread in 1937-38: births,1937-1938,0.16658684908801275,NA
+"1940 against the census: cancer, r",1940,0.3529431596755999,NA
+"1940 against the census: births, r",1940,0.5093371876327623,NA
+"1940 against the census: index, r",1940,NA,NA
+sum of the negative non-violent excesses,1936,-16307.01836712352,-15551.363795845282
+sum of the negative non-violent excesses,1937,-8627.650738076205,-1782.7120482233242
+sum of the negative non-violent excesses,1938,-9865.228505973337,-4452.5575066892
+sum of the negative non-violent excesses,1939,-3954.2806121184603,-12110.293070743419
+"sum of the negative non-violent excesses, main",1936-1939,-23290.758178245473,-7792.292174838356
