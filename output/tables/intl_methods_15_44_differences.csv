@@ -1,0 +1,457 @@
+level,test,country,comparison,difference,lo95,hi95
+unit_total,backcast,brazil,A - AN,-4.605,-11.99,-0.3227
+unit_total,backcast,colombia,A - AN,-15.11,-23.12,-5.251
+unit_total,backcast,ecuador,A - AN,15.76,-7.763,25.55
+unit_total,backcast,mexico,A - AN,-1.982,-6.935,11.58
+unit_total,backcast,us,A - AN,1.631,-1.291,5.894
+unit_total,backcast,mean of countries,A - AN,-0.8613,-5.708,3.472
+unit_total,backcast,brazil,DA - D,1.84,-30.71,23.25
+unit_total,backcast,colombia,DA - D,9.458,-1.572,18.46
+unit_total,backcast,ecuador,DA - D,-2.815,-47.6,20.41
+unit_total,backcast,mexico,DA - D,-13.22,-29.74,0.1326
+unit_total,backcast,us,DA - D,-1151,-1714,-917.4
+unit_total,backcast,mean of countries,DA - D,-231.1,-345.2,-185.1
+unit_total,backcast,brazil,DNA - DN,1.021,-13.64,8.237
+unit_total,backcast,colombia,DNA - DN,-7.491,-13.77,1.917
+unit_total,backcast,ecuador,DNA - DN,-21.04,-91.94,22.14
+unit_total,backcast,mexico,DNA - DN,12.43,-9.108,26.28
+unit_total,backcast,us,DNA - DN,-110.6,-186.7,-21.17
+unit_total,backcast,mean of countries,DNA - DN,-25.13,-44.31,-6.502
+unit_total,backcast,brazil,DA - A,33.43,10.59,45.27
+unit_total,backcast,colombia,DA - A,17.56,3.481,25.37
+unit_total,backcast,ecuador,DA - A,37.95,18.22,56.56
+unit_total,backcast,mexico,DA - A,13.91,-4.303,19.45
+unit_total,backcast,us,DA - A,46.41,29.44,63.67
+unit_total,backcast,mean of countries,DA - A,29.85,21.95,35.02
+unit_total,backcast,brazil,DNA - A,17.77,11.61,23.24
+unit_total,backcast,colombia,DNA - A,-3.614,-10.49,1.419
+unit_total,backcast,ecuador,DNA - A,29.01,0.331,51.46
+unit_total,backcast,mexico,DNA - A,19.27,-2.956,31.68
+unit_total,backcast,us,DNA - A,70.23,57.49,88.67
+unit_total,backcast,mean of countries,DNA - A,26.53,18.37,32.92
+unit_total,backcast,brazil,B1A - B1,-9.25,-22.83,1.45
+unit_total,backcast,colombia,B1A - B1,-1.5,-9.542,5.486
+unit_total,backcast,ecuador,B1A - B1,3.145,-5.568,11.38
+unit_total,backcast,mexico,B1A - B1,-12.46,-20.69,-1.292
+unit_total,backcast,us,B1A - B1,-2.501,-7.29,5.194
+unit_total,backcast,mean of countries,B1A - B1,-4.513,-8.43,-0.1113
+unit_total,backcast,brazil,B1A - AT,1.27,-3.782,7.955
+unit_total,backcast,colombia,B1A - AT,0.9433,-7.571,6.669
+unit_total,backcast,ecuador,B1A - AT,-1.963,-16.15,3.621
+unit_total,backcast,mexico,B1A - AT,-0.2749,-14.57,9.36
+unit_total,backcast,us,B1A - AT,1.916,-5.677,8.511
+unit_total,backcast,mean of countries,B1A - AT,0.3782,-4.885,3.331
+unit_total,backcast,brazil,B1A - B0A,-9.028,-19.13,-1.838
+unit_total,backcast,colombia,B1A - B0A,-9.266,-21.32,-3.268
+unit_total,backcast,ecuador,B1A - B0A,5.451,-5.418,11.99
+unit_total,backcast,mexico,B1A - B0A,-6.212,-13.78,2.157
+unit_total,backcast,us,B1A - B0A,-2.492,-5.44,1.378
+unit_total,backcast,mean of countries,B1A - B0A,-4.309,-8.26,-1.214
+unit_total,backcast,brazil,DNAT - AT,17.56,9.816,24.2
+unit_total,backcast,colombia,DNAT - AT,-2.916,-11.41,0.95
+unit_total,backcast,ecuador,DNAT - AT,23.26,6.016,51.9
+unit_total,backcast,mexico,DNAT - AT,19.16,1.683,31.78
+unit_total,backcast,us,DNAT - AT,61.92,41.48,84.17
+unit_total,backcast,mean of countries,DNAT - AT,23.8,16.69,31.75
+unit_total,backcast,brazil,DAT - AT,34.35,19.05,49.48
+unit_total,backcast,colombia,DAT - AT,12.68,-2.269,21.71
+unit_total,backcast,ecuador,DAT - AT,34.69,15.24,99.26
+unit_total,backcast,mexico,DAT - AT,12.3,-2.961,21.85
+unit_total,backcast,us,DAT - AT,51.15,30.11,77.28
+unit_total,backcast,mean of countries,DAT - AT,29.03,21.7,43.39
+unit_total,backcast,brazil,DNAT - DNT,3.563,-17.15,13.76
+unit_total,backcast,colombia,DNAT - DNT,-3.227,-8.923,2.86
+unit_total,backcast,ecuador,DNAT - DNT,-18.33,-53.81,15.69
+unit_total,backcast,mexico,DNAT - DNT,10.88,-6.986,25.24
+unit_total,backcast,us,DNAT - DNT,-7.894,-38.18,14.51
+unit_total,backcast,mean of countries,DNAT - DNT,-3.002,-14.54,5.99
+unit_total,backcast,brazil,AT - ANT,-0.5776,-7.303,5.098
+unit_total,backcast,colombia,AT - ANT,-2.986,-6.599,7.103
+unit_total,backcast,ecuador,AT - ANT,5.139,0.4626,14.57
+unit_total,backcast,mexico,AT - ANT,9.347,-0.6765,20.56
+unit_total,backcast,us,AT - ANT,2.145,-2.065,7.074
+unit_total,backcast,mean of countries,AT - ANT,2.613,0.1542,6.97
+unit_total,common block,brazil,A - AN,-3.906,-6.492,2.308
+unit_total,common block,colombia,A - AN,0.3851,-4.518,2.716
+unit_total,common block,ecuador,A - AN,-0.4804,-6.756,9.662
+unit_total,common block,mexico,A - AN,-0.2946,-4.95,4.143
+unit_total,common block,us,A - AN,0.1461,-0.498,1.191
+unit_total,common block,mean of countries,A - AN,-0.8299,-2.913,1.61
+unit_total,common block,brazil,DA - D,0.7172,-5.266,4.789
+unit_total,common block,colombia,DA - D,-1.791,-10.89,2.05
+unit_total,common block,ecuador,DA - D,-30.41,-53.85,6.081
+unit_total,common block,mexico,DA - D,-20.21,-36.94,-8.594
+unit_total,common block,us,DA - D,-8.591,-31.01,12.58
+unit_total,common block,mean of countries,DA - D,-12.06,-20.59,-3.407
+unit_total,common block,brazil,DNA - DN,-1.752,-5.483,4.027
+unit_total,common block,colombia,DNA - DN,-1.182,-8.701,2.334
+unit_total,common block,ecuador,DNA - DN,-14.73,-42.84,12.71
+unit_total,common block,mexico,DNA - DN,-14.31,-19.59,-4.682
+unit_total,common block,us,DNA - DN,-19.44,-41.91,11.55
+unit_total,common block,mean of countries,DNA - DN,-10.28,-17.74,-1.399
+unit_total,common block,brazil,DA - A,2.626,-0.3714,6.594
+unit_total,common block,colombia,DA - A,-1.83,-5.395,2.998
+unit_total,common block,ecuador,DA - A,24.9,8.436,51.04
+unit_total,common block,mexico,DA - A,2.975,-3.311,10.91
+unit_total,common block,us,DA - A,46.91,31.85,57.24
+unit_total,common block,mean of countries,DA - A,15.12,10.4,21.89
+unit_total,common block,brazil,DNA - A,-0.2521,-2.868,5.195
+unit_total,common block,colombia,DNA - A,-1.474,-4.814,1.912
+unit_total,common block,ecuador,DNA - A,19.67,7.407,37.2
+unit_total,common block,mexico,DNA - A,3.273,-3.381,11.47
+unit_total,common block,us,DNA - A,41.26,26.67,69.37
+unit_total,common block,mean of countries,DNA - A,12.49,8.578,20.82
+unit_total,common block,brazil,B1A - B1,2.403,-8.192,7.654
+unit_total,common block,colombia,B1A - B1,-5.632,-15.73,-1.216
+unit_total,common block,ecuador,B1A - B1,0.5618,-5.399,7.593
+unit_total,common block,mexico,B1A - B1,-2.793,-7.627,3.479
+unit_total,common block,us,B1A - B1,-2.303,-6.449,2.605
+unit_total,common block,mean of countries,B1A - B1,-1.552,-4.914,0.893
+unit_total,common block,brazil,B1A - AT,9.745,4.12,13.24
+unit_total,common block,colombia,B1A - AT,1.986,-0.1266,6.417
+unit_total,common block,ecuador,B1A - AT,8.193,-7.609,13.72
+unit_total,common block,mexico,B1A - AT,2.589,-3.659,7.507
+unit_total,common block,us,B1A - AT,4.953,1.93,8.373
+unit_total,common block,mean of countries,B1A - AT,5.493,1.775,7.461
+unit_total,common block,brazil,B1A - B0A,-4.56,-16.37,0.9083
+unit_total,common block,colombia,B1A - B0A,-6.771,-19.36,0.3609
+unit_total,common block,ecuador,B1A - B0A,-0.3512,-2.738,2.572
+unit_total,common block,mexico,B1A - B0A,-5.087,-13.31,-1.077
+unit_total,common block,us,B1A - B0A,-3.155,-4.38,1.048
+unit_total,common block,mean of countries,B1A - B0A,-3.985,-7.87,-1.99
+unit_total,common block,brazil,DNAT - AT,0.9556,-1.686,6.283
+unit_total,common block,colombia,DNAT - AT,-0.1836,-2.41,4.532
+unit_total,common block,ecuador,DNAT - AT,28.68,3.789,57.09
+unit_total,common block,mexico,DNAT - AT,3.746,-3.403,12.11
+unit_total,common block,us,DNAT - AT,41.68,28.48,60.19
+unit_total,common block,mean of countries,DNAT - AT,14.98,9.27,23.16
+unit_total,common block,brazil,DAT - AT,-0.6181,-2.341,2.665
+unit_total,common block,colombia,DAT - AT,-0.3422,-2.42,4.503
+unit_total,common block,ecuador,DAT - AT,39.58,12.97,75.89
+unit_total,common block,mexico,DAT - AT,4.324,-3.024,11.56
+unit_total,common block,us,DAT - AT,46.25,37.82,64.4
+unit_total,common block,mean of countries,DAT - AT,17.84,12.42,26.56
+unit_total,common block,brazil,DNAT - DNT,-2.449,-5.638,3.175
+unit_total,common block,colombia,DNAT - DNT,-2.502,-10.61,2.15
+unit_total,common block,ecuador,DNAT - DNT,-12.44,-40.44,31.39
+unit_total,common block,mexico,DNAT - DNT,-8.439,-18.64,-1.038
+unit_total,common block,us,DNAT - DNT,-0.7545,-27.7,16.06
+unit_total,common block,mean of countries,DNAT - DNT,-5.317,-13.02,4.477
+unit_total,common block,brazil,AT - ANT,-1.128,-2.936,0.4064
+unit_total,common block,colombia,AT - ANT,-1.924,-4.473,0.3835
+unit_total,common block,ecuador,AT - ANT,-3.352,-12.92,10.39
+unit_total,common block,mexico,AT - ANT,-0.4614,-4.901,4.426
+unit_total,common block,us,AT - ANT,0.2382,-0.809,0.9023
+unit_total,common block,mean of countries,AT - ANT,-1.325,-3.498,1.554
+unit_total,forward,ecuador,A - AN,2.924,-4.123,4.859
+unit_total,forward,ecuador,DA - D,22.1,-11.35,73.04
+unit_total,forward,ecuador,DNA - DN,3.949,-38.08,34.56
+unit_total,forward,ecuador,DA - A,9.732,-6.024,66.58
+unit_total,forward,ecuador,DNA - A,21.81,-12.61,45.46
+unit_total,forward,ecuador,B1A - B1,-29.45,-46.13,10.69
+unit_total,forward,ecuador,B1A - AT,-20.94,-37.95,3.26
+unit_total,forward,ecuador,B1A - B0A,-3.159,-13.04,6.047
+unit_total,forward,ecuador,DNAT - AT,1.344,-30.84,35.15
+unit_total,forward,ecuador,DAT - AT,-32.7,-54.53,-10.99
+unit_total,forward,ecuador,DNAT - DNT,24.92,-18.06,59.12
+unit_total,forward,ecuador,AT - ANT,-9.564,-18.14,1.507
+unit_total,interior,brazil,A - AN,-2.44,-3.363,-0.7514
+unit_total,interior,colombia,A - AN,-8.039,-10.96,-1.913
+unit_total,interior,ecuador,A - AN,4.399,-1.421,7.014
+unit_total,interior,mexico,A - AN,-0.6065,-4.202,3.037
+unit_total,interior,us,A - AN,-0.1855,-1.125,0.2959
+unit_total,interior,mean of countries,A - AN,-1.374,-2.725,0.2361
+unit_total,interior,brazil,DA - D,-6.808,-10.97,-2.591
+unit_total,interior,colombia,DA - D,-1.049,-3.356,3.376
+unit_total,interior,ecuador,DA - D,-15.39,-42.54,1.795
+unit_total,interior,mexico,DA - D,-7.638,-18.51,0.005509
+unit_total,interior,us,DA - D,-1.295,-12.46,9.725
+unit_total,interior,mean of countries,DA - D,-6.436,-12.93,-1.836
+unit_total,interior,brazil,DNA - DN,-5.495,-9.711,-2.251
+unit_total,interior,colombia,DNA - DN,-0.9364,-6.618,2.859
+unit_total,interior,ecuador,DNA - DN,-4.285,-22.01,15.88
+unit_total,interior,mexico,DNA - DN,-10.33,-17.54,0.414
+unit_total,interior,us,DNA - DN,-12.91,-20.31,1.612
+unit_total,interior,mean of countries,DNA - DN,-6.792,-10.82,-0.7354
+unit_total,interior,brazil,DA - A,7.512,4.541,11.97
+unit_total,interior,colombia,DA - A,1.249,-2.919,5.149
+unit_total,interior,ecuador,DA - A,21.22,11.47,35.42
+unit_total,interior,mexico,DA - A,8.841,2.834,16.69
+unit_total,interior,us,DA - A,43.96,36.18,54.65
+unit_total,interior,mean of countries,DA - A,16.56,14.02,21.09
+unit_total,interior,brazil,DNA - A,4.776,2.347,8.187
+unit_total,interior,colombia,DNA - A,0.6515,-2.684,4.418
+unit_total,interior,ecuador,DNA - A,23.84,13.73,35.17
+unit_total,interior,mexico,DNA - A,7.41,3.137,16.4
+unit_total,interior,us,DNA - A,33.12,26.83,43.79
+unit_total,interior,mean of countries,DNA - A,13.96,11.47,18.05
+unit_total,interior,brazil,B1A - B1,-3.108,-6.741,-0.2543
+unit_total,interior,colombia,B1A - B1,-0.8415,-2.61,0.9117
+unit_total,interior,ecuador,B1A - B1,-1.557,-4.705,4.868
+unit_total,interior,mexico,B1A - B1,-2.358,-5.833,0.4067
+unit_total,interior,us,B1A - B1,0.8886,-1.919,3.41
+unit_total,interior,mean of countries,B1A - B1,-1.395,-2.713,0.2123
+unit_total,interior,brazil,B1A - AT,4.827,2.58,7.112
+unit_total,interior,colombia,B1A - AT,-0.9336,-4.368,1.047
+unit_total,interior,ecuador,B1A - AT,-3.096,-8.111,7.005
+unit_total,interior,mexico,B1A - AT,3.701,0.4614,7.152
+unit_total,interior,us,B1A - AT,4.063,1.679,6.159
+unit_total,interior,mean of countries,B1A - AT,1.712,0.1678,4.026
+unit_total,interior,brazil,B1A - B0A,-6.343,-10.65,-2.39
+unit_total,interior,colombia,B1A - B0A,-6.851,-11.45,-2.261
+unit_total,interior,ecuador,B1A - B0A,-2.446,-3.561,0.6725
+unit_total,interior,mexico,B1A - B0A,-7.962,-12.22,-3.162
+unit_total,interior,us,B1A - B0A,1.023,-1.897,1.879
+unit_total,interior,mean of countries,B1A - B0A,-4.516,-5.95,-2.716
+unit_total,interior,brazil,DNAT - AT,5.032,2.626,8.557
+unit_total,interior,colombia,DNAT - AT,0.7054,-2.762,4.339
+unit_total,interior,ecuador,DNAT - AT,24.11,12.98,40.23
+unit_total,interior,mexico,DNAT - AT,10.91,6.801,15.53
+unit_total,interior,us,DNAT - AT,33.22,26.17,43.63
+unit_total,interior,mean of countries,DNAT - AT,14.79,11.88,18.64
+unit_total,interior,brazil,DAT - AT,3.869,2.548,6.301
+unit_total,interior,colombia,DAT - AT,0.8458,-2.971,3.171
+unit_total,interior,ecuador,DAT - AT,21.12,9.485,35.7
+unit_total,interior,mexico,DAT - AT,11.58,7.4,16.11
+unit_total,interior,us,DAT - AT,30.22,23.84,37.85
+unit_total,interior,mean of countries,DAT - AT,13.53,10.63,16.77
+unit_total,interior,brazil,DNAT - DNT,-5.272,-9.269,-0.5336
+unit_total,interior,colombia,DNAT - DNT,-1.308,-7.253,2.575
+unit_total,interior,ecuador,DNAT - DNT,5.856,-19.73,19.98
+unit_total,interior,mexico,DNAT - DNT,-8.775,-14.44,0.3637
+unit_total,interior,us,DNAT - DNT,-4.33,-12.98,4.797
+unit_total,interior,mean of countries,DNAT - DNT,-2.766,-8.469,1.669
+unit_total,interior,brazil,AT - ANT,-1.505,-2.626,-0.1968
+unit_total,interior,colombia,AT - ANT,-2.167,-5.924,3.589
+unit_total,interior,ecuador,AT - ANT,4.636,-3.948,10.51
+unit_total,interior,mexico,AT - ANT,-1.054,-4.432,2.298
+unit_total,interior,us,AT - ANT,-0.8229,-1.099,0.3508
+unit_total,interior,mean of countries,AT - ANT,-0.1824,-2.043,1.778
+unit_year,backcast,brazil,A - AN,-4.196,-8.425,-0.3693
+unit_year,backcast,colombia,A - AN,-12.75,-24.84,-6.701
+unit_year,backcast,ecuador,A - AN,7.46,-0.8799,15.23
+unit_year,backcast,mexico,A - AN,0.7206,-3.363,6.262
+unit_year,backcast,us,A - AN,2.026,0.4653,4.919
+unit_year,backcast,mean of countries,A - AN,-1.348,-4.485,1.215
+unit_year,backcast,brazil,DA - D,-4.925,-19.19,11.49
+unit_year,backcast,colombia,DA - D,9.749,-0.9582,17.23
+unit_year,backcast,ecuador,DA - D,-2.901,-7.623,1.681
+unit_year,backcast,mexico,DA - D,-13.48,-33.35,-3.56
+unit_year,backcast,us,DA - D,-1150,-1411,-938.2
+unit_year,backcast,mean of countries,DA - D,-232.3,-284.4,-190
+unit_year,backcast,brazil,DNA - DN,-10.18,-21.2,0.288
+unit_year,backcast,colombia,DNA - DN,-7.722,-13.99,-3.141
+unit_year,backcast,ecuador,DNA - DN,-18.07,-30.72,-4.928
+unit_year,backcast,mexico,DNA - DN,6.413,-6.767,16.88
+unit_year,backcast,us,DNA - DN,-23.52,-100.1,-0.3614
+unit_year,backcast,mean of countries,DNA - DN,-10.62,-27.03,-3.012
+unit_year,backcast,brazil,DA - A,40.79,30.75,53.86
+unit_year,backcast,colombia,DA - A,19.68,6.709,31.02
+unit_year,backcast,ecuador,DA - A,56.37,47.62,62.04
+unit_year,backcast,mexico,DA - A,25.65,17.71,36.39
+unit_year,backcast,us,DA - A,82.36,78.47,84.47
+unit_year,backcast,mean of countries,DA - A,44.97,40.85,49.04
+unit_year,backcast,brazil,DNA - A,18.32,9.852,28.48
+unit_year,backcast,colombia,DNA - A,-0.4016,-4.766,4.378
+unit_year,backcast,ecuador,DNA - A,41.61,28.6,54.99
+unit_year,backcast,mexico,DNA - A,36.08,23.38,48.03
+unit_year,backcast,us,DNA - A,82.25,77.73,84.55
+unit_year,backcast,mean of countries,DNA - A,35.57,31.06,39.53
+unit_year,backcast,brazil,B1A - B1,-7.594,-15.79,-0.8248
+unit_year,backcast,colombia,B1A - B1,-3.483,-9.266,-0.1072
+unit_year,backcast,ecuador,B1A - B1,5.398,1.374,8.732
+unit_year,backcast,mexico,B1A - B1,-3.338,-9.864,0.02817
+unit_year,backcast,us,B1A - B1,-0.5632,-3.776,2.939
+unit_year,backcast,mean of countries,B1A - B1,-1.916,-4.639,-0.05735
+unit_year,backcast,brazil,B1A - AT,2.491,-0.9915,6.421
+unit_year,backcast,colombia,B1A - AT,-0.5463,-2.921,2.407
+unit_year,backcast,ecuador,B1A - AT,-7.842,-12.83,-1.756
+unit_year,backcast,mexico,B1A - AT,0.6391,-7.47,6.819
+unit_year,backcast,us,B1A - AT,2.15,-2.264,5.387
+unit_year,backcast,mean of countries,B1A - AT,-0.6217,-2.753,1.56
+unit_year,backcast,brazil,B1A - B0A,-8.389,-13.45,-3.397
+unit_year,backcast,colombia,B1A - B0A,-8.729,-13.97,-4.06
+unit_year,backcast,ecuador,B1A - B0A,4.844,-0.2278,7.653
+unit_year,backcast,mexico,B1A - B0A,-2.599,-8.091,1.429
+unit_year,backcast,us,B1A - B0A,-0.1699,-1.817,1.513
+unit_year,backcast,mean of countries,B1A - B0A,-3.008,-5.128,-1.171
+unit_year,backcast,brazil,DNAT - AT,18.51,11.22,31.05
+unit_year,backcast,colombia,DNAT - AT,0.05298,-2.755,4.139
+unit_year,backcast,ecuador,DNAT - AT,43.57,29.77,57.39
+unit_year,backcast,mexico,DNAT - AT,40.75,29.26,60.15
+unit_year,backcast,us,DNAT - AT,83.61,72.35,87.33
+unit_year,backcast,mean of countries,DNAT - AT,37.3,33.23,42.98
+unit_year,backcast,brazil,DAT - AT,44.87,30.48,59.53
+unit_year,backcast,colombia,DAT - AT,10.12,5.989,20.1
+unit_year,backcast,ecuador,DAT - AT,54.05,48.04,59.93
+unit_year,backcast,mexico,DAT - AT,26.73,15.06,39.25
+unit_year,backcast,us,DAT - AT,85.55,80.61,88.17
+unit_year,backcast,mean of countries,DAT - AT,44.26,40.29,48.85
+unit_year,backcast,brazil,DNAT - DNT,-3.637,-13.1,6.271
+unit_year,backcast,colombia,DNAT - DNT,-6.65,-9.747,-3.936
+unit_year,backcast,ecuador,DNAT - DNT,-16.93,-27.13,-2.687
+unit_year,backcast,mexico,DNAT - DNT,20.01,11.79,33.03
+unit_year,backcast,us,DNAT - DNT,-2.599,-9.739,0.2966
+unit_year,backcast,mean of countries,DNAT - DNT,-1.962,-5.216,3.221
+unit_year,backcast,brazil,AT - ANT,0.274,-6.063,3.504
+unit_year,backcast,colombia,AT - ANT,-1.325,-5.445,1.702
+unit_year,backcast,ecuador,AT - ANT,11.39,4.899,16.07
+unit_year,backcast,mexico,AT - ANT,8.334,3.665,15.18
+unit_year,backcast,us,AT - ANT,2.298,0.5346,5.809
+unit_year,backcast,mean of countries,AT - ANT,4.194,1.733,5.985
+unit_year,common block,brazil,A - AN,-2.795,-5.119,-0.7604
+unit_year,common block,colombia,A - AN,-1.318,-3.421,1.667
+unit_year,common block,ecuador,A - AN,-3.157,-6.207,3.657
+unit_year,common block,mexico,A - AN,-2.386,-7.661,1.08
+unit_year,common block,us,A - AN,0.07814,-0.3466,0.6269
+unit_year,common block,mean of countries,A - AN,-1.916,-3.212,-0.06868
+unit_year,common block,brazil,DA - D,-3.195,-7.854,-0.4908
+unit_year,common block,colombia,DA - D,-4.727,-7.942,-0.09882
+unit_year,common block,ecuador,DA - D,-27.51,-39.41,-12.22
+unit_year,common block,mexico,DA - D,-20.82,-35.57,-6.727
+unit_year,common block,us,DA - D,-4.868,-23.28,-2.09
+unit_year,common block,mean of countries,DA - D,-12.22,-17.93,-8.296
+unit_year,common block,brazil,DNA - DN,-3.478,-6.538,-0.5025
+unit_year,common block,colombia,DNA - DN,-3.448,-8.066,1.71
+unit_year,common block,ecuador,DNA - DN,-30.92,-40.42,-10.73
+unit_year,common block,mexico,DNA - DN,-2.763,-10.29,4.329
+unit_year,common block,us,DNA - DN,-17.81,-34.58,-3.337
+unit_year,common block,mean of countries,DNA - DN,-11.68,-16.04,-6.032
+unit_year,common block,brazil,DA - A,5.044,1.191,7.981
+unit_year,common block,colombia,DA - A,3.462,0.04879,8.198
+unit_year,common block,ecuador,DA - A,45.94,34.51,57.34
+unit_year,common block,mexico,DA - A,14.12,8.719,23.35
+unit_year,common block,us,DA - A,86.23,68.75,89.06
+unit_year,common block,mean of countries,DA - A,30.96,26.24,33.67
+unit_year,common block,brazil,DNA - A,3.457,1.037,5.845
+unit_year,common block,colombia,DNA - A,3.738,-0.008923,8.481
+unit_year,common block,ecuador,DNA - A,38.73,26.81,56.83
+unit_year,common block,mexico,DNA - A,12.84,7.472,20.99
+unit_year,common block,us,DNA - A,72.18,54.54,86.48
+unit_year,common block,mean of countries,DNA - A,26.19,21.28,31.2
+unit_year,common block,brazil,B1A - B1,-2.673,-10.15,3.161
+unit_year,common block,colombia,B1A - B1,-7.341,-11.84,-4.496
+unit_year,common block,ecuador,B1A - B1,-1.58,-6.384,1.52
+unit_year,common block,mexico,B1A - B1,-2.47,-7.182,1.726
+unit_year,common block,us,B1A - B1,-1.985,-4.616,0.1151
+unit_year,common block,mean of countries,B1A - B1,-3.21,-5.675,-1.687
+unit_year,common block,brazil,B1A - AT,7.377,4.228,12.03
+unit_year,common block,colombia,B1A - AT,1.91,0.01971,6.247
+unit_year,common block,ecuador,B1A - AT,4.332,-1.34,9.952
+unit_year,common block,mexico,B1A - AT,4.524,0.1954,8.743
+unit_year,common block,us,B1A - AT,4.076,2.333,5.677
+unit_year,common block,mean of countries,B1A - AT,4.444,2.77,6.214
+unit_year,common block,brazil,B1A - B0A,-8.228,-15.79,-1.379
+unit_year,common block,colombia,B1A - B0A,-9.223,-17.22,-3.308
+unit_year,common block,ecuador,B1A - B0A,-0.05898,-2.842,2.164
+unit_year,common block,mexico,B1A - B0A,-7.769,-11.39,-2.56
+unit_year,common block,us,B1A - B0A,-1.067,-2.324,-0.09419
+unit_year,common block,mean of countries,B1A - B0A,-5.269,-7.635,-3.034
+unit_year,common block,brazil,DNAT - AT,4.641,2.171,6.828
+unit_year,common block,colombia,DNAT - AT,2.773,1.343,5.531
+unit_year,common block,ecuador,DNAT - AT,53.31,26.77,65.43
+unit_year,common block,mexico,DNAT - AT,11.86,7.573,19.72
+unit_year,common block,us,DNAT - AT,68.61,52.96,86.43
+unit_year,common block,mean of countries,DNAT - AT,28.24,21.65,32.97
+unit_year,common block,brazil,DAT - AT,2.087,0.755,4.265
+unit_year,common block,colombia,DAT - AT,2.722,1.27,5.527
+unit_year,common block,ecuador,DAT - AT,58.22,41.48,68.67
+unit_year,common block,mexico,DAT - AT,12.2,8.072,21.83
+unit_year,common block,us,DAT - AT,88.01,83.96,90.88
+unit_year,common block,mean of countries,DAT - AT,32.65,29.38,35.61
+unit_year,common block,brazil,DNAT - DNT,-2.458,-5.023,-0.4785
+unit_year,common block,colombia,DNAT - DNT,-3.824,-8.618,-0.9873
+unit_year,common block,ecuador,DNAT - DNT,-4.029,-26.89,12.63
+unit_year,common block,mexico,DNAT - DNT,-4.825,-10.3,1.627
+unit_year,common block,us,DNAT - DNT,-20.67,-32.79,-3.308
+unit_year,common block,mean of countries,DNAT - DNT,-7.161,-12.25,-2.115
+unit_year,common block,brazil,AT - ANT,-0.9077,-2.77,0.4713
+unit_year,common block,colombia,AT - ANT,-1.339,-2.948,0.424
+unit_year,common block,ecuador,AT - ANT,2.089,-4.176,6.888
+unit_year,common block,mexico,AT - ANT,-1.492,-6.494,1.542
+unit_year,common block,us,AT - ANT,-0.02362,-0.6377,0.4636
+unit_year,common block,mean of countries,AT - ANT,-0.3347,-2.088,0.8169
+unit_year,forward,ecuador,A - AN,2.229,-1.844,4.799
+unit_year,forward,ecuador,DA - D,-17.36,-30.57,15.23
+unit_year,forward,ecuador,DNA - DN,-4.391,-32.35,-1.539
+unit_year,forward,ecuador,DA - A,25.89,1.196,57.95
+unit_year,forward,ecuador,DNA - A,45.2,9.659,57.95
+unit_year,forward,ecuador,B1A - B1,-11.73,-21.81,0.4332
+unit_year,forward,ecuador,B1A - AT,-8.843,-30.53,10.24
+unit_year,forward,ecuador,B1A - B0A,-4.57,-6.538,7.035
+unit_year,forward,ecuador,DNAT - AT,48.78,14.95,62.34
+unit_year,forward,ecuador,DAT - AT,2.285,-19.4,39.43
+unit_year,forward,ecuador,DNAT - DNT,2.94,-4.762,31.85
+unit_year,forward,ecuador,AT - ANT,-10.72,-17.66,1.126
+unit_year,interior,brazil,A - AN,-0.9887,-1.749,-0.2515
+unit_year,interior,colombia,A - AN,-4.625,-6.932,-2.335
+unit_year,interior,ecuador,A - AN,2.868,-0.2215,5.442
+unit_year,interior,mexico,A - AN,-1.717,-4.222,0.6891
+unit_year,interior,us,A - AN,-0.1373,-0.4856,0.1706
+unit_year,interior,mean of countries,A - AN,-0.9199,-1.889,-0.0703
+unit_year,interior,brazil,DA - D,-7.525,-10.86,-4.559
+unit_year,interior,colombia,DA - D,-1.911,-4.623,0.2921
+unit_year,interior,ecuador,DA - D,-19.22,-29.82,-4.226
+unit_year,interior,mexico,DA - D,-15.55,-21.9,-7.67
+unit_year,interior,us,DA - D,-6.342,-16.49,-1.694
+unit_year,interior,mean of countries,DA - D,-10.11,-13.15,-6.393
+unit_year,interior,brazil,DNA - DN,-6.176,-9.527,-3.824
+unit_year,interior,colombia,DNA - DN,-2.302,-4.495,0.2087
+unit_year,interior,ecuador,DNA - DN,-15.14,-27.2,-2.698
+unit_year,interior,mexico,DNA - DN,-11.13,-16.87,-4.126
+unit_year,interior,us,DNA - DN,-14.26,-24.23,-4.946
+unit_year,interior,mean of countries,DNA - DN,-9.803,-13.03,-6.137
+unit_year,interior,brazil,DA - A,10.14,7.874,13.52
+unit_year,interior,colombia,DA - A,2.008,0.2088,3.894
+unit_year,interior,ecuador,DA - A,39.07,27.91,55.26
+unit_year,interior,mexico,DA - A,20,15.71,30.16
+unit_year,interior,us,DA - A,84.88,75.4,88.97
+unit_year,interior,mean of countries,DA - A,31.22,28.27,35.22
+unit_year,interior,brazil,DNA - A,7.966,5.942,11.3
+unit_year,interior,colombia,DNA - A,1.042,0.2918,3.118
+unit_year,interior,ecuador,DNA - A,41.41,26.59,56.19
+unit_year,interior,mexico,DNA - A,18.52,14.41,28.01
+unit_year,interior,us,DNA - A,75.67,62.92,84.91
+unit_year,interior,mean of countries,DNA - A,28.92,25.37,33.03
+unit_year,interior,brazil,B1A - B1,-5.075,-8.238,-2.21
+unit_year,interior,colombia,B1A - B1,-1.372,-2.733,-0.5591
+unit_year,interior,ecuador,B1A - B1,1.345,-1.625,4.09
+unit_year,interior,mexico,B1A - B1,-2.683,-4.835,0.01243
+unit_year,interior,us,B1A - B1,-0.8249,-2.253,1.022
+unit_year,interior,mean of countries,B1A - B1,-1.722,-2.756,-0.7506
+unit_year,interior,brazil,B1A - AT,4.809,3.203,7.192
+unit_year,interior,colombia,B1A - AT,-0.9969,-2.328,0.3582
+unit_year,interior,ecuador,B1A - AT,-1.082,-5.121,3.879
+unit_year,interior,mexico,B1A - AT,4.737,2.296,7.707
+unit_year,interior,us,B1A - AT,3.919,2.842,5.659
+unit_year,interior,mean of countries,B1A - AT,2.277,1.304,3.686
+unit_year,interior,brazil,B1A - B0A,-7.368,-10.25,-4.35
+unit_year,interior,colombia,B1A - B0A,-5.182,-7.351,-2.879
+unit_year,interior,ecuador,B1A - B0A,0.2857,-1.802,1.618
+unit_year,interior,mexico,B1A - B0A,-4.798,-9.02,-2.064
+unit_year,interior,us,B1A - B0A,-0.6001,-1.514,0.4279
+unit_year,interior,mean of countries,B1A - B0A,-3.532,-4.773,-2.55
+unit_year,interior,brazil,DNAT - AT,8.24,6.165,11.23
+unit_year,interior,colombia,DNAT - AT,2.382,0.5966,4.542
+unit_year,interior,ecuador,DNAT - AT,37.19,23.09,59.63
+unit_year,interior,mexico,DNAT - AT,18.79,14.31,28.04
+unit_year,interior,us,DNAT - AT,70.69,58.77,81.94
+unit_year,interior,mean of countries,DNAT - AT,27.46,23.74,32.92
+unit_year,interior,brazil,DAT - AT,7.003,5.098,9.21
+unit_year,interior,colombia,DAT - AT,0.8883,-0.09849,3.15
+unit_year,interior,ecuador,DAT - AT,31.75,18.48,51.61
+unit_year,interior,mexico,DAT - AT,21.1,15.7,29.67
+unit_year,interior,us,DAT - AT,69.82,56.1,80.86
+unit_year,interior,mean of countries,DAT - AT,26.11,22.43,31.16
+unit_year,interior,brazil,DNAT - DNT,-5.36,-8.848,-2.856
+unit_year,interior,colombia,DNAT - DNT,-1.175,-3.33,0.7321
+unit_year,interior,ecuador,DNAT - DNT,-17.99,-29.96,-2.2
+unit_year,interior,mexico,DNAT - DNT,-9.419,-17.28,-2.146
+unit_year,interior,us,DNAT - DNT,-19.23,-25.02,-7.329
+unit_year,interior,mean of countries,DNAT - DNT,-10.63,-13.45,-6.203
+unit_year,interior,brazil,AT - ANT,-0.8047,-1.836,0.04083
+unit_year,interior,colombia,AT - ANT,-1.571,-4.014,0.8296
+unit_year,interior,ecuador,AT - ANT,2.235,-2.286,5.824
+unit_year,interior,mexico,AT - ANT,-0.5366,-2.334,1.278
+unit_year,interior,us,AT - ANT,-0.1434,-0.4377,0.153
+unit_year,interior,mean of countries,AT - ANT,-0.164,-1.283,0.7996
