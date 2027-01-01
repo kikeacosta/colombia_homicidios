@@ -1,0 +1,673 @@
+country,ages,unit,unit_label,m,error,share,cells
+brazil,15-44,11,Rondônia,N,10.393,27.477,47
+brazil,15-44,12,Acre,N,11.609,22.883,47
+brazil,15-44,13,Amazonas,N,10.55,24.815,47
+brazil,15-44,14,Roraima,N,14.092,27.564,47
+brazil,15-44,15,Pará,N,9.6492,26.121,47
+brazil,15-44,16,Amapá,N,13.471,29.693,47
+brazil,15-44,21,Maranhão,N,11.702,18.253,47
+brazil,15-44,22,Piauí,N,8.8654,13.173,47
+brazil,15-44,23,Ceará,N,9.8331,25.652,47
+brazil,15-44,24,Rio Grande do Norte,N,8.657,27.394,47
+brazil,15-44,25,Paraíba,N,8.5687,21.039,47
+brazil,15-44,26,Pernambuco,N,7.9222,32.585,47
+brazil,15-44,27,Alagoas,N,10.291,28.95,47
+brazil,15-44,28,Sergipe,N,16.561,28.5,47
+brazil,15-44,29,Bahia,N,10.562,23.424,47
+brazil,15-44,31,Minas Gerais,N,13.361,15.828,47
+brazil,15-44,32,Espírito Santo,N,7.7214,29.406,47
+brazil,15-44,33,Rio de Janeiro,N,7.4645,33.768,47
+brazil,15-44,35,São Paulo,N,5.3213,22.048,47
+brazil,15-44,41,Paraná,N,5.7875,19.692,47
+brazil,15-44,42,Santa Catarina,N,9.9354,12.11,47
+brazil,15-44,43,Rio Grande do Sul,N,7.1146,19.754,47
+brazil,15-44,50,Mato Grosso do Sul,N,7.8825,23.296,47
+brazil,15-44,51,Mato Grosso,N,17.828,21.796,47
+brazil,15-44,52,Goiás + Tocantins,N,7.1715,24.012,47
+brazil,15-44,53,Distrito Federal,N,9.1258,24.281,47
+brazil,15-44,11,Rondônia,S,5.9874,27.477,47
+brazil,15-44,12,Acre,S,11.949,22.883,47
+brazil,15-44,13,Amazonas,S,8.7295,24.815,47
+brazil,15-44,14,Roraima,S,12.882,27.564,47
+brazil,15-44,15,Pará,S,5.9546,26.121,47
+brazil,15-44,16,Amapá,S,11.746,29.693,47
+brazil,15-44,21,Maranhão,S,13.257,18.253,47
+brazil,15-44,22,Piauí,S,8.3017,13.173,47
+brazil,15-44,23,Ceará,S,6.6352,25.652,47
+brazil,15-44,24,Rio Grande do Norte,S,5.1314,27.394,47
+brazil,15-44,25,Paraíba,S,8.8035,21.039,47
+brazil,15-44,26,Pernambuco,S,5.1412,32.585,47
+brazil,15-44,27,Alagoas,S,7.7141,28.95,47
+brazil,15-44,28,Sergipe,S,15.689,28.5,47
+brazil,15-44,29,Bahia,S,8.507,23.424,47
+brazil,15-44,31,Minas Gerais,S,8.3203,15.828,47
+brazil,15-44,32,Espírito Santo,S,7.163,29.406,47
+brazil,15-44,33,Rio de Janeiro,S,3.289,33.768,47
+brazil,15-44,35,São Paulo,S,4.831,22.048,47
+brazil,15-44,41,Paraná,S,5.1727,19.692,47
+brazil,15-44,42,Santa Catarina,S,12.005,12.11,47
+brazil,15-44,43,Rio Grande do Sul,S,7.5219,19.754,47
+brazil,15-44,50,Mato Grosso do Sul,S,9.4949,23.296,47
+brazil,15-44,51,Mato Grosso,S,14.774,21.796,47
+brazil,15-44,52,Goiás + Tocantins,S,10.012,24.012,47
+brazil,15-44,53,Distrito Federal,S,7.8062,24.281,47
+brazil,all,11,Rondônia,N,8.7162,9.0329,47
+brazil,all,12,Acre,N,13.991,6.0907,47
+brazil,all,13,Amazonas,N,12.434,6.1911,47
+brazil,all,14,Roraima,N,25.138,10.377,47
+brazil,all,15,Pará,N,12.55,6.798,47
+brazil,all,16,Amapá,N,17.544,8.4227,47
+brazil,all,21,Maranhão,N,9.3224,4.7254,47
+brazil,all,22,Piauí,N,15.104,2.845,47
+brazil,all,23,Ceará,N,9.0527,5.3186,47
+brazil,all,24,Rio Grande do Norte,N,16.142,5.344,47
+brazil,all,25,Paraíba,N,10.46,3.4457,47
+brazil,all,26,Pernambuco,N,10.699,6.7247,47
+brazil,all,27,Alagoas,N,16.44,6.146,47
+brazil,all,28,Sergipe,N,18.618,6.5097,47
+brazil,all,29,Bahia,N,12.571,5.1288,47
+brazil,all,31,Minas Gerais,N,15.142,3.5312,47
+brazil,all,32,Espírito Santo,N,11.821,7.1711,47
+brazil,all,33,Rio de Janeiro,N,11.148,7.8642,47
+brazil,all,35,São Paulo,N,8.1437,4.7658,47
+brazil,all,41,Paraná,N,8,4.1527,47
+brazil,all,42,Santa Catarina,N,13.471,2.5929,47
+brazil,all,43,Rio Grande do Sul,N,6.6777,3.6382,47
+brazil,all,50,Mato Grosso do Sul,N,6.2904,6.0951,47
+brazil,all,51,Mato Grosso,N,19.314,7.0063,47
+brazil,all,52,Goiás + Tocantins,N,10.654,6.4424,47
+brazil,all,53,Distrito Federal,N,10.495,6.9148,47
+brazil,all,11,Rondônia,S,13.308,9.0329,47
+brazil,all,12,Acre,S,20.95,6.0907,47
+brazil,all,13,Amazonas,S,10.708,6.1911,47
+brazil,all,14,Roraima,S,19.489,10.377,47
+brazil,all,15,Pará,S,9.2846,6.798,47
+brazil,all,16,Amapá,S,15.128,8.4227,47
+brazil,all,21,Maranhão,S,15.763,4.7254,47
+brazil,all,22,Piauí,S,14.041,2.845,47
+brazil,all,23,Ceará,S,7.8938,5.3186,47
+brazil,all,24,Rio Grande do Norte,S,17.311,5.344,47
+brazil,all,25,Paraíba,S,15.46,3.4457,47
+brazil,all,26,Pernambuco,S,10.599,6.7247,47
+brazil,all,27,Alagoas,S,9.504,6.146,47
+brazil,all,28,Sergipe,S,16.78,6.5097,47
+brazil,all,29,Bahia,S,12.285,5.1288,47
+brazil,all,31,Minas Gerais,S,7.6141,3.5312,47
+brazil,all,32,Espírito Santo,S,9.6159,7.1711,47
+brazil,all,33,Rio de Janeiro,S,4.798,7.8642,47
+brazil,all,35,São Paulo,S,8.7994,4.7658,47
+brazil,all,41,Paraná,S,9.4575,4.1527,47
+brazil,all,42,Santa Catarina,S,11.578,2.5929,47
+brazil,all,43,Rio Grande do Sul,S,7.9475,3.6382,47
+brazil,all,50,Mato Grosso do Sul,S,11.381,6.0951,47
+brazil,all,51,Mato Grosso,S,18.562,7.0063,47
+brazil,all,52,Goiás + Tocantins,S,15.133,6.4424,47
+brazil,all,53,Distrito Federal,S,10.811,6.9148,47
+colombia,all,antioquia,Antioquia,N,35.095,22.642,41
+colombia,all,atlantico,Atlántico,N,14.631,6.7387,41
+colombia,all,bolivar,Bolívar + Córdoba + Sucre,N,16.466,7.4258,41
+colombia,all,boyaca,Boyacá,N,20.087,7.0906,41
+colombia,all,caldas,Caldas + Quindío + Risaralda,N,22.026,13.8,39
+colombia,all,cauca,Cauca,N,13.054,13.531,41
+colombia,all,cundinamarca,Cundinamarca + Bogotá,N,21.365,9.4761,41
+colombia,all,huila,Huila,N,19.772,9.1789,41
+colombia,all,magdalena,Magdalena + Cesar,N,19.29,15.354,41
+colombia,all,narino,Nariño,N,21.275,7.6305,40
+colombia,all,norte_de_santander,Norte de Santander,N,32.675,13.776,40
+colombia,all,santander,Santander,N,24.394,9.2821,40
+colombia,all,territorios,Territorios,N,15.322,21.063,41
+colombia,all,tolima,Tolima,N,31.426,8.3925,41
+colombia,all,valle_del_cauca,Valle del Cauca,N,26.692,15.759,41
+colombia,all,antioquia,Antioquia,S,5.1583,22.642,41
+colombia,all,atlantico,Atlántico,S,14.835,6.7387,41
+colombia,all,bolivar,Bolívar + Córdoba + Sucre,S,15.886,7.4258,41
+colombia,all,boyaca,Boyacá,S,15.587,7.0906,41
+colombia,all,caldas,Caldas + Quindío + Risaralda,S,7.9451,13.8,39
+colombia,all,cauca,Cauca,S,11.899,13.531,41
+colombia,all,cundinamarca,Cundinamarca + Bogotá,S,9.0966,9.4761,41
+colombia,all,huila,Huila,S,11.98,9.1789,41
+colombia,all,magdalena,Magdalena + Cesar,S,8.3782,15.354,41
+colombia,all,narino,Nariño,S,16.491,7.6305,40
+colombia,all,norte_de_santander,Norte de Santander,S,10.818,13.776,40
+colombia,all,santander,Santander,S,10.35,9.2821,40
+colombia,all,territorios,Territorios,S,6.7465,21.063,41
+colombia,all,tolima,Tolima,S,24.388,8.3925,41
+colombia,all,valle_del_cauca,Valle del Cauca,S,7.2891,15.759,41
+ecuador,15-44,01,Azuay,N,38.484,7.4956,35
+ecuador,15-44,02,Bolívar,N,16.131,12.865,35
+ecuador,15-44,03,Cañar,N,40.07,8.9816,35
+ecuador,15-44,04,Carchi,N,28.711,10.442,35
+ecuador,15-44,05,Cotopaxi,N,15.436,9.5351,35
+ecuador,15-44,06,Chimborazo,N,29.117,6.5302,35
+ecuador,15-44,07,El Oro,N,28.078,25.293,35
+ecuador,15-44,08,Esmeraldas,N,34.651,29.367,35
+ecuador,15-44,09,Guayas + Santa Elena,N,15.135,25.002,35
+ecuador,15-44,10,Imbabura,N,28.889,7.8679,35
+ecuador,15-44,11,Loja,N,31.79,6.5377,35
+ecuador,15-44,12,Los Ríos,N,16.115,27.501,35
+ecuador,15-44,13,Manabí,N,29.408,22.458,35
+ecuador,15-44,14,Morona Santiago,N,40.462,7.9643,34
+ecuador,15-44,15,Napo + Orellana,N,22.223,12.347,35
+ecuador,15-44,16,Pastaza,N,28.285,12.048,33
+ecuador,15-44,17,Pichincha + Santo Domingo,N,19.358,14.963,35
+ecuador,15-44,18,Tungurahua,N,20.579,10.001,35
+ecuador,15-44,19,Zamora Chinchipe,N,45.337,7.245,34
+ecuador,15-44,20,Galápagos,N,27.83,13.725,12
+ecuador,15-44,21,Sucumbíos,N,17.339,28.067,35
+ecuador,15-44,01,Azuay,S,41.2,7.4956,35
+ecuador,15-44,02,Bolívar,S,36.4,12.865,35
+ecuador,15-44,03,Cañar,S,44.3,8.9816,35
+ecuador,15-44,04,Carchi,S,35.238,10.442,35
+ecuador,15-44,05,Cotopaxi,S,15.298,9.5351,35
+ecuador,15-44,06,Chimborazo,S,32.85,6.5302,35
+ecuador,15-44,07,El Oro,S,23.903,25.293,35
+ecuador,15-44,08,Esmeraldas,S,21.112,29.367,35
+ecuador,15-44,09,Guayas + Santa Elena,S,12.482,25.002,35
+ecuador,15-44,10,Imbabura,S,24.376,7.8679,35
+ecuador,15-44,11,Loja,S,33.467,6.5377,35
+ecuador,15-44,12,Los Ríos,S,32.168,27.501,35
+ecuador,15-44,13,Manabí,S,27.202,22.458,35
+ecuador,15-44,14,Morona Santiago,S,57.964,7.9643,34
+ecuador,15-44,15,Napo + Orellana,S,23.886,12.347,35
+ecuador,15-44,16,Pastaza,S,32.747,12.048,33
+ecuador,15-44,17,Pichincha + Santo Domingo,S,21.502,14.963,35
+ecuador,15-44,18,Tungurahua,S,23.147,10.001,35
+ecuador,15-44,19,Zamora Chinchipe,S,41.753,7.245,34
+ecuador,15-44,20,Galápagos,S,34.89,13.725,12
+ecuador,15-44,21,Sucumbíos,S,24.598,28.067,35
+ecuador,all,01,Azuay,N,48.235,1.8492,35
+ecuador,all,02,Bolívar,N,24.265,3.2139,35
+ecuador,all,03,Cañar,N,27.531,2.3791,35
+ecuador,all,04,Carchi,N,24.642,2.213,35
+ecuador,all,05,Cotopaxi,N,20.136,2.4427,35
+ecuador,all,06,Chimborazo,N,25.325,1.715,35
+ecuador,all,07,El Oro,N,28.862,6.9301,35
+ecuador,all,08,Esmeraldas,N,35.951,9.8089,35
+ecuador,all,09,Guayas + Santa Elena,N,16.8,6.2168,35
+ecuador,all,10,Imbabura,N,30.821,1.5956,35
+ecuador,all,11,Loja,N,33.572,1.5664,35
+ecuador,all,12,Los Ríos,N,16.264,8.2408,35
+ecuador,all,13,Manabí,N,30.966,5.6038,35
+ecuador,all,14,Morona Santiago,N,41.916,2.7697,35
+ecuador,all,15,Napo + Orellana,N,27.45,4.4821,35
+ecuador,all,16,Pastaza,N,29.91,3.933,35
+ecuador,all,17,Pichincha + Santo Domingo,N,14.923,3.3605,35
+ecuador,all,18,Tungurahua,N,23.285,2.2554,35
+ecuador,all,19,Zamora Chinchipe,N,43.628,2.4665,35
+ecuador,all,20,Galápagos,N,43.618,3.4234,14
+ecuador,all,21,Sucumbíos,N,13.725,11.855,35
+ecuador,all,01,Azuay,S,51.945,1.8492,35
+ecuador,all,02,Bolívar,S,25.045,3.2139,35
+ecuador,all,03,Cañar,S,65.459,2.3791,35
+ecuador,all,04,Carchi,S,25.533,2.213,35
+ecuador,all,05,Cotopaxi,S,33.266,2.4427,35
+ecuador,all,06,Chimborazo,S,25.953,1.715,35
+ecuador,all,07,El Oro,S,35.174,6.9301,35
+ecuador,all,08,Esmeraldas,S,34.52,9.8089,35
+ecuador,all,09,Guayas + Santa Elena,S,12.52,6.2168,35
+ecuador,all,10,Imbabura,S,32.5,1.5956,35
+ecuador,all,11,Loja,S,31.87,1.5664,35
+ecuador,all,12,Los Ríos,S,16.264,8.2408,35
+ecuador,all,13,Manabí,S,31.492,5.6038,35
+ecuador,all,14,Morona Santiago,S,60.684,2.7697,35
+ecuador,all,15,Napo + Orellana,S,29.805,4.4821,35
+ecuador,all,16,Pastaza,S,37.433,3.933,35
+ecuador,all,17,Pichincha + Santo Domingo,S,24.243,3.3605,35
+ecuador,all,18,Tungurahua,S,19.977,2.2554,35
+ecuador,all,19,Zamora Chinchipe,S,47.334,2.4665,35
+ecuador,all,20,Galápagos,S,40.44,3.4234,14
+ecuador,all,21,Sucumbíos,S,27.629,11.855,35
+mexico,15-44,01,Aguascalientes,N,27.35,5.2974,38
+mexico,15-44,02,Baja California,N,15.2,19.709,38
+mexico,15-44,03,Baja California Sur,N,24.766,13.34,38
+mexico,15-44,04,Campeche,N,15.803,10.371,38
+mexico,15-44,05,Coahuila,N,19.617,13.144,38
+mexico,15-44,06,Colima,N,29.446,21.694,38
+mexico,15-44,07,Chiapas,N,31.709,9.9173,38
+mexico,15-44,08,Chihuahua,N,14.465,29.092,38
+mexico,15-44,09,Ciudad de México,N,10.36,16.666,38
+mexico,15-44,10,Durango,N,23.027,23.715,38
+mexico,15-44,11,Guanajuato,N,12.41,12.484,38
+mexico,15-44,12,Guerrero,N,9.9711,34.873,38
+mexico,15-44,13,Hidalgo,N,18.039,8.6118,38
+mexico,15-44,14,Jalisco,N,14.694,13.944,38
+mexico,15-44,15,México,N,6.9372,18.887,38
+mexico,15-44,16,Michoacán,N,11.601,24.675,38
+mexico,15-44,17,Morelos,N,21.277,23.179,38
+mexico,15-44,18,Nayarit,N,25.679,20.332,38
+mexico,15-44,19,Nuevo León,N,36.599,11.377,38
+mexico,15-44,20,Oaxaca,N,13.243,19.376,38
+mexico,15-44,21,Puebla,N,10.301,9.6888,38
+mexico,15-44,22,Querétaro,N,31.716,8.444,38
+mexico,15-44,23,Quintana Roo,N,15.818,14.471,38
+mexico,15-44,24,San Luis Potosí,N,19.38,12.847,38
+mexico,15-44,25,Sinaloa,N,10.038,30.882,38
+mexico,15-44,26,Sonora,N,14.306,16.209,38
+mexico,15-44,27,Tabasco,N,29.061,11.771,38
+mexico,15-44,28,Tamaulipas,N,14.669,18.874,38
+mexico,15-44,29,Tlaxcala,N,19.626,8.2729,38
+mexico,15-44,30,Veracruz,N,11.884,12.949,38
+mexico,15-44,31,Yucatán,N,13.455,3.5478,38
+mexico,15-44,32,Zacatecas,N,18.837,14.885,38
+mexico,15-44,01,Aguascalientes,S,24.17,5.2974,38
+mexico,15-44,02,Baja California,S,28.62,19.709,38
+mexico,15-44,03,Baja California Sur,S,20.837,13.34,38
+mexico,15-44,04,Campeche,S,17.514,10.371,38
+mexico,15-44,05,Coahuila,S,21.319,13.144,38
+mexico,15-44,06,Colima,S,20.063,21.694,38
+mexico,15-44,07,Chiapas,S,28.481,9.9173,38
+mexico,15-44,08,Chihuahua,S,11.821,29.092,38
+mexico,15-44,09,Ciudad de México,S,14.407,16.666,38
+mexico,15-44,10,Durango,S,28.799,23.715,38
+mexico,15-44,11,Guanajuato,S,17.427,12.484,38
+mexico,15-44,12,Guerrero,S,8.9373,34.873,38
+mexico,15-44,13,Hidalgo,S,8.9628,8.6118,38
+mexico,15-44,14,Jalisco,S,8.4599,13.944,38
+mexico,15-44,15,México,S,6.3441,18.887,38
+mexico,15-44,16,Michoacán,S,9.0371,24.675,38
+mexico,15-44,17,Morelos,S,16.527,23.179,38
+mexico,15-44,18,Nayarit,S,16.674,20.332,38
+mexico,15-44,19,Nuevo León,S,15.809,11.377,38
+mexico,15-44,20,Oaxaca,S,18.159,19.376,38
+mexico,15-44,21,Puebla,S,14.319,9.6888,38
+mexico,15-44,22,Querétaro,S,29.86,8.444,38
+mexico,15-44,23,Quintana Roo,S,17.03,14.471,38
+mexico,15-44,24,San Luis Potosí,S,25.607,12.847,38
+mexico,15-44,25,Sinaloa,S,8.1436,30.882,38
+mexico,15-44,26,Sonora,S,15.501,16.209,38
+mexico,15-44,27,Tabasco,S,23.95,11.771,38
+mexico,15-44,28,Tamaulipas,S,12.015,18.874,38
+mexico,15-44,29,Tlaxcala,S,23.107,8.2729,38
+mexico,15-44,30,Veracruz,S,12.776,12.949,38
+mexico,15-44,31,Yucatán,S,22.583,3.5478,38
+mexico,15-44,32,Zacatecas,S,27.487,14.885,38
+mexico,all,01,Aguascalientes,N,27.726,1.0738,38
+mexico,all,02,Baja California,N,17.759,5.6582,38
+mexico,all,03,Baja California Sur,N,21.067,3.2276,38
+mexico,all,04,Campeche,N,23.339,2.4851,38
+mexico,all,05,Coahuila,N,26.143,2.3009,38
+mexico,all,06,Colima,N,25.197,5.0658,38
+mexico,all,07,Chiapas,N,37.394,2.9928,38
+mexico,all,08,Chihuahua,N,17.039,7.3565,38
+mexico,all,09,Ciudad de México,N,13.519,3.1924,38
+mexico,all,10,Durango,N,34.528,5.0895,38
+mexico,all,11,Guanajuato,N,14.543,2.4654,38
+mexico,all,12,Guerrero,N,12.524,10.497,38
+mexico,all,13,Hidalgo,N,21.236,1.9913,38
+mexico,all,14,Jalisco,N,15.403,2.9581,38
+mexico,all,15,México,N,9.8652,4.7972,38
+mexico,all,16,Michoacán,N,13.289,5.7118,38
+mexico,all,17,Morelos,N,25.443,5.2452,38
+mexico,all,18,Nayarit,N,32.556,4.427,38
+mexico,all,19,Nuevo León,N,28.441,2.0422,38
+mexico,all,20,Oaxaca,N,14.036,4.7737,38
+mexico,all,21,Puebla,N,11.632,2.1557,38
+mexico,all,22,Querétaro,N,30.923,2.045,38
+mexico,all,23,Quintana Roo,N,14.85,4.9396,38
+mexico,all,24,San Luis Potosí,N,18.38,2.5127,38
+mexico,all,25,Sinaloa,N,18.995,6.9804,38
+mexico,all,26,Sonora,N,14.758,3.2068,38
+mexico,all,27,Tabasco,N,24.81,3.2996,38
+mexico,all,28,Tamaulipas,N,15.306,4.009,38
+mexico,all,29,Tlaxcala,N,15.877,1.9419,38
+mexico,all,30,Veracruz,N,12.476,3.0498,38
+mexico,all,31,Yucatán,N,15.756,0.72216,38
+mexico,all,32,Zacatecas,N,24.986,2.8263,38
+mexico,all,01,Aguascalientes,S,24.973,1.0738,38
+mexico,all,02,Baja California,S,19.84,5.6582,38
+mexico,all,03,Baja California Sur,S,21.333,3.2276,38
+mexico,all,04,Campeche,S,13.721,2.4851,38
+mexico,all,05,Coahuila,S,56.32,2.3009,38
+mexico,all,06,Colima,S,34.705,5.0658,38
+mexico,all,07,Chiapas,S,47.945,2.9928,38
+mexico,all,08,Chihuahua,S,11.81,7.3565,38
+mexico,all,09,Ciudad de México,S,15.784,3.1924,38
+mexico,all,10,Durango,S,40.362,5.0895,38
+mexico,all,11,Guanajuato,S,7.3961,2.4654,38
+mexico,all,12,Guerrero,S,6.3187,10.497,38
+mexico,all,13,Hidalgo,S,19.659,1.9913,38
+mexico,all,14,Jalisco,S,9.3348,2.9581,38
+mexico,all,15,México,S,8.6595,4.7972,38
+mexico,all,16,Michoacán,S,17.85,5.7118,38
+mexico,all,17,Morelos,S,11.724,5.2452,38
+mexico,all,18,Nayarit,S,27.788,4.427,38
+mexico,all,19,Nuevo León,S,21.608,2.0422,38
+mexico,all,20,Oaxaca,S,16.797,4.7737,38
+mexico,all,21,Puebla,S,18.865,2.1557,38
+mexico,all,22,Querétaro,S,21.743,2.045,38
+mexico,all,23,Quintana Roo,S,15.99,4.9396,38
+mexico,all,24,San Luis Potosí,S,37.004,2.5127,38
+mexico,all,25,Sinaloa,S,14.41,6.9804,38
+mexico,all,26,Sonora,S,24.712,3.2068,38
+mexico,all,27,Tabasco,S,17.846,3.2996,38
+mexico,all,28,Tamaulipas,S,21.45,4.009,38
+mexico,all,29,Tlaxcala,S,28.536,1.9419,38
+mexico,all,30,Veracruz,S,38.16,3.0498,38
+mexico,all,31,Yucatán,S,12.22,0.72216,38
+mexico,all,32,Zacatecas,S,23.416,2.8263,38
+us,15-44,AK,Alaska,N,28.559,6.0161,39
+us,15-44,AL,Alabama,N,7.397,10.521,39
+us,15-44,AR,Arkansas,N,9.1395,9.0037,39
+us,15-44,AZ,Arizona,N,9.1543,9.0137,39
+us,15-44,CA,California,N,8.3936,11.258,39
+us,15-44,CO,Colorado,N,8.6721,6.1775,39
+us,15-44,CT,Connecticut,N,17.049,6.1264,39
+us,15-44,DC,District of Columbia,N,10.047,20.559,39
+us,15-44,DE,Delaware,N,21.476,6.838,39
+us,15-44,FL,Florida,N,8.475,10.411,39
+us,15-44,GA,Georgia,N,8.6397,10.877,39
+us,15-44,IA,Iowa,N,15.114,2.8908,39
+us,15-44,ID,Idaho,N,23.971,3.598,39
+us,15-44,IL,Illinois,N,6.8571,11.281,39
+us,15-44,IN,Indiana,N,12.881,7.5408,39
+us,15-44,KS,Kansas,N,17.277,6.627,39
+us,15-44,KY,Kentucky,N,8.9221,6.8298,39
+us,15-44,LA,Louisiana,N,7.5995,13.516,39
+us,15-44,MA,Massachusetts,N,12.404,5.1058,39
+us,15-44,MD,Maryland,N,5.7952,11.594,39
+us,15-44,MI,Michigan,N,8.3233,11.299,39
+us,15-44,MN,Minnesota,N,8.9843,3.9627,39
+us,15-44,MO,Missouri,N,11.155,10.149,39
+us,15-44,MS,Mississippi,N,9.2576,10.797,39
+us,15-44,MT,Montana,N,14.4,4.1329,39
+us,15-44,NC,North Carolina,N,7.1128,9.7268,39
+us,15-44,NE,Nebraska,N,11.813,4.8544,39
+us,15-44,NJ,New Jersey,N,9.7626,6.5448,39
+us,15-44,NM,New Mexico,N,9.3481,8.5,39
+us,15-44,NV,Nevada,N,11.821,8.9234000000000009,39
+us,15-44,NY,New York,N,13.359,10.104,39
+us,15-44,OH,Ohio,N,11.532,7.2015,39
+us,15-44,OK,Oklahoma,N,7.1771,7.8692,39
+us,15-44,OR,Oregon,N,13,4.9005,39
+us,15-44,PA,Pennsylvania,N,8.3925,7.4163,39
+us,15-44,RI,Rhode Island,N,16.268,5.2765,39
+us,15-44,SC,South Carolina,N,8.2913,9.2934,39
+us,15-44,TN,Tennessee,N,6.4366,9.5816,39
+us,15-44,TX,Texas,N,9.4807,11.597,39
+us,15-44,UT,Utah,N,13.343,3.6961,39
+us,15-44,VA,Virginia,N,4.9813,8.9439,39
+us,15-44,WA,Washington,N,10.047,5.6527,39
+us,15-44,WI,Wisconsin,N,13.45,5.0021,39
+us,15-44,WV,West Virginia,N,11.689,5.3474,39
+us,15-44,AK,Alaska,S,29.819,6.0161,39
+us,15-44,AL,Alabama,S,6.797,10.521,39
+us,15-44,AR,Arkansas,S,8.9167,9.0037,39
+us,15-44,AZ,Arizona,S,9.5807,9.0137,39
+us,15-44,CA,California,S,7.8519,11.258,39
+us,15-44,CO,Colorado,S,7.5865,6.1775,39
+us,15-44,CT,Connecticut,S,16.845,6.1264,39
+us,15-44,DC,District of Columbia,S,15.57,20.559,39
+us,15-44,DE,Delaware,S,21.621,6.838,39
+us,15-44,FL,Florida,S,8.9636,10.411,39
+us,15-44,GA,Georgia,S,8.8805,10.877,39
+us,15-44,IA,Iowa,S,23,2.8908,39
+us,15-44,ID,Idaho,S,24.4,3.598,39
+us,15-44,IL,Illinois,S,4.3798,11.281,39
+us,15-44,IN,Indiana,S,13.406,7.5408,39
+us,15-44,KS,Kansas,S,16.288,6.627,39
+us,15-44,KY,Kentucky,S,8.2597,6.8298,39
+us,15-44,LA,Louisiana,S,7.7759,13.516,39
+us,15-44,MA,Massachusetts,S,13.058,5.1058,39
+us,15-44,MD,Maryland,S,6.3575,11.594,39
+us,15-44,MI,Michigan,S,8.1269,11.299,39
+us,15-44,MN,Minnesota,S,9.5835,3.9627,39
+us,15-44,MO,Missouri,S,11.854,10.149,39
+us,15-44,MS,Mississippi,S,10.74,10.797,39
+us,15-44,MT,Montana,S,15.973,4.1329,39
+us,15-44,NC,North Carolina,S,6.9978,9.7268,39
+us,15-44,NE,Nebraska,S,13.625,4.8544,39
+us,15-44,NJ,New Jersey,S,10.749,6.5448,39
+us,15-44,NM,New Mexico,S,12.852,8.5,39
+us,15-44,NV,Nevada,S,12.61,8.9234000000000009,39
+us,15-44,NY,New York,S,12.288,10.104,39
+us,15-44,OH,Ohio,S,11.119,7.2015,39
+us,15-44,OK,Oklahoma,S,7.8802,7.8692,39
+us,15-44,OR,Oregon,S,16.511,4.9005,39
+us,15-44,PA,Pennsylvania,S,8.5533,7.4163,39
+us,15-44,RI,Rhode Island,S,16.359,5.2765,39
+us,15-44,SC,South Carolina,S,7.8785,9.2934,39
+us,15-44,TN,Tennessee,S,8.0647,9.5816,39
+us,15-44,TX,Texas,S,6.9906,11.597,39
+us,15-44,UT,Utah,S,15.147,3.6961,39
+us,15-44,VA,Virginia,S,5.1728,8.9439,39
+us,15-44,WA,Washington,S,10.205,5.6527,39
+us,15-44,WI,Wisconsin,S,20.55,5.0021,39
+us,15-44,WV,West Virginia,S,10.96,5.3474,39
+us,all,AK,Alaska,N,20.642,1.7693,39
+us,all,AL,Alabama,N,8.3385,1.2457,39
+us,all,AR,Arkansas,N,9.9431,0.92666,39
+us,all,AZ,Arizona,N,7.8981,1.1123,39
+us,all,CA,California,N,9.4853,1.3043,39
+us,all,CO,Colorado,N,9.2512,0.80777,39
+us,all,CT,Connecticut,N,12.529,0.50769,39
+us,all,DC,District of Columbia,N,13.938,3.3393,39
+us,all,DE,Delaware,N,20.659,0.73687,39
+us,all,FL,Florida,N,6.9883,0.97474,39
+us,all,GA,Georgia,N,10.928,1.472,39
+us,all,HI,Hawaii,N,24.097,0.62747,39
+us,all,IA,Iowa,N,14.307,0.22403,39
+us,all,ID,Idaho,N,25.113,0.43198,39
+us,all,IL,Illinois,N,5.9116,1.0786,39
+us,all,IN,Indiana,N,13.178,0.71256,39
+us,all,KS,Kansas,N,13.404,0.56316,39
+us,all,KY,Kentucky,N,14.004,0.73813,39
+us,all,LA,Louisiana,N,8.1463,1.6847,39
+us,all,MA,Massachusetts,N,11.371,0.38261,39
+us,all,MD,Maryland,N,8.5362,1.2845,39
+us,all,ME,Maine,N,22.634,0.24288,39
+us,all,MI,Michigan,N,6.4079,1.1471,39
+us,all,MN,Minnesota,N,8.9533,0.32996,39
+us,all,MO,Missouri,N,9.1646,0.9124,39
+us,all,MS,Mississippi,N,15.172,1.3338,39
+us,all,MT,Montana,N,8.9457,0.49371,39
+us,all,NC,North Carolina,N,12.387,1.1286,39
+us,all,NE,Nebraska,N,13.279,0.37479,39
+us,all,NH,New Hampshire,N,17.422,0.2298,39
+us,all,NJ,New Jersey,N,8.1542,0.61245,39
+us,all,NM,New Mexico,N,9.92,1.3503,39
+us,all,NV,Nevada,N,11.943,1.2315,39
+us,all,NY,New York,N,10.801,0.99287,39
+us,all,OH,Ohio,N,12.002,0.65204,39
+us,all,OK,Oklahoma,N,8.6394,0.84756,39
+us,all,OR,Oregon,N,13.315,0.49222,39
+us,all,PA,Pennsylvania,N,9.4269,0.57638,39
+us,all,RI,Rhode Island,N,18.331,0.37672,39
+us,all,SC,South Carolina,N,13.959,1.2246,39
+us,all,SD,South Dakota,N,21.304,0.34495,39
+us,all,TN,Tennessee,N,7.5579,1.0599,39
+us,all,TX,Texas,N,11.171,1.4518,39
+us,all,UT,Utah,N,13.868,0.54557,39
+us,all,VA,Virginia,N,8.5122,0.97967,39
+us,all,WA,Washington,N,10.611,0.58416,39
+us,all,WI,Wisconsin,N,9.1242,0.40213,39
+us,all,WV,West Virginia,N,10.683,0.53911,39
+us,all,AK,Alaska,S,20.413,1.7693,39
+us,all,AL,Alabama,S,9.5284,1.2457,39
+us,all,AR,Arkansas,S,10.39,0.92666,39
+us,all,AZ,Arizona,S,7.2705,1.1123,39
+us,all,CA,California,S,7.7414,1.3043,39
+us,all,CO,Colorado,S,8.2321,0.80777,39
+us,all,CT,Connecticut,S,14.933,0.50769,39
+us,all,DC,District of Columbia,S,12.305,3.3393,39
+us,all,DE,Delaware,S,21.879,0.73687,39
+us,all,FL,Florida,S,6.6667,0.97474,39
+us,all,GA,Georgia,S,10.16,1.472,39
+us,all,HI,Hawaii,S,24.291,0.62747,39
+us,all,IA,Iowa,S,13.818,0.22403,39
+us,all,ID,Idaho,S,25.579,0.43198,39
+us,all,IL,Illinois,S,7.542,1.0786,39
+us,all,IN,Indiana,S,13.688,0.71256,39
+us,all,KS,Kansas,S,14.055,0.56316,39
+us,all,KY,Kentucky,S,11.23,0.73813,39
+us,all,LA,Louisiana,S,7.2759,1.6847,39
+us,all,MA,Massachusetts,S,10.892,0.38261,39
+us,all,MD,Maryland,S,7.3051,1.2845,39
+us,all,ME,Maine,S,22.037,0.24288,39
+us,all,MI,Michigan,S,5.8879,1.1471,39
+us,all,MN,Minnesota,S,9.2867,0.32996,39
+us,all,MO,Missouri,S,9.2678,0.9124,39
+us,all,MS,Mississippi,S,14.154,1.3338,39
+us,all,MT,Montana,S,9.6537,0.49371,39
+us,all,NC,North Carolina,S,12.519,1.1286,39
+us,all,NE,Nebraska,S,13.488,0.37479,39
+us,all,NH,New Hampshire,S,17.472,0.2298,39
+us,all,NJ,New Jersey,S,8.7081,0.61245,39
+us,all,NM,New Mexico,S,10.136,1.3503,39
+us,all,NV,Nevada,S,11.44,1.2315,39
+us,all,NY,New York,S,10.514,0.99287,39
+us,all,OH,Ohio,S,11.654,0.65204,39
+us,all,OK,Oklahoma,S,7.7165,0.84756,39
+us,all,OR,Oregon,S,12.829,0.49222,39
+us,all,PA,Pennsylvania,S,9.5159,0.57638,39
+us,all,RI,Rhode Island,S,18.251,0.37672,39
+us,all,SC,South Carolina,S,13.825,1.2246,39
+us,all,SD,South Dakota,S,21.511,0.34495,39
+us,all,TN,Tennessee,S,6.8769,1.0599,39
+us,all,TX,Texas,S,10.71,1.4518,39
+us,all,UT,Utah,S,14.241,0.54557,39
+us,all,VA,Virginia,S,8.2205,0.97967,39
+us,all,WA,Washington,S,10.097,0.58416,39
+us,all,WI,Wisconsin,S,9.2808,0.40213,39
+us,all,WV,West Virginia,S,10.825,0.53911,39
+us,all,AK,Alaska,A,27.225,1.7693,39
+us,all,AL,Alabama,A,5.8318,1.2457,39
+us,all,AR,Arkansas,A,9.6967,0.92666,39
+us,all,AZ,Arizona,A,7.5561,1.1123,39
+us,all,CA,California,A,7.4006,1.3043,39
+us,all,CO,Colorado,A,6.6647,0.80777,39
+us,all,CT,Connecticut,A,12.615,0.50769,39
+us,all,DC,District of Columbia,A,20.087,3.3393,39
+us,all,DE,Delaware,A,19.753,0.73687,39
+us,all,FL,Florida,A,6.773,0.97474,39
+us,all,GA,Georgia,A,10.15,1.472,39
+us,all,HI,Hawaii,A,24.291,0.62747,39
+us,all,IA,Iowa,A,20.727,0.22403,39
+us,all,ID,Idaho,A,19.845,0.43198,39
+us,all,IL,Illinois,A,4.8606,1.0786,39
+us,all,IN,Indiana,A,8.0398,0.71256,39
+us,all,KS,Kansas,A,13.624,0.56316,39
+us,all,KY,Kentucky,A,6.1352,0.73813,39
+us,all,LA,Louisiana,A,6.2315,1.6847,39
+us,all,MA,Massachusetts,A,13.234,0.38261,39
+us,all,MD,Maryland,A,6.6849,1.2845,39
+us,all,ME,Maine,A,22.037,0.24288,39
+us,all,MI,Michigan,A,5.5679,1.1471,39
+us,all,MN,Minnesota,A,8.4365,0.32996,39
+us,all,MO,Missouri,A,8.4918,0.9124,39
+us,all,MS,Mississippi,A,8.987,1.3338,39
+us,all,MT,Montana,A,14.341,0.49371,39
+us,all,NC,North Carolina,A,4.7128,1.1286,39
+us,all,NE,Nebraska,A,11.845,0.37479,39
+us,all,NH,New Hampshire,A,17.472,0.2298,39
+us,all,NJ,New Jersey,A,10.537,0.61245,39
+us,all,NM,New Mexico,A,9.3051,1.3503,39
+us,all,NV,Nevada,A,11.511,1.2315,39
+us,all,NY,New York,A,11.757,0.99287,39
+us,all,OH,Ohio,A,11.552,0.65204,39
+us,all,OK,Oklahoma,A,7.7677,0.84756,39
+us,all,OR,Oregon,A,16.263,0.49222,39
+us,all,PA,Pennsylvania,A,8.563,0.57638,39
+us,all,RI,Rhode Island,A,24.205,0.37672,39
+us,all,SC,South Carolina,A,8.2022,1.2246,39
+us,all,SD,South Dakota,A,21.511,0.34495,39
+us,all,TN,Tennessee,A,5.0673,1.0599,39
+us,all,TX,Texas,A,7.133,1.4518,39
+us,all,UT,Utah,A,12.964,0.54557,39
+us,all,VA,Virginia,A,5.6089,0.97967,39
+us,all,WA,Washington,A,8.1681,0.58416,39
+us,all,WI,Wisconsin,A,12.861,0.40213,39
+us,all,WV,West Virginia,A,12.885,0.53911,39
+mexico,all,01,Aguascalientes,A,26.462,1.0738,38
+mexico,all,02,Baja California,A,30.093,5.6582,38
+mexico,all,03,Baja California Sur,A,20.186,3.2276,38
+mexico,all,04,Campeche,A,12.439,2.4851,38
+mexico,all,05,Coahuila,A,18.095,2.3009,38
+mexico,all,06,Colima,A,14.655,5.0658,38
+mexico,all,07,Chiapas,A,32.103,2.9928,38
+mexico,all,08,Chihuahua,A,17.244,7.3565,38
+mexico,all,09,Ciudad de México,A,12.744,3.1924,38
+mexico,all,10,Durango,A,27.882,5.0895,38
+mexico,all,11,Guanajuato,A,17.586,2.4654,38
+mexico,all,12,Guerrero,A,6.0205,10.497,38
+mexico,all,13,Hidalgo,A,7.2706,1.9913,38
+mexico,all,14,Jalisco,A,6.7135,2.9581,38
+mexico,all,15,México,A,8.9912,4.7972,38
+mexico,all,16,Michoacán,A,12.291,5.7118,38
+mexico,all,17,Morelos,A,20.832,5.2452,38
+mexico,all,18,Nayarit,A,12.459,4.427,38
+mexico,all,19,Nuevo León,A,11.325,2.0422,38
+mexico,all,20,Oaxaca,A,14.303,4.7737,38
+mexico,all,21,Puebla,A,14.016,2.1557,38
+mexico,all,22,Querétaro,A,26.457,2.045,38
+mexico,all,23,Quintana Roo,A,19.33,4.9396,38
+mexico,all,24,San Luis Potosí,A,22.713,2.5127,38
+mexico,all,25,Sinaloa,A,9.5551,6.9804,38
+mexico,all,26,Sonora,A,11.987,3.2068,38
+mexico,all,27,Tabasco,A,25.473,3.2996,38
+mexico,all,28,Tamaulipas,A,10.627,4.009,38
+mexico,all,29,Tlaxcala,A,14.313,1.9419,38
+mexico,all,30,Veracruz,A,9.7939,3.0498,38
+mexico,all,31,Yucatán,A,25.726,0.72216,38
+mexico,all,32,Zacatecas,A,24.115,2.8263,38
+brazil,all,11,Rondônia,A,5.6472,9.0329,47
+brazil,all,12,Acre,A,11.822,6.0907,47
+brazil,all,13,Amazonas,A,9.0925,6.1911,47
+brazil,all,14,Roraima,A,19.04,10.377,47
+brazil,all,15,Pará,A,6.1272,6.798,47
+brazil,all,16,Amapá,A,11.993,8.4227,47
+brazil,all,21,Maranhão,A,13.899,4.7254,47
+brazil,all,22,Piauí,A,8.4899,2.845,47
+brazil,all,23,Ceará,A,7.5369,5.3186,47
+brazil,all,24,Rio Grande do Norte,A,7.3379,5.344,47
+brazil,all,25,Paraíba,A,9.2562,3.4457,47
+brazil,all,26,Pernambuco,A,8.0288,6.7247,47
+brazil,all,27,Alagoas,A,7.6975,6.146,47
+brazil,all,28,Sergipe,A,17.426,6.5097,47
+brazil,all,29,Bahia,A,8.5225,5.1288,47
+brazil,all,31,Minas Gerais,A,7.7641,3.5312,47
+brazil,all,32,Espírito Santo,A,7.6655,7.1711,47
+brazil,all,33,Rio de Janeiro,A,4.0844,7.8642,47
+brazil,all,35,São Paulo,A,4.3526,4.7658,47
+brazil,all,41,Paraná,A,6.166,4.1527,47
+brazil,all,42,Santa Catarina,A,7.2595,2.5929,47
+brazil,all,43,Rio Grande do Sul,A,5.6333,3.6382,47
+brazil,all,50,Mato Grosso do Sul,A,8.8571,6.0951,47
+brazil,all,51,Mato Grosso,A,12.373,7.0063,47
+brazil,all,52,Goiás + Tocantins,A,12.58,6.4424,47
+brazil,all,53,Distrito Federal,A,8.6422,6.9148,47
+ecuador,all,01,Azuay,A,43.48,1.8492,35
+ecuador,all,02,Bolívar,A,33.759,3.2139,35
+ecuador,all,03,Cañar,A,35.111,2.3791,35
+ecuador,all,04,Carchi,A,30.322,2.213,35
+ecuador,all,05,Cotopaxi,A,16.762,2.4427,35
+ecuador,all,06,Chimborazo,A,31.851,1.715,35
+ecuador,all,07,El Oro,A,27.407,6.9301,35
+ecuador,all,08,Esmeraldas,A,22.909,9.8089,35
+ecuador,all,09,Guayas + Santa Elena,A,15.426,6.2168,35
+ecuador,all,10,Imbabura,A,23.039,1.5956,35
+ecuador,all,11,Loja,A,36.936,1.5664,35
+ecuador,all,12,Los Ríos,A,43.121,8.2408,35
+ecuador,all,13,Manabí,A,36.35,5.6038,35
+ecuador,all,14,Morona Santiago,A,46.138,2.7697,35
+ecuador,all,15,Napo + Orellana,A,15.267,4.4821,35
+ecuador,all,16,Pastaza,A,32.039,3.933,35
+ecuador,all,17,Pichincha + Santo Domingo,A,20.916,3.3605,35
+ecuador,all,18,Tungurahua,A,27.234,2.2554,35
+ecuador,all,19,Zamora Chinchipe,A,35.489,2.4665,35
+ecuador,all,20,Galápagos,A,67.163,3.4234,14
+ecuador,all,21,Sucumbíos,A,20.437,11.855,35
+colombia,all,antioquia,Antioquia,A,7.1087,22.642,41
+colombia,all,atlantico,Atlántico,A,8.1449,6.7387,41
+colombia,all,bolivar,Bolívar + Córdoba + Sucre,A,12.653,7.4258,41
+colombia,all,boyaca,Boyacá,A,8.8383,7.0906,41
+colombia,all,caldas,Caldas + Quindío + Risaralda,A,4.9609,13.8,39
+colombia,all,cauca,Cauca,A,7.9561,13.531,41
+colombia,all,cundinamarca,Cundinamarca + Bogotá,A,9.0616,9.4761,41
+colombia,all,huila,Huila,A,7.9575,9.1789,41
+colombia,all,magdalena,Magdalena + Cesar,A,5.8558,15.354,41
+colombia,all,narino,Nariño,A,18.248,7.6305,40
+colombia,all,norte_de_santander,Norte de Santander,A,6.9232,13.776,40
+colombia,all,santander,Santander,A,8.8908,9.2821,40
+colombia,all,territorios,Territorios,A,5.5504,21.063,41
+colombia,all,tolima,Tolima,A,17.801,8.3925,41
+colombia,all,valle_del_cauca,Valle del Cauca,A,3.2488,15.759,41

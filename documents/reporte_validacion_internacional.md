@@ -1,6 +1,6 @@
 # Validación internacional: ¿cuánto sirve la razón de sexos de las defunciones para reconstruir las muertes violentas?
 
-*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4); ampliado el 31 de diciembre con el origen del sesgo hacia atrás (sección 6.12); actualizado el 1 de enero de 2027: con todas las edades, las tablas principales usan la versión que estima con las edades 15–44, y los tres métodos se comparan también con esas edades (sección 6.13) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117`, `125` y `146` a `148` (`intl_*`)*
+*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4); ampliado el 31 de diciembre con el origen del sesgo hacia atrás (sección 6.12); actualizado el 1 de enero de 2027: con todas las edades, las tablas principales usan la versión que estima con las edades 15–44, y los tres métodos se comparan también con esas edades (sección 6.13) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117`, `125`, `146` a `148` y `150` (`intl_*`)*
 
 ## Cómo leer este documento
 
@@ -182,7 +182,7 @@ Por eso el estimador directo es el único aplicable donde no hay ningún dato de
 | **Hacia atrás** | Los primeros 15 años, con datos solo después | La reconstrucción del pasado, como en la Colombia histórica |
 | **Hacia adelante** | Ecuador 2021–24, cuando la violencia se duplicó, con datos solo antes | Un salto de violencia sin años posteriores |
 | **Bloque común** (scripts 88 y 125) | 2011–18 en todos los países | La misma prueba en todos |
-| **Año más dinámico** (script 90) | 11 años centrados en el año de mayor cambio de cada país | La prueba más dura para la interpolación |
+| **Año más dinámico** (scripts 90 y 150) | 11 años centrados en el año de mayor cambio de cada país | La prueba más dura para la interpolación |
 
 En cada bloque se ocultan las violentas de todas las unidades a la vez, y cada bloque se prueba por separado: los demás años siguen visibles.
 
@@ -229,7 +229,7 @@ Límites de esos intervalos:
 
 ### 5.5 Tres cautelas
 
-- **Las secciones 6.1 y 6.4 son del todo fuera de muestra** (script 125): las muertes violentas de los años ocultos se borran antes de calcular nada. **En las secciones 6.2, 6.3 y 6.5 a 6.8 los parámetros vienen del ajuste con todos los datos,** y la razón de sexos nacional no violenta (ρ_t) usa la proporción violenta nacional de los años ocultos. La sección 6.9 mide cuánto cambia eso.
+- **Las secciones 6.1 a 6.6 son del todo fuera de muestra** (scripts 125, 147 y 150): las muertes violentas de los años ocultos se borran antes de calcular nada. En la 6.7 (primera parte) y la 6.8 los parámetros vienen del ajuste con todos los datos, y la razón de sexos nacional no violenta (ρ_t) usa la proporción violenta nacional de los años ocultos. La sección 6.9 mide cuánto cambia eso.
 - **Conocer el total nacional es una ventaja real,** no una filtración: por eso los métodos que lo usan se comparan solo entre sí.
 - **El error mide el nivel, no los cambios** de un año a otro. Esos están en la sección 6.11.
 
@@ -355,33 +355,61 @@ Límites de esos intervalos:
 2. **En Colombia el estimador directo sigue cerca del modelo de estados ocultos.** En años intermedios da 7 % frente a 5 % de A. Hacia atrás, el directo con tendencia da 11 % frente a 8 %. Ninguna diferencia se distingue del azar (3,9 puntos hacia atrás, de −7,9 a 12,1). Frente a S, el directo con tendencia ganaba hacia atrás. Es la condición en que se usa en España: violencia por encima del 10 % de las muertes y totales de varios años.
 3. **En los demás países el directo queda por detrás en años intermedios:** entre 9 % y 53 % de error en Brasil, México y Ecuador, y entre 34 % y 51 % en EE. UU., frente a 5–16 % del modelo principal.
 
-### 6.2 El error según el peso de la violencia
+### 6.2 El error según el peso de la violencia (script 150)
 
-![Error según el peso de la violencia](../figures/09_international/intl_error_by_violent_share.png)
+![Error según el peso de la violencia](../figures/09_international/intl_error_by_violent_share_oos.png)
 
-*Cada punto es una unidad. Círculo hueco: sin la razón de sexos. Lleno: con ella. A la derecha, donde la violencia pesa más, los puntos llenos quedan por debajo de los huecos.*
+*Cada línea es un estado o departamento. Círculo hueco: sin pistas. Lleno: con el modelo. A la derecha, donde la violencia pesa más, los puntos llenos quedan por debajo de los huecos.*
 
-Es la sección 2.2 vista en los datos: la razón de sexos reduce el error donde la violencia pesa más.
+Con todas las edades, 142 unidades según el peso de la violencia en los años ocultos:
 
-### 6.3 Error por bloque
-
-| País y edades | Bloque | Violentas, % | Sin pistas (N) | Razón de sexos (S) | Con total (ST) |
+| Violentas, % de las muertes | Unidades | Sin pistas (N) | S | **A** | Unidades donde A mejora a N |
 |---|---|---|---|---|---|
-| Colombia, todas | 1985–97 | 15 | 20 | 10 | 9 |
-| | 1998–2010 | 14 | 16 | 6 | 6 |
-| | 1979–93, hacia atrás | 12 | 35 | 18 | 16 |
-| Brasil, todas | 1985–92 | 5 | 11 | 11 | 10 |
-| | 2011–18 | 6 | 12 | 8 | 6 |
-| | 1979–93, hacia atrás | 4 | 23 | 32 | 26 |
-| Brasil, 15–44 | 2011–18 | 30 | 10 | 7 | 5 |
-| | 1979–93, hacia atrás | 19 | 17 | 13 | 14 |
-| México, todas | 2004–11, guerra contra el narco | 4 | 22 | 19 | 14 |
-| México, 15–44 | 2004–11 | 17 | 22 | 16 | 14 |
-| | 2012–18 | 23 | 18 | 12 | 12 |
-| EE. UU., todas | 1968–82, hacia atrás | 1 | 18 | 17 | 13 |
-| Ecuador, todas | 2021–24, hacia adelante | 6 | 58 | 48 | 33 |
+| Menos de 2 | 55 | 12 | 11 | 12 | 67 % |
+| 2 a 5 | 40 | 17 | 21 | 16 | 60 % |
+| 5 a 10 | 37 | 17 | 15 | 12 | 84 % |
+| Más de 10 | 10 | 21 | 8 | **6** | 90 % |
 
-Dentro de cada país la razón de sexos ayuda más en los bloques donde la violencia pesa más y cambia más, como Brasil 2011–18 o México 2004–11.
+*Mediana del error de las unidades (%).*
+
+Es la sección 2.2 vista en los datos: **el modelo sirve de verdad donde la violencia pasa del 5 % de las muertes.** Por debajo, ayuda poco. En las muertes de 15–44 años el umbral es más alto: la razón de sexos mejora 3 de cada 4 unidades cuando la violencia pasa del 20 %, y solo 1 de cada 3 por debajo.
+
+### 6.3 Error por bloque (script 150)
+
+Todas las edades. Error mediano por unidad y año (%), fuera de muestra:
+
+| País | Bloque | Violentas, % | Sin pistas (N) | S | **A** | Con total (ST) | Con total (AT) |
+|---|---|---|---|---|---|---|---|
+| Colombia | 1985–97 | 15 | 20 | 11 | **10** | 9 | 9 |
+|  | 1998–10 | 13 | 16 | 6 | **5** | 5 | 5 |
+|  | 1979–93, hacia atrás | 12 | 36 | 21 | **12** | 18 | 11 |
+| Brasil | 1985–92 | 5 | 11 | 10 | **10** | 9 | 10 |
+|  | 1995–02 | 6 | 9 | 9 | **8** | 10 | 9 |
+|  | 2003–10 | 6 | 7 | 6 | **4** | 5 | 4 |
+|  | 2011–18 | 6 | 12 | 11 | **6** | 6 | 5 |
+|  | 1979–93, hacia atrás | 4 | 23 | 33 | **15** | 24 | 16 |
+| México | 1996–03 | 3 | 10 | 10 | **10** | 11 | 10 |
+|  | 2004–11 | 4 | 21 | 21 | **17** | 14 | 13 |
+|  | 2012–18 | 5 | 20 | 17 | **12** | 14 | 11 |
+|  | 1990–04, hacia atrás | 4 | 24 | 25 | **20** | 25 | 21 |
+| EE. UU. | 1984–91 | 1 | 10 | 10 | **8** | 8 | 7 |
+|  | 1992–99 | 1 | 9 | 8 | **7** | 7 | 7 |
+|  | 2006–13 | 1 | 8 | 8 | **8** | 7 | 7 |
+|  | 1968–82, hacia atrás | 1 | 18 | 18 | **17** | 13 | 13 |
+| Ecuador | 1995–02 | 5 | 20 | 22 | **21** | 16 | 18 |
+|  | 2005–12 | 5 | 22 | 23 | **21** | 25 | 18 |
+|  | 1990–04, hacia atrás | 4 | 29 | 39 | **36** | 39 | 34 |
+|  | 2021–24, hacia adelante | 6 | 57 | 56 | **47** | 63 | 41 |
+
+**Lo que muestra:**
+1. **El modelo ayuda más donde la violencia pesa más y cambia más,** como en Colombia, Brasil 2011–18 o México 2012–18.
+2. **En México 2004–11, la guerra contra el narco, hace falta el total nacional.** Sin él, A baja el error de 21 % a 17 %; con él, a 13 %.
+3. **En cuatro bloques A no mejora a no tener pistas:** México 1996–2003, EE. UU. 2006–13, y Ecuador 1995–2002 y hacia atrás. En los tres primeros, años tranquilos, interpolar ya funciona.
+4. **En Ecuador 2021–24 el error baja, pero sigue siendo alto:** de 57 % a 47 %, y 41 % con el total.
+
+Los bloques de las muertes de 15–44 años están en `output/tables/intl_oos_scores_blocks.csv`.
+
+*La versión anterior de esta tabla usaba parámetros de todos los datos y daba, por ejemplo, 48 % con S y 33 % con ST en Ecuador 2021–24. Fuera de muestra son 56 % y 63 %.*
 
 ### 6.4 El mismo bloque en todos los países, 2011–2018 (script 125)
 
@@ -415,9 +443,9 @@ Diferencias, en puntos (intervalo del 95 %):
 | Promedio de países | todas | **−3,2** (−4,8 a −1,4) | **−5,0** (−7,1 a −3,1) | **43,2** (39,5 a 47,1) | **37,9** (33,6 a 40,2) | **7,7** (5,6 a 10,7) | **35,4** (30,6 a 38,9) |
 | Promedio de países | 15–44 | — | **−2,6** (−4,8 a −0,8) | **34,1** (27,7 a 39,4) | **28,7** (22,8 a 37,0) | **4,9** (2,8 a 7,4) | **29,4** (23,9 a 36,0) |
 
-![Observado y estimado en 2015](../figures/09_international/intl_holdout_2015_oos.png)
+![Observado y estimado en 2015](../figures/09_international/intl_holdout_2015_15_44.png)
 
-*La figura usa todavía S, no A. Muestra, por estado, lo observado y lo estimado en 2015, un año en medio del bloque, con todas las edades y fuera de muestra (script 125). Frente a la versión anterior (script 88), el error de S en ese año sube sobre todo en México (de 21 % a 28 %) y en Brasil (de 9 % a 12 %).*
+*Cada punto es un estado o departamento en 2015, un año en medio del bloque, con todas las edades y fuera de muestra (script 150). En ese año A tiene un error de 10 % en Colombia, 9 % en Brasil, 15 % en México, 26 % en Ecuador y 8 % en EE. UU.; con S eran 10 %, 12 %, 28 %, 16 % y 7 %. Un solo año es más ruidoso que el bloque entero: en Ecuador A es mejor que S en el conjunto (22 % frente a 27 %).*
 
 **Lo que muestra:**
 1. **Con todas las edades, A reduce el error frente a no tener pistas en todos los países menos EE. UU.,** entre 4 y 9 puntos. En 15–44 la mejora solo es clara en Brasil y México.
@@ -425,45 +453,52 @@ Diferencias, en puntos (intervalo del 95 %):
 3. **Con el total nacional, gana a la regresión** en Colombia, Brasil y EE. UU., y en México con todas las edades. En Ecuador no se distinguen.
 4. **El estimador directo solo se acerca en Brasil 15–44,** donde la violencia es el 30 % de las muertes.
 
-### 6.5 El año de mayor cambio de cada país (script 90)
+### 6.5 El año de mayor cambio de cada país (scripts 147 y 150)
 
-Un año tranquilo favorece a la interpolación. Por eso se ocultó también un bloque de 11 años centrado en el año de mayor cambio de cada país, para que quede lo más lejos posible de los años conocidos. Todas las edades. Error mediano por unidad en ese año (%):
+Un año tranquilo favorece a la interpolación. Por eso se ocultó también un bloque de 11 años centrado en el año de mayor cambio de cada país, para que quede lo más lejos posible de los años conocidos (en Ecuador son 7 años, sin datos después). Todas las edades. Error mediano por unidad en ese año (%), fuera de muestra:
 
-| País | Año | Qué pasó | Violentas, % | Sin pistas (N) | Razón de sexos (S) | Regresión (B1) | Directo (D) |
-|---|---|---|---|---|---|---|---|
-| Colombia | 1991 | Pico de la guerra del narcotráfico | 18 | 24 | 11 | **7** | 9 |
-| México | 2011 | Pico de la guerra contra el narco (×2,7 desde 2007) | 6 | 23 | **19** | 40 | 39 |
-| Brasil | 2014 | Subida hasta el máximo de 2017 | 6 | 21 | **13** | 14 | 27 |
-| EE. UU. | 1991 | Pico de comienzos de los noventa | 1 | 21 | 21 | **17** | 98 |
-| Ecuador | 2023 | Violencia ×5 desde 2020 (prueba hacia adelante) | 9 | 54 | 38 | 80 | **36** |
+| País | Año | Qué pasó | Violentas, % | N | S | **A** | D | DN | ST | **AT** | B1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Colombia | 1991 | Pico de la guerra del narcotráfico | 18 | 24 | 11 | 10 | 9 | **8** | 9 | 10 | **7** |
+| México | 2011 | Pico de la guerra contra el narco (×2,7 desde 2007) | 6 | 23 | 24 | **17** | 39 | 44 | 21 | **15** | 40 |
+| Brasil | 2014 | Subida hasta el máximo de 2017 | 6 | 21 | 14 | **8** | 27 | 17 | **6** | **6** | 14 |
+| EE. UU. | 1991 | Pico de comienzos de los noventa | 1 | 21 | 21 | **11** | 98 | 99 | 12 | **7** | 17 |
+| Ecuador | 2023 | Violencia ×5 desde 2020 (prueba hacia adelante) | 9 | 52 | 59 | 42 | **37** | 97 | 39 | **22** | 80 |
 
-![El año más dinámico de cada país](../figures/09_international/intl_dynamic_years.png)
+*ST, AT y B1 reciben el total nacional del año; las demás, no. En negrita, la mejor de cada grupo.*
 
-![El bloque oculto año por año](../figures/09_international/intl_dynamic_years_over_time.png)
+![El año más dinámico de cada país](../figures/09_international/intl_dynamic_years_oos.png)
 
-![La unidad más violenta de cada país](../figures/09_international/intl_dynamic_years_top_unit.png)
+![El bloque oculto año por año](../figures/09_international/intl_dynamic_years_over_time_oos.png)
+
+![La unidad más violenta de cada país](../figures/09_international/intl_dynamic_years_top_unit_oos.png)
 
 **Lo que muestra:**
-1. **En el año de mayor cambio, la razón de sexos vale más.** Baja el error a la mitad en Colombia (24 → 11) y casi a la mitad en Brasil (21 → 13). En el salto de Ecuador baja de 54 a 38, **pero esa mejora, y la de México, no se mantienen fuera de muestra** (sección 6.9).
-2. **En Colombia 1991, con violencia del 18 %, el estimador directo es casi tan bueno como la regresión** (9 % frente a 7 %), y mejor que el modelo de estados ocultos.
-3. **En EE. UU., con 1 % de muertes violentas, la razón de sexos no aporta** (21 → 21), como en las demás pruebas.
-4. **La regresión simple falla en México y Ecuador** (40 % y 80 %), donde el salto fue mayor que todo lo que vio en los años conocidos.
+1. **En el año de mayor cambio, estimar con las edades 15–44 vale más.** Baja el error a menos de la mitad en Colombia y Brasil, a cerca de la mitad en EE. UU., y de 23 % a 17 % en México.
+2. **El total nacional sale casi exacto en Colombia y México sin haberlo visto** (+1 % y −2 %), y se queda corto en Brasil (−5 %) y EE. UU. (−13 %).
+3. **El salto de Ecuador no se alcanza.** A estima la mitad de las muertes violentas del país. El estimador directo da un error mediano algo menor en 2023 (37 %), pero por casualidad: en todo el bloque su error es del 96 %, y en 2020 estima diez veces las violentas registradas, seguramente porque el COVID mató más hombres.
+4. **En Colombia 1991, con violencia del 18 %, los métodos de la tabla que usan la razón de sexos quedan entre 7 % y 11 %.** Con 15 departamentos, esas diferencias no bastan para ordenarlos.
+5. **La regresión simple falla en México y Ecuador** (40 % y 80 %), aunque conoce el total nacional: el salto fue mayor que todo lo que vio en los años conocidos.
 
-**Mapas** de las muertes violentas registradas y estimadas en estos años, en `figures/09_international/maps/` (script 89).
+Para saber cuánto cambia esto frente a la versión anterior, ver la sección 6.9.
 
-### 6.6 Observado y estimado por unidad
+**Mapas** de las muertes violentas registradas y estimadas en estos años, con la misma versión, en `figures/09_international/maps/` (script 89, archivos terminados en `_oos`).
 
-![Colombia](../figures/09_international/colombia_predictive_check.png)
+### 6.6 Observado y estimado por unidad (script 150)
 
-![Brasil](../figures/09_international/brazil_predictive_check.png)
+Años intermedios y Ecuador 2021–24, todas las edades, fuera de muestra, con la versión por 15–44 años. En años intermedios, la banda contiene el valor registrado el 90–94 % de las veces; en Ecuador 2021–24, solo el 52 %.
 
-![México](../figures/09_international/mexico_predictive_check.png)
+![Colombia](../figures/09_international/colombia_predictive_check_oos.png)
 
-![Ecuador](../figures/09_international/ecuador_predictive_check.png)
+![Brasil](../figures/09_international/brazil_predictive_check_oos.png)
 
-![Estados Unidos](../figures/09_international/us_predictive_check.png)
+![México](../figures/09_international/mexico_predictive_check_oos.png)
 
-![Brasil, los cuatro estados más violentos](../figures/09_international/brazil_top4_observed_predicted.png)
+![Ecuador](../figures/09_international/ecuador_predictive_check_oos.png)
+
+![Estados Unidos](../figures/09_international/us_predictive_check_oos.png)
+
+![Brasil, los cuatro estados más violentos](../figures/09_international/brazil_top4_observed_predicted_oos.png)
 
 ### 6.7 Los intervalos
 
@@ -834,7 +869,7 @@ Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los
 ### Para convertir este informe en artículo
 
 1. **Comparar con los métodos publicados más cercanos** en los mismos bloques, y hacer una búsqueda bibliográfica sistemática.
-2. **Rehacer fuera de muestra las secciones 6.2, 6.3 y 6.5** (en la 6.5 falta la regresión y el directo) **y las figuras** que aún usan parámetros de todos los datos.
+2. ~~Rehacer fuera de muestra las secciones 6.2, 6.3 y 6.5 y sus figuras~~: hecho el 1 de enero (script 150), con la versión por 15–44. Solo la versión logit (sección 6.8) conserva los parámetros de todos los datos.
 3. **Decidir el alcance:** la calibración se apoya en cinco países. Un sexto con buenas estadísticas permitiría una prueba realmente nueva.
 4. **Probar un año con violencia y COVID a la vez** (Colombia 2020–21), que un revisor preguntará.
 5. **Redacción:** reducir a 4 o 5 figuras y tablas, describir las fuentes y publicar datos y código en un paquete reproducible.
@@ -856,8 +891,9 @@ Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los
 | **Origen del sesgo hacia atrás y versión por 15–44** | `code/146_intl_backcast_bias.R` → `output/tables/intl_backcast_bias_scores.csv`, `_differences.csv`, `_trend.csv`, `_predictions.csv` |
 | **Versión por 15–44 en las tablas principales** | `code/147_intl_from_ages_15_44.R` → `output/tables/intl_ages_15_44_scores.csv`, `_differences.csv`, `_coverage.csv`, `_distance.csv`, `_parameters.csv`, `_changes.csv`, `_dynamic_years.csv`, `_predictions.csv` |
 | **Los tres métodos con 15–44** | `code/148_intl_methods_ages_15_44.R` → `output/tables/intl_methods_15_44_scores.csv`, `_differences.csv`, `_predictions.csv` |
+| **Por unidad, por bloque, año de mayor cambio y figuras, fuera de muestra** | `code/150_intl_report_sections_15_44.R` → `output/tables/intl_oos_scores_units.csv`, `intl_oos_scores_blocks.csv`, `intl_dynamic_years_oos_scores.csv`, `_predictions.csv` |
 | Mapas | `code/89_intl_maps.R` → `figures/09_international/maps/` |
-| Año más dinámico | `code/90_intl_dynamic_years.R` → `output/tables/intl_dynamic_years_scores.csv` |
+| Año más dinámico, versión anterior | `code/90_intl_dynamic_years.R` → `output/tables/intl_dynamic_years_scores.csv` |
 | Figuras | `figures/09_international/` |
 
 ## Anexo: las tablas anteriores al 29 de diciembre
