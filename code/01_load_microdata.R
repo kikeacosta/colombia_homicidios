@@ -1,8 +1,8 @@
 # 01_load_microdata.R --------------------------------------------------------
-# reads the 45 DANE EEVV non-fetal death files (one per year, 1979-2023),
+# reads the 47 DANE EEVV non-fetal death files (one per year, 1979-2025),
 # harmonises the variable names across the two layouts, attaches sex, 5-year
 # age group, ICD revision and a fine cause-of-death group, and writes one
-# compressed .rds. ~8.5M rows; needs a few GB of RAM and some minutes.
+# compressed .rds. ~9M rows; needs a few GB of RAM and some minutes.
 #
 # dictionaries: documents/metadata/*.pdf and VariablesMicrodatos.xlsx
 # layouts: lower-case names 1979-2007 (.txt), upper-case names 2008+ (.txt/.csv)
@@ -16,7 +16,8 @@ my_files <- list.files(
   pattern = "\\.txt$|\\.csv$",
   full.names = TRUE
 )
-stopifnot(length(my_files) == 45)
+file_years <- as.integer(str_extract(basename(my_files), "\\d{4}"))
+stopifnot(identical(sort(file_years), 1979:2025)) # one file per year
 
 mort_all <- lapply(my_files, fread)
 names(mort_all) <- paste0("y", str_extract(basename(my_files), "\\d{4}"))
@@ -82,4 +83,4 @@ print(table(mort_final$sexo, useNA = "ifany"))
 print(table(mort_final$causa == "x")) # unmapped list-105 codes
 print(range(mort_final$ano))
 
-write_rds(mort_final, "data_inter/micro_1979_2023.rds", compress = "xz")
+write_rds(mort_final, "data_inter/micro_1979_2025.rds", compress = "xz")

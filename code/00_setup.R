@@ -44,7 +44,7 @@ rm(pkgs, missing_pkgs)
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # constants ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# analysis window: years for which both deaths (1979-2023) and the DANE
+# analysis window: years for which both deaths (1979-2025) and the DANE
 # municipal projections (1985-2017) are available
 yrs_analysis <- 1985:2017
 
@@ -84,7 +84,7 @@ make_cod_munic <- function(cod_dpto, cod_munic) {
 #
 #   1979-1997   01-05 = <1 yr | 06 = 1 | 07 = 2-4 | 08 = 5-9 | ... | 24 = 85+ | 25 = unknown
 #   1998-2007   01-06 = <1 yr | 07 = 1 | 08 = 2-4 | 09 = 5-9 | ... | 25 = 85+ | 26 = unknown
-#   2008-2023   01-06 = <1 yr | 07 = 1 | 08 = 2-4 | 09 = 5-9 | ... | 28 = 100+| 29 = unknown
+#   2008-2025   01-06 = <1 yr | 07 = 1 | 08 = 2-4 | 09 = 5-9 | ... | 28 = 100+| 29 = unknown
 #
 # so the first group of the 5-year series is 8 before 1998 and 9 from 1998 on,
 # and both map to age 5. verified against documents/metadata/1979-1991.pdf,
@@ -174,7 +174,7 @@ recode_cause_broad <- function(cod_col) {
 # present in the DANE projection. used by 04, 05 and 06 (it used to be copied
 # into each of them).
 #
-#   dts : output of 02, data_inter/deaths_munic_1979-2023.rds
+#   dts : output of 02, data_inter/deaths_munic_1979-2023.rds or 1979-2025.rds
 #         (year, cod_dpto <int>, cod_munic <int>, sex, dx_tot, dx_h, dx_v, dx_e)
 #   pop : output of 03, data_inter/pop_munic_1985-2017.rds
 #         (cod_dpto <chr>, dpto, cod_munic <chr 5>, munic, year, sex, age, pop)

@@ -60,9 +60,9 @@ Not versioned (see `data_input/README.md` for the manifest and download links).
 
 | Source | Years | Resolution | Used by |
 |---|---|---|---|
-| DANE, Estadísticas Vitales, defunciones no fetales (microdata) | 1979-2023 | individual deaths | 01 |
+| DANE, Estadísticas Vitales, defunciones no fetales (microdata) | 1979-2025 | individual deaths | 01 |
 | DANE, municipal population projections by area, sex, age | 1985-2017 | municipality x year x sex x age | 03 |
-| DANE, list 105 of causes (CIE-9 / CIE-10), `documents/` | 1979-2023 | code table | 00 |
+| DANE, list 105 of causes (CIE-9 / CIE-10), `documents/` | 1979-2025 | code table | 00 |
 | UCDP GED v25.1 | 1989-2025 | event | historical module |
 | WHO Mortality Database extracts | 1950-- | country | historical module |
 | DANE anuarios estadísticos, transcribed | 1923-1984 | department, municipality | historical module |
@@ -76,18 +76,18 @@ Session rules are in `CLAUDE.md`; pending work is in `documents/pendientes.md`.
 | Script | What it does |
 |---|---|
 | `00_setup.R` | packages, age recode, cause crosswalk, municipal panel builder |
-| `01_load_microdata.R` | reads the 45 yearly files, harmonises layouts |
-| `02_summarise_deaths.R` | municipal death counts by sex (and age) |
+| `01_load_microdata.R` | reads the 47 yearly files (1979-2025), harmonises layouts |
+| `02_summarise_deaths.R` | municipal death counts by sex (and age): 1979-2025 for the mortality database and the descriptives, and a cut 1979-2023 for the estimation scripts, whose WPP inputs end in 2023; Caquetá 1979-1981 moved from code 83 to 18 |
 | `03_population.R` | DANE projections to 5-year age groups |
-| `04_descriptives.R` | national, department and municipal sex ratios vs homicide rates |
+| `04_descriptives.R` | national, department and municipal sex ratios vs homicide rates, 1985-2025 (run 11 and 11b first) |
 | `05_municipal_panel.R` | model inputs: sex ratios, violent-death rates |
 | `06_excess_deaths.R` | all-cause excess deaths per municipality |
 | `07_model_zinb.R` | zero-inflated negative binomial mixed model |
 | `08_model_validation.R` | observed vs predicted, maps, level-match statistics |
 | `09_sex_ratio_by_cause.R` | cause-specific decomposition of the sex ratio |
 | `10_registration_completeness.R` | GGB completeness by department, sex, period; DANE population scaled to WPP (138), as in 18 and 33 |
-| `11_shared_dataset.R` | municipal file of deaths by cause group and population, 1985-2023, for sharing |
-| `11b_shared_dataset_age.R` | the same by 5-year age group (parquet) |
+| `11_shared_dataset.R` | municipal file of deaths by cause group and population, 1985-2025, for sharing; also writes the cut to 2023 that the estimation scripts read |
+| `11b_shared_dataset_age.R` | the same by 5-year age group (parquet), 1985-2025 and the cut to 2023 |
 | `12_underregistration_test.R` | department-level test: correlation vs completeness |
 | `13_extract_dane_lifetables.R`, `14_completeness_dane.R` | DANE conciliated life tables: implied completeness and expected sex ratio |
 | `15_model_completeness.R` | municipal model with completeness |
@@ -198,7 +198,7 @@ is completeness relative to that projection.
 
 ## Outputs
 
-- `output/deaths_pop_munic_1985_2023.csv.gz`: deaths by cause group (all causes, homicide, undetermined intent, legal intervention, suicide, accident, residual) and population by year, municipality and sex. **Start here if you only need the data.** Read `output/deaths_pop_munic_dictionary.md` first.
+- `output/deaths_pop_munic_1985_2025.csv.gz`: deaths by cause group (all causes, homicide, undetermined intent, legal intervention, suicide, accident, residual) and population by year, municipality and sex. **Start here if you only need the data.** Read `output/deaths_pop_munic_dictionary.md` first. The `_2023` version is the same file without 2024 and 2025, kept for the estimation scripts.
 - `output/homicide_estimates_munic_1985_2017.csv.gz`: observed and model-estimated violent deaths and rates by municipality-year, with prediction intervals.
 - `output/tables/completeness_ggb.csv`, `completeness_deptos.csv`: death-registration completeness by department.
 - `figures/`: figures produced by the scripts.

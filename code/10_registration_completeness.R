@@ -40,7 +40,7 @@ source("code/00_setup.R")
 
 source("code/138_population_to_wpp.R")
 pop <- read_rds("data_inter/pop_munic_1985-2017.rds")
-dt <- read_rds("data_inter/micro_1979_2023.rds")
+dt <- read_rds("data_inter/micro_1979_2025.rds")
 
 yrs <- 1985:2017
 

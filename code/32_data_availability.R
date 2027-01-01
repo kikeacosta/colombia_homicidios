@@ -16,7 +16,7 @@
 # known ranges, and so are the sources still being extracted from their PDF
 # (DANE "Registro de defunciones 1970-1978"), which carry "en extracción" in
 # the row label.
-# Series projected beyond 2023 (WPP to 2100, DANE to 2042) are cut at 2023.
+# The EEVV reach 2025. Projected series are cut: WPP (to 2100) at 2023, DANE (to 2042, 2050 or 2070) at 2025.
 #
 # Two figures: the information available whatever the source (one row per level
 # and domain, colour = finest disaggregation, with the data that come from adding
@@ -101,6 +101,10 @@ s_h66 <- hist_csv(f_h66) |> filter(causa == "148") |>
   summarise(share = n_distinct(unidad) / 23, detalle = if_else(any(!is.na(hombres)), "Por sexo", "Solo total"), .by = anio) |>
   rename(year = anio) |> mutate(parcial = TRUE)
 
+f_hbog <- "dane_bogota_homicidios_1925_1961.csv"
+s_hbog <- hist_csv(f_hbog) |> filter(!str_detect(replace_na(data_flag, ""), "not_usable"), !is.na(homicidios)) |>
+  transmute(year = anio, share = 1 / 23, detalle = if_else(!is.na(hombres), "Por sexo", "Solo total"), parcial = TRUE)
+
 # years in the LAMBdA text extracts
 lambda_years <- \(f) unique(read_table(paste0(hist, f), show_col_types = FALSE)[[grep("year", names(read_table(paste0(hist, f), show_col_types = FALSE, n_max = 1)), ignore.case = TRUE)[1]]])
 
@@ -124,9 +128,9 @@ nat <- bind_rows(
             delim = ";", min_share = 0) |> mutate(detalle = "Solo total"),
   serie("Nacional", "Población", "WPP 2024, edad simple (hasta 2023; proyecta a 2100)", 1950:2023, "Edad y sexo",
         "reference/wpp2024_colombia_pop_single_age_1950-2023.csv"),
-  serie("Nacional", "Población", "DANE proyecciones, suma municipal (hasta 2023; a 2042)", 1985:2023, "Edad y sexo",
+  serie("Nacional", "Población", "DANE proyecciones, suma municipal (hasta 2025; a 2042)", 1985:2025, "Edad y sexo",
         "DANEpop/*.xlsx"),
-  serie("Nacional", "Población", "DANE proyecciones nacionales (1950-2017; a 2070)", 1950:2023, "Edad y sexo",
+  serie("Nacional", "Población", "DANE proyecciones nacionales (1950-2017; a 2070)", 1950:2025, "Edad y sexo",
         "dane_pdfs/censos/PPED-AreaSexoEdadNac-*.xlsx"),
   # all-cause deaths
   serie_csv("Nacional", "Defunciones", "Anuarios DANE, total y sexo", "national_deaths_clean_v03.csv",
@@ -141,7 +145,7 @@ nat <- bind_rows(
         "Solo total", "historical/dane_defunciones_1970_1978_cuadro01_nacional_1915_1984.csv"),
   serie("Nacional", "Defunciones", "DANE Registro de defunciones 1970-1978, cuadros 3 y 6: edad y sexo", 1970:1978,
         "Edad y sexo", "historical/dane_defunciones_1970_1978_cuadro03_*.csv, cuadro06_*.csv"),
-  serie("Nacional", "Defunciones", "EEVV microdatos DANE", 1979:2023, "Edad, sexo y causa",
+  serie("Nacional", "Defunciones", "EEVV microdatos DANE", 1979:2025, "Edad, sexo y causa",
         "micro/Defun*.txt, nofetal*.csv", parcial = 1979),
   serie_dane("Nacional", "Defunciones", "DANE anuarios 1915-1931: edad y sexo (1916-1922, edad sin sexo)", f_31n, s_31n),
   serie("Nacional", "Defunciones", "DANE anuario de 1944: edad y sexo 1940-1944", 1940:1944, "Edad y sexo",
@@ -156,6 +160,8 @@ nat <- bind_rows(
   # few homicides told apart: many violent deaths of unknown cause, and not every department reports
   serie("Nacional", "Homicidios y violencia", "DANE anuarios 1915-1930: homicidios por edad y sexo", hom_years(f_v15n), "Edad y sexo",
         paste0(hist, f_v15n), parcial = hom_years(f_v15n)),
+  serie("Nacional", "Homicidios y violencia", "DANE anuario 1951-1952: homicidios de 1950, total impreso", 1950, "Solo total",
+        paste0(hist, "dane_homicidios_1950_1961_nuevos.csv")),
   serie("Nacional", "Homicidios y violencia", "OMS, homicidio e intención no determinada por edad", who_cause_years,
         "Edad y sexo", "reference/who_violent_age_colombia_1953-1977.csv"),
   serie("Nacional", "Homicidios y violencia", "DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo", 1973:1978,
@@ -164,8 +170,8 @@ nat <- bind_rows(
         "reference/who/who_homicide_colombia.csv"),
   serie("Nacional", "Homicidios y violencia", "Policía Nacional, suma de jurisdicciones", 1962:2002, "Solo total",
         "historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx"),
-  serie("Nacional", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2023, "Edad y sexo",
-        "data_inter/deaths_munic_age_1979-2023.rds (dx_v)", parcial = 1979),
+  serie("Nacional", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2025, "Edad y sexo",
+        "data_inter/deaths_munic_age_1979-2025.rds (dx_v)", parcial = 1979),
   serie("Nacional", "Homicidios y violencia", "MSE JEP-CEV-HRDAG, homicidios y desapariciones del conflicto",
         1985:2018, "Edad y sexo", "conflict/mse_national_age5_1985-2018.rds"),
   serie("Nacional", "Homicidios y violencia", "UCDP GED, muertes en eventos de conflicto", 1989:2024, "Solo total",
@@ -197,7 +203,7 @@ dep <- bind_rows(
         "Solo total", "historical/census_tables/census1973_adjusted_population_units.csv"),
   serie("Departamental", "Población", "Censo 1973, muestra de avance: edad simple y sexo por sección (OCR)", 1973,
         "Edad y sexo", "historical/census_tables/census_1973_muestra_single_age_sex_dept.csv"),
-  serie("Departamental", "Población", "DANE proyecciones (hasta 2023; a 2042)", 1985:2023, "Edad y sexo",
+  serie("Departamental", "Población", "DANE proyecciones (hasta 2025; a 2042)", 1985:2025, "Edad y sexo",
         "DANEpop/*.xlsx"),
   serie_vitales("Departamental"),
   serie_csv("Departamental", "Defunciones", "Anuarios y boletines DANE, total y sexo",
@@ -205,8 +211,8 @@ dep <- bind_rows(
   serie("Departamental", "Defunciones", "DANE Registro de defunciones 1970-1978, por sección: sexo 1970-1984, edad 1970-1978",
         1970:1984, "Por sexo", "historical/dane_defunciones_1970_1978_cuadro02_*.csv, cuadro10_*.csv, cuadro11_*.csv") |>
     mutate(detalle = if_else(year <= 1978, "Edad y sexo", detalle)),
-  serie("Departamental", "Defunciones", "EEVV (suma municipal)", 1979:2023, "Edad, sexo y causa",
-        "data_inter/deaths_munic_age_1979-2023.rds", parcial = 1979),
+  serie("Departamental", "Defunciones", "EEVV (suma municipal)", 1979:2025, "Edad, sexo y causa",
+        "data_inter/deaths_munic_age_1979-2025.rds", parcial = 1979),
   # extracted after the 2026-11-12 version of the inventory
   serie("Departamental", "Defunciones", "DANE Anuario de estadísticas vitales 1968-1969, por sección: edad y sexo", 1968:1969,
         "Edad y sexo", "historical/dane_defunciones_1968_1969_secciones_sexo_edad.csv"),
@@ -223,14 +229,15 @@ dep <- bind_rows(
         paste0(hist, f_v15d), parcial = hom_years(f_v15d)),
   # one or two departments a year: drawn among the sources, left out of the figure of the information available
   serie_dane("Departamental", "Homicidios y violencia", "Anuarios departamentales 1966-1977, uno o dos departamentos por año", f_h66, s_h66),
+  serie_dane("Departamental", "Homicidios y violencia", "Anuarios de Bogotá 1925-1961, solo Bogotá", f_hbog, s_hbog),
   serie_csv("Departamental", "Homicidios y violencia", "Anuarios DANE, total y sexo",
             "department_homicides_clean_v02.csv", extra_parcial = 1943:1945),
   serie("Departamental", "Homicidios y violencia", "Anuarios DANE, causas violentas por sección (relectura 1951-1957)",
         c(1951:1955, 1957), "Por sexo", "historical/dane_causas_violentas_dept_1951_1964.csv"),
   serie("Departamental", "Homicidios y violencia", "Policía Nacional, 40 jurisdicciones", 1962:2002, "Solo total",
         "historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx"),
-  serie("Departamental", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2023, "Edad y sexo",
-        "data_inter/deaths_munic_age_1979-2023.rds (dx_v)", parcial = 1979),
+  serie("Departamental", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2025, "Edad y sexo",
+        "data_inter/deaths_munic_age_1979-2025.rds (dx_v)", parcial = 1979),
   serie("Departamental", "Homicidios y violencia", "Víctimas de homicidio del conflicto, CEV-JEP-HRDAG (verdata)",
         1985:2018, "Edad y sexo", "Drive: colombia_bereavement_pdr/data_input/verdata (10 réplicas, municipio del hecho)"),
   serie("Departamental", "Tablas de vida", "DANE abreviadas por quinquenio", 1985:2020, "Edad y sexo",
@@ -243,17 +250,17 @@ dep <- bind_rows(
 mun <- bind_rows(
   serie_csv("Municipal", "Población", "Censos (transcripción), total y sexo", "municipal_population_clean_v03.csv",
             unit = "municipality"),
-  serie("Municipal", "Población", "DANE proyecciones (hasta 2023; a 2042)", 1985:2023, "Edad y sexo",
+  serie("Municipal", "Población", "DANE proyecciones (hasta 2025; a 2042)", 1985:2025, "Edad y sexo",
         "DANEpop/*.xlsx"),
   serie_csv("Municipal", "Defunciones", "Estadística vital y anuarios DANE, total y sexo",
             "municipal_deaths_clean_v03.csv", unit = "municipality"),
   serie_vitales("Municipal"),
   serie_dane("Municipal", "Defunciones", "DANE boletines 1951-1953, solo total, 9 a 14 departamentos", f_5153, s_5153),
   serie_dane("Municipal", "Defunciones", "DANE boletines 1961-1967, total y sexo", f_6167, s_6167),
-  serie("Municipal", "Defunciones", "EEVV microdatos DANE", 1979:2023, "Edad, sexo y causa",
+  serie("Municipal", "Defunciones", "EEVV microdatos DANE", 1979:2025, "Edad, sexo y causa",
         "micro/Defun*.txt, nofetal*.csv", parcial = 1979),
-  serie("Municipal", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2023, "Edad y sexo",
-        "data_inter/deaths_munic_age_1979-2023.rds (dx_v)", parcial = 1979),
+  serie("Municipal", "Homicidios y violencia", "EEVV, muertes violentas", 1979:2025, "Edad y sexo",
+        "data_inter/deaths_munic_age_1979-2025.rds (dx_v)", parcial = 1979),
   serie("Municipal", "Homicidios y violencia", "Víctimas de homicidio del conflicto, CEV-JEP-HRDAG (verdata)",
         1985:2018, "Edad y sexo", "Drive: colombia_bereavement_pdr/data_input/verdata (10 réplicas, municipio del hecho)"),
   serie("Municipal", "Homicidios y violencia", "UCDP GED, eventos georreferenciados", 1989:2024, "Solo total",
@@ -295,10 +302,13 @@ nuevas_12 <- c("DANE Anuario de estadísticas vitales 1968-1969, por sección: e
                "DANE 1957, por sección: edad y sexo (edad estimada en el 13 % de las muertes)",
                "DANE boletines y anuarios 1958-1964, por sección: edad y sexo", "DANE anuarios 1915-1930, por sección: homicidios por sexo",
                "Anuarios departamentales 1966-1977, uno o dos departamentos por año",
+               "Anuarios de Bogotá 1925-1961, solo Bogotá", "DANE anuario 1951-1952: homicidios de 1950, total impreso",
                "DANE boletines 1951-1953, solo total, 9 a 14 departamentos", "DANE boletines 1961-1967, total y sexo")
 stopifnot(nuevas_12 %in% avail$serie)
-solo_fuentes <- "Anuarios departamentales 1966-1977, uno o dos departamentos por año"
-avail <- avail |> mutate(antes_12 = !serie %in% nuevas_12)
+solo_fuentes <- c("Anuarios departamentales 1966-1977, uno o dos departamentos por año", "Anuarios de Bogotá 1925-1961, solo Bogotá")
+# the EEVV of 2024 and 2025 were added on 2027-01-01
+avail <- avail |> mutate(anterior = anterior & !(str_detect(serie, "^EEVV") & year > 2023),
+                         antes_12 = !serie %in% nuevas_12 & !(str_detect(serie, "^EEVV") & year > 2023))
 
 # ---------------------------------------------------------------------------
 # figure 1: the information available, whatever the source ====
@@ -310,11 +320,11 @@ avail <- avail |> mutate(antes_12 = !serie %in% nuevas_12)
 # data to national), life tables excepted because they do not add up; where the
 # finest data of a year come only from such an addition a dot is drawn. Sources
 # still being extracted from their PDF do not count; where they would raise the
-# level a hollow outline is drawn. Years after 2023 are not drawn.
+# level a hollow outline is drawn. Years after 2025 are not drawn.
 compute_info <- function(av) {
   av <- filter(av, !serie %in% solo_fuentes)
   contrib <- map_dfr(seq_along(niveles), \(i) {
-    av |> filter(as.integer(nivel) >= i, year <= 2023,
+    av |> filter(as.integer(nivel) >= i, year <= 2025,
                  as.integer(nivel) == i | dominio != "Tablas de vida") |>
       mutate(destino = niveles[i], via = if_else(as.integer(nivel) == i, "directa", "agregada"))
   })
@@ -331,7 +341,7 @@ compute_info <- function(av) {
   finer <- contrib |> filter(estado == "disponible", via == "agregada") |>
     summarise(finer_rank = max(as.integer(detalle)), .by = c(destino, dominio, year)) |>
     mutate(dominio = as.character(dominio))
-  expand_grid(destino = niveles, dominio = as.character(dominios), year = 1902:2023) |>
+  expand_grid(destino = niveles, dominio = as.character(dominios), year = 1902:2025) |>
     left_join(have, by = c("destino", "dominio", "year")) |>
     left_join(soon, by = c("destino", "dominio", "year")) |>
     left_join(finer, by = c("destino", "dominio", "year")) |>
@@ -419,7 +429,7 @@ fig_info <- function(d, title, eje = x_axis) {
          title = title,
          subtitle = "El color marca la mayor desagregación que existe ese año (total, por sexo, o por edad y sexo), sea cual sea la fuente",
          caption = paste0("Los datos municipales se agregan a departamento y nación, y los departamentales a nación; las tablas de vida no se agregan.\n",
-                          "Hasta 2023. Las fuentes, en la segunda figura. Script: code/32_data_availability.R")) +
+                          "Hasta 2025. Las fuentes, en la segunda figura. Script: code/32_data_availability.R")) +
     theme_avail + facet_nivel
 }
 p1 <- fig_info(info_p, "Información disponible por año, nivel geográfico y dominio, sin importar la fuente")
@@ -474,7 +484,7 @@ p_new <- ggplot(info_p, aes(x = year, y = dominio_f)) +
        subtitle = "Gris: ya se tenía antes del 9. Azul: nueva entre el 9 y el 12. Naranja: nueva desde el 12. Nuevo = ese año no había nada a ese nivel o ahora hay más desagregación; el tono marca la desagregación",
        caption = paste0("Antes del 9: microdatos EEVV 1979-2023, proyecciones DANE, UCDP, tablas de vida DANE, OMS, WPP 2024, anuarios transcritos (total y sexo) y serie policial (total).\n",
                         "Desde el 12: defunciones por sección, edad y sexo 1923-1931, 1943-1944 y 1957-1969, municipales 1951-1953 y 1961-1967, homicidios 1915-1930 (anuarios y boletines DANE) y población por sección, edad y sexo 1973 (censo, muestra de avance).\n",
-                        "Los datos municipales se agregan a departamento y nación, y los departamentales a nación; las tablas de vida no se agregan. Hasta 2023. Script: code/32_data_availability.R")) +
+                        "Los datos municipales se agregan a departamento y nación, y los departamentales a nación; las tablas de vida no se agregan. Hasta 2025. Script: code/32_data_availability.R")) +
   theme_avail + facet_nivel
 ggsave("figures/inventory/data_availability_information_new.png", p_new, width = 14, height = 9.4, dpi = 200, bg = "white")
 
@@ -500,7 +510,7 @@ p_est <- ggplot(info_p, aes(x = year, y = dominio_f)) +
   labs(x = NULL, y = NULL,
        title = "Dónde se pueden estimar los homicidios a partir de la mortalidad por sexo",
        subtitle = "En la fila de homicidios, el naranja marca los años sin dato directo en los que sí hay defunciones por sexo (o por edad y sexo) al mismo nivel geográfico",
-       caption = paste0("Es una posibilidad, no un resultado: que la razón de sexo de la mortalidad total permita estimar los homicidios en cada periodo depende del modelo y de la calidad del registro. Hasta 2023.\n",
+       caption = paste0("Es una posibilidad, no un resultado: que la razón de sexo de la mortalidad total permita estimar los homicidios en cada periodo depende del modelo y de la calidad del registro. Hasta 2025.\n",
                         "Los datos municipales se agregan a departamento y nación, y los departamentales a nación. Script: code/32_data_availability.R")) +
   theme_avail + facet_nivel
 ggsave("figures/inventory/data_availability_information_homicides.png", p_est, width = 14, height = 8.9, dpi = 200, bg = "white")
@@ -546,7 +556,7 @@ fig_todas <- function(dat, title, x0 = 1902) {
     patchwork::plot_annotation(
       title = title,
       subtitle = "Una fila por fuente, con sus traslapes; el color marca el detalle de esa fuente ese año",
-      caption = "WPP 2024 y proyecciones DANE recortadas en 2023. Las filas con «OCR» salen de los cuadros censales 1938, 1951, 1964 y 1973 extraídos de los PDF; «en extracción» = documento fuente ya en el proyecto, cuadros aún no extraídos. Script: code/32_data_availability.R",
+      caption = "WPP 2024 recortado en 2023 y proyecciones DANE en 2025. Las filas con «OCR» salen de los cuadros censales 1938, 1951, 1964 y 1973 extraídos de los PDF; «en extracción» = documento fuente ya en el proyecto, cuadros aún no extraídos. Script: code/32_data_availability.R",
       theme = theme(plot.subtitle = element_text(size = 9, colour = "grey30"), plot.caption = element_text(size = 8, colour = "grey40"),
                     legend.position = "bottom", legend.box = "vertical", legend.box.just = "left"))
 }

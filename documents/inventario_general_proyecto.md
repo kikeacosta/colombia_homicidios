@@ -49,7 +49,7 @@ Columna "Scripts": número del script que lo lee. "hist/" = `code/historical/`. 
 
 | Archivo | Contenido | Años | Tamaño | Scripts |
 |---|---|---|---|---|
-| `micro/Defun1979.txt` … `Defun2021.txt`, `nofetal2022.csv`, `nofetal2023.csv` (45 archivos) | microdatos DANE EEVV, defunciones no fetales: municipio de ocurrencia y residencia, sexo, edad, causa (lista 105) | 1979-2023 (sin 1978) | 1,2 GB | 01 |
+| `micro/Defun1979.txt` … `Defun2021.txt`, `nofetal2022.csv` a `nofetal2025.csv` (47 archivos) | microdatos DANE EEVV, defunciones no fetales: municipio de ocurrencia y residencia, sexo, edad, causa (lista 105) | 1979-2025 (sin 1978) | 1,2 GB | 01 |
 | `who_mdb/morticd07.zip`, `morticd08.zip` | WHO Mortality Database, CIE-7 y CIE-8, todos los países | Colombia 1953-1977 | 10 MB | 21 |
 | `who_mdb/mort_pop.zip`, `mort_availability.zip`, `mort_documentation.zip`, `doc/*.pdf` | población OMS, disponibilidad, documentación | | 2 MB | **sin uso** (documentación consultada a mano) |
 | `historical/lambda_Col_Deaths{m,f}.txt` | LAMBdA, defunciones registradas por edad y sexo | 1926-2015 (76 años) | 48 KB | 21 → 22, 23 |
@@ -124,9 +124,9 @@ Columna "Scripts": número del script que lo lee. "hist/" = `code/historical/`. 
 
 | Archivo | Lo produce | Lo leen | Contenido |
 |---|---|---|---|
-| `micro_1979_2023.rds` (40 MB) | 01 | 02, 09, 10, 11, 11b | microdatos limpios, una fila por defunción |
-| `deaths_munic_1979-2023.rds` | 02 | 04, 05, 06, 10 | defunciones por municipio × año × sexo × grupo de causa |
-| `deaths_munic_age_1979-2023.rds` (45 MB) | 02 | 04, 14, 18, 22, 23, 27, 30 | ídem con edad quinquenal (dx, dx_v) |
+| `micro_1979_2025.rds` (40 MB) | 01 | 02, 09, 10, 11, 11b | microdatos limpios, una fila por defunción |
+| `deaths_munic_1979-2025.rds` y su corte `_1979-2023` | 02 | 04, 05, 06, 10 | defunciones por municipio × año × sexo × grupo de causa |
+| `deaths_munic_age_1979-2025.rds` (47 MB) y su corte `_1979-2023` | 02 | 04, 14, 18, 22, 23, 27, 30 | ídem con edad quinquenal (dx, dx_v) |
 | `pop_munic_1985-2017.rds` | 03 | 04, 05, 06, 09, 10, 11, 11b, 14, 18, 23, 24 | población municipal por sexo y edad |
 | `asdr_munic_1985-2017.rds` | 04 | **nadie** | tasas por edad municipales |
 | `homicide_cdr_munic_1985-2017.rds`, `sex_ratios_munic_1985-2017.rds` | 05 | 07, 15 | panel municipal: tasas de homicidio y razones de sexo |
@@ -193,7 +193,7 @@ Columna "Scripts": número del script que lo lee. "hist/" = `code/historical/`. 
 | Script | Qué hace | En `run_all.R` |
 |---|---|---|
 | `00_setup.R` | paquetes, rutas, lista 105, DIVIPOLA | fuente común |
-| `01_load_microdata.R` | lee los 45 archivos EEVV, armoniza variables | sí |
+| `01_load_microdata.R` | lee los 47 archivos EEVV, armoniza variables | sí |
 | `02_summarise_deaths.R` | agrega por municipio, sexo, edad y grupo de causa | sí |
 | `03_population.R` | lee las proyecciones DANE municipales | sí |
 | `04_descriptives.R` | descriptivos y tasas por edad | sí |

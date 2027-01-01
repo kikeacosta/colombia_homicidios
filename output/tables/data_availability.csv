@@ -122,45 +122,49 @@ Nacional,Población,DANE proyecciones nacionales (1950-2017; a 2070),2020,Edad y
 Nacional,Población,DANE proyecciones nacionales (1950-2017; a 2070),2021,Edad y sexo,FALSE,NA,disponible,dane_pdfs/censos/PPED-AreaSexoEdadNac-*.xlsx
 Nacional,Población,DANE proyecciones nacionales (1950-2017; a 2070),2022,Edad y sexo,FALSE,NA,disponible,dane_pdfs/censos/PPED-AreaSexoEdadNac-*.xlsx
 Nacional,Población,DANE proyecciones nacionales (1950-2017; a 2070),2023,Edad y sexo,FALSE,NA,disponible,dane_pdfs/censos/PPED-AreaSexoEdadNac-*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1985,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1986,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1987,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1988,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1989,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1990,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1991,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1992,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1993,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1994,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1995,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1996,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1997,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1998,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",1999,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2000,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2001,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2002,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2003,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2004,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2005,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2006,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2007,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2008,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2009,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2010,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2011,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2012,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2013,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2014,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2015,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2016,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2017,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2018,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2019,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2020,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2021,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2022,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Nacional,Población,"DANE proyecciones, suma municipal (hasta 2023; a 2042)",2023,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,DANE proyecciones nacionales (1950-2017; a 2070),2024,Edad y sexo,FALSE,NA,disponible,dane_pdfs/censos/PPED-AreaSexoEdadNac-*.xlsx
+Nacional,Población,DANE proyecciones nacionales (1950-2017; a 2070),2025,Edad y sexo,FALSE,NA,disponible,dane_pdfs/censos/PPED-AreaSexoEdadNac-*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1985,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1986,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1987,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1988,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1989,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1990,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1991,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1992,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1993,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1994,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1995,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1996,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1997,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1998,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",1999,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2000,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2001,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2002,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2003,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2004,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2005,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2006,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2007,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2008,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2009,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2010,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2011,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2012,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2013,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2014,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2015,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2016,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2017,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2018,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2019,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2020,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2021,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2022,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2023,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2024,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Nacional,Población,"DANE proyecciones, suma municipal (hasta 2025; a 2042)",2025,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
 Nacional,Población,"WPP 2024, edad simple (hasta 2023; proyecta a 2100)",1950,Edad y sexo,FALSE,NA,disponible,reference/wpp2024_colombia_pop_single_age_1950-2023.csv
 Nacional,Población,"WPP 2024, edad simple (hasta 2023; proyecta a 2100)",1951,Edad y sexo,FALSE,NA,disponible,reference/wpp2024_colombia_pop_single_age_1950-2023.csv
 Nacional,Población,"WPP 2024, edad simple (hasta 2023; proyecta a 2100)",1952,Edad y sexo,FALSE,NA,disponible,reference/wpp2024_colombia_pop_single_age_1950-2023.csv
@@ -444,6 +448,8 @@ Nacional,Defunciones,EEVV microdatos DANE,2020,Edad y sexo,FALSE,NA,disponible,"
 Nacional,Defunciones,EEVV microdatos DANE,2021,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Nacional,Defunciones,EEVV microdatos DANE,2022,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Nacional,Defunciones,EEVV microdatos DANE,2023,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
+Nacional,Defunciones,EEVV microdatos DANE,2024,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
+Nacional,Defunciones,EEVV microdatos DANE,2025,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Nacional,Defunciones,"LAMBdA, edad y sexo",1926,Edad y sexo,FALSE,NA,disponible,"historical/lambda_Col_Deaths{m,f}.txt"
 Nacional,Defunciones,"LAMBdA, edad y sexo",1927,Edad y sexo,FALSE,NA,disponible,"historical/lambda_Col_Deaths{m,f}.txt"
 Nacional,Defunciones,"LAMBdA, edad y sexo",1928,Edad y sexo,FALSE,NA,disponible,"historical/lambda_Col_Deaths{m,f}.txt"
@@ -658,6 +664,7 @@ Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 
 Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1976,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
 Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1977,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
 Nacional,Homicidios y violencia,"DANE Registro de defunciones 1970-1978, cuadro 6: homicidio por edad y sexo",1978,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1970_1978_cuadro06_causas_edad_1973_1978.csv
+Nacional,Homicidios y violencia,"DANE anuario 1951-1952: homicidios de 1950, total impreso",1950,Solo total,FALSE,NA,disponible,data_input/historical/dane_homicidios_1950_1961_nuevos.csv
 Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1915,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
 Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1923,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
 Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1924,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
@@ -665,51 +672,53 @@ Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y s
 Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1928,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
 Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1929,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
 Nacional,Homicidios y violencia,DANE anuarios 1915-1930: homicidios por edad y sexo,1930,Edad y sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_nacional_sexo_edad.csv
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Nacional,Homicidios y violencia,"EEVV, muertes violentas",2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2024,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Nacional,Homicidios y violencia,"EEVV, muertes violentas",2025,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
 Nacional,Homicidios y violencia,"MSE JEP-CEV-HRDAG, homicidios y desapariciones del conflicto",1985,Edad y sexo,FALSE,NA,disponible,conflict/mse_national_age5_1985-2018.rds
 Nacional,Homicidios y violencia,"MSE JEP-CEV-HRDAG, homicidios y desapariciones del conflicto",1986,Edad y sexo,FALSE,NA,disponible,conflict/mse_national_age5_1985-2018.rds
 Nacional,Homicidios y violencia,"MSE JEP-CEV-HRDAG, homicidios y desapariciones del conflicto",1987,Edad y sexo,FALSE,NA,disponible,conflict/mse_national_age5_1985-2018.rds
@@ -1119,45 +1128,47 @@ Departamental,Población,"Censos (anuarios), total y sexo",1973,Por sexo,FALSE,0
 Departamental,Población,"Censos 1938, 1951 y 1964 por edad quinquenal (OCR; 1964 también por zona)",1938,Edad y sexo,FALSE,NA,disponible,historical/census_tables/census1951_dept_age5_sex_1938_1951.csv; census1964_dept_age5_sex_zone.csv
 Departamental,Población,"Censos 1938, 1951 y 1964 por edad quinquenal (OCR; 1964 también por zona)",1951,Edad y sexo,FALSE,NA,disponible,historical/census_tables/census1951_dept_age5_sex_1938_1951.csv; census1964_dept_age5_sex_zone.csv
 Departamental,Población,"Censos 1938, 1951 y 1964 por edad quinquenal (OCR; 1964 también por zona)",1964,Edad y sexo,FALSE,NA,disponible,historical/census_tables/census1951_dept_age5_sex_1938_1951.csv; census1964_dept_age5_sex_zone.csv
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1985,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1986,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1987,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1988,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1989,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1990,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1991,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1992,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1993,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1994,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1995,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1996,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1997,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1998,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),1999,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2000,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2001,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2002,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2003,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2004,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2005,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2006,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2007,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2008,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2009,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2010,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2011,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2012,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2013,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2014,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2015,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2016,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2017,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2018,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2019,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2020,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2021,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2022,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Departamental,Población,DANE proyecciones (hasta 2023; a 2042),2023,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1985,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1986,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1987,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1988,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1989,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1990,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1991,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1992,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1993,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1994,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1995,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1996,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1997,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1998,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),1999,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2000,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2001,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2002,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2003,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2004,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2005,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2006,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2007,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2008,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2009,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2010,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2011,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2012,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2013,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2014,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2015,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2016,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2017,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2018,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2019,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2020,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2021,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2022,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2023,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2024,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Departamental,Población,DANE proyecciones (hasta 2025; a 2042),2025,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
 Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1915,Por sexo,FALSE,0.9375,disponible,data_input/historical/col_gap_analysis_1920_1985_department_deaths_clean_v06_territories_aggregated.csv
 Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1916,Por sexo,FALSE,0.9375,disponible,data_input/historical/col_gap_analysis_1920_1985_department_deaths_clean_v06_territories_aggregated.csv
 Departamental,Defunciones,"Anuarios y boletines DANE, total y sexo",1917,Por sexo,FALSE,0.9375,disponible,data_input/historical/col_gap_analysis_1920_1985_department_deaths_clean_v06_territories_aggregated.csv
@@ -1270,51 +1281,53 @@ Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: ed
 Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1962,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1963,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
 Departamental,Defunciones,"DANE boletines y anuarios 1958-1964, por sección: edad y sexo",1964,Edad y sexo,FALSE,NA,disponible,historical/dane_defunciones_1958_1964_secciones_sexo_edad.csv
-Departamental,Defunciones,EEVV (suma municipal),1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
-Departamental,Defunciones,EEVV (suma municipal),2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds
+Departamental,Defunciones,EEVV (suma municipal),1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2024,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
+Departamental,Defunciones,EEVV (suma municipal),2025,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds
 Departamental,Homicidios y violencia,"Anuarios DANE, causas violentas por sección (relectura 1951-1957)",1951,Por sexo,FALSE,NA,disponible,historical/dane_causas_violentas_dept_1951_1964.csv
 Departamental,Homicidios y violencia,"Anuarios DANE, causas violentas por sección (relectura 1951-1957)",1952,Por sexo,FALSE,NA,disponible,historical/dane_causas_violentas_dept_1951_1964.csv
 Departamental,Homicidios y violencia,"Anuarios DANE, causas violentas por sección (relectura 1951-1957)",1953,Por sexo,FALSE,NA,disponible,historical/dane_causas_violentas_dept_1951_1964.csv
@@ -1354,6 +1367,35 @@ Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1962,Por sexo
 Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1963,Por sexo,TRUE,0.7037037037037037,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
 Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1964,Por sexo,TRUE,0.7407407407407407,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
 Departamental,Homicidios y violencia,"Anuarios DANE, total y sexo",1965,Por sexo,TRUE,0.7407407407407407,disponible,data_input/historical/col_gap_analysis_1920_1985_department_homicides_clean_v02.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1925,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1934,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1935,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1936,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1937,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1938,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1939,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1940,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1941,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1942,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1943,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1944,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1945,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1946,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1947,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1948,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1949,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1950,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1951,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1952,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1953,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1954,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1955,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1956,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1957,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1958,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1959,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1960,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
+Departamental,Homicidios y violencia,"Anuarios de Bogotá 1925-1961, solo Bogotá",1961,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_bogota_homicidios_1925_1961.csv
 Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1966,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
 Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1967,Por sexo,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
 Departamental,Homicidios y violencia,"Anuarios departamentales 1966-1977, uno o dos departamentos por año",1968,Solo total,TRUE,0.043478260869565216,disponible,data_input/historical/dane_anuarios_dept_homicidios_1966_1977.csv
@@ -1370,51 +1412,53 @@ Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: hom
 Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1928,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
 Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1929,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
 Departamental,Homicidios y violencia,"DANE anuarios 1915-1930, por sección: homicidios por sexo",1930,Por sexo,TRUE,NA,disponible,data_input/historical/dane_muertes_violentas_1915_1930_departamento_sexo.csv
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Departamental,Homicidios y violencia,"EEVV, muertes violentas",2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2024,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Departamental,Homicidios y violencia,"EEVV, muertes violentas",2025,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
 Departamental,Homicidios y violencia,"Policía Nacional, 40 jurisdicciones",1962,Solo total,FALSE,NA,disponible,historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx
 Departamental,Homicidios y violencia,"Policía Nacional, 40 jurisdicciones",1963,Solo total,FALSE,NA,disponible,historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx
 Departamental,Homicidios y violencia,"Policía Nacional, 40 jurisdicciones",1964,Solo total,FALSE,NA,disponible,historical/Homicidio 1962-2002 por depto de Policía_v1.xlsx
@@ -1529,45 +1573,47 @@ Departamental,Tablas de vida,DANE abreviadas por quinquenio,2020,Edad y sexo,FAL
 Municipal,Población,"Censos (transcripción), total y sexo",1938,Por sexo,FALSE,0.9032258064516129,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_population_clean_v03.csv
 Municipal,Población,"Censos (transcripción), total y sexo",1951,Por sexo,FALSE,0.9156626506024096,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_population_clean_v03.csv
 Municipal,Población,"Censos (transcripción), total y sexo",1964,Por sexo,FALSE,0.9252049180327869,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_population_clean_v03.csv
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1985,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1986,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1987,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1988,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1989,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1990,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1991,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1992,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1993,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1994,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1995,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1996,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1997,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1998,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),1999,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2000,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2001,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2002,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2003,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2004,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2005,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2006,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2007,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2008,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2009,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2010,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2011,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2012,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2013,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2014,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2015,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2016,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2017,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2018,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2019,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2020,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2021,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2022,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
-Municipal,Población,DANE proyecciones (hasta 2023; a 2042),2023,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1985,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1986,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1987,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1988,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1989,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1990,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1991,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1992,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1993,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1994,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1995,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1996,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1997,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1998,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),1999,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2000,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2001,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2002,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2003,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2004,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2005,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2006,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2007,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2008,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2009,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2010,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2011,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2012,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2013,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2014,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2015,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2016,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2017,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2018,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2019,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2020,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2021,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2022,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2023,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2024,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
+Municipal,Población,DANE proyecciones (hasta 2025; a 2042),2025,Edad y sexo,FALSE,NA,disponible,DANEpop/*.xlsx
 Municipal,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1958,Por sexo,FALSE,0.9903381642512077,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv
 Municipal,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1959,Por sexo,FALSE,0.986810551558753,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv
 Municipal,Defunciones,"DANE Estadística vital 1958-1960 (OCR), total y sexo",1960,Por sexo,FALSE,0.9759174311926605,disponible,data_input/historical/dane_vitales_1958_1960_municipal.csv
@@ -1626,6 +1672,8 @@ Municipal,Defunciones,EEVV microdatos DANE,2020,Edad y sexo,FALSE,NA,disponible,
 Municipal,Defunciones,EEVV microdatos DANE,2021,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Municipal,Defunciones,EEVV microdatos DANE,2022,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Municipal,Defunciones,EEVV microdatos DANE,2023,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
+Municipal,Defunciones,EEVV microdatos DANE,2024,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
+Municipal,Defunciones,EEVV microdatos DANE,2025,Edad y sexo,FALSE,NA,disponible,"micro/Defun*.txt, nofetal*.csv"
 Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1924,Por sexo,FALSE,0.8757396449704142,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_deaths_clean_v03.csv
 Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1925,Por sexo,FALSE,0.9363207547169812,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_deaths_clean_v03.csv
 Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1926,Por sexo,FALSE,0.928150765606596,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_deaths_clean_v03.csv
@@ -1640,51 +1688,53 @@ Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1936,Po
 Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1958,Por sexo,FALSE,0.9066666666666666,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_deaths_clean_v03.csv
 Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1959,Por sexo,FALSE,0.9021978021978022,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_deaths_clean_v03.csv
 Municipal,Defunciones,"Estadística vital y anuarios DANE, total y sexo",1960,Por sexo,FALSE,0.9296703296703297,disponible,data_input/historical/col_gap_analysis_1920_1985_municipal_deaths_clean_v03.csv
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
-Municipal,Homicidios y violencia,"EEVV, muertes violentas",2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2023.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1979,Edad y sexo,TRUE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1980,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1981,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1982,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1983,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1984,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1985,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1986,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1987,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1988,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1989,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1990,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1991,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1992,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1993,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1994,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1995,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1996,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1997,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1998,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",1999,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2000,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2001,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2002,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2003,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2004,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2005,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2006,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2007,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2008,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2009,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2010,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2011,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2012,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2013,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2014,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2015,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2016,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2017,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2018,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2019,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2020,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2021,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2022,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2023,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2024,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
+Municipal,Homicidios y violencia,"EEVV, muertes violentas",2025,Edad y sexo,FALSE,NA,disponible,data_inter/deaths_munic_age_1979-2025.rds (dx_v)
 Municipal,Homicidios y violencia,"UCDP GED, eventos georreferenciados",1989,Solo total,FALSE,NA,disponible,ucdp/GEDEvent_v25_1.csv
 Municipal,Homicidios y violencia,"UCDP GED, eventos georreferenciados",1990,Solo total,FALSE,NA,disponible,ucdp/GEDEvent_v25_1.csv
 Municipal,Homicidios y violencia,"UCDP GED, eventos georreferenciados",1991,Solo total,FALSE,NA,disponible,ucdp/GEDEvent_v25_1.csv

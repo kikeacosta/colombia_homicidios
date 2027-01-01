@@ -1,8 +1,8 @@
 check,n,n_failing,note
-"1 clave única (nivel,cod,unidad,anio,causa,sexo,edad,edad_inicio,edad_fin)",5720661,0,
-"1b clave única (nivel,cod,anio,causa,sexo,edad)",5720661,0,
-2 suma de edades = total fase 1 (misma fuente elegida en fase 1),98733,0,la suma incluye edad desconocida y sexo no registrado. Fallan: 
-"2 suma de edades vs total fase 1 (fuente no elegida en fase 1), eevv",30,0,máx |dif rel| 0; media 0; años con dif: 
+"1 clave única (nivel,cod,unidad,anio,causa,sexo,edad,edad_inicio,edad_fin)",5982549,0,
+"1b clave única (nivel,cod,anio,causa,sexo,edad)",5982549,0,
+2 suma de edades = total fase 1 (misma fuente elegida en fase 1),103316,0,la suma incluye edad desconocida y sexo no registrado. Fallan: 
+"2 suma de edades vs total fase 1 (fuente no elegida en fase 1), eevv",31,0,máx |dif rel| 0; media 0; años con dif: 
 "2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_5864",135,0,máx |dif rel| 0; media 0; años con dif: 
 "2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_57",17,0,máx |dif rel| 0; media 0; años con dif: 
 "2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_n15",13,0,máx |dif rel| 0; media 0; años con dif: 
@@ -10,8 +10,8 @@ check,n,n_failing,note
 "2 suma de edades vs total fase 1 (fuente no elegida en fase 1), ane_d23",156,0,máx |dif rel| 0; media 0; años con dif: 
 "2 suma de edades vs total fase 1 (fuente no elegida en fase 1), who_todas",22,0,máx |dif rel| 0; media 0; años con dif: 
 "2 suma de edades vs total fase 1 (fuente no elegida en fase 1), lambda",74,0,máx |dif rel| 0; media 0; años con dif: 
-"2 celdas con edad sin contraparte alguna en fase 1 (nivel,cod,año,causa)",99188,0,
-2 celdas EEVV con defunciones en fase 1 y sin filas de edad,87682,0,
+"2 celdas con edad sin contraparte alguna en fase 1 (nivel,cod,año,causa)",103772,0,
+2 celdas EEVV con defunciones en fase 1 y sin filas de edad,91644,0,
 "2b suma de edades = fila 'all' publicada por la misma fuente, reg_c11",675,0,
 "2b suma de edades = fila 'all' publicada por la misma fuente, reg_c3",27,0,
 "2b suma de edades = fila 'all' publicada por la misma fuente, reg_c6",18,0,
@@ -29,8 +29,8 @@ check,n,n_failing,note
 2c cuadro 11 (0 y 1-4) = cuadro 10 (menores de 5),450,2,TN 1976 0 -4; TN 1976 1-4 2
 "2d cuadro 3 = cuadro 11 (nacional, por edad y sexo)",540,0,
 "2e cuadro 6 (fila TOTAL) = cuadro 11 (nacional, por edad y sexo)",360,0,
-3 total = hombres + mujeres (por celda de edad; sexo ausente = 0 en municipal),1906842,2732,"fallan: 448 nacional, 1069 departamental, 1215 municipal (sexo no registrado en EEVV, desde 1998); filas de sexo marcadas parcial en 2732 de ellas"
-4 homicidio <= todas por grupo de edad,2827688,0,6 celdas de homicidio sin grupo de edad igual en 'todas' (fuentes con distinto detalle); fallan: 
+3 total = hombres + mujeres (por celda de edad; sexo ausente = 0 en municipal),1994138,2965,"fallan: 490 nacional, 1163 departamental, 1312 municipal (sexo no registrado en EEVV, desde 1998); filas de sexo marcadas parcial en 2965 de ellas"
+4 homicidio <= todas por grupo de edad,2958356,0,6 celdas de homicidio sin grupo de edad igual en 'todas' (fuentes con distinto detalle); fallan: 
 "5 OMS vs EEVV, años en común",0,0,la OMS termina en 1977 y las EEVV con edad empiezan en 1979: no hay años en común
 "5 OMS vs Registro 1970-1977, todas, por grupo amplio",90,0,"n_failing = celdas con |dif rel| > 5% y >= 100 def.; máx |dif rel| (sexo total, >= 100 def.) 8e-04 (1970 5-14); máx |dif| absoluta 18; años 1970, 1972, 1974-1977"
 "5 OMS vs Registro cuadro 6, homicidio, por grupo amplio",60,0,"n_failing = celdas con |dif rel| > 5% y >= 100 def.; máx |dif rel| (sexo total, >= 100 def.) 0 (1974 15-44); máx |dif| absoluta 0; años 1974-1977"
@@ -41,9 +41,9 @@ check,n,n_failing,note
 "5 OMS vs anuarios 1958-1964, todas, por grupo amplio",105,0,"n_failing = celdas con |dif rel| > 5% y >= 100 def.; máx |dif rel| (sexo total, >= 100 def.) 6e-04 (1958 15-44); máx |dif| absoluta 15; años 1958-1964"
 "5 OMS vs anuarios 1968-1969, todas, por grupo amplio",30,0,"n_failing = celdas con |dif rel| > 5% y >= 100 def.; máx |dif rel| (sexo total, >= 100 def.) 0.0063 (1969 5-14); máx |dif| absoluta 100; años 1968-1969"
 "5 Registro 1973-1978 vs EEVV, homicidio (sin años comunes)",0,0,sin años en común
-"5b nacional = suma de departamentos, por edad (sexo total)",2356,73,"n_failing = celdas (año, causa, edad) con |dif| > 1% y >= 100 def.; años con |dif| > 0,5% en el total de edades: 1926-1927, 1931, 1966-1967, 1972; máx |dif| 0.9697"
+"5b nacional = suma de departamentos, por edad (sexo total)",2432,73,"n_failing = celdas (año, causa, edad) con |dif| > 1% y >= 100 def.; años con |dif| > 0,5% en el total de edades: 1926-1927, 1931, 1966-1967, 1972; máx |dif| 0.9697"
 "5c 1957 (edad en parte estimada): suma de secciones = OMS nacional, por edad y sexo",60,0,muertes con la edad estimada: 22305 de 173873
-6 inventario 'Edad y sexo' sin filas de edad en la tabla,387,0,ninguno
-6 filas de edad en la tabla que el inventario no lista como 'Edad y sexo',397,10,"nacional/todas: 1916-1922 | departamental/homicidio: 1966-1967, 1972"
-7 filas por nivel y causa (por década: verification_edad_filas_por_decada.csv),5720661,0,nacional/homicidio:4533 | nacional/todas:5769 | departamental/homicidio:87330 | departamental/todas:127458 | municipal/homicidio:2735835 | municipal/todas:2759736
-7b filas en fuentes (todas las fuentes),5726628,0,departamental:214788 | municipal:5495571 | nacional:16269
+6 inventario 'Edad y sexo' sin filas de edad en la tabla,399,0,ninguno
+6 filas de edad en la tabla que el inventario no lista como 'Edad y sexo',409,10,"nacional/todas: 1916-1922 | departamental/homicidio: 1966-1967, 1972"
+7 filas por nivel y causa (por década: verification_edad_filas_por_decada.csv),5982549,0,nacional/homicidio:4650 | nacional/todas:5889 | departamental/homicidio:91101 | departamental/todas:131340 | municipal/homicidio:2862615 | municipal/todas:2886954
+7b filas en fuentes (todas las fuentes),5988516,0,departamental:222441 | municipal:5749569 | nacional:16506
