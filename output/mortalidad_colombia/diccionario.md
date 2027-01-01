@@ -1,4 +1,4 @@
-# Mortalidad registrada en Colombia, 1915-2023 (fase 1)
+# Mortalidad registrada en Colombia, 1915-2025 (fase 1)
 
 Defunciones **registradas** (no ajustadas, no imputadas) por causa (todas, homicidio), sexo (total, hombres, mujeres) y
 nivel geográfico (nacional, departamental, municipal), sin edad todavía. Generado por `code/60_build_mortality_database.R`
@@ -36,7 +36,7 @@ a partir de los archivos ya extraídos del proyecto.
 ## Prioridad de fuentes
 
 Por (nivel, unidad, año, causa) se elige **una** fuente para todo el grupo total/hombres/mujeres, en este orden:
-1. EEVV microdatos 1979-2023 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial).
+1. EEVV microdatos 1979-2025 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial). Los microdatos de 1979-1981 dan a Caquetá el código de departamento 83, que no existe en DIVIPOLA; `code/02` lo pasa a 18 (los códigos de municipio son los mismos). En todas las causas de 1979, Caquetá no tiene fila departamental: sus muertes están dentro de `TN`, que viene del Registro.
 2. Registro de defunciones 1970-1978: cuadro 2 (por sección y sexo, 1970-1984) y cuadro 1 (total nacional 1915-1984).
 3. Estadística vital 1958-1960 (cuadros departamental y municipal) y anuarios 1965-1967 y 1968-1969 (fila `all` = todas las edades).
 4. Boletines 1951-1953 y 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965 (los de Bogotá 1934-1961, de los anuarios de la ciudad) y, en algunos departamentos, 1966-1977 (anuarios departamentales).
@@ -61,12 +61,12 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 
 | nivel | causa | años | n años | filas | años sin ninguna fila dentro del rango |
 |---|---|---|---|---|---|
-| nacional | homicidio | 1915-2023 | 90 | 256 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933, 1934, 1935, 1937, 1941, 1942, 1943, 1944, 1945 |
-| nacional | todas | 1915-2023 | 109 | 301 | ninguno |
-| departamental | homicidio | 1915-2023 | 98 | 6410 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933 |
-| departamental | todas | 1915-2023 | 109 | 7927 | ninguno |
-| municipal | homicidio | 1979-2023 | 45 | 142908 | ninguno |
-| municipal | todas | 1924-2023 | 69 | 196227 | 1933, 1934, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1954, 1955, 1956, 1957, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978 |
+| nacional | homicidio | 1915-2025 | 92 | 262 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933, 1934, 1935, 1937, 1941, 1942, 1943, 1944, 1945 |
+| nacional | todas | 1915-2025 | 111 | 307 | ninguno |
+| departamental | homicidio | 1915-2025 | 100 | 6605 | 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1925, 1926, 1932, 1933 |
+| departamental | todas | 1915-2025 | 111 | 8122 | ninguno |
+| municipal | homicidio | 1979-2025 | 47 | 149580 | ninguno |
+| municipal | todas | 1924-2025 | 71 | 202899 | 1933, 1934, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1954, 1955, 1956, 1957, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978 |
 
 ## Fuentes cargadas (tabla `_fuentes`)
 
@@ -88,14 +88,14 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 | ane_t66 | dane_anuarios | 1966-1975 | 11 | 0 |
 | bol_mun | dane_boletines | 1961-1967 | 18735 | 18735 |
 | bol_mun51 | dane_boletines | 1951-1953 | 1578 | 1578 |
-| eevv | dane_eevv | 1979-2023 | 294960 | 294870 |
+| eevv | dane_eevv | 1979-2025 | 308712 | 308619 |
 | gap_dep | dane_anuarios | 1915-1984 | 4252 | 2266 |
 | gap_hom | dane_anuarios | 1923-1965 | 1476 | 1334 |
 | gap_homsum | dane_anuarios | 1923-1965 | 91 | 27 |
 | gap_mun | dane_anuarios | 1924-1960 | 32949 | 25524 |
 | gap_nat | dane_anuarios | 1923-1984 | 180 | 84 |
 | lambda | lambda | 1926-2015 | 228 | 6 |
-| policia | policia_homicidios | 1962-2002 | 1314 | 480 |
+| policia | policia_homicidios | 1962-2002 | 1314 | 477 |
 | reg_c1 | dane_registro_def_1970_1978 | 1915-1984 | 70 | 12 |
 | reg_c2 | dane_registro_def_1970_1978 | 1970-1984 | 1134 | 750 |
 | vit_dep | dane_vitales_1958_1960 | 1958-1960 | 55 | 0 |
@@ -106,7 +106,7 @@ Los límites son los de la época: Caldas incluye Quindío y Risaralda hasta 196
 
 ## Población (`poblacion_colombia.csv.gz`)
 
-Columnas: nivel, cod, unidad, anio, sexo (`total`, `hombres`, `mujeres`), poblacion, fuente_id, archivo, tipo (`censo`, `proyeccion`, `retroproyeccion`). Nacional 1950-2070 (suma de edades, área total) y departamental 1985-2050 de las proyecciones DANE; municipal 1985-2023 de `output/deaths_pop_munic_1985_2023.csv.gz` (DANE, retroproyecciones hasta 2017 y proyecciones desde 2018); totales censales (1905, 1912, 1918, 1928, 1938, 1951, 1964, 1973) de las transcripciones col_gap. Las proyecciones son por lugar de residencia.
+Columnas: nivel, cod, unidad, anio, sexo (`total`, `hombres`, `mujeres`), poblacion, fuente_id, archivo, tipo (`censo`, `proyeccion`, `retroproyeccion`). Nacional 1950-2070 (suma de edades, área total) y departamental 1985-2050 de las proyecciones DANE; municipal 1985-2025 de `output/deaths_pop_munic_1985_2025.csv.gz` (DANE, retroproyecciones hasta 2017 y proyecciones desde 2018); totales censales (1905, 1912, 1918, 1928, 1938, 1951, 1964, 1973) de las transcripciones col_gap. Las proyecciones son por lugar de residencia.
 
 ## Vacíos conocidos
 

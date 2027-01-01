@@ -1,6 +1,6 @@
 # Pendientes del proyecto
 
-Estado al 31 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo que falta en el análisis de España, por orden de importancia, está además en la sección 8 del [informe](reporte_prueba_ciega_estimador_espana.md).
+Estado al 1 de enero de 2027. Al terminar un punto, borrarlo de aquí. Lo que falta en el análisis de España, por orden de importancia, está además en la sección 8 del [informe](reporte_prueba_ciega_estimador_espana.md).
 
 ## Modelamiento e informes
 
@@ -19,10 +19,14 @@ Estado al 31 de diciembre de 2026. Al terminar un punto, borrarlo de aquí. Lo q
    - **Para la sesión de Colombia:** hay defunciones registradas (148 + 149) de Bogotá 1966-1971, Santander y Norte de Santander 1974-1975, Risaralda 1972 y Valle 1977 (solo 148). El modelo 65 las usa todas menos Valle 1977. Ya están en la base de mortalidad (script 60, solo la causa 148) y en el script 53 (148 + 149, sin Valle).
    - **Para la sesión de Colombia:** el anuario de Justicia da además el reparto departamental de 1970-1975 (personas o delitos, no muertes). No usar 1971 sin leer sus notas: cambian la unidad y la encuesta (se inició el 1 de abril de 1971).
 3. **Homicidios de 1925-1961: lo que queda** (script 121; la base, el script 53 y el modelo 65 ya los usan).
-   - Poner al día las figuras de disponibilidad (script 32).
    - Comprobar si las muertes violentas y accidentales de 1945 de los dos Santanderes (537 y 312) están intercambiadas, como lo estaban las defunciones.
    - Falta el cuadro por departamento de 1950. `LD_70104_1950_EJ_2` es otro ejemplar del anuario de 1939, y no se sabe si el de 1950 se publicó. Quedan por mirar los boletines 1 a 17 (1951-1952) y los *Anales de Economía y Estadística* 61 a 76, que no están descargados. Los sumariados por homicidio (script 126) no lo sustituyen.
    - Tolima 1961 (p. 109 del anuario): el catálogo del DANE solo tiene el ejemplar al que le falta esa página.
+
+4. **Base de mortalidad: actualización y correcciones** (detalle en el [diagnóstico](diagnostico_base_mortalidad_2026-12.md) del 31 de diciembre de 2026).
+   - Ya están 2024, 2025 y la corrección de Caquetá 1979-1981. Los modelos y la serie ajustada siguen en 2023: extenderlos exige llevar a 2025 los insumos de WPP, la completitud y la mortalidad infantil (scripts 27 a 53 y 62). Decisión de modelamiento.
+   - Advertir en el diccionario que la causa `homicidio` subestima Bogotá en 1983-1989 y 1995-1997, porque muchas muertes están en «intención no determinada».
+   - Marcar como parciales los casos de la sección 4.3 del diagnóstico, entre ellos los 66 ceros de homicidio de la Policía en Caquetá, Arauca, Putumayo, San Andrés y Amazonas (1966-1979), y pasar a 11001 los municipios anexados a Bogotá (1979-1984).
 
 ## DANE (repositorio `dane_biblioteca`)
 

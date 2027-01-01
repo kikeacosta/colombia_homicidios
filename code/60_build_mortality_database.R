@@ -1,5 +1,5 @@
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# 60. Colombia mortality database, phase 1: REGISTERED deaths 1915-2023
+# 60. Colombia mortality database, phase 1: REGISTERED deaths 1915-2025
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # Builds one tidy long table of registered deaths (all causes and homicide;
 # total, men, women; national, departmental, municipal) from the extracted
@@ -11,8 +11,8 @@
 #
 # Run from the project root:  Rscript code/60_build_mortality_database.R
 #
-# input : data_inter/deaths_munic_1979-2023.rds                     (EEVV)
-#         output/deaths_pop_munic_1985_2023.csv.gz                  (municipal pop)
+# input : data_inter/deaths_munic_1979-2025.rds                     (EEVV)
+#         output/deaths_pop_munic_1985_2025.csv.gz                  (municipal pop)
 #         data_input/historical/dane_defunciones_1970_1978_cuadro0{1,2}_*.csv
 #         data_input/historical/dane_defunciones_{1958_1964,1965_1967,1968_1969}_secciones_sexo_edad.csv
 #         data_input/historical/dane_vitales_1958_1960_{departamental,municipal}.csv
@@ -152,11 +152,11 @@ cat_note <- function(...) {
 # ---------------------------------------------------------------------------
 S <- list()
 
-## 1. EEVV microdata aggregates, 1979-2023 (place of occurrence) -------------
+## 1. EEVV microdata aggregates, 1979-2025 (place of occurrence) -------------
 cat("EEVV...\n")
-ev <- readRDS("data_inter/deaths_munic_1979-2023.rds") |> as_tibble() |>
+ev <- readRDS("data_inter/deaths_munic_1979-2025.rds") |> as_tibble() |>
   mutate(cod = sprintf("%02d%03d", cod_dpto, cod_munic), dcod = sprintf("%02d", cod_dpto))
-f_ev <- "data_inter/deaths_munic_1979-2023.rds"
+f_ev <- "data_inter/deaths_munic_1979-2025.rds"
 agg_ev <- function(d, by) {
   bind_rows(
     d |> summarise(total = sum(dx_tot), hombres = sum(dx_tot[sex %in% "m"]), mujeres = sum(dx_tot[sex %in% "f"]),
@@ -164,16 +164,17 @@ agg_ev <- function(d, by) {
     d |> summarise(total = sum(dx_h), hombres = sum(dx_h[sex %in% "m"]), mujeres = sum(dx_h[sex %in% "f"]),
                    sin_sexo = sum(dx_h[is.na(sex)]), causa = "homicidio", .by = all_of(by)))
 }
-nota_ev <- \(anio, sin_sexo) cat_note(
+nota_ev <- \(anio, sin_sexo, dcod) cat_note(
   ifelse(anio == 1979, "1979 es un año corto en las EEVV; no comparable con los demás años", NA),
   ifelse(sin_sexo > 0, paste0("incluye ", sin_sexo, " defunciones de sexo no registrado"), NA),
+  ifelse(dcod %in% "18" & anio <= 1981, "Caquetá con código de departamento 83 en los microdatos de 1979-1981, pasado a 18 (code/02)", NA),
   "lugar de ocurrencia")
 ev_nat <- agg_ev(ev |> rename(anio = year), "anio") |> mutate(nivel = "nacional", cod = "00", unidad = "Colombia")
 ev_dep <- agg_ev(ev |> rename(anio = year), c("anio", "dcod")) |> mutate(nivel = "departamental", cod = dcod, unidad = coalesce(dep_name(dcod), paste0("Código de departamento ", dcod, " (no existe en DIVIPOLA)")))
 ev_mun <- agg_ev(ev |> rename(anio = year), c("anio", "cod")) |> mutate(nivel = "municipal", dcod = substr(cod, 1, 2))
 ev_mun$unidad <- muni_name(ev_mun$cod, paste0("Código ", ev_mun$cod, " no está en DIVIPOLA 2026"))
 ev_all <- bind_rows(ev_nat, ev_dep, ev_mun) |>
-  mutate(nota = nota_ev(anio, sin_sexo),
+  mutate(nota = nota_ev(anio, sin_sexo, dcod),
          cobertura = if_else(anio == 1979 | sin_sexo > 0 & FALSE, "parcial", "completa"),
          nombre_fuente = if_else(nivel == "municipal", cod, unidad), bloqueada = FALSE)
 for (cz in c("todas", "homicidio"))
@@ -582,7 +583,7 @@ cat("table 1:", nrow(T1), "rows; sources table:", nrow(TF), "rows\n")
 cat("population...\n")
 f_pn <- paste0(R, "dane_proyecciones_nacional_1950-2070.csv")
 f_pd <- paste0(R, "dane_proyecciones_departamental_1985-2050.csv.gz")
-f_pm <- "output/deaths_pop_munic_1985_2023.csv.gz"
+f_pm <- "output/deaths_pop_munic_1985_2025.csv.gz"
 pw <- function(d, nivel, cod, unidad, anio, hom, muj, fuente_id, archivo, tipo) {
   tibble(nivel = nivel, cod = cod, unidad = unidad, anio = anio, hombres = hom, mujeres = muj) |>
     mutate(total = hombres + mujeres) |>
@@ -687,7 +688,7 @@ dd <- bind_rows(lapply(c("todas", "homicidio"), \(cz) {
                       !(causa == "homicidio" & cod == "11" & anio %in% 1940:1961)) |>   # inside Cundinamarca
     summarise(suma_deptos = sum(def_registradas), n_unidades = n(), n_parcial = sum(cobertura == "parcial"), .by = anio)
   full_join(n, d, by = "anio") |> mutate(causa = cz, rel = (suma_deptos - nacional) / nacional) |> arrange(anio)
-})) |> filter(anio >= 1915, anio <= 2023)
+})) |> filter(anio >= 1915, anio <= 2025)
 write_csv(dd, paste0(od, "/verificacion_nacional_vs_departamentos.csv"), na = "")
 for (cz in c("todas", "homicidio")) {
   x <- dd |> filter(causa == cz); both <- x |> filter(!is.na(nacional), !is.na(suma_deptos))
@@ -703,7 +704,7 @@ av <- read_csv("output/tables/data_availability_information.csv", show_col_types
   transmute(nivel = tolower(nivel), causa = if_else(dominio == "Defunciones", "todas", "homicidio"), anio = year, agregado, agregable)
 have <- T1 |> distinct(nivel, causa, anio) |> mutate(en_tabla = TRUE)
 j6 <- full_join(av |> mutate(en_inventario = TRUE), have, by = c("nivel", "causa", "anio")) |>
-  filter(anio >= 1915, anio <= 2023)
+  filter(anio >= 1915, anio <= 2025)
 miss <- j6 |> filter(!is.na(en_inventario), is.na(en_tabla))
 extra <- j6 |> filter(is.na(en_inventario), !is.na(en_tabla))
 write_csv(bind_rows(miss |> mutate(sentido = "en inventario, falta en tabla 1"), extra |> mutate(sentido = "en tabla 1, no en inventario")) |>
@@ -732,7 +733,7 @@ tabrng <- rng |> left_join(gaps, by = c("nivel", "causa")) |>
 srcs <- TF |> summarise(filas = n(), elegidas = sum(elegida), anios = paste(range(anio), collapse = "-"), .by = c(fuente_src, fuente_id)) |>
   arrange(fuente_src)
 dic <- c(
-"# Mortalidad registrada en Colombia, 1915-2023 (fase 1)",
+"# Mortalidad registrada en Colombia, 1915-2025 (fase 1)",
 "",
 "Defunciones **registradas** (no ajustadas, no imputadas) por causa (todas, homicidio), sexo (total, hombres, mujeres) y",
 "nivel geográfico (nacional, departamental, municipal), sin edad todavía. Generado por `code/60_build_mortality_database.R`",
@@ -770,7 +771,7 @@ dic <- c(
 "## Prioridad de fuentes",
 "",
 "Por (nivel, unidad, año, causa) se elige **una** fuente para todo el grupo total/hombres/mujeres, en este orden:",
-"1. EEVV microdatos 1979-2023 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial).",
+"1. EEVV microdatos 1979-2025 (`dane_eevv`). El año 1979 (año corto: 110 400 defunciones frente a 135 925 del Registro) se degrada por debajo de cualquier otra fuente, salvo en homicidio departamental (la única alternativa es la Policía, parcial). Los microdatos de 1979-1981 dan a Caquetá el código de departamento 83, que no existe en DIVIPOLA; `code/02` lo pasa a 18 (los códigos de municipio son los mismos). En todas las causas de 1979, Caquetá no tiene fila departamental: sus muertes están dentro de `TN`, que viene del Registro.",
 "2. Registro de defunciones 1970-1978: cuadro 2 (por sección y sexo, 1970-1984) y cuadro 1 (total nacional 1915-1984).",
 "3. Estadística vital 1958-1960 (cuadros departamental y municipal) y anuarios 1965-1967 y 1968-1969 (fila `all` = todas las edades).",
 "4. Boletines 1951-1953 y 1961-1967 (municipal), anuario de 1944 (1940-1944, nacional y por sección), col_gap (transcripciones de los anuarios) y anuarios 1915-1931, en ese orden: defunciones nacionales, departamentales (archivo `_split` cuando la unidad aparece por separado, `_aggregated` para los años con intendencias y comisarías agrupadas), municipales; homicidios departamentales 1923-1965 (los de Bogotá 1934-1961, de los anuarios de la ciudad) y, en algunos departamentos, 1966-1977 (anuarios departamentales).",
@@ -805,7 +806,7 @@ paste0("| ", srcs$fuente_src, " | ", srcs$fuente_id, " | ", srcs$anios, " | ", s
 "",
 "## Población (`poblacion_colombia.csv.gz`)",
 "",
-"Columnas: nivel, cod, unidad, anio, sexo (`total`, `hombres`, `mujeres`), poblacion, fuente_id, archivo, tipo (`censo`, `proyeccion`, `retroproyeccion`). Nacional 1950-2070 (suma de edades, área total) y departamental 1985-2050 de las proyecciones DANE; municipal 1985-2023 de `output/deaths_pop_munic_1985_2023.csv.gz` (DANE, retroproyecciones hasta 2017 y proyecciones desde 2018); totales censales (1905, 1912, 1918, 1928, 1938, 1951, 1964, 1973) de las transcripciones col_gap. Las proyecciones son por lugar de residencia.",
+"Columnas: nivel, cod, unidad, anio, sexo (`total`, `hombres`, `mujeres`), poblacion, fuente_id, archivo, tipo (`censo`, `proyeccion`, `retroproyeccion`). Nacional 1950-2070 (suma de edades, área total) y departamental 1985-2050 de las proyecciones DANE; municipal 1985-2025 de `output/deaths_pop_munic_1985_2025.csv.gz` (DANE, retroproyecciones hasta 2017 y proyecciones desde 2018); totales censales (1905, 1912, 1918, 1928, 1938, 1951, 1964, 1973) de las transcripciones col_gap. Las proyecciones son por lugar de residencia.",
 "",
 "## Vacíos conocidos",
 "",

@@ -217,7 +217,6 @@ dane_eevv,Arauca,departamental,81,Arauca,departamento de la Constitución de 199
 dane_proyecciones,Arauca,departamental,81,Arauca,departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),intendencia o comisaría en ese año
 dane_vitales_1958_1960,"suma de municipios, 81",departamental,81,Arauca,departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),intendencia o comisaría en ese año
 policia_homicidios,Arauca,departamental,81,Arauca,departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),intendencia o comisaría en ese año
-dane_eevv,Código de departamento 83 (no existe en DIVIPOLA),departamental,83,Código de departamento 83 (no existe en DIVIPOLA),departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),
 dane_anuarios,Casanare,departamental,85,Casanare,departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),intendencia o comisaría en ese año
 dane_eevv,Casanare,departamental,85,Casanare,departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),intendencia o comisaría en ese año
 dane_proyecciones,Casanare,departamental,85,Casanare,departamento de la Constitución de 1991 más Bogotá D.C. (límites históricos: ver nota),intendencia o comisaría en ese año
@@ -4044,6 +4043,7 @@ dane_boletines,Chocó / Nóvita,municipal,27491,Nóvita,municipio DIVIPOLA 2026,
 dane_eevv,27491,municipal,27491,Nóvita,municipio DIVIPOLA 2026,
 dane_proyecciones,Nóvita,municipal,27491,Nóvita,municipio DIVIPOLA 2026,
 dane_vitales_1958_1960,Nóvita / NÓVITA,municipal,27491,Nóvita,municipio DIVIPOLA 2026,
+dane_eevv,27493,municipal,27493,Nuevo Belén De Bajirá,municipio DIVIPOLA 2026,
 dane_proyecciones,Nuevo Belén de Bajirá,municipal,27493,Nuevo Belén de Bajirá,municipio DIVIPOLA 2026,
 dane_anuarios,Nuquí,municipal,27495,Nuquí,municipio DIVIPOLA 2026,
 dane_anuarios,choco / Nuquí,municipal,27495,Nuquí,municipio DIVIPOLA 2026,
@@ -6870,19 +6870,6 @@ dane_boletines,Arauca / Tame,municipal,81794,Tame,municipio DIVIPOLA 2026,
 dane_eevv,81794,municipal,81794,Tame,municipio DIVIPOLA 2026,
 dane_proyecciones,Tame,municipal,81794,Tame,municipio DIVIPOLA 2026,
 dane_vitales_1958_1960,Tame / TAME,municipal,81794,Tame,municipio DIVIPOLA 2026,
-dane_eevv,83001,municipal,83001,Código 83001 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83029,municipal,83029,Código 83029 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83094,municipal,83094,Código 83094 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83247,municipal,83247,Código 83247 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83256,municipal,83256,Código 83256 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83410,municipal,83410,Código 83410 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83460,municipal,83460,Código 83460 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83479,municipal,83479,Código 83479 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83592,municipal,83592,Código 83592 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83753,municipal,83753,Código 83753 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83765,municipal,83765,Código 83765 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83767,municipal,83767,Código 83767 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
-dane_eevv,83860,municipal,83860,Código 83860 no está en DIVIPOLA 2026,código municipal que no está en DIVIPOLA 2026 (municipio desaparecido o código antiguo),
 dane_anuarios,Yopal,municipal,85001,Yopal,municipio DIVIPOLA 2026,
 dane_anuarios,boyaca / Yopal,municipal,85001,Yopal,municipio DIVIPOLA 2026,
 dane_boletines,Boyacá / Yopal,municipal,85001,Yopal,municipio DIVIPOLA 2026,

@@ -10,7 +10,7 @@ el proyecto `dane_biblioteca`, en `D:\data\colombia\dane_pdfs` y en las releases
 
 | Carpeta o archivo | Qué es | Fuente y PDF de origen |
 |---|---|---|
-| `micro/` | defunciones no fetales 1979-2023, un archivo por año | DANE, Estadísticas Vitales (microdatos.dane.gov.co); diccionarios en `documents/metadata/` |
+| `micro/` | defunciones no fetales 1979-2025, un archivo por año | DANE, Estadísticas Vitales (microdatos.dane.gov.co); diccionarios en `documents/metadata/` |
 | `DANEpop/` | población municipal por área, sexo y edad simple 1985-2042 | DANE, proyecciones (xlsx) |
 | `lifetables/tablas_utf8.txt`, `reference/dane_lifetables_nmx_1985_2020.csv` | tablas abreviadas nacionales y departamentales 1985-2020 | `dane_pdfs/estudios/estudios_postcensales_08.pdf` |
 | `historical/col_gap_analysis_1920_1985_*.csv` | muertes, homicidios y población 1905-1985 (nacional, departamental, municipal) | transcripciones de los anuarios `LD_70104_*` (1915-1931, en la colección `dane_biblioteca`, no aquí) y `LD_70106_1968_1969` y de boletines `BOL_*`. El 28 de diciembre de 2026 se corrigieron los sexos de siete departamentos-año de 1943-1944 en `department_deaths_clean_v06` y el nacional de esos años en `national_deaths_clean_v03`; ver `code/historical/README.md` |
@@ -76,13 +76,18 @@ Solo están los PDF de los que salen datos del proyecto. Los demás (sin extraer
 
 
 Only `reference/`, `historical/`, `conflict/` and this file are versioned. Place the rest as below; script 01 expects
-exactly the 45 files listed in `micro/`.
+exactly the 47 files listed in `micro/`.
 
-## micro/ (DANE EEVV, defunciones no fetales, 1979-2023)
+## micro/ (DANE EEVV, defunciones no fetales, 1979-2025)
 
 Download from DANE's microdata catalogue, https://microdatos.dane.gov.co
 (Estadísticas Vitales, Defunciones no fetales, one file per year).
 Dictionaries are in `documents/metadata/`.
+
+2024 and 2025 are the final (not preliminary) files, downloaded on 2027-01-01 from catalogue entries 878
+(`BD-EEVV-Defuncionesnofetales-2024.zip`) and 915 (`BD-EEVV-Defuncionesnofetales-2025.zip`); the `.csv` of each
+zip was renamed. Same layout and codes as 2023, with a few variables more, which 01 does not read. Their rows equal DANE's
+published totals (275,778 and 284,254).
 
 | file | bytes |
 |---|---|
@@ -131,6 +136,8 @@ Dictionaries are in `documents/metadata/`.
 | nofetal2021.csv | 89063048 |
 | nofetal2022.csv | 69771386 |
 | nofetal2023.csv | 65288762 |
+| nofetal2024.csv | 69227659 |
+| nofetal2025.csv | 71436430 |
 
 ## DANEpop/ (municipal population projections 1985-2017)
 

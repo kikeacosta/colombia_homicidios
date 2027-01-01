@@ -1,13 +1,15 @@
 # 11_shared_dataset.R --------------------------------------------------------
 # tidy file for sharing: deaths by cause group and population, by year,
-# municipality and sex, 1985-2023.
+# municipality and sex, 1985-2025.
 #
 #   deaths: DANE EEVV microdata (place of OCCURRENCE), from 01
 #   population: DANE retroprojections 1985-2017 (output of 03) and projections
 #   2018-2042 (PPED workbook), both on the 2018-census base; population is by
 #   place of RESIDENCE.
 #
-# writes output/deaths_pop_munic_1985_2023.csv.gz
+# writes output/deaths_pop_munic_1985_2025.csv.gz and its cut to 2023,
+# output/deaths_pop_munic_1985_2023.csv.gz, which the estimation scripts read
+# (their WPP 2024 inputs end in 2023)
 # columns: year, sex, cod_dpto, dpto, cod_munic, munic, pop, dx_all,
 #          dx_homicide, dx_undetermined, dx_legal, dx_suicide, dx_accident,
 #          dx_residual   (the six cause columns sum to dx_all)
@@ -16,7 +18,7 @@ rm(list = ls())
 gc()
 source("code/00_setup.R")
 
-yrs <- 1985:2023
+yrs <- 1985:2025
 dir.create("output", showWarnings = FALSE)
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -70,7 +72,7 @@ pop <-
 # deaths ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-dt <- read_rds("data_inter/micro_1979_2023.rds") |> as_tibble()
+dt <- read_rds("data_inter/micro_1979_2025.rds") |> as_tibble()
 
 dx <-
   dt |>
@@ -137,5 +139,6 @@ nat <-
   summarise(across(c(pop, starts_with("dx_")), ~ sum(.x, na.rm = TRUE)), .by = year)
 print(nat, n = 40)
 
-write_csv(out, "output/deaths_pop_munic_1985_2023.csv.gz")
-cat("written, MB:", round(file.size("output/deaths_pop_munic_1985_2023.csv.gz") / 1e6, 2), "\n")
+write_csv(out, "output/deaths_pop_munic_1985_2025.csv.gz")
+write_csv(filter(out, year <= 2023), "output/deaths_pop_munic_1985_2023.csv.gz")
+cat("written, MB:", round(file.size("output/deaths_pop_munic_1985_2025.csv.gz") / 1e6, 2), "\n")

@@ -10,7 +10,7 @@
 #
 # Run from the project root:  Rscript code/61_build_mortality_database_age.R
 #
-# input : data_inter/deaths_munic_age_1979-2023.rds                    (EEVV)
+# input : data_inter/deaths_munic_age_1979-2025.rds                    (EEVV)
 #         data_input/historical/dane_defunciones_1970_1978_cuadro{02,03,06,10,11}_*.csv
 #         data_input/historical/dane_defunciones_{1958_1964,1965_1967,1968_1969}_secciones_sexo_edad.csv
 #         data_input/historical/dane_defunciones_1957_estimacion_secciones_sexo_edad.csv
@@ -134,10 +134,10 @@ all_pub <- function(d) d |> filter(age == "all") |>
 CORE <- list(); META <- list(); ALLP <- list()
 
 # ---------------------------------------------------------------------------
-# 1. EEVV 1979-2023 (place of occurrence) ====
+# 1. EEVV 1979-2025 (place of occurrence) ====
 # ---------------------------------------------------------------------------
 cat("EEVV...\n")
-f_ev <- "data_inter/deaths_munic_age_1979-2023.rds"
+f_ev <- "data_inter/deaths_munic_age_1979-2025.rds"
 ev <- readRDS(f_ev) |> as_tibble() |>
   mutate(cod = sprintf("%02d%03d", cod_dpto, cod_munic), dcod = sprintf("%02d", cod_dpto),
          edad = case_when(is.na(age) ~ "desconocida", age == 0 ~ "0", age == 1 ~ "1-4", age >= 85 ~ "85+",
@@ -178,6 +178,7 @@ ev_level <- function(nivel, key) {
                         nota = cat_note(
                           ifelse(anio == 1979, "1979 es un año corto en las EEVV; no comparable con los demás años", NA),
                           ifelse(sin_sexo > 0, paste0("incluye ", sin_sexo, " defunciones de sexo no registrado"), NA),
+                          ifelse(substr(ccod, 1, 2) == "18" & anio <= 1981, "Caquetá con código de departamento 83 en los microdatos de 1979-1981, pasado a 18 (code/02)", NA),
                           "lugar de ocurrencia",
                           ifelse(causa == "homicidio", "homicidio = Lista 105 código 101", NA),
                           ifelse(anio >= 2008, "microdatos con 85-89, 90-94, 95-99 y 100+ unidos en 85+", NA))) |>
@@ -669,7 +670,7 @@ ev_unk <- T1 |> filter(fuente_id == "dane_eevv", nivel == "nacional", sexo == "t
   summarise(desc = sum(def_registradas[edad == "desconocida"]), tot = sum(def_registradas), .by = anio) |> mutate(p = desc / tot)
 fmt_mb <- \(x) paste0(x, " MB")
 md <- c(
-  "# Mortalidad registrada en Colombia por edad, 1915-2023 (fase 2)",
+  "# Mortalidad registrada en Colombia por edad, 1915-2025 (fase 2)",
   "",
   paste0("Defunciones **registradas** (no ajustadas, no imputadas, sin repartir los grupos de edad gruesos; única excepción, la edad por departamento de 1957, estimada en parte) por causa (todas, homicidio), sexo (total, ",
          "hombres, mujeres), grupo de edad y nivel geográfico (nacional, departamental, municipal). Extiende la fase 1 (`diccionario.md`) con edad; ",
@@ -704,7 +705,7 @@ md <- c(
   "",
   "## Convenciones de edad",
   "",
-  "- Grupos estándar (19): `0`, `1-4`, `5-9`, `10-14`, ..., `80-84`, `85+`. Es el detalle de las EEVV 1979-2023, el Registro 1970-1978, los anuarios 1958-1969 y la OMS 1953-1977.",
+  "- Grupos estándar (19): `0`, `1-4`, `5-9`, `10-14`, ..., `80-84`, `85+`. Es el detalle de las EEVV 1979-2025, el Registro 1970-1978, los anuarios 1958-1969 y la OMS 1953-1977.",
   "- **El grupo `0` es de menores de 1 año.** Las fuentes con detalle de la infancia (menores de 1 día, 1-6 días, 7-29 días, 1-5 meses, 6-11 meses) se suman en `0`; `12-23 meses` + `2-4 años` se suman en `1-4` (Registro 1970-1978 y anuarios 1968-1969). El anuario 1965-1967 publica `menores de 1 año` y `1-4`. La OMS formato 02 publica `0` y `1-4`; el formato 01 (1967, 1968) publica 1, 2, 3 y 4 años por separado y se suman en `1-4`. Cada fila lo documenta en `nota`.",
   "- Las EEVV agrupan 85 y más en `85+` (los microdatos desde 2008 traen 85-89, 90-94, 95-99 y 100+ y se unen en `85+`). LAMBdA publica 85, 90 y 95+ en los años recientes; se unen en `85+`.",
   "- **No se divide ningún grupo grueso.** LAMBdA usa grupos más gruesos en algunos años (ver abajo); se conservan tal como se publican, con su `edad_inicio`/`edad_fin`.",
@@ -719,7 +720,7 @@ md <- c(
   "2. mayor detalle de edad (número de grupos de edad tras armonizar: 5 años sobre grueso);",
   "3. prioridad de la fase 1: EEVV > Registro de defunciones 1970-1978 (cuadro 11, luego cuadro 3, luego cuadro 6) > anuarios 1958-1969 > 1957 en parte estimado > anuarios 1940-1944 > anuarios 1915-1931 > OMS > LAMBdA.",
   "",
-  "Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen EEVV (1979-2023), Registro (1970-1978) y anuarios (1923-1931, 1943-1944, 1957-1969; 1957, en parte estimado). Las intendencias y comisarías se conservan agrupadas (`TN`) cuando la fuente las publica así (anuarios 1965-1967 y Registro 1970-1978), como en la fase 1; en 1968-1969 los anuarios las publican por separado.",
+  "Los municipios solo tienen una fuente con edad (EEVV). Los departamentos tienen EEVV (1979-2025), Registro (1970-1978) y anuarios (1923-1931, 1943-1944, 1957-1969; 1957, en parte estimado). Las intendencias y comisarías se conservan agrupadas (`TN`) cuando la fuente las publica así (anuarios 1965-1967 y Registro 1970-1978), como en la fase 1; en 1968-1969 los anuarios las publican por separado.",
   "",
   "## Cobertura (años y detalle de edad por nivel, causa y fuente elegida)",
   "",
@@ -737,7 +738,7 @@ md <- c(
   "",
   "## Definición de homicidio por fuente",
   "",
-  "- EEVV 1979-2023: código 101 de la Lista 105 de DANE (agresiones; CIE-9 E960-E969, CIE-10 X85-Y09); no incluye intención indeterminada ni intervención legal. Igual que la fase 1.",
+  "- EEVV 1979-2025: código 101 de la Lista 105 de DANE (agresiones; CIE-9 E960-E969, CIE-10 X85-Y09); no incluye intención indeterminada ni intervención legal. Igual que la fase 1.",
   "- Registro 1970-1978, cuadro 6 (1973-1978): categoría 148 de la CIE-8 lista A, 'homicidio y lesiones provocadas intencionalmente por otras personas; intervención legal'. **Incluye intervención legal** (no coincide con el código 101).",
   "- OMS 1968-1977: CIE-8 lista A categoría 148 (la misma definición del Registro; en los años comunes 1974-1977 las cifras son idénticas). OMS 1953-1967: CIE-7 lista A categoría 149, 'homicidio y operaciones de guerra' (grupo `violent` del archivo `who_violent_age_colombia_1953-1977.csv`). La categoría 149 de la CIE-8 (intención indeterminada) **no** se usa.",
   "- Los años 1970, 1971 no tienen homicidio por edad en ninguna fuente (la OMS no los publica y el cuadro 6 empieza en 1973). 1973 y 1978 vienen solo del cuadro 6 del Registro.",
@@ -746,11 +747,11 @@ md <- c(
   "",
   "## Vacíos conocidos y decisiones",
   "",
-  "- **Homicidio por edad**: nacional 1915, 1923, 1924 y 1927-1930 (anuarios, parcial), 1953-1969, 1972-1978 y 1979-2023 (faltan 1970 y 1971); departamental 1979-2023 y, antes, solo Bogotá 1966-1967 y Risaralda 1972 (sin sexo); municipal solo 1979-2023.",
-  "- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2023 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1957-2023 (1957 en parte estimado, anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2023); municipal 1979-2023. Para 1951-1953, 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.",
+  "- **Homicidio por edad**: nacional 1915, 1923, 1924 y 1927-1930 (anuarios, parcial), 1953-1969, 1972-1978 y 1979-2025 (faltan 1970 y 1971); departamental 1979-2025 y, antes, solo Bogotá 1966-1967 y Risaralda 1972 (sin sexo); municipal solo 1979-2025.",
+  "- **Todas las causas por edad**: nacional 1915-1931 (sin sexo en 1916-1922) y 1936-2025 (faltan 1932-1935; LAMBdA, con grupos de edad gruesos en 1936-1949); departamental 1923-1931 (anuarios, con vacíos), 1943-1944 y 1957-2025 (1957 en parte estimado, anuarios 1958-1964, anuarios 1965-1969, Registro 1970-1978, EEVV 1979-2025); municipal 1979-2025. Para 1951-1953, 1958-1960 y 1961-1967 hay municipios (fase 1) pero **sin edad**.",
   paste0("- **1957 por departamento**: los totales por sexo, los menores de 1 año y el grupo 1-4 son los publicados del año completo. De los 5 años en adelante solo se publicó la edad de enero a septiembre; la de las demás muertes (",
          f1(sum(EST57$def_est[EST57$sexo == "total"])), ", el ", round(100 * sum(EST57$def_est[EST57$sexo == "total"]) / sum(s57$departamental[s57$sexo == "total"])), " % del año) se estimó suponiendo que el patrón de edad de cada departamento no cambió en el último trimestre, ajustado a los totales de cada departamento y a las edades nacionales. Cada fila dice en `nota` cuántas muertes son estimadas. Método y prueba: `data_input/historical/dane_defunciones_1957_estimacion_support/LEEME.md`. El nacional de 1957 es de la OMS, sin estimar."),
-  "- **1979**: año corto de las EEVV. La fase 1 usa para el total 1979 la cifra del Registro (cuadro 1/2); el único origen con edad es la EEVV, de modo que la suma de edades 1979 es la de las EEVV (110 400 defunciones) y no coincide con el total 1979 de la fase 1. Las filas llevan `cobertura = parcial`. En 1980-2023 la suma de edades sí es el total de la fase 1.",
+  "- **1979**: año corto de las EEVV. La fase 1 usa para el total 1979 la cifra del Registro (cuadro 1/2); el único origen con edad es la EEVV, de modo que la suma de edades 1979 es la de las EEVV (110 400 defunciones) y no coincide con el total 1979 de la fase 1. Las filas llevan `cobertura = parcial`. En 1980-2025 la suma de edades sí es el total de la fase 1.",
   "- **1978**: no existe en las EEVV; el Registro 1978 trae edad nacional y por sección, con los mismos totales que el cuadro 2 de la fase 1 (el total nacional de 1978, 124 613, es menor que el de 1977).",
   "- Registro por sección (cuadro 11): `cobertura` y `nota` heredan las marcas de subregistro (`*`, `**`) del cuadro 2 de la misma unidad-año.",
   "- Anuario 1968-1969: la fila `all` publicada difiere de la suma de las edades en el sexo (no en el total) de tres unidades-año: Bolívar 1968 (20), La Guajira 1968 (10) y Guainía 1969 (1), con hombres y mujeres transpuestos; se conservan las edades tal como están transcritas y el total publicado coincide. Cuadro 10 vs cuadro 11: difieren en `TN` 1976 (menores de 1 año -4, 1-4 +2); ver `verification_edad.csv`.",

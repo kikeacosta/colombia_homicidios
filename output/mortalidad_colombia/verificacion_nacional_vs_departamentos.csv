@@ -63,7 +63,7 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 1976,153966,dane_registro_def_1970_1978,153966,24,6,todas,0
 1977,145426,dane_registro_def_1970_1978,145426,24,6,todas,0
 1978,124613,dane_registro_def_1970_1978,124613,24,6,todas,0
-1979,135925,dane_registro_def_1970_1978,137286,25,7,todas,0.010012874747103181
+1979,135925,dane_registro_def_1970_1978,135925,24,6,todas,0
 1980,125573,dane_eevv,125573,33,0,todas,0
 1981,139505,dane_eevv,139505,33,0,todas,0
 1982,137678,dane_eevv,137678,33,0,todas,0
@@ -108,6 +108,8 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 2021,363089,dane_eevv,363089,33,0,todas,0
 2022,287251,dane_eevv,287251,33,0,todas,0
 2023,268411,dane_eevv,268411,33,0,todas,0
+2024,275778,dane_eevv,275778,33,0,todas,0
+2025,284254,dane_eevv,284254,33,0,todas,0
 1915,34,dane_anuarios,34,8,0,homicidio,0
 1923,179,dane_anuarios,179,11,0,homicidio,0
 1924,279,dane_anuarios,279,17,0,homicidio,0
@@ -156,9 +158,9 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 1976,4722,who_mdb,5660,27,3,homicidio,0.19864464210080474
 1977,5423,who_mdb,6170,27,2,homicidio,0.13774663470403836
 1978,7060,policia_homicidios,6212,27,3,homicidio,-0.12011331444759207
-1979,8378,who_mdb,6141,34,29,homicidio,-0.2670088326569587
-1980,6797,dane_eevv,6797,34,0,homicidio,0
-1981,8576,dane_eevv,8730,34,0,homicidio,0.017957089552238806
+1979,8378,who_mdb,6141,33,29,homicidio,-0.2670088326569587
+1980,6797,dane_eevv,6797,33,0,homicidio,0
+1981,8576,dane_eevv,8576,33,0,homicidio,0
 1982,8715,dane_eevv,8715,33,0,homicidio,0
 1983,8969,dane_eevv,8969,33,0,homicidio,0
 1984,9360,dane_eevv,9360,33,0,homicidio,0
@@ -201,3 +203,5 @@ anio,nacional,fuente_nac,suma_deptos,n_unidades,n_parcial,causa,rel
 2021,14457,dane_eevv,14457,33,0,homicidio,0
 2022,14491,dane_eevv,14491,33,0,homicidio,0
 2023,14321,dane_eevv,14321,33,0,homicidio,0
+2024,14143,dane_eevv,14143,33,0,homicidio,0
+2025,15003,dane_eevv,15003,33,0,homicidio,0

@@ -1,29 +1,30 @@
 # 11b_shared_dataset_age.R ---------------------------------------------------
 # companion of 11_shared_dataset.R with age detail: deaths by cause group and
-# population by year, municipality, sex and age group, 1985-2023.
+# population by year, municipality, sex and age group, 1985-2025.
 #
 #   age groups: 0, 1-4, 5-9, ..., 80-84, 85+  (19 groups) and "unknown"
 #   (deaths with unknown age; no population)
-#   population 1985-2017: DANE retroprojections (03); 2018-2023: single ages
+#   population 1985-2017: DANE retroprojections (03); 2018-2025: single ages
 #   0-100+ of the PPED-AreaSexoEdadMun-2018-2042 workbook, grouped here
 #
 # written as parquet (zstd): the csv.gz equivalent is ~10 times larger.
 # read with arrow::read_parquet(), pandas.read_parquet() or duckdb.
 #
-# output: output/deaths_pop_munic_age_1985_2023.parquet
+# output: output/deaths_pop_munic_age_1985_2025.parquet and its cut to 2023,
+#         output/deaths_pop_munic_age_1985_2023.parquet, read by the estimation scripts
 
 rm(list = ls())
 gc()
 source("code/00_setup.R")
 library(arrow)
 
-yrs <- 1985:2023
+yrs <- 1985:2025
 age_lv <- c(0, 1, seq(5, 85, 5))
 age_lab <- c("0", "1-4", paste(seq(5, 80, 5), seq(9, 84, 5), sep = "-"), "85+")
 names(age_lab) <- age_lv
 
 # names and codes: same as the main file
-main <- read_csv("output/deaths_pop_munic_1985_2023.csv.gz", show_col_types = FALSE)
+main <- read_csv("output/deaths_pop_munic_1985_2025.csv.gz", show_col_types = FALSE)
 names_tab <-
   main |>
   distinct(cod_munic, cod_dpto, dpto, munic) |>
@@ -70,7 +71,7 @@ pop <- bind_rows(pop_a, pop_b) |> filter(year %in% yrs)
 # deaths ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-dt <- read_rds("data_inter/micro_1979_2023.rds") |> as_tibble()
+dt <- read_rds("data_inter/micro_1979_2025.rds") |> as_tibble()
 
 dx <-
   dt |>
@@ -138,6 +139,7 @@ cat("max relative difference of population totals vs main file:", max(pc$rel), "
 stopifnot(max(pc$rel) < 1e-6)
 
 cat("rows:", nrow(out), "\n")
-write_parquet(out, "output/deaths_pop_munic_age_1985_2023.parquet", compression = "zstd")
-cat("parquet MB:", round(file.size("output/deaths_pop_munic_age_1985_2023.parquet") / 1e6, 1), "\n")
+write_parquet(out, "output/deaths_pop_munic_age_1985_2025.parquet", compression = "zstd")
+write_parquet(filter(out, year <= 2023), "output/deaths_pop_munic_age_1985_2023.parquet", compression = "zstd")
+cat("parquet MB:", round(file.size("output/deaths_pop_munic_age_1985_2025.parquet") / 1e6, 1), "\n")
 print(out |> filter(cod_munic == "05001", year == 2010, sex == "m") |> select(age_group, pop, dx_all, dx_homicide) |> as.data.frame())

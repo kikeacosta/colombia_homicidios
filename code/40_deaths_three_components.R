@@ -141,9 +141,9 @@ dane6 <- c6 |> filter(!year %in% who$year) |> mutate(src = "DANE C6")
 # DANE microdata, 1979-2023 ====
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 micro <-
-  read_rds("data_inter/micro_1979_2023.rds") |>
+  read_rds("data_inter/micro_1979_2025.rds") |>
   as_tibble() |>
-  filter(sexo %in% c("m", "f")) |>
+  filter(sexo %in% c("m", "f"), ano <= 2023) |>   # the adjusted series end in 2023 (WPP 2024 inputs)
   mutate(what = case_when(cod_col %in% codes_violent ~ "violent", cod_col %in% codes_external ~ "other_external", TRUE ~ "natural_all"),
          ill = cod_col %in% codes_ill_defined) |>
   count(year = ano, sex = sexo, what, ill, age = edad, name = "dx")
