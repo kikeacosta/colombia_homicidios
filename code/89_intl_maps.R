@@ -18,10 +18,14 @@
 # Alaska and Hawaii are left out of the US map; the Canary Islands are moved
 # next to the peninsula.
 #
+# The five countries twice: with the earlier version (90) and, in the files
+# ending in _oos, with the version from the ages 15-44, out of sample (150).
+#
 # input    output/tables/intl_dynamic_years_predictions.csv (90)
+#          output/tables/intl_dynamic_years_oos_predictions.csv (150)
 #          output/tables/intl_spain_state_space.csv (87)
 #          data_input/geo/natural_earth/admin1_10m/ne_10m_admin_1_states_provinces.shp
-# output   figures/09_international/maps/map_<country>_<year>.png
+# output   figures/09_international/maps/map_<country>_<year>.png, map_<country>_<year>_oos.png
 #          figures/09_international/maps/map_spain_1936-1939.png
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 rm(list = ls()); gc(); source("code/00_setup.R")
@@ -86,19 +90,21 @@ three_maps <- function(s, d, tit, sub, lab_a, lab_b, lab_ratio, file, w, h) {
 
 # the most dynamic year of each country (90)
 p <- read_csv("output/tables/intl_dynamic_years_predictions.csv", show_col_types = FALSE, col_types = cols(unit = col_character())) |>
-  filter(m == "S")
+  filter(m == "S") |> mutate(v = "")
+p <- bind_rows(p, read_csv("output/tables/intl_dynamic_years_oos_predictions.csv", show_col_types = FALSE, col_types = cols(unit = col_character())) |>
+  filter(m == "A") |> semi_join(p, by = c("country", "year")) |> mutate(v = "_oos"))
 hid <- c(colombia = "Se ocultaron 1986-1996", mexico = "Se ocultaron 2006-2016", brazil = "Se ocultaron 2009-2019", us = "Se ocultaron 1986-1996",
          ecuador = "Se ocultaron 2018-2024 (pronóstico, con datos solo hasta 2017)")
 dims <- list(colombia = c(13, 6.5), brazil = c(14, 6.2), mexico = c(14, 5.6), ecuador = c(13, 6), us = c(15, 5.4))
-for (cc in names(pais)) {
-  d0 <- p |> filter(country == cc); yy <- unique(d0$year)
+for (ver in c("", "_oos")) for (cc in names(pais)) {
+  d0 <- p |> filter(country == cc, v == ver); yy <- unique(d0$year)
   d <- d0 |> transmute(k = key(unit_label), a = 100 * hom_obs / d, b = 100 * pmax(hom_pred, 0.5) / d)
   s <- shapes(cc)
   miss <- setdiff(d$k, s$k); if (length(miss)) cat(cc, "units without a shape:", paste(miss, collapse = ", "), "\n")
   three_maps(s, d, paste0(pais[[cc]], ", ", yy, ": muertes violentas registradas y estimadas"),
-             paste0(hid[[cc]], " y el modelo de estados ocultos estimó cada unidad con la razón de sexos de sus muertes. En gris, unidades sin datos."),
+             paste0(hid[[cc]], " y el modelo de estados ocultos estimó cada unidad con la razón de sexos de sus muertes", if (ver == "_oos") " de 15–44 años, sin ver sus muertes violentas", ". En gris, unidades sin datos."),
              "Registradas (estadísticas vitales)", "Estimadas (modelo de estados ocultos)", "Estimado frente a registrado\n(rojo: sobreestima; azul: subestima)",
-             sprintf("figures/09_international/maps/map_%s_%d.png", cc, yy), dims[[cc]][1], dims[[cc]][2])
+             sprintf("figures/09_international/maps/map_%s_%d%s.png", cc, yy, ver), dims[[cc]][1], dims[[cc]][2])
 }
 
 # Spain 1936-1939
