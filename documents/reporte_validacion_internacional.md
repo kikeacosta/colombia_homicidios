@@ -1,6 +1,6 @@
 # Validación internacional: ¿cuánto sirve la razón de sexos de las defunciones para reconstruir las muertes violentas?
 
-*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4); ampliado el 31 de diciembre con el origen del sesgo hacia atrás (sección 6.12); actualizado el 1 de enero de 2027: con todas las edades, las tablas principales usan la versión que estima con las edades 15–44, y los tres métodos se comparan también con esas edades (sección 6.13) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117`, `125`, `146` a `148` y `150` (`intl_*`)*
+*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4); ampliado el 31 de diciembre con el origen del sesgo hacia atrás (sección 6.12); actualizado el 1 de enero de 2027: con todas las edades, las tablas principales usan la versión que estima con las edades 15–44, y los tres métodos se comparan también con esas edades (sección 6.13) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117`, `125`, `146` a `148`, `150` (`intl_*`) y `151` · ese mismo día se añadió la prueba con COVID en Colombia 2020–2021 (sección 6.14)*
 
 ## Cómo leer este documento
 
@@ -30,6 +30,7 @@
 - **El estimador directo, el que se usa en España, solo compite en Colombia,** y sobre totales de varios años: 7 % frente a 5 % en años intermedios, y 11 % frente a 8 % hacia atrás con tendencia. Ninguna de las dos diferencias se distingue del azar. Con las edades 15–44 y tendencia queda igual de cerca o más: 6 % y 4 %. Ese es el caso de España en la guerra: mucha violencia y totales de varios años.
 - **Los intervalos del 90 % son confiables en años intermedios** (contienen el valor real el 89–96 % de las veces), **pero demasiado estrechos hacia atrás** (78–91 % en la versión por 15–44). Una corrección que crece con la distancia al último dato los lleva a 85–96 % en países que no se usaron para calibrarla (sección 6.10).
 - **Estas cifras son del todo fuera de muestra:** nada de los años ocultos entra en el cálculo. El orden general de los métodos es el mismo que en la versión anterior de este informe, pero varias ventajas que publicaba no se distinguen del azar. Ante el salto de Ecuador en 2021–24, ningún método es fiable.
+- **Una epidemia que mata más hombres se confunde con violencia si se usan todas las edades.** En Colombia 2020–2021, con el COVID, el directo estima más del doble de las muertes violentas registradas y el modelo un 40 % de más. Con 15–44 años sobra un 11 %, y con 15–29, un 3 %, el error de un año corriente (sección 6.14).
 - **Los cambios de un año a otro se siguen bien en Colombia:** el modelo acierta la dirección el 83–91 % de las veces. En Brasil, México y EE. UU. la acierta el 81–86 % en años intermedios. Hacia atrás, fuera de Colombia, conviene interpretar solo el nivel (sección 6.11).
 
 ## 1. La pregunta
@@ -476,7 +477,7 @@ Un año tranquilo favorece a la interpolación. Por eso se ocultó también un b
 **Lo que muestra:**
 1. **En el año de mayor cambio, estimar con las edades 15–44 vale más.** Baja el error a menos de la mitad en Colombia y Brasil, a cerca de la mitad en EE. UU., y de 23 % a 17 % en México.
 2. **El total nacional sale casi exacto en Colombia y México sin haberlo visto** (+1 % y −2 %), y se queda corto en Brasil (−5 %) y EE. UU. (−13 %).
-3. **El salto de Ecuador no se alcanza.** A estima la mitad de las muertes violentas del país. El estimador directo da un error mediano algo menor en 2023 (37 %), pero por casualidad: en todo el bloque su error es del 96 %, y en 2020 estima diez veces las violentas registradas, seguramente porque el COVID mató más hombres.
+3. **El salto de Ecuador no se alcanza.** A estima la mitad de las muertes violentas del país. El estimador directo da un error mediano algo menor en 2023 (37 %), pero por casualidad: en todo el bloque su error es del 96 %, y en 2020 estima diez veces las violentas registradas, porque el COVID mató más hombres (sección 6.14).
 4. **En Colombia 1991, con violencia del 18 %, los métodos de la tabla que usan la razón de sexos quedan entre 7 % y 11 %.** Con 15 departamentos, esas diferencias no bastan para ordenarlos.
 5. **La regresión simple falla en México y Ecuador** (40 % y 80 %), aunque conoce el total nacional: el salto fue mayor que todo lo que vio en los años conocidos.
 
@@ -843,6 +844,48 @@ El azar de los conteos baja las correlaciones, sobre todo en Ecuador, donde la m
 
 La tabla resume estas pruebas, en los mismos cinco países. No es una regla probada en otros.
 
+### 6.14 Violencia y una epidemia a la vez: Colombia 2020–2021 (script 151)
+
+**La pregunta.** El COVID mató más hombres que mujeres. En Colombia, la razón de sexos de las muertes no violentas subió de 1,12 en 2019 a 1,24 en 2020, casi sin cambio en la violencia. Un método que lee violencia en esa razón puede confundir las dos cosas. ¿Cuánto se equivoca, y qué lo evita?
+
+**La prueba.** Se ocultan las muertes violentas de 2020 y 2021 en los 15 departamentos y se estiman fuera de muestra, en dos situaciones: con 2022 y 2023 conocidos, y sin nada conocido después de 2019. Para comparar, se hace lo mismo con siete pares de años corrientes entre 2004 y 2017. Hay una versión nueva, **Y**: igual que A, pero con las muertes de 15–29 años. En esas edades el COVID fue el 4–6 % de las muertes; a los 15–44, el 9–17 %, y en todas las edades, el 17–25 %.
+
+**Tabla 10. Error en Colombia 2020–2021 y en años corrientes (%)**
+
+| Método | 2020–21, con años posteriores | Años corrientes | Total del país | 2020–21, sin nada después | Años corrientes | Total del país |
+|---|---|---|---|---|---|---|
+| Sin pistas (N) | 27 | 6 | +27 | 29 | 11 | +32 |
+| Directo, todas las edades (D) | 102 | 13 | +119 | 95 | 12 | +121 |
+| Modelo, todas las edades (S) | 33 | 5 | +40 | 39 | 8 | +49 |
+| Modelo, 15–44 años (A) | 10 | 3 | +11 | 12 | 4 | +13 |
+| **Modelo, 15–29 años (Y)** | **5** | 4 | **+3** | **4** | 5 | **+1** |
+| *Con el total nacional:* S (ST) | 11 | 5 | | 11 | 6 | |
+| A (AT) | 5 | 3 | | 6 | 5 | |
+| Y (YT) | 3 | 4 | | 4 | 5 | |
+| Regresión (B1) | 16 | 11 | | 17 | 12 | |
+
+*Error: mediana por departamento y año. Años corrientes: mediana de los siete pares. Total del país: diferencia entre lo estimado y lo registrado en 2020–21, sumados los dos años.*
+
+![Error en el total del país, 2020–2021 y años corrientes](../figures/09_international/covid_colombia_errors.png)
+
+**Lo que muestra:**
+1. **Con todas las edades, el COVID se confunde con violencia.** El directo estima más del doble de las muertes violentas registradas, y el modelo un 40–49 % de más. Usar la razón de sexos es ahí peor que no usarla.
+2. **Estimar con 15–44 años quita la mayor parte del error, pero no todo.** Sobran un 5–7 % de muertes violentas en 2020 y un 16–19 % en 2021, cuando el COVID mató más gente joven. El intervalo del 90 % contiene el valor registrado el 80 % de las veces.
+3. **Con 15–29 años el error vuelve al de un año corriente,** y el intervalo contiene el valor registrado en todos los casos. La mejora frente a A se distingue del azar: −5,7 puntos (−9,1 a −2,2) con años posteriores y −7,6 (−13,1 a −3,9) sin ellos. En años corrientes cuesta 1 punto o menos.
+4. **La causa es el COVID.** Si se quitan las muertes codificadas como COVID, el error baja de 33 % a 6 % en S y de 10 % a 2 % en A.
+5. **Sin pistas también falla,** por otra razón: aplica la proporción violenta de los años vecinos a un total de muertes inflado por la epidemia.
+
+**En México y Ecuador pasa lo mismo.** En 2020–21, con años posteriores conocidos, el error es:
+
+| País | N | D | S | **A** | AT |
+|---|---|---|---|---|---|
+| México | 36 | 174 | 41 | **11** | 15 |
+| Ecuador | 76 | 573 | 83 | **40** | 26 |
+
+No se probó Y en ellos, porque sus tablas no separan las edades 15–29.
+
+**Límites.** La versión Y se eligió sabiendo a qué edades mata el COVID. Sirve si la epidemia afecta poco a los jóvenes. **No serviría con la gripe de 1918 ni con la tuberculosis,** que mataban a adultos jóvenes. Solo se probó con dos años ocultos, no en huecos largos ni hacia atrás. En una epidemia hay que mirar primero qué edades golpea, y estimar con las que menos.
+
 ## 7. Qué implica
 
 ### Para el modelo de Colombia
@@ -852,6 +895,7 @@ La tabla resume estas pruebas, en los mismos cinco países. No es una regla prob
 3. **Los intervalos de la reconstrucción eran demasiado estrechos,** y desde el 29 de diciembre están ampliados con `intl_widen()` (sección 6.10). En los bloques ocultos del modelo de Colombia la corrección también hace falta entre años conocidos, al contrario que en los países: en 1979–84 la cobertura pasa de 80 % a 93 %. En 1946–53 sigue en 73 %.
 4. **El total nacional ayuda,** como la OMS en 1966–77. En Colombia, sin edad, el error baja de 9 % a 7 % en años intermedios y de 21 % a 18 % hacia atrás, aunque esta segunda mejora no se distingue del azar. Estimando con 15–44 el total ya casi no cambia el error (de 12 % a 11 % hacia atrás). Donde existe, conviene usarlo.
 5. **Hacia atrás el modelo sobrestima** cuando no conoce el total nacional: un 29 % en Colombia en 1979–93 con todas las edades, y un 12 % si se estima con 15–44 (sección 6.12). Conviene decirlo junto a cualquier cifra de años sin ese total.
+6. **En años de epidemia, la razón de sexos de todas las edades no es una pista fiable de violencia.** Hay que estimar con las edades que la epidemia golpea menos (sección 6.14).
 
 ### Para España
 
@@ -871,7 +915,7 @@ Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los
 1. **Comparar con los métodos publicados más cercanos** en los mismos bloques, y hacer una búsqueda bibliográfica sistemática.
 2. ~~Rehacer fuera de muestra las secciones 6.2, 6.3 y 6.5 y sus figuras~~: hecho el 1 de enero (script 150), con la versión por 15–44. Solo la versión logit (sección 6.8) conserva los parámetros de todos los datos.
 3. **Decidir el alcance:** la calibración se apoya en cinco países. Un sexto con buenas estadísticas permitiría una prueba realmente nueva.
-4. **Probar un año con violencia y COVID a la vez** (Colombia 2020–21), que un revisor preguntará.
+4. ~~Probar un año con violencia y COVID a la vez (Colombia 2020–21)~~: hecho el 1 de enero (script 151, sección 6.14).
 5. **Redacción:** reducir a 4 o 5 figuras y tablas, describir las fuentes y publicar datos y código en un paquete reproducible.
 
 ## Anexo: dónde está cada cosa
@@ -892,6 +936,7 @@ Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los
 | **Versión por 15–44 en las tablas principales** | `code/147_intl_from_ages_15_44.R` → `output/tables/intl_ages_15_44_scores.csv`, `_differences.csv`, `_coverage.csv`, `_distance.csv`, `_parameters.csv`, `_changes.csv`, `_dynamic_years.csv`, `_predictions.csv` |
 | **Los tres métodos con 15–44** | `code/148_intl_methods_ages_15_44.R` → `output/tables/intl_methods_15_44_scores.csv`, `_differences.csv`, `_predictions.csv` |
 | **Por unidad, por bloque, año de mayor cambio y figuras, fuera de muestra** | `code/150_intl_report_sections_15_44.R` → `output/tables/intl_oos_scores_units.csv`, `intl_oos_scores_blocks.csv`, `intl_dynamic_years_oos_scores.csv`, `_predictions.csv` |
+| **Violencia y COVID a la vez** | `code/151_colombia_covid.R` → `output/tables/covid_colombia_scores.csv`, `_differences.csv`, `_sex_ratio.csv`, `_predictions.csv` |
 | Mapas | `code/89_intl_maps.R` → `figures/09_international/maps/` |
 | Año más dinámico, versión anterior | `code/90_intl_dynamic_years.R` → `output/tables/intl_dynamic_years_scores.csv` |
 | Figuras | `figures/09_international/` |
