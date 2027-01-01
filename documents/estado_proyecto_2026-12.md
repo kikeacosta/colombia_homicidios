@@ -332,13 +332,13 @@ Desde el 29 de diciembre las cifras son del todo fuera de muestra y las diferenc
 - El modelo principal gana o empata casi siempre. La excepción clara es Ecuador hacia atrás, donde gana la regresión. En Colombia, en totales de varios años, el estimador directo no se distingue de él.
 - **Los tres métodos se compararon también con las edades 15–44** (script 148, sección 6.13). La desventaja media de la regresión baja de 4,0 a 2,3 puntos en años intermedios, y hacia atrás empata. El directo con tendencia es casi tan bueno como el modelo en Colombia, pero no en los demás países.
 - **Todas las tablas y figuras de resultados son ya fuera de muestra y usan la versión por 15–44** (1 de enero, script 150, secciones 6.2 a 6.6), menos la primera tabla de intervalos (6.7) y la prueba logit (6.8). El modelo sirve sobre todo donde la violencia pasa del 5 % de las muertes: ahí mejora el 85 % de las unidades. En el año de mayor cambio de cada país es el mejor de los que no usan el total nacional, salvo en Colombia, donde el directo queda igual de cerca, y en Ecuador.
+- **Se probó con violencia y COVID a la vez en Colombia 2020–2021** (1 de enero, script 151, sección 6.14). Con todas las edades el método falla: el directo estima más del doble de las muertes violentas registradas y el modelo un 40 % de más. Con las edades 15–44 sobra un 11 %, y con 15–29, un 3 %, como en un año corriente. Esa solución depende de que la epidemia mate a pocos jóvenes; con la gripe de 1918 no serviría.
 - Los intervalos hacia atrás ya tienen corrección (sección 6.10 del informe), y se evaluaron los cambios de un año a otro.
 - **La sobrestimación hacia atrás se reduce estimando con las edades 15–44** (31 de diciembre, script 146, sección 6.12). El error baja de 21 % a 12 % en Colombia y de 33 % a 15 % en Brasil; en los otros tres países baja menos y no se distingue del azar. La sobrestimación pasa de 29 % a 12 % en Colombia, de 26 % a 15 % en Brasil y de 39 % a 10 % en Ecuador. Darle una tendencia a la razón de sexos no violenta no sirve. El modelo de Colombia ya usaba esas edades.
 
 ## Qué falta
 
 - **Ver si la razón de sexos hace falta cuando se conocen la edad y el total nacional.** En las pruebas casi no añade nada.
-- **Probar el método en Colombia en 2020 y 2021**, con violencia y COVID a la vez. Las defunciones ya están en la base.
 - **Comparar con los métodos publicados más cercanos** (Kobak y otros; Salomon y Murray; GBD) y hacer una búsqueda bibliográfica sistemática.
 
 Todo esto se puede hacer con los datos disponibles. La comparación con los métodos publicados es lo que más probablemente pediría un revisor.
