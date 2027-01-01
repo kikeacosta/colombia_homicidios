@@ -1,6 +1,6 @@
 # Validación internacional: ¿cuánto sirve la razón de sexos de las defunciones para reconstruir las muertes violentas?
 
-*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117` y `125` (`intl_*`)*
+*25 de noviembre de 2026; reescrito el 15 de diciembre de 2026; ampliado el 28 de diciembre con la prueba fuera de muestra, los intervalos corregidos y los cambios anuales (secciones 6.9 a 6.11); actualizado el 29 de diciembre: las tablas principales son ahora fuera de muestra y traen intervalos para las diferencias (secciones 6.1 y 6.4); ampliado el 31 de diciembre con el origen del sesgo hacia atrás (sección 6.12) · scripts `code/70` a `78`, `86`, `88`, `90`, `116`, `117`, `125` y `146` (`intl_*`)*
 
 ## Cómo leer este documento
 
@@ -22,7 +22,8 @@
 - **La pregunta.** En Colombia antes de 1966 no se conocen bien las muertes violentas por departamento. El modelo las reconstruye a partir de la razón hombres/mujeres de todas las muertes, que sí se conoce. Para saber cuánto confiar en eso, se probó donde la respuesta es conocida: Brasil, México, Estados Unidos, Ecuador y Colombia 1979–2019. Se ocultan años, cada método los estima y se compara con lo registrado.
 - **La razón de sexos ayuda mucho en Colombia,** donde la violencia es el 12–14 % de las muertes: el error baja de 18 % a 9 % en años intermedios y de 36 % a 21 % hacia atrás. Las dos mejoras se distinguen del azar.
 - **En los demás países ayuda poco, y solo en las edades 15–44:** baja el error entre un 14 % y un 23 % en Brasil (años intermedios y hacia atrás) y en México (años intermedios). Con todas las edades, donde la violencia es el 1–6 % de las muertes, no se ve una mejora clara en ninguno.
-- **Hacia atrás, con 15 años sin datos, puede empeorar.** Pasa en Ecuador con todas las edades y en EE. UU. 15–44. La razón de sexos de las muertes no violentas cambia lentamente por otras causas, como el envejecimiento, y el modelo lo confunde con violencia.
+- **Hacia atrás, con 15 años sin datos, puede empeorar.** Pasa en Ecuador con todas las edades y en EE. UU. 15–44. La razón de sexos de las muertes no violentas cambia de manera distinta en cada estado, y el modelo no puede separar ese cambio del de la violencia.
+- **Se corrige en buena parte usando las edades 15–44,** donde la violencia pesa más: se estima ahí y se pasa a todas las edades. Hacia atrás, el error baja de 21 % a 12 % en Colombia y de 33 % a 15 % en Brasil. En los otros tres países baja entre 1 y 5 puntos, sin distinguirse del azar. Darle una tendencia a la razón no violenta, que era la mejora prevista, no sirve (sección 6.12).
 - **Ante el año de mayor cambio de cada país** (Colombia 1991, México 2011, Brasil 2014, EE. UU. 1991, Ecuador 2023), la razón de sexos baja el error a la mitad en Colombia (24 % → 11 %) y en un tercio en Brasil (21 % → 14 %), sin usar nada de los años ocultos. En México y en el salto de Ecuador la mejora que se veía antes desaparece al hacer la prueba del todo fuera de muestra.
 - **De los tres métodos, el modelo de estados ocultos es el mejor o empata en casi todo.** Si se conoce el total nacional, gana a la regresión en seis de las nueve pruebas de años intermedios y no pierde en ninguna. Hacia atrás casi siempre empatan, y la regresión solo gana con claridad en Ecuador.
 - **El estimador directo, el que se usa en España, solo compite en Colombia,** y sobre totales de varios años. Ahí empata en años intermedios y, con tendencia, gana hacia atrás (11 % frente a 24 %). Ese es el caso de España en la guerra: mucha violencia y totales de varios años.
@@ -648,6 +649,62 @@ Todo lo anterior mide el nivel. Aquí se compara el cambio de la proporción vio
 
 El azar de los conteos baja las correlaciones, sobre todo en Ecuador, donde la mitad de las celdas tiene menos de 40 muertes violentas.
 
+### 6.12 De dónde viene el sesgo hacia atrás, y qué lo reduce (script 146)
+
+**La pregunta.** Hacia atrás el modelo sobrestima (sección 6.10). La explicación que daba este informe era que la razón de sexos no violenta cambia despacio en todo el país, y la mejora propuesta era darle una tendencia. Se puso a prueba, siempre fuera de muestra.
+
+**El origen no es la razón nacional.** Si el modelo conoce la razón de sexos no violenta del país en los años ocultos (SN, script 116), el sesgo casi no cambia: en escala logarítmica, 0,25 y 0,25 en Colombia, 0,23 y 0,24 en Brasil, 0,33 y 0,31 en Ecuador. En cambio, si conociera la de **cada unidad**, el error bajaría a 8,9 % en Colombia, 12 % en Brasil y 9,1 % en México. El problema es lo que se aparta cada estado del país. Otra parte es que la violencia era menor en el pasado: sin ninguna pista, el modelo ya sobrestima en Colombia, Brasil y Ecuador, porque prolonga hacia atrás el nivel del primer año conocido.
+
+**Versiones probadas**, para las muertes violentas de todas las edades:
+
+| Versión | Qué hace |
+|---|---|
+| T, con tendencia | La razón no violenta de cada unidad tiene una velocidad que persiste de un año a otro |
+| SL, nivel nacional | S ajustada al total nacional que el propio modelo estima, sin usar nada de los años ocultos |
+| **A, por 15–44** | S con las muertes de 15–44 años, multiplicada por la razón entre violentas de todas las edades y de 15–44, tomada de los cinco años conocidos más cercanos |
+| AN, por 15–44 sin razón de sexos | Como A, pero sin mirar la razón de sexos: separa cuánto aporta el solo cambio de edades |
+
+**Tabla 7. Error mediano por unidad y año (%), todas las edades**
+
+| Prueba | País | Sin pistas (N) | S | T | SL | **A** | AN |
+|---|---|---|---|---|---|---|---|
+| hacia atrás | Colombia | 36 | 21 | 26 | 18 | **12** | 24 |
+| hacia atrás | Brasil | 23 | 33 | 32 | 25 | **15** | 19 |
+| hacia atrás | México | 24 | 25 | 25 | 26 | 20 | **19** |
+| hacia atrás | Ecuador | 29 | 39 | 39 | 38 | 36 | **29** |
+| hacia atrás | EE. UU. | 18 | 17 | 17 | 17 | 16 | **14** |
+| intermedios | Colombia | 18 | 9 | 9 | 8 | **8** | 12 |
+| intermedios | Brasil | 10 | 9 | 9 | 9 | **7** | 8 |
+| intermedios | México | 17 | 16 | 16 | 17 | **13** | 15 |
+| intermedios | Ecuador | 21 | 22 | 23 | 21 | 21 | **18** |
+| intermedios | EE. UU. | 8 | 8 | 8 | 8 | **7** | 8 |
+| hacia adelante | Ecuador | 57 | 56 | 56 | 60 | 47 | **45** |
+
+*Todas las versiones en las mismas celdas. En EE. UU. quedan fuera cuatro estados pequeños sin datos de 15–44, y por eso N y S difieren hasta 1 punto de la tabla 1.*
+
+![Error hacia atrás según la versión](../figures/09_international/intl_backcast_bias.png)
+
+**Diferencias hacia atrás, en puntos (intervalo del 95 %).** En negrita, las que se distinguen del azar:
+
+| País | T − S | SL − S | A − S | A − AN |
+|---|---|---|---|---|
+| Colombia | **4,2** (0,3 a 12,4) | **−3,7** (−11,3 a −0,3) | **−9,6** (−18,6 a −6,0) | **−12,8** (−24,7 a −6,7) |
+| Brasil | −1,0 (−2,4 a 2,4) | −7,7 (−15,6 a 0,7) | **−18,2** (−33,5 a −7,0) | **−4,2** (−8,5 a −0,1) |
+| México | −0,2 (−0,8 a 0,9) | 0,5 (−4,0 a 3,8) | −5,4 (−13,7 a 2,0) | 0,7 (−3,2 a 6,3) |
+| Ecuador | −0,1 (−1,9 a 1,4) | −0,7 (−7,3 a 5,6) | −2,9 (−14,8 a 6,3) | 7,5 (−0,7 a 14,9) |
+| EE. UU. | −0,0 (−0,4 a 0,8) | −0,8 (−1,6 a 0,3) | −1,2 (−3,5 a 2,8) | **1,7** (0,3 a 4,8) |
+| Promedio | 0,6 (−0,1 a 2,6) | **−2,5** (−5,0 a −0,2) | **−7,5** (−11,9 a −4,2) | −1,4 (−4,6 a 1,1) |
+
+**Cómo se lee:**
+1. **La tendencia no sirve.** No baja el error en ningún país y lo sube en Colombia. En EE. UU. describe mejor los años conocidos, pero tampoco predice mejor los ocultos.
+2. **Estimar con 15–44 baja el error en las once pruebas de la tabla.** Con otros cortes hacia atrás, de 10 a 35 años, el promedio también baja: 9,9 puntos (5,4 a 14,9).
+3. **También baja la sobrestimación** (media geométrica): de 29 % a 12 % en Colombia, de 26 % a 15 % en Brasil y de 39 % a 10 % en Ecuador. No en todas partes: México pasa de 0 a −7 %, y EE. UU. de −6 % a +13 %.
+4. **La razón de sexos solo aporta donde la violencia pesa.** En Colombia y Brasil, A gana a AN. En los otros tres países hacia atrás, casi toda la mejora viene de saber cuántas muertes hay a los 15–44 años, no de la razón entre hombres y mujeres.
+
+**Límites.** A necesita muertes por sexo y edad en los años que se estiman. Se eligió entre varias versiones con los mismos países en que se evalúa, así que su ventaja puede ser algo menor en otro país. Aún no tiene intervalos propios, y las tablas 1 a 6 siguen con S.
+
+**Para Colombia no hay que cambiar nada.** El modelo principal (script 65) ya usa la razón de sexos de 15–44 donde hay edad. Esta prueba respalda esa decisión.
+
 ## 7. Qué implica
 
 ### Para el modelo de Colombia
@@ -656,7 +713,7 @@ El azar de los conteos baja las correlaciones, sobre todo en Ecuador, donde la m
 2. **Antes de 1966 la violencia pesa menos, el 2–3 % de las muertes.** Ahí el método se parece a México o Brasil con todas las edades: la razón de sexos aporta poco, y el modelo depende de los anuarios. Coincide con la validación por departamento en Colombia: en 1946–65 el error es casi igual con y sin la razón de sexos.
 3. **Los intervalos de la reconstrucción eran demasiado estrechos,** y desde el 29 de diciembre están ampliados con `intl_widen()` (sección 6.10). En los bloques ocultos del modelo de Colombia la corrección también hace falta entre años conocidos, al contrario que en los países: en 1979–84 la cobertura pasa de 80 % a 93 %. En 1946–53 sigue en 73 %.
 4. **El total nacional ayuda,** como la OMS en 1966–77. En Colombia el error baja de 9 % a 7 % en años intermedios y de 21 % a 18 % hacia atrás, aunque esta segunda mejora no se distingue del azar. Donde existe, conviene usarlo.
-5. **Hacia atrás el modelo sobrestima** cuando no conoce el total nacional: un 29 % en Colombia en 1979–93. Conviene decirlo junto a cualquier cifra de años sin ese total.
+5. **Hacia atrás el modelo sobrestima** cuando no conoce el total nacional: un 29 % en Colombia en 1979–93 con todas las edades, y un 12 % si se estima con 15–44 (sección 6.12). Conviene decirlo junto a cualquier cifra de años sin ese total.
 
 ### Para España
 
@@ -666,7 +723,7 @@ En 1936–39 las muertes violentas estimadas son el 10,5 % de las muertes del pa
 
 ### Para el método
 
-1. **Quitar el sesgo hacia atrás.** El modelo confunde con violencia el cambio lento de la razón de sexos no violenta, y sobrestima. Darle una tendencia, por ejemplo con la estructura por edad, es la mejora con más ganancia esperada. La corrección de los intervalos solo reconoce ese error, no lo quita.
+1. **Pasar las tablas principales a la versión por 15–44** (A, sección 6.12), que reduce buena parte del sesgo hacia atrás, con sus propios intervalos. Darle una tendencia a la razón no violenta se probó y no sirve.
 2. **Los saltos sin precedente** (Ecuador 2021–24) siguen sin resolverse: ni la estimación ni el intervalo los alcanzan.
 
 Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los intervalos, la prueba fuera de muestra, el cierre de la filtración de ρ_t y la evaluación de los cambios (28 de diciembre); los tres métodos y el bloque común fuera de muestra, con la incertidumbre de las diferencias, y los intervalos corregidos en el modelo de Colombia (29 de diciembre).
@@ -693,6 +750,7 @@ Hecho: la versión logit de Colombia (25 de noviembre), y la calibración de los
 | Bloque común 2011–18, versión anterior | `code/88_intl_holdout_2015.R` → `output/tables/intl_holdout_2015_scores.csv` |
 | Prueba fuera de muestra, cambios anuales y año más dinámico | `code/116_intl_out_of_sample.R` → `output/tables/intl_out_of_sample_scores.csv`, `_changes.csv`, `_dynamic_years.csv`, `_parameters.csv`, `_predictions.csv` |
 | Intervalos corregidos | `code/117_intl_interval_calibration.R` → `output/tables/intl_interval_calibration_coverage.csv`, `_distance.csv`, `_forms.csv`, `_parameters.csv`; función `intl_widen()` en `code/70` |
+| **Origen del sesgo hacia atrás y versión por 15–44** | `code/146_intl_backcast_bias.R` → `output/tables/intl_backcast_bias_scores.csv`, `_differences.csv`, `_trend.csv`, `_predictions.csv` |
 | Mapas | `code/89_intl_maps.R` → `figures/09_international/maps/` |
 | Año más dinámico | `code/90_intl_dynamic_years.R` → `output/tables/intl_dynamic_years_scores.csv` |
 | Figuras | `figures/09_international/` |
