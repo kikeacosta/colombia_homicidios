@@ -1,0 +1,609 @@
+level,test,country,m,error,bias_log,near_zero_pct,lo95,hi95
+unit_year,backcast,brazil,N,23.48,0.2485,0,16.96,32.53
+unit_year,backcast,brazil,AN,19.01,0.1879,0,14.57,25.21
+unit_year,backcast,brazil,S,33.01,0.233,0,19.42,51.16
+unit_year,backcast,brazil,A,14.82,0.14,0,11.57,20.15
+unit_year,backcast,brazil,D,60.54,-0.1312,9.744,45.58,76.09
+unit_year,backcast,brazil,DA,55.61,-1.65,25.64,45.18,70.23
+unit_year,backcast,brazil,DN,43.32,-0.6256,14.1,31.33,60.09
+unit_year,backcast,brazil,DNA,33.14,-0.3461,6.41,23.23,45.35
+unit_year,backcast,brazil,ST,24.14,0.07477,0,16.98,38.2
+unit_year,backcast,brazil,ANT,15.59,0.1147,0,11.89,23.81
+unit_year,backcast,brazil,AT,15.86,0.1182,0,12.08,20.38
+unit_year,backcast,brazil,B0,38.29,0.236,0,29,53.01
+unit_year,backcast,brazil,B0A,26.74,0.192,0,19.76,34.01
+unit_year,backcast,brazil,B1,25.95,0.1018,0,19.45,34.48
+unit_year,backcast,brazil,B1A,18.35,0.1361,0,13.52,25.34
+unit_year,backcast,brazil,DT,31.96,-0.3944,9.744,25.43,47.48
+unit_year,backcast,brazil,DAT,60.73,-0.9692,2.821,45.24,76.64
+unit_year,backcast,brazil,DNT,38.01,-0.53,12.05,29.33,52.75
+unit_year,backcast,brazil,DNAT,34.37,-0.2607,5.641,25.91,48.16
+unit_year,backcast,colombia,N,35.6,0.3688,0,27.88,51.54
+unit_year,backcast,colombia,AN,24.44,0.2839,0,17.88,39.72
+unit_year,backcast,colombia,S,21.28,0.253,0,16.26,31.86
+unit_year,backcast,colombia,A,11.69,0.1106,0,7.513,16.74
+unit_year,backcast,colombia,D,21.62,-0.5366,5,15.88,33.17
+unit_year,backcast,colombia,DA,31.37,-1.102,13.18,18.76,43.17
+unit_year,backcast,colombia,DN,19.01,0.09055,0,14.24,26.13
+unit_year,backcast,colombia,DNA,11.29,-0.05484,0.4545,8.782,16.55
+unit_year,backcast,colombia,ST,17.68,0.05836,0,11.54,24.43
+unit_year,backcast,colombia,ANT,12.53,-0.01696,0,10.77,17.71
+unit_year,backcast,colombia,AT,11.2,0.02454,0,8.187,14.75
+unit_year,backcast,colombia,B0,28.39,0.1197,0,23.33,37.9
+unit_year,backcast,colombia,B0A,19.38,0.08314,0,13.89,26.39
+unit_year,backcast,colombia,B1,14.14,0.03072,0,9.219,23.45
+unit_year,backcast,colombia,B1A,10.65,0.009905,0,8.305,14.37
+unit_year,backcast,colombia,DT,19.39,-0.3244,2.727,16,24.26
+unit_year,backcast,colombia,DAT,21.32,-0.5681,0.9091,16.71,33.41
+unit_year,backcast,colombia,DNT,17.9,-0.06384,0,14.57,23.07
+unit_year,backcast,colombia,DNAT,11.25,-0.05118,0.4545,8.471,17.24
+unit_year,backcast,ecuador,N,29.3,0.2072,1.639,23.2,38.51
+unit_year,backcast,ecuador,AN,28.51,0.2229,1.639,23.98,37.46
+unit_year,backcast,ecuador,S,38.89,0.3264,1.639,29.9,50.69
+unit_year,backcast,ecuador,A,35.97,0.09783,1.639,29.52,44.9
+unit_year,backcast,ecuador,D,95.24,-1.037,36.39,87.89,98.77
+unit_year,backcast,ecuador,DA,92.34,-1.64,48.85,86.61,95.05
+unit_year,backcast,ecuador,DN,95.65,-0.641,29.84,84.58,99.05
+unit_year,backcast,ecuador,DNA,77.58,-0.5064,20.66,60.86,92.12
+unit_year,backcast,ecuador,ST,38.73,0.1653,1.639,29.52,50.32
+unit_year,backcast,ecuador,ANT,22.94,0.05976,1.639,17.67,29.23
+unit_year,backcast,ecuador,AT,34.33,0.1036,1.311,27.68,41.15
+unit_year,backcast,ecuador,B0,19.43,0.07928,1.639,13.38,25.96
+unit_year,backcast,ecuador,B0A,21.65,0.0263,1.639,15.42,29.49
+unit_year,backcast,ecuador,B1,21.09,0.06396,1.639,15.88,27.53
+unit_year,backcast,ecuador,B1A,26.49,0.07538,1.311,19.94,32.72
+unit_year,backcast,ecuador,DT,94.68,-0.9192,35.41,89.76,98.52
+unit_year,backcast,ecuador,DAT,88.39,-0.6948,0,79.44,93.21
+unit_year,backcast,ecuador,DNT,94.84,-0.7497,27.54,78.28,98.36
+unit_year,backcast,ecuador,DNAT,77.9,-0.3933,18.36,62.56,91.72
+unit_year,backcast,mexico,N,23.89,-0.2268,0,19.78,27.8
+unit_year,backcast,mexico,AN,19.05,-0.1405,0,16.34,22.31
+unit_year,backcast,mexico,S,25.21,0.002305,0,20.27,33.42
+unit_year,backcast,mexico,A,19.77,-0.07215,0,15.4,26.38
+unit_year,backcast,mexico,D,58.9,-0.2166,10,48.03,81.38
+unit_year,backcast,mexico,DA,45.42,-0.6901,13.75,38.73,57.47
+unit_year,backcast,mexico,DN,49.44,-0.9938,18.96,38.35,67.31
+unit_year,backcast,mexico,DNA,55.85,-1.213,21.67,43.19,67.24
+unit_year,backcast,mexico,ST,25.21,0.04094,0,21.05,31.44
+unit_year,backcast,mexico,ANT,12.72,0.03254,0,10.36,16.28
+unit_year,backcast,mexico,AT,21.05,-0.0942,0,16.42,28.95
+unit_year,backcast,mexico,B0,30.69,0.08732,0,23.45,39.93
+unit_year,backcast,mexico,B0A,24.29,0.07054,0,19.09,31.61
+unit_year,backcast,mexico,B1,25.03,0.07385,0,19.95,35.19
+unit_year,backcast,mexico,B1A,21.69,0.04731,0,17.68,27.2
+unit_year,backcast,mexico,DT,39.13,-0.4667,10.21,31.12,48.9
+unit_year,backcast,mexico,DAT,47.78,-0.6096,11.46,39.12,60.79
+unit_year,backcast,mexico,DNT,41.79,-0.7056,15.21,33.99,57.61
+unit_year,backcast,mexico,DNAT,61.81,-0.9302,10.21,52.18,81.65
+unit_year,backcast,us,N,17.84,-0.06537,0,16,19.52
+unit_year,backcast,us,AN,14.63,0.02688,0,13.36,16.3
+unit_year,backcast,us,S,17.67,-0.05789,0,15.38,19.17
+unit_year,backcast,us,A,16.65,0.1127,0,14.59,20.42
+unit_year,backcast,us,D,1249,2.638,0.1389,1037,1510
+unit_year,backcast,us,DA,99.01,-1.864,43.61,97.84,99.54
+unit_year,backcast,us,DN,122.4,-0.3579,22.36,99.82,199.3
+unit_year,backcast,us,DNA,98.9,-0.5886,21.11,95.72,99.91
+unit_year,backcast,us,ST,13.07,-0.004462,0,11.42,14.48
+unit_year,backcast,us,ANT,11.02,0.001366,0,9.387,12.99
+unit_year,backcast,us,AT,13.31,0.0626,0,10.81,17.9
+unit_year,backcast,us,B0,16.36,0.04775,0,14.21,18.96
+unit_year,backcast,us,B0A,15.63,0.05912,0,12.58,19.59
+unit_year,backcast,us,B1,16.03,-0.07057,0,13.27,18.48
+unit_year,backcast,us,B1A,15.46,0.06258,0,12.99,18
+unit_year,backcast,us,DT,40.18,0.2782,0.1389,30.01,62.79
+unit_year,backcast,us,DAT,98.86,-1.43,11.67,97.47,99.32
+unit_year,backcast,us,DNT,99.52,-0.9332,21.94,91.83,99.9
+unit_year,backcast,us,DNAT,96.92,-0.6768,21.11,84.74,99.29
+unit_year,common block,brazil,N,11.91,-0.124,0,9.771,16.26
+unit_year,common block,brazil,AN,9.008,-0.07956,0,7.279,11.14
+unit_year,common block,brazil,S,10.8,-0.1122,0,8.66,13.01
+unit_year,common block,brazil,A,6.213,-0.05293,0,4.887,8.217
+unit_year,common block,brazil,D,14.45,-0.2557,0.4808,11.33,18.05
+unit_year,common block,brazil,DA,11.26,0.08885,0,8.374,13.64
+unit_year,common block,brazil,DN,13.15,-0.1551,0,10.09,17.6
+unit_year,common block,brazil,DNA,9.67,-0.05303,0,7.468,12.54
+unit_year,common block,brazil,ST,6.129,-0.01833,0,4.818,8.133
+unit_year,common block,brazil,ANT,6.031,-0.01911,0,4.955,7.95
+unit_year,common block,brazil,AT,5.124,-0.01807,0,4.295,6.12
+unit_year,common block,brazil,B0,32.1,-0.1585,0,19.7,42.41
+unit_year,common block,brazil,B0A,20.73,-0.08657,0,14.05,28.68
+unit_year,common block,brazil,B1,15.17,-0.04626,0,10.5,23.04
+unit_year,common block,brazil,B1A,12.5,-0.05193,0,9.233,17.03
+unit_year,common block,brazil,DT,17.08,-0.1052,0.4808,13.69,20.98
+unit_year,common block,brazil,DAT,7.211,-0.01579,0,6.051,9.49
+unit_year,common block,brazil,DNT,12.22,-0.02582,0,9.752,14.74
+unit_year,common block,brazil,DNAT,9.764,-0.02821,0,7.17,12.19
+unit_year,common block,colombia,N,8.921,0.09606,0,6.856,12.46
+unit_year,common block,colombia,AN,6.652,0.05419,0,4.438,8.419
+unit_year,common block,colombia,S,7.269,0.06623,0,5.206,9.606
+unit_year,common block,colombia,A,5.334,0.03787,0,3.683,7.201
+unit_year,common block,colombia,D,13.52,-0.06928,0.8333,9.997,16.52
+unit_year,common block,colombia,DA,8.796,-0.0656,0.8333,6.086,12.79
+unit_year,common block,colombia,DN,12.52,-0.004777,0.8333,8.434,17.14
+unit_year,common block,colombia,DNA,9.072,-0.05926,0.8333,5.898,13.03
+unit_year,common block,colombia,ST,5.174,0.01446,0,3.844,6.603
+unit_year,common block,colombia,ANT,5.694,7.684e-4,0,4.672,6.933
+unit_year,common block,colombia,AT,4.355,3.859e-4,0,3.45,5.875
+unit_year,common block,colombia,B0,23.37,-0.01698,0,14.22,36.72
+unit_year,common block,colombia,B0A,15.49,0.02221,0,9.365,24.23
+unit_year,common block,colombia,B1,13.61,0.05087,0,10.43,21.09
+unit_year,common block,colombia,B1A,6.265,0.04441,0,4.178,10.8
+unit_year,common block,colombia,DT,12.47,-0.06387,0.8333,9.211,16.7
+unit_year,common block,colombia,DAT,7.076,-0.09127,0.8333,5.357,10.02
+unit_year,common block,colombia,DNT,10.95,-0.06008,0.8333,8.697,15.76
+unit_year,common block,colombia,DNAT,7.128,-0.0897,0.8333,5.512,10.27
+unit_year,common block,ecuador,N,31.16,0.06041,3.03,24.24,37.01
+unit_year,common block,ecuador,AN,24.95,8.592e-4,3.03,18.46,30.04
+unit_year,common block,ecuador,S,27.23,0.02871,3.03,20.3,35.75
+unit_year,common block,ecuador,A,21.79,-0.01818,3.03,17.63,32.76
+unit_year,common block,ecuador,D,95.24,-2.074,58.18,92.31,97.26
+unit_year,common block,ecuador,DA,67.73,-0.5782,23.64,56.3,83.29
+unit_year,common block,ecuador,DN,91.43,-0.6947,27.27,72.05,95.44
+unit_year,common block,ecuador,DNA,60.52,-0.221,17.58,49.23,81.9
+unit_year,common block,ecuador,ST,22.61,-0.03813,3.03,14.52,32.25
+unit_year,common block,ecuador,ANT,20.64,-0.05432,3.03,15.57,28.68
+unit_year,common block,ecuador,AT,22.73,0.05903,3.03,16.89,28.09
+unit_year,common block,ecuador,B0,29.18,-0.1323,3.03,19.45,34.69
+unit_year,common block,ecuador,B0A,27.12,-0.09065,3.03,20.33,32.21
+unit_year,common block,ecuador,B1,28.64,-0.1105,3.03,22.18,34.68
+unit_year,common block,ecuador,B1A,27.06,-0.08379,3.03,20.63,34
+unit_year,common block,ecuador,DT,91.9,-0.7933,1.212,87.85,96.49
+unit_year,common block,ecuador,DAT,80.94,-0.1799,8.485,62.97,91.06
+unit_year,common block,ecuador,DNT,80.07,-0.4221,21.21,60.95,94.51
+unit_year,common block,ecuador,DNAT,76.04,-0.0906,13.33,46.27,87.62
+unit_year,common block,mexico,N,18.06,0.0458,0,13.82,25.99
+unit_year,common block,mexico,AN,14.88,0.02552,0,11.23,20.83
+unit_year,common block,mexico,S,15.58,0.05012,0,11.1,20.06
+unit_year,common block,mexico,A,12.5,-0.01651,0,10.49,15.9
+unit_year,common block,mexico,D,47.43,-1.678,22.66,32.61,63.69
+unit_year,common block,mexico,DA,26.62,-0.4663,7.422,20.01,37.74
+unit_year,common block,mexico,DN,28.1,-0.1445,4.297,19.49,38.86
+unit_year,common block,mexico,DNA,25.34,-0.4715,7.422,18.98,34.48
+unit_year,common block,mexico,ST,14.37,0.03153,0,12.07,19.51
+unit_year,common block,mexico,ANT,13.3,-0.006426,0,10.84,18.91
+unit_year,common block,mexico,AT,11.81,-0.01404,0,9.889,15.55
+unit_year,common block,mexico,B0,28.38,0.05626,0,20.94,34.74
+unit_year,common block,mexico,B0A,24.11,0.06497,0,17.02,28.64
+unit_year,common block,mexico,B1,18.81,0.04372,0,14.14,25.37
+unit_year,common block,mexico,B1A,16.34,0.02475,0,12.6,21.35
+unit_year,common block,mexico,DT,55.91,-1.128,15.62,42.49,76.91
+unit_year,common block,mexico,DAT,24.01,-0.4355,7.031,19.72,34.81
+unit_year,common block,mexico,DNT,28.5,-0.2175,5.078,21.39,38.22
+unit_year,common block,mexico,DNAT,23.68,-0.443,7.031,19.16,31.56
+unit_year,common block,us,N,8.984,0.0279,0,7.695,10.75
+unit_year,common block,us,AN,8.044,-0.006336,0,6.222,9.767
+unit_year,common block,us,S,9.054,0.02732,0,7.932,10.43
+unit_year,common block,us,A,8.122,-0.00678,0,6.417,9.756
+unit_year,common block,us,D,99.22,-2.777,53.12,98.59,99.58
+unit_year,common block,us,DA,94.35,-1.627,34.11,76.03,97.07
+unit_year,common block,us,DN,98.11,-0.9693,26.82,93.51,99.25
+unit_year,common block,us,DNA,80.3,-0.7295,19.53,61.78,95.29
+unit_year,common block,us,ST,7.634,0.01062,0,6.549,9.422
+unit_year,common block,us,ANT,7.634,0.009348,0,6.114,8.996
+unit_year,common block,us,AT,7.61,0.009263,0,6.037,9.348
+unit_year,common block,us,B0,16.09,-0.08146,0,13.51,19.39
+unit_year,common block,us,B0A,12.75,-0.05755,0,10.87,15.27
+unit_year,common block,us,B1,13.67,-0.07255,0,11.08,16.57
+unit_year,common block,us,B1A,11.69,-0.05371,0,9.669,13.61
+unit_year,common block,us,DT,98.84,-1.939,19.53,98.13,99.27
+unit_year,common block,us,DAT,95.62,-1.21,9.635,90.98,98.01
+unit_year,common block,us,DNT,96.89,-1.179,27.08,82.46,98.8
+unit_year,common block,us,DNAT,76.22,-0.7792,19.53,59.68,95
+unit_year,forward,ecuador,N,56.94,-0.7914,3.614,39.61,65
+unit_year,forward,ecuador,AN,45.15,-0.5312,0,31.8,55.36
+unit_year,forward,ecuador,S,56.36,-0.8002,3.614,45.41,66.41
+unit_year,forward,ecuador,A,47.38,-0.5434,0,36.31,58.6
+unit_year,forward,ecuador,D,90.63,-0.8899,32.53,57.05,96.77
+unit_year,forward,ecuador,DA,73.27,0.191,9.639,54.69,95.99
+unit_year,forward,ecuador,DN,96.97,-2.381,62.65,92.86,97.92
+unit_year,forward,ecuador,DNA,92.58,-1.675,42.17,64.38,95.99
+unit_year,forward,ecuador,ST,63.47,0.5092,0,34.79,106.7
+unit_year,forward,ecuador,ANT,52.2,0.4419,0,28.73,83.26
+unit_year,forward,ecuador,AT,41.48,0.4052,0,26.27,75.78
+unit_year,forward,ecuador,B0,46.96,0.3656,0,25.66,70.24
+unit_year,forward,ecuador,B0A,37.21,0.2681,0,19.56,55.34
+unit_year,forward,ecuador,B1,44.37,0.3455,0,25.54,71.55
+unit_year,forward,ecuador,B1A,32.64,0.2493,0,20.35,54.26
+unit_year,forward,ecuador,DT,92.06,-0.9736,32.53,48.22,95.9
+unit_year,forward,ecuador,DAT,43.77,-0.1767,13.25,16.11,91.84
+unit_year,forward,ecuador,DNT,87.33,-0.9029,26.51,53.57,95.61
+unit_year,forward,ecuador,DNAT,90.27,-1.269,7.229,73.83,94.36
+unit_year,interior,brazil,N,9.705,-0.06246,0,8.999,11.29
+unit_year,interior,brazil,AN,8.042,-0.02691,0,7.1,9.228
+unit_year,interior,brazil,S,9.026,-0.06109,0,8.155,10.14
+unit_year,interior,brazil,A,7.054,-0.01941,0,6.103,8.32
+unit_year,interior,brazil,D,24.72,-0.1823,2.885,19.99,30.81
+unit_year,interior,brazil,DA,17.19,0.009292,0.9615,14.75,21.25
+unit_year,interior,brazil,DN,21.2,-0.2904,3.005,18,26.63
+unit_year,interior,brazil,DNA,15.02,-0.1049,1.082,12.79,18.81
+unit_year,interior,brazil,ST,7.582,-0.01359,0,6.967,8.706
+unit_year,interior,brazil,ANT,7.692,-0.00228,0,6.651,8.718
+unit_year,interior,brazil,AT,6.887,-0.01186,0,5.834,7.865
+unit_year,interior,brazil,B0,25.59,0.04448,0,20.36,31.36
+unit_year,interior,brazil,B0A,19.06,0.04335,0,15.77,22.14
+unit_year,interior,brazil,B1,16.77,0.04664,0,14.2,20.14
+unit_year,interior,brazil,B1A,11.7,0.01587,0,9.948,14.05
+unit_year,interior,brazil,DT,20.36,-0.2215,2.885,16.72,24.41
+unit_year,interior,brazil,DAT,13.89,-0.07856,1.082,11.65,16.3
+unit_year,interior,brazil,DNT,20.49,-0.2141,2.764,16.8,25.99
+unit_year,interior,brazil,DNAT,15.13,-0.1055,1.082,12.65,18.51
+unit_year,interior,colombia,N,18.12,-0.1593,0,15.65,20.48
+unit_year,interior,colombia,AN,12.26,-0.1118,0,10.48,13.91
+unit_year,interior,colombia,S,8.576,-0.05606,0,6.751,10.9
+unit_year,interior,colombia,A,7.636,-0.05755,0,6.17,9.164
+unit_year,interior,colombia,D,11.55,0.02601,0,8.86,15.07
+unit_year,interior,colombia,DA,9.644,0.03494,0,7.171,11.85
+unit_year,interior,colombia,DN,10.98,-0.08251,0,7.572,15.68
+unit_year,interior,colombia,DNA,8.677,-0.06537,0.2564,6.826,11.63
+unit_year,interior,colombia,ST,7.323,-0.03362,0,5.495,9.524
+unit_year,interior,colombia,ANT,8.592,0.003111,0,6.739,10.62
+unit_year,interior,colombia,AT,7.022,-0.0355,0,5.712,9.261
+unit_year,interior,colombia,B0,20.27,0.08221,0,16.95,26.94
+unit_year,interior,colombia,B0A,11.21,0.04367,0,8.511,14.23
+unit_year,interior,colombia,B1,7.397,0.004107,0,6.357,9.797
+unit_year,interior,colombia,B1A,6.025,-0.007019,0,4.643,7.787
+unit_year,interior,colombia,DT,10.34,-0.01461,0,7.441,14.12
+unit_year,interior,colombia,DAT,7.91,-0.005584,0,6.176,10.78
+unit_year,interior,colombia,DNT,10.58,-0.06051,0,7.042,14.9
+unit_year,interior,colombia,DNAT,9.404,-0.05709,0.2564,6.732,12.39
+unit_year,interior,ecuador,N,21.3,-0.06313,1.84,18.38,25.04
+unit_year,interior,ecuador,AN,18.4,-0.04068,1.534,15.2,22.09
+unit_year,interior,ecuador,S,22.37,-0.05417,1.84,18.02,26.67
+unit_year,interior,ecuador,A,21.27,-0.01977,1.227,16.86,25.34
+unit_year,interior,ecuador,D,79.56,-0.1966,17.18,59.68,91.4
+unit_year,interior,ecuador,DA,60.34,-0.3093,17.48,47.18,77.69
+unit_year,interior,ecuador,DN,77.82,-0.4738,21.17,57.83,91.43
+unit_year,interior,ecuador,DNA,62.68,-0.4845,21.78,45.78,79.15
+unit_year,interior,ecuador,ST,20.66,0.007549,1.84,16.01,23.62
+unit_year,interior,ecuador,ANT,16.1,0.07239,1.227,12.73,20.21
+unit_year,interior,ecuador,AT,18.34,-0.01936,1.227,14.3,22.03
+unit_year,interior,ecuador,B0,17.44,0.09267,1.84,14.04,22.77
+unit_year,interior,ecuador,B0A,16.97,0.05724,1.534,12.72,23.21
+unit_year,interior,ecuador,B1,15.91,0.07467,1.84,12.27,21.84
+unit_year,interior,ecuador,B1A,17.26,0.05404,1.227,12.87,22.42
+unit_year,interior,ecuador,DT,61.79,-0.3689,17.48,42.09,86.27
+unit_year,interior,ecuador,DAT,50.08,-0.4534,17.79,35.03,71.35
+unit_year,interior,ecuador,DNT,73.52,-0.4885,22.39,50.47,92.58
+unit_year,interior,ecuador,DNAT,55.53,-0.5479,20.86,39.66,78.71
+unit_year,interior,mexico,N,16.84,0.1094,0,14.12,21.24
+unit_year,interior,mexico,AN,14.95,0.0924,0,11.98,18.16
+unit_year,interior,mexico,S,15.86,0.1124,0,13.58,20
+unit_year,interior,mexico,A,13.23,0.06815,0,11.56,15.79
+unit_year,interior,mexico,D,48.79,-1.071,17.93,40.57,60.38
+unit_year,interior,mexico,DA,33.24,-0.4008,8.696,28.09,44.53
+unit_year,interior,mexico,DN,42.89,-0.4373,10.87,34,54.79
+unit_year,interior,mexico,DNA,31.75,-0.3148,7.473,27.01,42.52
+unit_year,interior,mexico,ST,12.66,0.02254,0,11.21,14.34
+unit_year,interior,mexico,ANT,11.95,0.02366,0,9.96,13.86
+unit_year,interior,mexico,AT,11.42,0.009548,0,10.11,13.04
+unit_year,interior,mexico,B0,25,0.07952,0,21.21,31.62
+unit_year,interior,mexico,B0A,20.95,0.07637,0,17.33,27.03
+unit_year,interior,mexico,B1,18.84,0.05514,0,15.84,22.22
+unit_year,interior,mexico,B1A,16.15,0.03391,0,13.13,19.89
+unit_year,interior,mexico,DT,53.7,-0.8563,16.58,43.28,69.36
+unit_year,interior,mexico,DAT,32.52,-0.3896,8.424,26.59,41.88
+unit_year,interior,mexico,DNT,39.63,-0.5029,10.46,31.37,51.94
+unit_year,interior,mexico,DNAT,30.21,-0.3448,7.337,25.37,40.33
+unit_year,interior,us,N,8.926,0.007457,0,7.747,9.862
+unit_year,interior,us,AN,7.849,0.008324,0,6.967,8.94
+unit_year,interior,us,S,8.661,0.00762,0,7.642,9.683
+unit_year,interior,us,A,7.711,0.007479,0,6.765,8.784
+unit_year,interior,us,D,98.94,-2.448,49.13,98.17,99.31
+unit_year,interior,us,DA,92.59,-0.9263,26.04,82.46,97.09
+unit_year,interior,us,DN,97.64,-1.34,32.64,92.98,98.77
+unit_year,interior,us,DNA,83.38,-0.9852,25.43,69.69,93.32
+unit_year,interior,us,ST,7.534,0.003746,0,6.252,8.72
+unit_year,interior,us,ANT,6.826,-0.004616,0,5.853,8.028
+unit_year,interior,us,AT,6.683,-0.005816,0,5.65,7.977
+unit_year,interior,us,B0,13.5,0.02209,0,11.48,15.5
+unit_year,interior,us,B0A,11.2,0.00312,0,9.445,13.53
+unit_year,interior,us,B1,11.43,0.03935,0,9.943,13.24
+unit_year,interior,us,B1A,10.6,-0.01018,0,9.281,12.67
+unit_year,interior,us,DT,97.59,-1.903,24.39,96.53,98.16
+unit_year,interior,us,DAT,76.51,-1.057,15.28,62.09,88.41
+unit_year,interior,us,DNT,96.6,-1.484,32.29,80.68,98.19
+unit_year,interior,us,DNAT,77.38,-1.112,25.43,64.78,89.58
+unit_total,backcast,brazil,N,20.76,0.1808,0,14.38,24.89
+unit_total,backcast,brazil,AN,14.38,0.1284,0,10.64,22.53
+unit_total,backcast,brazil,S,26.8,0.1999,0,17.3,48.13
+unit_total,backcast,brazil,A,9.773,0.1018,0,6.335,14.18
+unit_total,backcast,brazil,D,41.36,0.3337,0,21.65,63.88
+unit_total,backcast,brazil,DA,43.2,-0.4288,0,21.72,56.18
+unit_total,backcast,brazil,DN,26.52,-0.04462,0,21.92,41.7
+unit_total,backcast,brazil,DNA,27.54,-0.08179,0,20.55,33.38
+unit_total,backcast,brazil,ST,23.41,0.05627,0,10.49,33.87
+unit_total,backcast,brazil,ANT,10.3,0.06597,0,6.216,15.85
+unit_total,backcast,brazil,AT,9.726,0.08123,0,6.743,15.09
+unit_total,backcast,brazil,B0,33.19,0.1875,0,22.5,46.57
+unit_total,backcast,brazil,B0A,20.02,0.1451,0,14.61,31.1
+unit_total,backcast,brazil,B1,20.25,0.058,0,11.34,33.92
+unit_total,backcast,brazil,B1A,11,0.0856,0,6.522,17.93
+unit_total,backcast,brazil,DT,28.84,0.02281,0,15.65,39.64
+unit_total,backcast,brazil,DAT,44.08,-0.1688,0,27.35,60.07
+unit_total,backcast,brazil,DNT,23.72,-0.01465,0,17.46,43.53
+unit_total,backcast,brazil,DNAT,27.28,-0.01673,0,19.9,35.56
+unit_total,backcast,colombia,N,35.56,0.2848,0,20.19,41.1
+unit_total,backcast,colombia,AN,22.65,0.2131,0,15.35,30.8
+unit_total,backcast,colombia,S,23.85,0.2055,0,12.17,28.94
+unit_total,backcast,colombia,A,7.54,0.0766,0,3.256,14.33
+unit_total,backcast,colombia,D,15.64,-0.1451,0,4.361,21.13
+unit_total,backcast,colombia,DA,25.1,-0.3517,0,14.89,31.81
+unit_total,backcast,colombia,DN,11.42,0.09807,0,4.011,15.97
+unit_total,backcast,colombia,DNA,3.926,-0.02458,0,2.082,8.056
+unit_total,backcast,colombia,ST,10.52,0.04399,0,5.43,20.07
+unit_total,backcast,colombia,ANT,9.795,-0.03062,0,3.012,14.16
+unit_total,backcast,colombia,AT,6.809,0.009073,0,3.196,15.53
+unit_total,backcast,colombia,B0,23.74,0.1275,0,22.67,32.31
+unit_total,backcast,colombia,B0A,17.02,0.07491,0,11.56,27.99
+unit_total,backcast,colombia,B1,9.252,0.02301,0,2.475,16.32
+unit_total,backcast,colombia,B1A,7.752,0.002567,0,3.725,13.48
+unit_total,backcast,colombia,DT,9.058,-0.03238,0,6.458,16.28
+unit_total,backcast,colombia,DAT,19.49,-0.1268,0,8.814,27.74
+unit_total,backcast,colombia,DNT,7.12,-0.002069,0,3.985,11.87
+unit_total,backcast,colombia,DNAT,3.893,-0.02516,0,2.602,7.609
+unit_total,backcast,ecuador,N,11.88,0.1267,0,5.736,27.11
+unit_total,backcast,ecuador,AN,9.746,0.1448,0,6.777,34.38
+unit_total,backcast,ecuador,S,32.91,0.2907,0,18.43,70.42
+unit_total,backcast,ecuador,A,25.51,0.06786,0,15.38,33.07
+unit_total,backcast,ecuador,D,66.28,-0.02722,0,51.11,97.08
+unit_total,backcast,ecuador,DA,63.46,-0.5901,0,43.73,75.13
+unit_total,backcast,ecuador,DN,75.56,0.2118,0,34.29,154.7
+unit_total,backcast,ecuador,DNA,54.52,0.09301,0,25.47,76.97
+unit_total,backcast,ecuador,ST,29.86,0.1427,0,12.15,52.77
+unit_total,backcast,ecuador,ANT,17.84,0.004221,0,9.7,21.58
+unit_total,backcast,ecuador,AT,22.98,0.08187,0,21.33,31.38
+unit_total,backcast,ecuador,B0,16.64,0.0146,0,9.14,23.85
+unit_total,backcast,ecuador,B0A,15.57,-0.0236,0,7.938,26.65
+unit_total,backcast,ecuador,B1,17.87,-1.312e-4,0,8.55,25.15
+unit_total,backcast,ecuador,B1A,21.02,0.02995,0,8.881,25.64
+unit_total,backcast,ecuador,DT,67.13,0.06363,0,49.11,122.1
+unit_total,backcast,ecuador,DAT,57.66,0.2771,0,42.41,121.8
+unit_total,backcast,ecuador,DNT,64.57,0.08353,0,36.03,125.2
+unit_total,backcast,ecuador,DNAT,46.24,0.2119,0,31.51,74.98
+unit_total,backcast,mexico,N,23.21,-0.2558,0,19.64,27.94
+unit_total,backcast,mexico,AN,16.96,-0.1673,0,12.79,22.79
+unit_total,backcast,mexico,S,22.05,0.006005,0,13.71,32.12
+unit_total,backcast,mexico,A,14.98,-0.07128,0,11.9,28.11
+unit_total,backcast,mexico,D,42.11,0.3161,0,31.12,54.28
+unit_total,backcast,mexico,DA,28.89,-0.083,0,21.86,32.49
+unit_total,backcast,mexico,DN,21.82,-0.2254,0,16.61,39.13
+unit_total,backcast,mexico,DNA,34.25,-0.3645,0,17.64,48.15
+unit_total,backcast,mexico,ST,24.5,0.0499,0,17.48,31.87
+unit_total,backcast,mexico,ANT,8.18,0.01715,0,5.763,14.83
+unit_total,backcast,mexico,AT,17.53,-0.09192,0,13.27,29.15
+unit_total,backcast,mexico,B0,30.71,0.07003,0,20.95,39.4
+unit_total,backcast,mexico,B0A,23.46,0.0535,0,13.67,32.86
+unit_total,backcast,mexico,B1,29.71,0.07892,0,17.4,36.43
+unit_total,backcast,mexico,B1A,17.25,0.04856,0,13.41,22.93
+unit_total,backcast,mexico,DT,17.83,0.01854,0,9.542,37.23
+unit_total,backcast,mexico,DAT,29.83,-0.02816,0,23.4,36.39
+unit_total,backcast,mexico,DNT,25.81,-0.06663,0,16.94,37.85
+unit_total,backcast,mexico,DNAT,36.69,-0.0998,0,23.19,49.5
+unit_total,backcast,us,N,10.32,-0.08611,0,7.757,14.88
+unit_total,backcast,us,AN,8.649,0.007626,0,5.925,11.58
+unit_total,backcast,us,S,11.29,-0.07865,0,6.76,14.74
+unit_total,backcast,us,A,10.28,0.09585,0,7.319,15.11
+unit_total,backcast,us,D,1207,2.697,0,969.1,1773
+unit_total,backcast,us,DA,56.69,-0.1712,0,40.26,76.51
+unit_total,backcast,us,DN,191.1,0.6844,0,99.79,270.1
+unit_total,backcast,us,DNA,80.51,0.2798,0,68.94,98.41
+unit_total,backcast,us,ST,11.67,-0.01638,0,9.666,13.42
+unit_total,backcast,us,ANT,7.602,-0.00825,0,6.251,11.16
+unit_total,backcast,us,AT,9.747,0.05388,0,6.52,17.22
+unit_total,backcast,us,B0,16.02,0.03672,0,11.38,18.35
+unit_total,backcast,us,B0A,14.15,0.05006,0,8.821,17.88
+unit_total,backcast,us,B1,14.16,-0.07675,0,9.878,17.23
+unit_total,backcast,us,B1A,11.66,0.05404,0,8.037,17.51
+unit_total,backcast,us,DT,35.7,0.2948,0,20.26,76.02
+unit_total,backcast,us,DAT,60.89,0.0344,0,40.5,85.64
+unit_total,backcast,us,DNT,79.56,0.1095,0,58.05,104.4
+unit_total,backcast,us,DNAT,71.67,0.2005,0,53.93,92.08
+unit_total,common block,brazil,N,15.48,-0.1337,0,6.023,17.6
+unit_total,common block,brazil,AN,10.45,-0.08739,0,4.086,12.57
+unit_total,common block,brazil,S,10.36,-0.1199,0,7.817,14.08
+unit_total,common block,brazil,A,6.542,-0.05691,0,3.708,8.454
+unit_total,common block,brazil,D,8.45,-0.165,0,5.268,13.44
+unit_total,common block,brazil,DA,9.167,0.09651,0,7.261,11.92
+unit_total,common block,brazil,DN,8.041,-0.1145,0,4.447,12.21
+unit_total,common block,brazil,DNA,6.29,-0.03822,0,3.889,11.83
+unit_total,common block,brazil,ST,4.503,-0.02479,0,2.327,6.735
+unit_total,common block,brazil,ANT,5.675,-0.02539,0,4.542,7.166
+unit_total,common block,brazil,AT,4.548,-0.02102,0,3.253,5.462
+unit_total,common block,brazil,B0,33.88,-0.1695,0,17.37,41.85
+unit_total,common block,brazil,B0A,18.85,-0.0961,0,12.34,31.29
+unit_total,common block,brazil,B1,11.89,-0.05403,0,6.54,22.58
+unit_total,common block,brazil,B1A,14.29,-0.05759,0,7.699,17.94
+unit_total,common block,brazil,DT,15.97,-0.01773,0,7.547,20.4
+unit_total,common block,brazil,DAT,3.93,-0.008409,0,2.369,6.928
+unit_total,common block,brazil,DNT,7.952,-0.007491,0,4.573,11.7
+unit_total,common block,brazil,DNAT,5.503,-0.01198,0,2.426,11.08
+unit_total,common block,colombia,N,9.943,0.08955,0,4.927,15.19
+unit_total,common block,colombia,AN,4.863,0.0493,0,2.523,10.36
+unit_total,common block,colombia,S,6.635,0.06283,0,3.516,10.67
+unit_total,common block,colombia,A,5.248,0.03481,0,3.985,6.23
+unit_total,common block,colombia,D,5.21,-0.007307,0,3.029,12.08
+unit_total,common block,colombia,DA,3.418,-0.02509,0,0.8081,7.199
+unit_total,common block,colombia,DN,4.956,0.0504,0,3.7,11.2
+unit_total,common block,colombia,DNA,3.774,-0.01849,0,1.417,6.113
+unit_total,common block,colombia,ST,3.614,0.01258,0,1.167,6.37
+unit_total,common block,colombia,ANT,4.666,-0.00155,0,3.513,7.215
+unit_total,common block,colombia,AT,2.742,-0.001076,0,1.824,4.82
+unit_total,common block,colombia,B0,24.71,-0.0196,0,10.7,37.5
+unit_total,common block,colombia,B0A,11.5,0.01949,0,7.176,23.35
+unit_total,common block,colombia,B1,10.36,0.05138,0,8.972,23.27
+unit_total,common block,colombia,B1A,4.728,0.04351,0,3.99,9.076
+unit_total,common block,colombia,DT,5.128,-0.005937,0,2.963,12.79
+unit_total,common block,colombia,DAT,2.4,-0.04877,0,1.344,6.799
+unit_total,common block,colombia,DNT,5.06,-0.003008,0,2.365,12.12
+unit_total,common block,colombia,DNAT,2.558,-0.04684,0,1.515,6.918
+unit_total,common block,ecuador,N,14.43,-0.03275,0,9.264,28.54
+unit_total,common block,ecuador,AN,15.15,-0.09257,0,7.261,21.63
+unit_total,common block,ecuador,S,14.17,-0.05609,0,9.514,20.7
+unit_total,common block,ecuador,A,14.67,-0.1023,0,9.938,25.33
+unit_total,common block,ecuador,D,69.97,-0.747,0,52.99,89.43
+unit_total,common block,ecuador,DA,39.57,-0.02677,0,25.75,65.71
+unit_total,common block,ecuador,DN,49.07,0.1278,0,23.72,86.87
+unit_total,common block,ecuador,DNA,34.34,0.1687,0,22.08,52.08
+unit_total,common block,ecuador,ST,9.724,-0.1014,0,7.443,24.38
+unit_total,common block,ecuador,ANT,13.35,-0.117,0,6.706,22.91
+unit_total,common block,ecuador,AT,9.994,-0.003428,0,6.639,23.73
+unit_total,common block,ecuador,B0,17.85,-0.175,0,10.02,28.9
+unit_total,common block,ecuador,B0A,18.54,-0.1389,0,10.42,20.45
+unit_total,common block,ecuador,B1,17.63,-0.153,0,10.31,24.97
+unit_total,common block,ecuador,B1A,18.19,-0.1319,0,11.29,21.74
+unit_total,common block,ecuador,DT,88.83,0.2093,0,56.95,165.4
+unit_total,common block,ecuador,DAT,49.57,0.3567,0,22.97,83.79
+unit_total,common block,ecuador,DNT,51.12,0.2162,0,25.17,91.52
+unit_total,common block,ecuador,DNAT,38.68,0.3017,0,14.71,64.98
+unit_total,common block,mexico,N,14.55,-0.00182,0,10.77,20.47
+unit_total,common block,mexico,AN,10.15,-0.01583,0,7.304,14.21
+unit_total,common block,mexico,S,9.556,0.01281,0,6.402,19.46
+unit_total,common block,mexico,A,9.852,-0.03204,0,6.703,15.83
+unit_total,common block,mexico,D,33.04,-0.7582,0,22.93,49.33
+unit_total,common block,mexico,DA,12.83,-0.08078,0,8.38,20.31
+unit_total,common block,mexico,DN,27.44,0.09723,0,16.71,30.97
+unit_total,common block,mexico,DNA,13.12,-0.0912,0,7.834,20.89
+unit_total,common block,mexico,ST,10.38,-0.001488,0,7.339,20.32
+unit_total,common block,mexico,ANT,10.11,-0.04185,0,6.323,14.59
+unit_total,common block,mexico,AT,9.644,-0.03169,0,6.124,15
+unit_total,common block,mexico,B0,21.84,-0.001609,0,12.57,32
+unit_total,common block,mexico,B0A,17.32,0.01252,0,13.1,25.8
+unit_total,common block,mexico,B1,15.03,0.003675,0,8.431,19.79
+unit_total,common block,mexico,B1A,12.23,0.003606,0,7.476,16.66
+unit_total,common block,mexico,DT,33.82,-0.2714,0,23.27,47.39
+unit_total,common block,mexico,DAT,13.97,-0.07115,0,8.231,20.24
+unit_total,common block,mexico,DNT,21.83,0.04489,0,16.78,31.47
+unit_total,common block,mexico,DNAT,13.39,-0.07432,0,7.76,20.91
+unit_total,common block,us,N,5.19,0.01813,0,3.667,6.684
+unit_total,common block,us,AN,3.834,-0.01424,0,2.447,6.569
+unit_total,common block,us,S,5.281,0.01758,0,4.027,6.591
+unit_total,common block,us,A,3.98,-0.01451,0,2.97,6.158
+unit_total,common block,us,D,59.48,-0.8361,0,39.41,78.25
+unit_total,common block,us,DA,50.89,-0.4313,0,36.68,61.19
+unit_total,common block,us,DN,64.68,0.245,0,37.21,89.76
+unit_total,common block,us,DNA,45.24,0.02667,0,30.48,74.25
+unit_total,common block,us,ST,4.823,0.003328,0,3.695,6.374
+unit_total,common block,us,ANT,4.091,0.001916,0,2.426,6.612
+unit_total,common block,us,AT,4.329,0.002005,0,2.436,7.42
+unit_total,common block,us,B0,13.82,-0.09059,0,11.11,17.74
+unit_total,common block,us,B0A,12.44,-0.0659,0,7.174,14.18
+unit_total,common block,us,B1,11.59,-0.08171,0,7.822,16.02
+unit_total,common block,us,B1A,9.283,-0.0622,0,6.918,12.28
+unit_total,common block,us,DT,82.28,-0.1899,0,59.05,99.62
+unit_total,common block,us,DAT,50.58,-0.1038,0,41.53,69.27
+unit_total,common block,us,DNT,46.76,0.04628,0,35.31,71.31
+unit_total,common block,us,DNAT,46.01,-0.025,0,32.33,64.8
+unit_total,forward,ecuador,N,50.4,-0.8567,0,40.55,70.88
+unit_total,forward,ecuador,AN,42,-0.5927,0,32.35,59.63
+unit_total,forward,ecuador,S,51.31,-0.8617,0,44.66,65.24
+unit_total,forward,ecuador,A,44.93,-0.6036,0,35.17,57.39
+unit_total,forward,ecuador,D,32.56,0.1752,0,16.21,76.14
+unit_total,forward,ecuador,DA,54.66,0.6009,0,49.76,105.6
+unit_total,forward,ecuador,DN,62.79,-1.17,0,36.11,90.03
+unit_total,forward,ecuador,DNA,66.74,-1.098,0,43.06,85.69
+unit_total,forward,ecuador,ST,73.11,0.4921,0,43.81,97.47
+unit_total,forward,ecuador,ANT,59.3,0.4274,0,22.72,84.59
+unit_total,forward,ecuador,AT,49.74,0.3854,0,24.23,73.5
+unit_total,forward,ecuador,B0,66.57,0.359,0,15.75,88.39
+unit_total,forward,ecuador,B0A,31.96,0.2465,0,14.2,56.45
+unit_total,forward,ecuador,B1,58.24,0.3345,0,12.97,81.55
+unit_total,forward,ecuador,B1A,28.8,0.2254,0,13.03,52.84
+unit_total,forward,ecuador,DT,31.3,-0.01646,0,9.728,48.3
+unit_total,forward,ecuador,DAT,17.04,0.2258,0,5.859,43.47
+unit_total,forward,ecuador,DNT,26.16,-0.01098,0,14.48,56.34
+unit_total,forward,ecuador,DNAT,51.08,-0.6748,0,29.14,77.06
+unit_total,interior,brazil,N,9.617,-0.07234,0,7.103,11.19
+unit_total,interior,brazil,AN,7.749,-0.03539,0,5.994,8.681
+unit_total,interior,brazil,S,7.64,-0.06934,0,6.45,9.324
+unit_total,interior,brazil,A,5.309,-0.02574,0,4.29,6.831
+unit_total,interior,brazil,D,19.63,-0.03659,0,14.14,27.57
+unit_total,interior,brazil,DA,12.82,0.05935,0,9.939,17.66
+unit_total,interior,brazil,DN,15.58,-0.1349,0,12.48,20.21
+unit_total,interior,brazil,DNA,10.09,-0.04733,0,7.771,13.53
+unit_total,interior,brazil,ST,5.919,-0.02113,0,4.566,6.827
+unit_total,interior,brazil,ANT,6.365,-0.009638,0,5.301,7.47
+unit_total,interior,brazil,AT,4.86,-0.01733,0,3.967,6.253
+unit_total,interior,brazil,B0,25.36,0.03052,0,17.62,30.73
+unit_total,interior,brazil,B0A,16.03,0.03168,0,12.81,20.05
+unit_total,interior,brazil,B1,12.8,0.03862,0,10.59,16.61
+unit_total,interior,brazil,B1A,9.687,0.009524,0,7.564,12.15
+unit_total,interior,brazil,DT,15.93,-0.07868,0,11.38,19.49
+unit_total,interior,brazil,DAT,8.729,-0.02953,0,7.393,11.56
+unit_total,interior,brazil,DNT,15.16,-0.08213,0,10.46,19.61
+unit_total,interior,brazil,DNAT,9.891,-0.04715,0,7.547,13.29
+unit_total,interior,colombia,N,20.02,-0.1711,0,11.16,22.73
+unit_total,interior,colombia,AN,12.97,-0.122,0,7.539,16.23
+unit_total,interior,colombia,S,7.448,-0.05998,0,3.317,9.28
+unit_total,interior,colombia,A,4.934,-0.05914,0,3.6,8.648
+unit_total,interior,colombia,D,7.231,0.04115,0,4.371,10.46
+unit_total,interior,colombia,DA,6.182,0.04336,0,3.965,11.08
+unit_total,interior,colombia,DN,6.522,-0.04091,0,2.938,13.97
+unit_total,interior,colombia,DNA,5.585,-0.03152,0,2.16,9.98
+unit_total,interior,colombia,ST,5.35,-0.03856,0,2.188,9.271
+unit_total,interior,colombia,ANT,6.677,-0.00575,0,3.831,10.71
+unit_total,interior,colombia,AT,4.51,-0.03878,0,3.277,7.899
+unit_total,interior,colombia,B0,19.78,0.07016,0,10.7,30
+unit_total,interior,colombia,B0A,10.43,0.0311,0,6.593,15.98
+unit_total,interior,colombia,B1,4.418,-0.003359,0,3.175,7.193
+unit_total,interior,colombia,B1A,3.577,-0.01304,0,2.648,5.616
+unit_total,interior,colombia,DT,5.483,4.287e-4,0,2.729,10.1
+unit_total,interior,colombia,DAT,5.356,0.002471,0,2.955,7.915
+unit_total,interior,colombia,DNT,6.524,-0.02638,0,3.577,13.7
+unit_total,interior,colombia,DNAT,5.216,-0.02567,0,2.71,10.18
+unit_total,interior,ecuador,N,15.1,-0.09798,0,11.67,18.51
+unit_total,interior,ecuador,AN,11.62,-0.06995,0,9.955,16.2
+unit_total,interior,ecuador,S,14.86,-0.08664,0,11.3,23.39
+unit_total,interior,ecuador,A,16.02,-0.04682,0,9.791,20.7
+unit_total,interior,ecuador,D,52.62,0.404,0,38.86,86.44
+unit_total,interior,ecuador,DA,37.23,0.1396,0,25.86,52.41
+unit_total,interior,ecuador,DN,44.14,0.243,0,26.9,61.22
+unit_total,interior,ecuador,DNA,39.86,0.01065,0,29.89,52.23
+unit_total,interior,ecuador,ST,10.26,-0.02113,0,7.196,19.13
+unit_total,interior,ecuador,ANT,7.365,0.0516,0,4.46,13.08
+unit_total,interior,ecuador,AT,12,-0.04029,0,6.584,17.34
+unit_total,interior,ecuador,B0,13.73,0.04787,0,7.893,21.78
+unit_total,interior,ecuador,B0A,11.35,0.02352,0,6.843,22.25
+unit_total,interior,ecuador,B1,10.46,0.02945,0,6.664,17.59
+unit_total,interior,ecuador,B1A,8.905,0.02277,0,6.521,19.69
+unit_total,interior,ecuador,DT,28.72,0.2276,0,17.67,56.03
+unit_total,interior,ecuador,DAT,33.12,-0.013,0,21.34,47.37
+unit_total,interior,ecuador,DNT,30.25,0.2248,0,18.22,54.94
+unit_total,interior,ecuador,DNAT,36.11,-0.05888,0,24.98,51.85
+unit_total,interior,mexico,N,13.83,0.06595,0,10.82,17.92
+unit_total,interior,mexico,AN,12.08,0.05437,0,8.456,15.22
+unit_total,interior,mexico,S,13.8,0.07611,0,10.55,16.45
+unit_total,interior,mexico,A,11.48,0.04419,0,8.719,13.73
+unit_total,interior,mexico,D,27.96,-0.4155,0,23.29,37.56
+unit_total,interior,mexico,DA,20.32,-0.006946,0,13.76,28.22
+unit_total,interior,mexico,DN,29.22,0.01576,0,22.12,35.61
+unit_total,interior,mexico,DNA,18.89,0.02981,0,14.24,28
+unit_total,interior,mexico,ST,9.185,-3.228e-4,0,7.057,12.15
+unit_total,interior,mexico,ANT,9.473,1.666e-4,0,7.25,12.51
+unit_total,interior,mexico,AT,8.419,-0.009998,0,6.596,11.29
+unit_total,interior,mexico,B0,25.42,0.0468,0,19.13,29.03
+unit_total,interior,mexico,B0A,20.08,0.04631,0,14.63,25.56
+unit_total,interior,mexico,B1,14.48,0.03259,0,12.09,19.2
+unit_total,interior,mexico,B1A,12.12,0.01873,0,8.794,16.22
+unit_total,interior,mexico,DT,29.74,-0.2105,0,23.37,36.17
+unit_total,interior,mexico,DAT,19.99,-0.01453,0,16.37,25.34
+unit_total,interior,mexico,DNT,28.1,-0.04036,0,19.9,32.84
+unit_total,interior,mexico,DNAT,19.33,-0.00567,0,15.81,24.56
+unit_total,interior,us,N,5.562,-0.00106,0,4.67,7.069
+unit_total,interior,us,AN,5.279,0.001629,0,4.506,7.054
+unit_total,interior,us,S,5.778,-7.158e-4,0,4.769,7.065
+unit_total,interior,us,A,5.094,9.392e-4,0,4.282,6.59
+unit_total,interior,us,D,50.35,-0.4802,0,43.89,61.33
+unit_total,interior,us,DA,49.06,0.185,0,41.63,60.39
+unit_total,interior,us,DN,51.12,0.09208,0,37.65,59.99
+unit_total,interior,us,DNA,38.21,0.01761,0,32.08,49.1
+unit_total,interior,us,ST,5.155,-0.002385,0,4.022,6.562
+unit_total,interior,us,ANT,6.03,-0.01039,0,4.199,7.131
+unit_total,interior,us,AT,5.207,-0.0115,0,3.917,7.022
+unit_total,interior,us,B0,10.29,0.01701,0,8.361,12.84
+unit_total,interior,us,B0A,8.247,-0.00227,0,7.379,11.4
+unit_total,interior,us,B1,8.382,0.03415,0,6.414,10.38
+unit_total,interior,us,B1A,9.27,-0.0162,0,7.167,11.23
+unit_total,interior,us,DT,63.37,-0.1651,0,51.55,75.54
+unit_total,interior,us,DAT,35.43,-0.0536,0,28.87,43.54
+unit_total,interior,us,DNT,42.75,-0.06372,0,35.96,51.8
+unit_total,interior,us,DNAT,38.42,-0.1021,0,31.21,49.32
