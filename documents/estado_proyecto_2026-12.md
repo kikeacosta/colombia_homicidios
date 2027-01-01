@@ -331,11 +331,11 @@ Desde el 29 de diciembre las cifras son del todo fuera de muestra y las diferenc
 - En los demás países solo ayuda con claridad en las edades 15–44 de Brasil y México. Con todas las edades, donde la violencia pesa poco, no se ve una mejora clara.
 - El modelo principal gana o empata casi siempre. Las excepciones claras son Ecuador hacia atrás, donde gana la regresión, y Colombia hacia atrás en totales de varios años, donde gana el estimador directo con tendencia.
 - Los intervalos hacia atrás ya tienen corrección (sección 6.10 del informe), y se evaluaron los cambios de un año a otro.
+- **La sobrestimación hacia atrás se reduce estimando con las edades 15–44** (31 de diciembre, script 146, sección 6.12). El error baja de 21 % a 12 % en Colombia y de 33 % a 15 % en Brasil; en los otros tres países baja menos y no se distingue del azar. La sobrestimación pasa de 29 % a 12 % en Colombia, de 26 % a 15 % en Brasil y de 39 % a 10 % en Ecuador. Darle una tendencia a la razón de sexos no violenta no sirve. El modelo de Colombia ya usaba esas edades.
 
 ## Qué falta
 
-- **Reducir la sobrestimación hacia atrás:** 29 % en Colombia, 26 % en Brasil y 39 % en Ecuador con todas las edades.
-- **Permitir que cambie la razón de sexos no violenta** con la estructura por edad.
+- **Pasar las tablas principales a la versión por 15–44,** con sus intervalos.
 - **Probar el método en Colombia en 2020 y 2021**, con violencia y COVID a la vez. Las defunciones ya están en la base.
 - **Comparar con los métodos publicados más cercanos** (Kobak y otros; Salomon y Murray; GBD) y hacer una búsqueda bibliográfica sistemática.
 

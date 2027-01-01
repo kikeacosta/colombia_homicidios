@@ -1,0 +1,134 @@
+test,country,pair,diff,lo,hi
+interior,brazil,S - N,-0.6794,-1.851,-0.01078
+interior,colombia,S - N,-9.547,-12.78,-5.898
+interior,ecuador,S - N,1.069,-3.41,5.232
+interior,mexico,S - N,-0.9793,-3.812,1.783
+interior,us,S - N,-0.2793,-0.5798,0.1485
+interior,mean of the countries,S - N,-2.083,-3.366,-0.8627
+interior,brazil,T - S,0.04245,-0.1259,0.2416
+interior,colombia,T - S,-0.03326,-0.2511,0.2074
+interior,ecuador,T - S,0.4313,-0.2805,1.611
+interior,mexico,T - S,0.001331,-0.003871,0.003756
+interior,us,T - S,-0.1458,-0.2488,0.08056
+interior,mean of the countries,T - S,0.05919,-0.07937,0.3196
+interior,brazil,A - S,-1.972,-2.762,-1.056
+interior,colombia,A - S,-0.9413,-2.641,0.3931
+interior,ecuador,A - S,-1.095,-6.73,3.86
+interior,mexico,A - S,-2.624,-6.252,-0.2985
+interior,us,A - S,-0.8678,-1.558,-0.1943
+interior,mean of the countries,A - S,-1.5,-2.964,-0.3933
+interior,brazil,SL - S,-0.05551,-0.3719,0.3801
+interior,colombia,SL - S,-0.5305,-1.139,0.1463
+interior,ecuador,SL - S,-1.125,-2.2,0.4402
+interior,mexico,SL - S,0.6519,-0.6835,1.573
+interior,us,SL - S,-0.1066,-0.3975,0.1302
+interior,mean of the countries,SL - S,-0.2332,-0.6141,0.1823
+interior,brazil,AL - S,-1.808,-2.701,-0.9229
+interior,colombia,AL - S,-1.495,-3.563,0.0951
+interior,ecuador,AL - S,0.07793,-5.545,5.458
+interior,mexico,AL - S,-2.434,-6.617,0.1674
+interior,us,AL - S,-0.9559,-1.627,-0.2696
+interior,mean of the countries,AL - S,-1.323,-2.859,-0.1048
+interior,brazil,A - AN,-0.9887,-1.735,-0.2496
+interior,colombia,A - AN,-4.625,-7.073,-2.337
+interior,ecuador,A - AN,2.868,-0.2176,5.304
+interior,mexico,A - AN,-1.717,-4.147,0.7012
+interior,us,A - AN,-0.3084,-0.5397,0.1492
+interior,mean of the countries,A - AN,-0.9541,-1.875,-0.06626
+interior,brazil,AN - N,-1.662,-2.74,-0.9919
+interior,colombia,AN - N,-5.863,-7.511,-4.201
+interior,ecuador,AN - N,-2.895,-5.467,-0.6636
+interior,mexico,AN - N,-1.887,-4.121,-0.6815
+interior,us,AN - N,-0.8387,-1.621,-0.1738
+interior,mean of the countries,AN - N,-2.629,-3.455,-2.021
+backcast,brazil,S - N,9.53,-4.281,25.94
+backcast,colombia,S - N,-14.32,-24.9,-2.541
+backcast,ecuador,S - N,9.597,1.284,20.05
+backcast,mexico,S - N,1.313,-4.346,10.11
+backcast,us,S - N,-0.3262,-0.99,0.4453
+backcast,mean of the countries,S - N,1.159,-2.981,5.957
+backcast,brazil,T - S,-0.9913,-2.387,2.425
+backcast,colombia,T - S,4.218,0.2964,12.36
+backcast,ecuador,T - S,-0.05657,-1.938,1.425
+backcast,mexico,T - S,-0.1572,-0.8163,0.9322
+backcast,us,T - S,-0.002794,-0.4389,0.7794
+backcast,mean of the countries,T - S,0.6021,-0.146,2.565
+backcast,brazil,A - S,-18.19,-33.51,-6.993
+backcast,colombia,A - S,-9.589,-18.64,-6.012
+backcast,ecuador,A - S,-2.924,-14.81,6.325
+backcast,mexico,A - S,-5.436,-13.67,1.999
+backcast,us,A - S,-1.166,-3.495,2.781
+backcast,mean of the countries,A - S,-7.461,-11.91,-4.225
+backcast,brazil,SL - S,-7.662,-15.6,0.7345
+backcast,colombia,SL - S,-3.749,-11.25,-0.3077
+backcast,ecuador,SL - S,-0.7018,-7.303,5.643
+backcast,mexico,SL - S,0.5396,-4.004,3.775
+backcast,us,SL - S,-0.7631,-1.584,0.3117
+backcast,mean of the countries,SL - S,-2.467,-5.048,-0.1672
+backcast,brazil,AL - S,-15.1,-31.66,-3.157
+backcast,colombia,AL - S,-10.63,-21.28,-5.657
+backcast,ecuador,AL - S,-3.676,-17.46,7.351
+backcast,mexico,AL - S,7.685,-0.6933,14.53
+backcast,us,AL - S,-1.443,-3.543,1.911
+backcast,mean of the countries,AL - S,-4.632,-9.742,-1.103
+backcast,brazil,A - AN,-4.196,-8.541,-0.1115
+backcast,colombia,A - AN,-12.75,-24.69,-6.734
+backcast,ecuador,A - AN,7.46,-0.7203,14.9
+backcast,mexico,A - AN,0.7206,-3.199,6.29
+backcast,us,A - AN,1.741,0.3214,4.792
+backcast,mean of the countries,A - AN,-1.405,-4.566,1.112
+backcast,brazil,AN - N,-4.466,-9.944,-0.2767
+backcast,colombia,AN - N,-11.15,-18.75,-5.035
+backcast,ecuador,AN - N,-0.7877,-5.11,3.487
+backcast,mexico,AN - N,-4.844,-7.281,-1.984
+backcast,us,AN - N,-3.233,-4.776,-1.45
+backcast,mean of the countries,AN - N,-4.897,-6.83,-3.138
+other cut,brazil,S - N,5.134,-6.802,16.78
+other cut,colombia,S - N,-15.67,-22.64,-9.071
+other cut,ecuador,S - N,9.237,-3.21,27.64
+other cut,mexico,S - N,11.75,0.4588,24.11
+other cut,us,S - N,0.4514,-0.5373,1.404
+other cut,mean of the countries,S - N,2.179,-2.363,7.624
+other cut,brazil,T - S,1.683,-1.828,6.341
+other cut,colombia,T - S,3.668,1.088,7.095
+other cut,ecuador,T - S,0.7341,-0.9688,2.325
+other cut,mexico,T - S,-0.9371,-3.753,1.577
+other cut,us,T - S,0.05837,-0.6039,0.5618
+other cut,mean of the countries,T - S,1.041,-0.01666,2.262
+other cut,brazil,A - S,-17.8,-25.51,-11.68
+other cut,colombia,A - S,-8.045,-14.06,-3.229
+other cut,ecuador,A - S,-3.462,-23.33,10.93
+other cut,mexico,A - S,-19.05,-31.89,-6.652
+other cut,us,A - S,-1.071,-4.385,2.872
+other cut,mean of the countries,A - S,-9.886,-14.94,-5.432
+other cut,brazil,SL - S,-6.165,-10.97,-1.269
+other cut,colombia,SL - S,-3.568,-7.246,-0.05764
+other cut,ecuador,SL - S,-3.339,-9.025,1.973
+other cut,mexico,SL - S,4.365,2.294,7.298
+other cut,us,SL - S,0.8544,0.5655,1.271
+other cut,mean of the countries,SL - S,-1.57,-3.284,0.2026
+other cut,brazil,AL - S,-17.66,-25.59,-12.09
+other cut,colombia,AL - S,-8.491,-14.78,-4.062
+other cut,ecuador,AL - S,-8.016,-29.74,7.53
+other cut,mexico,AL - S,-16.26,-31.75,-3.674
+other cut,us,AL - S,-0.007612,-2.641,3.408
+other cut,mean of the countries,AL - S,-10.09,-15.65,-5.341
+other cut,brazil,A - AN,-10.23,-17.92,-3.768
+other cut,colombia,A - AN,-11.98,-16.12,-7.248
+other cut,ecuador,A - AN,-2.586,-13.93,8.415
+other cut,mexico,A - AN,-5.667,-17.88,3.539
+other cut,us,A - AN,4.738,2.207,8.09
+other cut,mean of the countries,A - AN,-5.145,-8.745,-1.669
+other cut,brazil,AN - N,-2.442,-6.788,0.9825
+other cut,colombia,AN - N,-11.74,-16.09,-6.785
+other cut,ecuador,AN - N,8.361,2.944,13.62
+other cut,mexico,AN - N,-1.637,-5.593,5.048
+other cut,us,AN - N,-5.357,-6.712,-3.821
+other cut,mean of the countries,AN - N,-2.563,-4.472,-0.4283
+forward,ecuador,S - N,-0.5799,-1.968,6.917
+forward,ecuador,T - S,-0.002305,-0.0335,0.01415
+forward,ecuador,A - S,-8.985,-15.49,-5.681
+forward,ecuador,SL - S,3.486,-1.952,5.857
+forward,ecuador,AL - S,-9.773,-16.71,-6.543
+forward,ecuador,A - AN,2.229,-2.033,4.626
+forward,ecuador,AN - N,-11.79,-15.33,-5.184
