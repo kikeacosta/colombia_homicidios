@@ -1,0 +1,7 @@
+left_out,form,b
+brazil,add_linear,0.01982
+mexico,add_linear,0.01991
+us,scale_linear,0.02583
+ecuador,add_linear,0.01829
+colombia,add_rw,0.09463
+none,add_linear,0.02021
